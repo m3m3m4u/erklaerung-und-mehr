@@ -567,7 +567,7 @@ a:hover {
 }
 
 /* ==========================================================================
-   Banners (Sections 2 & 3: Lernarena & KI-Schulgenie nebeneinander)
+   Banners (Weitere Lernangebote)
    ========================================================================== */
 .banners-row {
   display: grid;
@@ -645,6 +645,29 @@ a:hover {
   margin-bottom: 8px;
   line-height: 1.4;
   color: var(--text-color);
+}
+
+.expledu-banner {
+  grid-column: 1 / -1;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+}
+
+.expledu-banner .banner-text {
+  flex: 1 1 340px;
+}
+
+.expledu-banner .banner-text p {
+  margin-bottom: 0;
+}
+
+.expledu-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
 }
 
 /* ==========================================================================

@@ -116,7 +116,7 @@ export default function Home() {
           </aside>
         </section>
 
-        {/* 2. & 3. Partner-Banner: Lernarena & KI-Schulgenie nebeneinander */}
+        {/* Weitere Lernangebote */}
         <section className="banners-row">
           <div className="banner-card">
             <div className="banner-inner">
@@ -189,6 +189,24 @@ export default function Home() {
               </div>
             </div>
           </div>
+
+          <article className="banner-card expledu-banner" aria-labelledby="expledu-title">
+            <div className="banner-text">
+              <h3 id="expledu-title">ExplEdu – Onlinekurse für Schule und Alltag</h3>
+              <p>
+                Entdecke kostenlose und kostenpflichtige Kurse, etwa zu Mathematik, Englisch und digitalen Kompetenzen.
+                In der Kurswerkstatt kannst du eigene Onlinekurse erstellen.
+              </p>
+            </div>
+            <div className="expledu-banner-actions">
+              <a href="https://expledu.org/#kurse" target="_blank" rel="noopener noreferrer" className="button-link">
+                Kurse entdecken
+              </a>
+              <a href="https://expledu.org/werkstatt" target="_blank" rel="noopener noreferrer">
+                Zur Kurswerkstatt
+              </a>
+            </div>
+          </article>
         </section>
 
         {/* Buchtipps Banner in eigener Zeile mit "Neu"-Badge */}

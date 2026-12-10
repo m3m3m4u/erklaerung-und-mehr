@@ -359,7 +359,7 @@ export const ernaehrungTopics: Record<string, ErnaehrungTopic> = {
       {
         "id": "die-schilddruse-und-stoffwechselregulation-2101",
         "title": "Die Rolle der Schleimhäute im Verdauungstrakt",
-        "folder": "die-schilddruse-und-stoffwechselregulation-2101"
+        "folder": "die-rolle-der-schleimhaute-2101"
       }
     ],
     "worksheetLink": "https://eduki.com/de/autor/1430402/about-the-world-org?query=Verdauungstrakt+Verdauung+Magen+Darm&t=148"
