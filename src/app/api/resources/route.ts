@@ -1,6 +1,26 @@
 import { allSubjectDatasets } from '@/lib/exercise-catalog';
+import AdmZip from 'adm-zip';
+import path from 'node:path';
+import h5pMappings from '@/lib/h5p-mappings.json';
 
 type ResourceType = 'exercise' | 'course' | 'worksheet' | 'tool';
+
+const youtubeCache = new Map<string, string | null>();
+
+function youtubeUrlFromH5P(id: string): string | null {
+  if (youtubeCache.has(id)) return youtubeCache.get(id)!;
+  const mapped = (h5pMappings as Record<string, string>)[id] || (h5pMappings as Record<string, string>)[`h5p-${id}`];
+  if (!mapped) { youtubeCache.set(id, null); return null; }
+  const file = path.join(process.cwd(), mapped);
+  try {
+    const zip = new AdmZip(file);
+    const content = zip.getEntry('content/content.json')?.getData().toString('utf8') || '';
+    const match = content.match(/https?:\/\/(?:www\.)?(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)[A-Za-z0-9_-]{11}/i);
+    const result = match ? match[0] : null;
+    youtubeCache.set(id, result);
+    return result;
+  } catch { youtubeCache.set(id, null); return null; }
+}
 
 /**
  * GET /api/resources?subject=biologie&topic=zelle&type=exercise
@@ -38,7 +58,7 @@ export async function GET(request: Request) {
       for (const exercise of topic.exercises || []) {
         const isCourse = /\bkurs(?:e|einheit)?\b/i.test(exercise.title);
         resources.push({ type: isCourse ? 'course' : 'exercise', title: exercise.title, description, subject, subjectSlug,
-          topic: topic.title, topicSlug, url: `${origin}/${exercise.id}`, youtubeUrl: null });
+          topic: topic.title, topicSlug, url: `${origin}/${exercise.id}`, youtubeUrl: youtubeUrlFromH5P(exercise.id) });
       }
       const worksheetLink = (topic as typeof topic & { worksheetLink?: string }).worksheetLink;
       if (worksheetLink) {
