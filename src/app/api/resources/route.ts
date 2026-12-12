@@ -1,26 +1,11 @@
 import { allSubjectDatasets } from '@/lib/exercise-catalog';
-import AdmZip from 'adm-zip';
-import path from 'node:path';
+import videoIndex from '@/lib/h5p-video-index.json';
 import h5pMappings from '@/lib/h5p-mappings.json';
 
 type ResourceType = 'exercise' | 'course' | 'worksheet' | 'tool';
 
-const youtubeCache = new Map<string, string | null>();
-
-function youtubeUrlFromH5P(id: string): string | null {
-  if (youtubeCache.has(id)) return youtubeCache.get(id)!;
-  const mapped = (h5pMappings as Record<string, string>)[id] || (h5pMappings as Record<string, string>)[`h5p-${id}`];
-  if (!mapped) { youtubeCache.set(id, null); return null; }
-  const file = path.join(process.cwd(), mapped);
-  try {
-    const zip = new AdmZip(file);
-    const content = zip.getEntry('content/content.json')?.getData().toString('utf8') || '';
-    const match = content.match(/https?:\/\/(?:www\.)?(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)[A-Za-z0-9_-]{11}/i);
-    const result = match ? match[0] : null;
-    youtubeCache.set(id, result);
-    return result;
-  } catch { youtubeCache.set(id, null); return null; }
-}
+const archiveByAlias: Record<string, string> = h5pMappings;
+const videosByArchive: Record<string, string[]> = videoIndex;
 
 /**
  * GET /api/resources?subject=biologie&topic=zelle&type=exercise
@@ -36,7 +21,7 @@ export async function GET(request: Request) {
     return Response.json({ error: 'type muss exercise, course, worksheet oder tool sein' }, { status: 400 });
   }
 
-  const origin = new URL(request.url).origin;
+  const origin = 'https://erklaerung-und-mehr.org';
   const resources: {
     type: ResourceType;
     title: string;
@@ -47,6 +32,7 @@ export async function GET(request: Request) {
     topicSlug: string;
     url: string;
     youtubeUrl: string | null;
+    youtubeUrls: string[];
   }[] = [];
 
   for (const { subject, subjectSlug, topics } of allSubjectDatasets) {
@@ -57,13 +43,15 @@ export async function GET(request: Request) {
       const description = (topic as typeof topic & { shortDesc?: string }).shortDesc || '';
       for (const exercise of topic.exercises || []) {
         const isCourse = /\bkurs(?:e|einheit)?\b/i.test(exercise.title);
+        const archive = archiveByAlias[exercise.id] ?? archiveByAlias[exercise.folder ?? ''] ?? archiveByAlias[exercise.title.toLowerCase()];
+        const youtubeUrls = (videosByArchive[archive] ?? []).map(id => 'https://www.youtube.com/watch?v=' + id);
         resources.push({ type: isCourse ? 'course' : 'exercise', title: exercise.title, description, subject, subjectSlug,
-          topic: topic.title, topicSlug, url: `${origin}/${exercise.id}`, youtubeUrl: youtubeUrlFromH5P(exercise.id) });
+          topic: topic.title, topicSlug, url: `${origin}/${exercise.id}`, youtubeUrl: youtubeUrls[0] ?? null, youtubeUrls });
       }
       const worksheetLink = (topic as typeof topic & { worksheetLink?: string }).worksheetLink;
       if (worksheetLink) {
         resources.push({ type: 'worksheet', title: `Arbeitsblatt: ${topic.title}`, description, subject, subjectSlug,
-          topic: topic.title, topicSlug, url: worksheetLink.startsWith('http') ? worksheetLink : `${origin}${worksheetLink.startsWith('/') ? '' : '/'}${worksheetLink}`, youtubeUrl: null });
+          topic: topic.title, topicSlug, url: worksheetLink.startsWith('http') ? worksheetLink : `${origin}${worksheetLink.startsWith('/') ? '' : '/'}${worksheetLink}`, youtubeUrl: null, youtubeUrls: [] });
       }
     }
   }
