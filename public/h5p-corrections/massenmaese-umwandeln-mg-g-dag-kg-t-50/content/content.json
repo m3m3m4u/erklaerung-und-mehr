@@ -1,0 +1,57 @@
+{
+  "media": {
+    "disableImageZooming": false
+  },
+  "text": "<p>Trage die fehlenden Zahlen ein.</p>\n",
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "showSolutions": "Lösung anzeigen",
+  "tryAgain": "Wiederholen",
+  "checkAnswer": "Überprüfen",
+  "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+  "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+  "answerIsWrong": "&#039;:ans&#039; ist falsch",
+  "answeredCorrectly": "Korrekt beantwortet",
+  "answeredIncorrectly": "Falsch beantwortet",
+  "solutionLabel": "Korrekte Antwort:",
+  "inputLabel": "Lücke @num von @total",
+  "inputHasTipLabel": "Tipp verfügbar",
+  "tipLabel": "Tipp",
+  "behaviour": {
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "enableCheckButton": true,
+    "autoCheck": false,
+    "caseSensitive": true,
+    "showSolutionsRequiresInput": true,
+    "separateLines": false,
+    "confirmCheckDialog": false,
+    "confirmRetryDialog": false,
+    "acceptSpellingErrors": false
+  },
+  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+  "confirmCheck": {
+    "header": "Beenden?",
+    "body": "Ganz sicher beenden?",
+    "cancelLabel": "Abbrechen",
+    "confirmLabel": "Beenden"
+  },
+  "confirmRetry": {
+    "header": "Wiederholen?",
+    "body": "Ganz sicher wiederholen?",
+    "cancelLabel": "Abbrechen",
+    "confirmLabel": "Bestätigen"
+  },
+  "questions": [
+    "<p>a) 2,1 kg = *210* dag</p>\n\n<p>b) 205 dag = *2,05* kg</p>\n\n<p>c) 1,2 t = *1200* kg</p>\n\n<p>d) 1300 kg = *1,3* t</p>\n\n<p>e) 1200 g = *1,2* kg</p>\n\n<p>f) 0,08 kg = *80* g</p>\n\n<p>g) 1,3 dag = *13* g</p>\n\n<p>h) 32 g = *3,2* dag</p>\n\n<p>i) 280 mg = *0,28* g</p>\n\n<p>j) 2,5 g = *2500* mg</p>\n\n<p>k) 7 g = *7000* mg</p>\n\n<p>l) 2,4 g = *2400* mg</p>\n\n<p>m) 1,5 dag = *15* g</p>\n\n<p>n) 60 g = *6* dag</p>\n\n<p>o) 3,4 g = *3400* mg</p>\n\n<p>p) 70 mg = *0,07* g</p>\n\n<p>q) 1,06 kg = *106* dag</p>\n\n<p>r) 20 dag = *0,2* kg</p>\n\n<p>s)&nbsp; 1300 kg = *1,3* t</p>\n\n<p>t) 0,08 t = *80* kg</p>\n"
+  ],
+  "submitAnswer": "Submit",
+  "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+  "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+  "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+  "a11yCheckingModeHeader": "Checking mode"
+}

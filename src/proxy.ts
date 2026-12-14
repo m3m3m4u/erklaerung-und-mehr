@@ -3,6 +3,9 @@ import type { NextRequest } from 'next/server';
 import crypto from 'crypto';
 import { resolveLegacyRedirect } from './lib/redirect-resolver';
 import bucharenaMap from './lib/bucharena-map.json';
+import h5pCorrectionFiles from './lib/h5p-correction-files.json';
+
+const correctedH5PPaths = new Set(h5pCorrectionFiles);
 
 const AUTH_SECRET = process.env.AUTH_SECRET || 'eum-secret-k7p2xN8wLqR3mT5vY9uJ4sA6bC1dE0fG';
 const SESSION_COOKIE = 'eum_session';
@@ -45,6 +48,12 @@ export function proxy(request: NextRequest) {
   if (h5pPost) {
     const file = (bucharenaMap as Record<string, string>)[h5pPost[1]];
     if (file) url.pathname = '/html/bucharena/' + file;
+  }
+
+  // Use checked-in corrections at the original asset URLs; other files stay on the Storage Box.
+  if (correctedH5PPaths.has(url.pathname)) {
+    url.pathname = '/h5p-corrections' + url.pathname.slice('/h5p-content'.length);
+    return NextResponse.rewrite(url);
   }
 
   // WebDAV / Hetzner Storage Box rewrites (H5P, html, diagramme_en, diagramme_de, er)

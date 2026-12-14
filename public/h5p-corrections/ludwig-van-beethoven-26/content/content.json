@@ -1,0 +1,448 @@
+{
+  "interactiveVideo": {
+    "video": {
+      "startScreenOptions": {
+        "title": "Interactive Video",
+        "hideStartTitle": false
+      },
+      "textTracks": {
+        "videoTrack": [
+          {
+            "label": "Subtitles",
+            "kind": "subtitles",
+            "srcLang": "en"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "https://youtu.be/339OGJSFwko",
+          "mime": "video/YouTube",
+          "copyright": {
+            "license": "U"
+          }
+        }
+      ]
+    },
+    "assets": {
+      "interactions": [
+        {
+          "x": 77.510917030568,
+          "y": 1.9377729257642,
+          "width": 8.6899563318777,
+          "height": 16.986899563319,
+          "duration": {
+            "from": 33.82,
+            "to": 60
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Wo wurde Beethoven geboren?",
+                  "answers": [
+                    "Bonn",
+                    "Wien",
+                    "Salzburg",
+                    "Innsbruck"
+                  ],
+                  "subContentId": "e9abc98c-a155-4349-8feb-1d37bade6a4b"
+                }
+              ]
+            },
+            "subContentId": "1e0f1a29-7628-4c2a-976d-8b2d59c23f43",
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Untitled Single Choice Set",
+              "defaultLanguage": "de"
+            }
+          },
+          "pause": false,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 79.694323144105,
+          "y": 1.9377729257642,
+          "width": 7.8165938864629,
+          "height": 19.213973799127,
+          "duration": {
+            "from": 66.09,
+            "to": 92.27
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Bei welchem Komponisten nahm Beethoven nach seinem Umzug nach Wien 1792 Unterricht?",
+                  "answers": [
+                    "Joseph Haydn",
+                    "Wolfgang Amadeus Mozart",
+                    "Johann Sebastian Bach",
+                    "Franz Schubert"
+                  ],
+                  "subContentId": "63074adf-a1b8-48ee-b6cb-373a217cf913"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Untitled Single Choice Set",
+              "defaultLanguage": "de"
+            },
+            "subContentId": "41028d7a-148e-45ee-b1dd-d7135be6b8d7"
+          },
+          "pause": false,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 74.235807860262,
+          "y": 1.9377729257642,
+          "width": 10,
+          "height": 13.100436681223,
+          "duration": {
+            "from": 154.336,
+            "to": 180.516
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Beethoven wurde ...",
+                  "answers": [
+                    "taub",
+                    "blind",
+                    "stumm"
+                  ],
+                  "subContentId": "04437bfa-dadc-436b-ad90-6792d27cda0c"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Untitled Single Choice Set",
+              "defaultLanguage": "de"
+            },
+            "subContentId": "659f9090-7ea3-4034-b85a-569b728efc1d"
+          },
+          "pause": false,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 40,
+          "height": 22.532751091703,
+          "duration": {
+            "from": 240,
+            "to": 240
+          },
+          "libraryTitle": "Mark the Words",
+          "action": {
+            "library": "H5P.MarkTheWords 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswerButton": "Überprüfen",
+              "tryAgainButton": "Wiederholen",
+              "showSolutionButton": "Lösung anzeigen",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "showScorePoints": true
+              },
+              "correctAnswer": "Richtig!",
+              "incorrectAnswer": "Falsch!",
+              "missedAnswer": "Nicht gefunden!",
+              "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "a11yFullTextLabel": "Gesamter lesbarer Text",
+              "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+              "a11ySolutionModeHeader": "Lösungsmodus",
+              "a11yCheckingHeader": "Antworten überprüfen-Modus",
+              "taskDescription": "<p>Markiere alle Fehler!</p>\n",
+              "textField": "<p>Markiere genau die falschen Wörter, Jahreszahlen und Ortsnamen.</p>\n<p>*Wolfgang* van Beethoven wurde 1770 in *Wien* geboren. Seine einzige Oper heißt *Zauberflöte*. Er schrieb *vierzig* Sinfonien. Beethoven starb *1791* in *Bonn*.</p>\n",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswerButton": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "subContentId": "9bafcf34-d467-4d3f-b3d0-c5eea45887d5",
+            "metadata": {
+              "contentType": "Mark the Words",
+              "license": "U",
+              "title": "Aufgabe",
+              "defaultLanguage": "de"
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        }
+      ],
+      "endscreens": [
+        {
+          "time": 259,
+          "label": "4:19 Submit screen"
+        }
+      ]
+    },
+    "summary": {
+      "task": {
+        "library": "H5P.Summary 1.10",
+        "params": {
+          "intro": "Choose the correct statement.",
+          "summaries": [
+            {
+              "subContentId": "c8b7add6-9afa-43ef-8acd-e9f46d67bef8",
+              "tip": ""
+            }
+          ],
+          "overallFeedback": [
+            {
+              "from": 0,
+              "to": 100
+            }
+          ],
+          "solvedLabel": "Fortschritt:",
+          "scoreLabel": "Falsche Antworten:",
+          "resultLabel": "Dein Ergebnis",
+          "labelCorrect": "Richtig.",
+          "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+          "alternativeIncorrectLabel": "Falsch",
+          "labelCorrectAnswers": "Richtige Antwort(en).",
+          "tipButtonLabel": "Tipp anzeigen",
+          "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+          "progressText": "Fortschritt :num von :total"
+        },
+        "subContentId": "1afd5d54-d926-4838-a8b0-a9b8d355fe4d",
+        "metadata": {
+          "contentType": "Summary",
+          "license": "U",
+          "title": "Untitled Summary",
+          "defaultLanguage": "de"
+        }
+      },
+      "displayAt": 3
+    }
+  },
+  "override": {
+    "autoplay": false,
+    "loop": false,
+    "showBookmarksmenuOnLoad": false,
+    "showRewind10": true,
+    "deactivateSound": false,
+    "preventSkippingMode": "none"
+  },
+  "l10n": {
+    "interaction": "Interaktion",
+    "play": "Abspielen",
+    "pause": "Pause",
+    "mute": "Stummschalten",
+    "unmute": "Lautschalten",
+    "quality": "Videoqualität",
+    "captions": "Untertitel",
+    "close": "Schließen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "summary": "Zusammenfassung",
+    "bookmarks": "Lesezeichen",
+    "endscreen": "Einsendebildschirm",
+    "defaultAdaptivitySeekLabel": "Fortfahren",
+    "continueWithVideo": "Video fortsetzen",
+    "playbackRate": "Abspielgeschwindigkeit",
+    "rewind10": "10 Sekunden zurückspulen",
+    "navDisabled": "Vor- und Zurückspulen ist deaktiviert",
+    "sndDisabled": "Ton ist deaktiviert",
+    "requiresCompletionWarning": "Es müssen alle Fragen richtig beantwortet werden, um weitermachen zu können.",
+    "back": "Zurück",
+    "hours": "Stunden",
+    "minutes": "Minuten",
+    "seconds": "Sekunden",
+    "currentTime": "Aktuelle Zeit:",
+    "totalTime": "Gesamtzeit:",
+    "singleInteractionAnnouncement": "Interaktion ist erschienen:",
+    "multipleInteractionsAnnouncement": "Mehrere Interaktionen sind erscheinen.",
+    "videoPausedAnnouncement": "Video ist angehalten",
+    "content": "Inhalt",
+    "answered": "@answered beantwortet",
+    "endcardTitle": "@answered Frage(n) beantwortet",
+    "endcardInformation": "Du hast @answered Fragen beantwortet. Klicke unten, um deine Ergebnisse abzusenden.",
+    "endcardInformationNoAnswers": "Du hast noch keine Fragen beantwortet.",
+    "endcardInformationMustHaveAnswer": "Du musst mindestens eine Frage beantworten, um deine Antworten absenden zu können.",
+    "endcardSubmitButton": "Antworten absenden",
+    "endcardSubmitMessage": "Deine Antworten wurden abgeschickt!",
+    "endcardTableRowAnswered": "Beantwortete Fragen",
+    "endcardTableRowScore": "Punkte",
+    "endcardAnsweredScore": "beantwortet",
+    "endCardTableRowSummaryWithScore": "Du hast @score von @total Punkten für die @question erhalten, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+    "endCardTableRowSummaryWithoutScore": "Du hast die @question beantwortet, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+    "more": "More player options",
+    "navForwardDisabled": "Navigating forward is disabled",
+    "endcardInformationOnSubmitButtonDisabled": "You have answered @answered questions.",
+    "videoProgressBar": "Video progress"
+  }
+}

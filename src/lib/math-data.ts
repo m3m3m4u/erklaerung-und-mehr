@@ -2233,18 +2233,28 @@ export const mathTopics: Record<string, MathTopic> = {
         "folder": "bungen-zur-dritten-binomischen-formel-229"
       },
       {
+        "id": "87",
+        "title": "Monom mal Binom (Einstieg)",
+        "folder": "monom-mal-binom-87"
+      },
+      {
+        "id": "92",
+        "title": "Herausheben gemeinsamer Faktoren",
+        "folder": "herausheben-gemeinsamer-faktoren-92"
+      },
+      {
         "id": "91",
-        "title": "Monom mal Binom",
+        "title": "Monom mal Binom (Vertiefung)",
         "folder": "monom-mal-binom-2-91"
       },
       {
         "id": "94",
-        "title": "1. Binomische Formel",
+        "title": "Binomische Formeln: Bildpaare 1",
         "folder": "binomische-formeln-1-94"
       },
       {
         "id": "95",
-        "title": "2. Binomische Formel",
+        "title": "Binomische Formeln: Bildpaare 2",
         "folder": "binomische-formeln-2-95"
       },
       {
@@ -2333,6 +2343,11 @@ export const mathTopics: Record<string, MathTopic> = {
         "id": "38",
         "title": "Brüche und Dezimalzahlen (Übung 1)",
         "folder": "bruche-und-dezimalzahlen-38"
+      },
+      {
+        "id": "40",
+        "title": "Brüche und Dezimalzahlen (Memory für Fortgeschrittene)",
+        "folder": "bruche-und-dezimalzahlen-memory-2-40"
       },
       {
         "id": "44",

@@ -1,0 +1,768 @@
+{
+  "interactiveVideo": {
+    "video": {
+      "startScreenOptions": {
+        "title": "Lautstärke und Tempo in der Musik",
+        "hideStartTitle": false
+      },
+      "textTracks": {
+        "videoTrack": [
+          {
+            "label": "Subtitles",
+            "kind": "subtitles",
+            "srcLang": "en"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "https://youtu.be/-qC0p3AhiJk",
+          "mime": "video/YouTube",
+          "copyright": {
+            "license": "U"
+          }
+        }
+      ]
+    },
+    "assets": {
+      "interactions": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 40,
+          "height": 22.489082969432,
+          "duration": {
+            "from": 88.239,
+            "to": 88.239
+          },
+          "libraryTitle": "Drag Text",
+          "action": {
+            "library": "H5P.DragText 1.10",
+            "params": {
+              "taskDescription": "<p>Fülle die Lücken!</p>\n",
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswer": "Überprüfen",
+              "tryAgain": "Wiederholen",
+              "showSolution": "Lösung anzeigen",
+              "dropZoneIndex": "Ablagefeld @index.",
+              "empty": "Ablagefeld @index ist leer.",
+              "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+              "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+              "tipLabel": "Tipp anzeigen",
+              "correctText": "Richtig!",
+              "incorrectText": "Falsch!",
+              "resetDropTitle": "Ablagefelder zurücksetzen",
+              "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+              "grabbed": "Ziehbarer Text wurde aufgenommen.",
+              "cancelledDragging": "Ziehen abgebrochen.",
+              "correctAnswer": "Korrekte Antwort:",
+              "feedbackHeader": "Rückmeldung",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "instantFeedback": false
+              },
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "textField": "pp = *pianissimo* = sehr leise\np = piano = *leise*\n*mf* = *mezzoforte* = mittellaut\n*f* = *forte* = laut\nff = *fortissimo* = *sehr laut*",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswer": "Absenden",
+              "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+              "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+              "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+            },
+            "subContentId": "15d86944-f5d4-4eab-afb6-7d332562bd0b",
+            "metadata": {
+              "contentType": "Drag the Words",
+              "license": "U",
+              "title": "Aufgabe"
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": "<p>Aufgabe</p>\n"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 40,
+          "height": 22.489082969432,
+          "duration": {
+            "from": 174.95,
+            "to": 174.95
+          },
+          "libraryTitle": "Drag Text",
+          "action": {
+            "library": "H5P.DragText 1.10",
+            "params": {
+              "taskDescription": "<p>Fülle die Lücken!</p>\n",
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswer": "Überprüfen",
+              "tryAgain": "Wiederholen",
+              "showSolution": "Lösung anzeigen",
+              "dropZoneIndex": "Ablagefeld @index.",
+              "empty": "Ablagefeld @index ist leer.",
+              "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+              "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+              "tipLabel": "Tipp anzeigen",
+              "correctText": "Richtig!",
+              "incorrectText": "Falsch!",
+              "resetDropTitle": "Ablagefelder zurücksetzen",
+              "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+              "grabbed": "Ziehbarer Text wurde aufgenommen.",
+              "cancelledDragging": "Ziehen abgebrochen.",
+              "correctAnswer": "Korrekte Antwort:",
+              "feedbackHeader": "Rückmeldung",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "instantFeedback": false
+              },
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "textField": "Lautstärke und *Tempo* werden oft in italienischer Sprache angegeben.\nDer Schallpegel wird in *Dezibel* angegeben.\nMit dem *Metronom* kann das Tempo bestimmt werden.\nSchläge pro *Minute* werden mit bpm abgekürzt.",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswer": "Absenden",
+              "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+              "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+              "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+            },
+            "metadata": {
+              "contentType": "Drag the Words",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "f1af78ce-8a42-4a6f-b6ea-797fe4f7add5"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": "<p>Aufgabe</p>\n"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 40,
+          "height": 22.489082969432,
+          "duration": {
+            "from": 473.476,
+            "to": 473.476
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Was hast du gehört?",
+                  "answers": [
+                    "Mondscheinsonate",
+                    "Sinfonie mit dem Paukenschlag",
+                    "Eine kleine Nachtmusik",
+                    "5. Sinfonie 1. Satz"
+                  ],
+                  "subContentId": "5ad31bd8-2b4d-4bee-a960-dc2a6454b2f0"
+                }
+              ]
+            },
+            "subContentId": "3d99d540-d1fe-43f2-8bfa-8a77ab27f997",
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 40,
+          "height": 22.489082969432,
+          "duration": {
+            "from": 488.678,
+            "to": 488.678
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Was hast du gehört?",
+                  "answers": [
+                    "Sinfonie mit dem Paukenschlag",
+                    "Mondscheinsonate",
+                    "Eine kleine Nachtmusik",
+                    "5. Sinfonie 1. Satz"
+                  ],
+                  "subContentId": "85d1af1b-7a76-4f68-9d78-3c3ba7a6b224"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "73a20cc4-f33b-44d4-8abb-7abc9943fd4c"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 40,
+          "height": 22.489082969432,
+          "duration": {
+            "from": 505.571,
+            "to": 505.571
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Was hast du gehört?",
+                  "answers": [
+                    "Eine kleine Nachtmusik",
+                    "5. Sinfonie 1. Satz",
+                    "Rondo Alla Turka",
+                    "4 Jahreszeiten, der Winter"
+                  ],
+                  "subContentId": "08860ad6-042b-438c-bf29-9afd31329461"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "24eb6143-00f3-4641-9cd5-5a56708750fb"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 40,
+          "height": 22.489082969432,
+          "duration": {
+            "from": 521.756,
+            "to": 521.756
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Was hast du gehört?",
+                  "answers": [
+                    "5. Sinfonie 1. Satz",
+                    "Mondscheinsonate",
+                    "Sinfonie mit dem Paukenschlag",
+                    "Eine kleine Nachtmusik"
+                  ],
+                  "subContentId": "a72a1462-beb5-48e8-8563-2b3e4ac74c1c"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "78dba512-b1d1-484a-9e30-522693941733"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 40,
+          "height": 22.489082969432,
+          "duration": {
+            "from": 537.605,
+            "to": 537.605
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Was hast du gehört?",
+                  "answers": [
+                    "Rondo Alla Turka",
+                    "Mondscheinsonate",
+                    "Sinfonie mit dem Paukenschlag",
+                    "Eine kleine Nachtmusik"
+                  ],
+                  "subContentId": "9fc031e4-b920-4dd1-8f59-10d4850125d2"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "6cada39b-a06c-49c7-8db6-5220049f7bad"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 40,
+          "height": 22.489082969432,
+          "duration": {
+            "from": 552.727,
+            "to": 552.727
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Was hast du gehört?",
+                  "answers": [
+                    "4 Jahreszeiten, der Winter",
+                    "Mondscheinsonate",
+                    "Sinfonie mit dem Paukenschlag",
+                    "Eine kleine Nachtmusik"
+                  ],
+                  "subContentId": "b3a18f31-e6c3-4fdf-9783-c11738fb13b2"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "bd718b13-82bc-4710-9525-4a1d91b1402f"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        }
+      ],
+      "endscreens": [
+        {
+          "time": 554,
+          "label": "9:14 Submit screen"
+        }
+      ]
+    },
+    "summary": {
+      "task": {
+        "library": "H5P.Summary 1.10",
+        "params": {
+          "intro": "Choose the correct statement.",
+          "summaries": [
+            {
+              "subContentId": "106c3a55-ba91-4884-a4f4-1020b2506595",
+              "tip": ""
+            }
+          ],
+          "overallFeedback": [
+            {
+              "from": 0,
+              "to": 100
+            }
+          ],
+          "solvedLabel": "Fortschritt:",
+          "scoreLabel": "Falsche Antworten:",
+          "resultLabel": "Dein Ergebnis",
+          "labelCorrect": "Richtig.",
+          "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+          "alternativeIncorrectLabel": "Falsch",
+          "labelCorrectAnswers": "Richtige Antwort(en).",
+          "tipButtonLabel": "Tipp anzeigen",
+          "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+          "progressText": "Fortschritt :num von :total"
+        },
+        "subContentId": "3c886f1d-a126-400d-a49a-e6a29302fc64",
+        "metadata": {
+          "contentType": "Summary",
+          "license": "U",
+          "title": "Untitled Summary",
+          "defaultLanguage": "de"
+        }
+      },
+      "displayAt": 3
+    }
+  },
+  "override": {
+    "autoplay": false,
+    "loop": false,
+    "showBookmarksmenuOnLoad": false,
+    "showRewind10": false,
+    "deactivateSound": false,
+    "preventSkippingMode": "none"
+  },
+  "l10n": {
+    "interaction": "Interaktion",
+    "play": "Abspielen",
+    "pause": "Pause",
+    "mute": "Stummschalten",
+    "unmute": "Lautschalten",
+    "quality": "Videoqualität",
+    "captions": "Untertitel",
+    "close": "Schließen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "summary": "Zusammenfassung",
+    "bookmarks": "Lesezeichen",
+    "endscreen": "Einsendebildschirm",
+    "defaultAdaptivitySeekLabel": "Fortfahren",
+    "continueWithVideo": "Video fortsetzen",
+    "playbackRate": "Abspielgeschwindigkeit",
+    "rewind10": "10 Sekunden zurückspulen",
+    "navDisabled": "Vor- und Zurückspulen ist deaktiviert",
+    "sndDisabled": "Ton ist deaktiviert",
+    "requiresCompletionWarning": "Es müssen alle Fragen richtig beantwortet werden, um weitermachen zu können.",
+    "back": "Zurück",
+    "hours": "Stunden",
+    "minutes": "Minuten",
+    "seconds": "Sekunden",
+    "currentTime": "Aktuelle Zeit:",
+    "totalTime": "Gesamtzeit:",
+    "singleInteractionAnnouncement": "Interaktion ist erschienen:",
+    "multipleInteractionsAnnouncement": "Mehrere Interaktionen sind erscheinen.",
+    "videoPausedAnnouncement": "Video ist angehalten",
+    "content": "Inhalt",
+    "answered": "@answered beantwortet",
+    "endcardTitle": "@answered Frage(n) beantwortet",
+    "endcardInformation": "Du hast @answered Fragen beantwortet. Klicke unten, um deine Ergebnisse abzusenden.",
+    "endcardInformationNoAnswers": "Du hast noch keine Fragen beantwortet.",
+    "endcardInformationMustHaveAnswer": "Du musst mindestens eine Frage beantworten, um deine Antworten absenden zu können.",
+    "endcardSubmitButton": "Antworten absenden",
+    "endcardSubmitMessage": "Deine Antworten wurden abgeschickt!",
+    "endcardTableRowAnswered": "Beantwortete Fragen",
+    "endcardTableRowScore": "Punkte",
+    "endcardAnsweredScore": "beantwortet",
+    "endCardTableRowSummaryWithScore": "Du hast @score von @total Punkten für die @question erhalten, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+    "endCardTableRowSummaryWithoutScore": "Du hast die @question beantwortet, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+    "more": "Mehr Abspieloptionen",
+    "navForwardDisabled": "Navigation vorwärts ist deaktiviert",
+    "endcardInformationOnSubmitButtonDisabled": "Du hast @answered Fragen beantwortet. Klicke unten, um deine Ergebnisse abzusenden.",
+    "videoProgressBar": "Video-Fortschritt"
+  }
+}

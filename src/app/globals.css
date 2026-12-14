@@ -3726,3 +3726,41 @@ a:hover {
 
 
 
+
+
+/* Follow-up links below reviewed H5P exercises */
+.h5p-follow-up {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.h5p-follow-up a {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  min-width: 0;
+  padding: 14px 16px;
+  border: 1px solid var(--green-border, #bbf7d0);
+  border-radius: 8px;
+  background: var(--green-light, #f0fdf4);
+  color: var(--green-dark, #166534);
+  overflow-wrap: anywhere;
+}
+
+.h5p-follow-up a:hover,
+.h5p-follow-up a:focus-visible {
+  border-color: var(--green-dark, #166534);
+}
+
+.h5p-follow-up a span {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+.h5p-follow-up a strong {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}

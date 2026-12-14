@@ -1,0 +1,40 @@
+{
+  "taskDescription": "<p>Ziehe die Wörter in die richtigen Felder!</p>\n",
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "checkAnswer": "Überprüfen",
+  "tryAgain": "Wiederholen",
+  "showSolution": "Lösung anzeigen",
+  "dropZoneIndex": "Ablagefeld @index.",
+  "empty": "Ablagefeld @index ist leer.",
+  "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+  "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+  "tipLabel": "Tipp anzeigen",
+  "correctText": "Richtig!",
+  "incorrectText": "Falsch!",
+  "resetDropTitle": "Ablagefelder zurücksetzen",
+  "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+  "grabbed": "Ziehbarer Text wurde aufgenommen.",
+  "cancelledDragging": "Ziehen abgebrochen.",
+  "correctAnswer": "Korrekte Antwort:",
+  "feedbackHeader": "Rückmeldung",
+  "behaviour": {
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "enableCheckButton": true,
+    "instantFeedback": false
+  },
+  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+  "textField": "Musik in der Klassik\n\nKlarheit, Einfachheit und Allgemeinverständlichkeit bestimmen die Zeit der Musik in der Klassik.\nDa die drei großen Meister dieser Zeit – Haydn, Mozart und *Beethoven* – in Wien tätig waren, spricht man auch von der *Wiener Klassik*.\nDie zwei großen Dichter dieser Zeit – Johann Wolfgang von *Goethe* und Friedrich *Schiller* – waren in Weimar (Deutschland) tätig. Hier spricht man von der *Weimarer Klassik*.\n\nWichtigste Werkarten der Klassik:\nDie *Sonate* verwendet im ersten Satz häufig die Sonatensatzform mit Exposition, Durchführung und Reprise.\nDie meist viersätzige *Sinfonie* nimmt eine bedeutende Stellung in der Orchestermusik ein: Haydn, Mozart und Beethoven trugen entscheidend zu ihrer Entwicklung bei.\nDas *Solokonzert* des Barock wird in der Klassik weitergeführt. Soloinstrumente sind vor allem Klavier und Violine.\nBei der *Oper* herrschte zunächst die italienische Sprache (z.B. Don Giovanni, Le Nozze di Figaro, …) vor, daneben gab es deutschsprachige Werke wie das Singspiel Die Zauberflöte.\nIm *Streichquartett* – für 2 Violinen, Viola und Violoncello – kommt die klassische Ausgewogenheit der vier Stimmen besonders gut zum Ausdruck.",
+  "media": {
+    "disableImageZooming": false
+  },
+  "submitAnswer": "Submit",
+  "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+  "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+  "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+}

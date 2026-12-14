@@ -1,0 +1,40 @@
+{
+  "taskDescription": "Ziehe die Zahlen für Grundfläche (G), Mantelfläche (M) und Oberfläche (O) der geraden quadratischen Pyramiden in die passenden Felder.",
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "checkAnswer": "Überprüfen",
+  "tryAgain": "Wiederholen",
+  "showSolution": "Lösung anzeigen",
+  "dropZoneIndex": "Ablagefeld @index.",
+  "empty": "Ablagefeld @index ist leer.",
+  "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+  "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+  "tipLabel": "Tipp anzeigen",
+  "correctText": "Richtig!",
+  "incorrectText": "Falsch!",
+  "resetDropTitle": "Ablagefelder zurücksetzen",
+  "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+  "grabbed": "Ziehbarer Text wurde aufgenommen.",
+  "cancelledDragging": "Ziehen abgebrochen.",
+  "correctAnswer": "Korrekte Antwort:",
+  "feedbackHeader": "Rückmeldung",
+  "behaviour": {
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "enableCheckButton": true,
+    "instantFeedback": false
+  },
+  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+  "textField": "Pyramide A:\na = 4 cm\nhₐ = 7 cm (Höhe der Seitenfläche)\nG = *16* cm²\nM = *56* cm²\nO = *72* cm²\n\nPyramide B:\na = 5 cm\nhₐ = 4 cm (Höhe der Seitenfläche)\nG = *25* cm²\nM = *40* cm²\nO = *65* cm²\n\nPyramide C:\na = 10 cm\nhₐ = 6 cm (Höhe der Seitenfläche)\nG = *100* cm²\nM = *120* cm²\nO = *220* cm²",
+  "media": {
+    "disableImageZooming": false
+  },
+  "submitAnswer": "Submit",
+  "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+  "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+  "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+}

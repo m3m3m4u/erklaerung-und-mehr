@@ -1,0 +1,755 @@
+{
+  "interactiveVideo": {
+    "video": {
+      "startScreenOptions": {
+        "title": "Interactive Video",
+        "hideStartTitle": false
+      },
+      "textTracks": {
+        "videoTrack": [
+          {
+            "label": "Subtitles",
+            "kind": "subtitles",
+            "srcLang": "en"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "https://youtu.be/IkOaAWLmJus",
+          "mime": "video/YouTube",
+          "copyright": {
+            "license": "U"
+          }
+        }
+      ]
+    },
+    "assets": {
+      "interactions": [
+        {
+          "x": 80.786026200873,
+          "y": 3.8759689922481,
+          "width": 7.2489082969432,
+          "height": 17.816593886463,
+          "duration": {
+            "from": 42.034,
+            "to": 82.034
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Wo wurde Mozart geboren?",
+                  "answers": [
+                    "Salzburg",
+                    "Wien",
+                    "Innsbruck",
+                    "Bonn"
+                  ],
+                  "subContentId": "fa024efc-93d7-42de-9097-b6dd17b4c956"
+                }
+              ]
+            },
+            "subContentId": "3654bf59-b97e-4a4f-b044-b936fb40284c",
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            }
+          },
+          "pause": false,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 80.786026200873,
+          "y": 3.8759689922481,
+          "width": 7.2489082969432,
+          "height": 17.816593886463,
+          "duration": {
+            "from": 85.21,
+            "to": 125.21
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Wie hieß Mozarts Vater?",
+                  "answers": [
+                    "Leopold",
+                    "Wilhelm",
+                    "Ferdinand",
+                    "Franz"
+                  ],
+                  "subContentId": "e13b6a3b-5449-4350-a8af-30c5f20c695b"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "2b31eb06-4192-40ad-b09a-b0953c61ba12"
+          },
+          "pause": false,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 81.877729257642,
+          "y": 3.8755458515284,
+          "width": 6.8122270742358,
+          "height": 20.917030567686,
+          "duration": {
+            "from": 127.881,
+            "to": 167.881
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Wie alt war Mozart, als er 1762 in Schloss Schönbrunn vorspielte?",
+                  "answers": [
+                    "6",
+                    "5",
+                    "8",
+                    "10"
+                  ],
+                  "subContentId": "c0a8b7bb-90c6-482a-8ea1-ecfc9b71dccc"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "3dc432b6-ca61-4c32-9f86-1de4ae77741b"
+          },
+          "pause": false,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 82.96943231441,
+          "y": 1.9377729257642,
+          "width": 6.3755458515284,
+          "height": 17.729257641921,
+          "duration": {
+            "from": 170.34,
+            "to": 210.34
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Mozart heiratete in ...",
+                  "answers": [
+                    "Wien",
+                    "<p>Graz</p>\n",
+                    "Linz"
+                  ],
+                  "subContentId": "ec0276a3-cd62-4bf5-ab4b-74527da88e4a"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "63dcaad5-fb19-4751-9efa-ba43172cd682"
+          },
+          "pause": false,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 73.144104803493,
+          "y": 3.8755458515284,
+          "width": 10.305676855895,
+          "height": 16.157205240175,
+          "duration": {
+            "from": 212.049,
+            "to": 252.049
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Wie wird das Verzeichnis mit Mozart-Werken abgekürzt?",
+                  "answers": [
+                    "KV",
+                    "MV",
+                    "AV"
+                  ],
+                  "subContentId": "1b436664-3be6-4726-bebb-9422dd0cab31"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "365a2228-e55c-43b6-9a26-3cba2b64d62f"
+          },
+          "pause": false,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 40,
+          "height": 22.532751091703,
+          "duration": {
+            "from": 317.399,
+            "to": 319
+          },
+          "libraryTitle": "Drag Text",
+          "action": {
+            "library": "H5P.DragText 1.10",
+            "params": {
+              "taskDescription": "<p>Löse den Lückentext!</p>\n",
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswer": "Überprüfen",
+              "tryAgain": "Wiederholen",
+              "showSolution": "Lösung anzeigen",
+              "dropZoneIndex": "Ablagefeld @index.",
+              "empty": "Ablagefeld @index ist leer.",
+              "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+              "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+              "tipLabel": "Tipp anzeigen",
+              "correctText": "Richtig!",
+              "incorrectText": "Falsch!",
+              "resetDropTitle": "Ablagefelder zurücksetzen",
+              "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+              "grabbed": "Ziehbarer Text wurde aufgenommen.",
+              "cancelledDragging": "Ziehen abgebrochen.",
+              "correctAnswer": "Korrekte Antwort:",
+              "feedbackHeader": "Rückmeldung",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "instantFeedback": false
+              },
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "textField": "„Rondo Alla Turca“ wird auch „türkischer *Marsch*“ genannt und ist ein Stück für *Klavier*.\n„Eine kleine *Nachtmusik*“ ist die Serenade Nr. 13 für *Streicher* in G-Dur (KV 525).",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswer": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "subContentId": "399ac040-a38e-41dd-b4a6-ac8275862c2a",
+            "metadata": {
+              "contentType": "Drag the Words",
+              "license": "U",
+              "title": "Aufgabe"
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 40,
+          "height": 22.532751091703,
+          "duration": {
+            "from": 401.781,
+            "to": 405.781
+          },
+          "libraryTitle": "Mark the Words",
+          "action": {
+            "library": "H5P.MarkTheWords 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswerButton": "Überprüfen",
+              "tryAgainButton": "Wiederholen",
+              "showSolutionButton": "Lösung anzeigen",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "showScorePoints": true
+              },
+              "correctAnswer": "Richtig!",
+              "incorrectAnswer": "Falsch!",
+              "missedAnswer": "Nicht gefunden!",
+              "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "a11yFullTextLabel": "Gesamter lesbarer Text",
+              "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+              "a11ySolutionModeHeader": "Lösungsmodus",
+              "a11yCheckingHeader": "Antworten überprüfen-Modus",
+              "taskDescription": "<p>Welche Instrumente kommen in der 40. Sinfonie von Mozart <u>nicht</u> vor?</p>\n",
+              "textField": "<p>Violine, Fagott, *Klavier*, Kontrabass, *Gitarre*, Oboe, *Xylophon*, Flöte, Viola, *Trommel*, Horn, Cello</p>\n",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswerButton": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "subContentId": "1d714026-f5fb-4a8e-b3e1-ba42e346fdec",
+            "metadata": {
+              "contentType": "Mark the Words",
+              "license": "U",
+              "title": "Aufgabe"
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 40,
+          "height": 22.532751091703,
+          "duration": {
+            "from": 425,
+            "to": 425
+          },
+          "libraryTitle": "Drag Text",
+          "action": {
+            "library": "H5P.DragText 1.10",
+            "params": {
+              "taskDescription": "<p>Löse zum Abschluss noch den Lückentext!</p>\n",
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswer": "Überprüfen",
+              "tryAgain": "Wiederholen",
+              "showSolution": "Lösung anzeigen",
+              "dropZoneIndex": "Ablagefeld @index.",
+              "empty": "Ablagefeld @index ist leer.",
+              "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+              "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+              "tipLabel": "Tipp anzeigen",
+              "correctText": "Richtig!",
+              "incorrectText": "Falsch!",
+              "resetDropTitle": "Ablagefelder zurücksetzen",
+              "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+              "grabbed": "Ziehbarer Text wurde aufgenommen.",
+              "cancelledDragging": "Ziehen abgebrochen.",
+              "correctAnswer": "Korrekte Antwort:",
+              "feedbackHeader": "Rückmeldung",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "instantFeedback": false
+              },
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "textField": "Mozart wurde 1756 in *Salzburg* geboren. Er war ein *Wunderkind* und hatte schon früh Auftritte. Mit seinem Vater *Leopold* und seiner Schwester *Nannerl* machte er viele Reisen. Er zog nach *Wien* und heiratete *Constanze* Weber. In *Wien* starb er 1791.",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswer": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "metadata": {
+              "contentType": "Drag the Words",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "931ac540-be52-4cef-bbbd-8bc568277b7a"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        }
+      ],
+      "endscreens": [
+        {
+          "time": 426,
+          "label": "7:06 Submit screen"
+        }
+      ]
+    },
+    "summary": {
+      "task": {
+        "library": "H5P.Summary 1.10",
+        "params": {
+          "intro": "Choose the correct statement.",
+          "summaries": [
+            {
+              "subContentId": "801228c8-5c1d-47a7-b2b5-7365fcda5e00",
+              "tip": ""
+            }
+          ],
+          "overallFeedback": [
+            {
+              "from": 0,
+              "to": 100
+            }
+          ],
+          "solvedLabel": "Fortschritt:",
+          "scoreLabel": "Falsche Antworten:",
+          "resultLabel": "Dein Ergebnis",
+          "labelCorrect": "Richtig.",
+          "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+          "alternativeIncorrectLabel": "Falsch",
+          "labelCorrectAnswers": "Richtige Antwort(en).",
+          "tipButtonLabel": "Tipp anzeigen",
+          "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+          "progressText": "Fortschritt :num von :total"
+        },
+        "subContentId": "046aec0f-326d-4a04-916b-9b64b1a24679",
+        "metadata": {
+          "contentType": "Summary",
+          "license": "U",
+          "title": "Untitled Summary",
+          "defaultLanguage": "de"
+        }
+      },
+      "displayAt": 3
+    }
+  },
+  "override": {
+    "autoplay": false,
+    "loop": false,
+    "showBookmarksmenuOnLoad": false,
+    "showRewind10": true,
+    "deactivateSound": false,
+    "preventSkippingMode": "both"
+  },
+  "l10n": {
+    "interaction": "Interaktion",
+    "play": "Abspielen",
+    "pause": "Pause",
+    "mute": "Stummschalten",
+    "unmute": "Lautschalten",
+    "quality": "Videoqualität",
+    "captions": "Untertitel",
+    "close": "Schließen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "summary": "Zusammenfassung",
+    "bookmarks": "Lesezeichen",
+    "endscreen": "Einsendebildschirm",
+    "defaultAdaptivitySeekLabel": "Fortfahren",
+    "continueWithVideo": "Video fortsetzen",
+    "playbackRate": "Abspielgeschwindigkeit",
+    "rewind10": "10 Sekunden zurückspulen",
+    "navDisabled": "Vor- und Zurückspulen ist deaktiviert",
+    "sndDisabled": "Ton ist deaktiviert",
+    "requiresCompletionWarning": "Es müssen alle Fragen richtig beantwortet werden, um weitermachen zu können.",
+    "back": "Zurück",
+    "hours": "Stunden",
+    "minutes": "Minuten",
+    "seconds": "Sekunden",
+    "currentTime": "Aktuelle Zeit:",
+    "totalTime": "Gesamtzeit:",
+    "singleInteractionAnnouncement": "Interaktion ist erschienen:",
+    "multipleInteractionsAnnouncement": "Mehrere Interaktionen sind erscheinen.",
+    "videoPausedAnnouncement": "Video ist angehalten",
+    "content": "Inhalt",
+    "answered": "@answered beantwortet",
+    "endcardTitle": "@answered Frage(n) beantwortet",
+    "endcardInformation": "Du hast @answered Fragen beantwortet. Klicke unten, um deine Ergebnisse abzusenden.",
+    "endcardInformationNoAnswers": "Du hast noch keine Fragen beantwortet.",
+    "endcardInformationMustHaveAnswer": "Du musst mindestens eine Frage beantworten, um deine Antworten absenden zu können.",
+    "endcardSubmitButton": "Antworten absenden",
+    "endcardSubmitMessage": "Deine Antworten wurden abgeschickt!",
+    "endcardTableRowAnswered": "Beantwortete Fragen",
+    "endcardTableRowScore": "Punkte",
+    "endcardAnsweredScore": "beantwortet",
+    "endCardTableRowSummaryWithScore": "Du hast @score von @total Punkten für die @question erhalten, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+    "endCardTableRowSummaryWithoutScore": "Du hast die @question beantwortet, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+    "more": "More player options",
+    "navForwardDisabled": "Navigating forward is disabled",
+    "endcardInformationOnSubmitButtonDisabled": "You have answered @answered questions.",
+    "videoProgressBar": "Video progress"
+  }
+}

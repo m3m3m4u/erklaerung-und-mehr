@@ -1,0 +1,116 @@
+{
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "behaviour": {
+    "autoContinue": true,
+    "timeoutCorrect": 2000,
+    "timeoutWrong": 3000,
+    "soundEffectsEnabled": true,
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "passPercentage": 100
+  },
+  "l10n": {
+    "nextButtonLabel": "Weiter",
+    "showSolutionButtonLabel": "Lösung anzeigen",
+    "retryButtonLabel": "Wiederholen",
+    "solutionViewTitle": "Lösung",
+    "correctText": "Richtig!",
+    "incorrectText": "Falsch!",
+    "muteButtonLabel": "Stumm schalten",
+    "closeButtonLabel": "Schließen",
+    "slideOfTotal": "Seite :num von :total",
+    "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+    "solutionListQuestionNumber": "Frage :num",
+    "shouldSelect": "Should have been selected",
+    "shouldNotSelect": "Should not have been selected",
+    "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+    "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+  },
+  "choices": [
+    {
+      "question": "Was ist ein Maximum?",
+      "answers": [
+        "Der höchste Wert in einer Liste.",
+        "Die Anzahl der Werte in einer Liste.",
+        "Die Summe aller Werte in einer Liste.",
+        "Der kleinste Wert in einer Liste."
+      ],
+      "subContentId": "c673fd37-7b42-4798-ace0-5d166b9551a8"
+    },
+    {
+      "question": "Was ist ein Minimum?",
+      "answers": [
+        "Der kleinste Wert in einer Liste.",
+        "Die Anzahl der Werte in einer Liste.",
+        "Der höchste Wert in einer Liste.",
+        "Die Summe aller Werte in einer Liste."
+      ],
+      "subContentId": "e3cd94ba-e709-491c-9b08-95a6d1344db9"
+    },
+    {
+      "question": "Wie wird die Spannweite berechnet?",
+      "answers": [
+        "Maximum minus Minimum",
+        "Minimum minus Maximum",
+        "Maximum plus Minimum",
+        "Maximum mal Minimum"
+      ],
+      "subContentId": "5ee4aa64-4359-4b14-8059-afb08adf0d2c"
+    },
+    {
+      "question": "Wie wird der arithmetische Mittelwert berechnet?",
+      "answers": [
+        "Summe aller Werte geteilt durch die Anzahl der Werte",
+        "Summe aller Werte mal Anzahl der Werte",
+        "Summe aller Werte plus Anzahl der Werte",
+        "Summe aller Werte geteilt durch den höchsten Wert"
+      ],
+      "subContentId": "47d020ef-aa88-4207-b32c-b9b5b6716512"
+    },
+    {
+      "question": "Was ist ein Modalwert (Modus)?",
+      "answers": [
+        "Ein Wert, der am häufigsten vorkommt.",
+        "Der höchste Wert in einer Liste.",
+        "Der kleinste Wert in einer Liste.",
+        "Der Wert in der Mitte einer Liste."
+      ],
+      "subContentId": "e90dd566-0512-481c-9ad2-1a2791bb9d59"
+    },
+    {
+      "question": "Was ist der Zentralwert bei einer ungeraden Anzahl geordneter Werte?",
+      "answers": [
+        "Der Wert genau in der Mitte.",
+        "Der höchste Wert der Liste.",
+        "Der häufigste Wert der Liste.",
+        "Der Wert in der Mitte der unsortierten Urliste."
+      ],
+      "subContentId": "be204868-3879-4ceb-beb9-c91cdff2de51"
+    },
+    {
+      "question": "In wie viele Abschnitte gliedern die drei Quartile geordnete Daten?",
+      "answers": [
+        "4",
+        "3",
+        "6",
+        "100"
+      ],
+      "subContentId": "0bae4090-139f-4b70-8aa6-15287d48be70"
+    },
+    {
+      "question": "Welcher Bereich eines Boxplots reicht vom ersten bis zum dritten Quartil?",
+      "answers": [
+        "Die Box",
+        "Der linke Antennenabschnitt",
+        "Der rechte Antennenabschnitt",
+        "Die gesamte Strecke einschließlich der Antennen"
+      ],
+      "subContentId": "5bde633a-b49c-4371-a08d-a5fb63ffc681"
+    }
+  ]
+}

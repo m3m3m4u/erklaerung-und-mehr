@@ -1,0 +1,479 @@
+{
+  "scoreShow": "Überprüfen",
+  "tryAgain": "Wiederholen",
+  "scoreExplanation": "Richtige Antworten geben +1 Punkt, falsche Antworten −1 Punkt. Die kleinste mögliche Punktzahl ist 0.",
+  "question": {
+    "settings": {
+      "size": {
+        "width": 1280,
+        "height": 720
+      },
+      "background": {
+        "path": "images/background-5eaf3013b51d3.jpg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "task": {
+      "elements": [
+        {
+          "x": 89.70976253298153,
+          "y": 2.347417840375587,
+          "width": 6.589973614775726,
+          "height": 2.3683377308707128,
+          "dropZones": [
+            "8"
+          ],
+          "type": {
+            "library": "H5P.AdvancedText 1.1",
+            "params": {
+              "text": "<p>C-Dur</p>\n"
+            },
+            "subContentId": "65499145-edea-4829-98af-d0cb00379292",
+            "metadata": {
+              "contentType": "Text",
+              "license": "U",
+              "title": "Unbenannt: Text"
+            }
+          },
+          "backgroundOpacity": 100,
+          "multiple": false
+        },
+        {
+          "x": 89.70976253298153,
+          "y": 37.55868544600939,
+          "width": 6.589973614775726,
+          "height": 2.3683377308707128,
+          "dropZones": [
+            "0"
+          ],
+          "type": {
+            "library": "H5P.AdvancedText 1.1",
+            "params": {
+              "text": "<p>F-Dur</p>\n"
+            },
+            "subContentId": "60523809-fadf-42c1-95de-c3403cebfbdd",
+            "metadata": {
+              "contentType": "Text",
+              "license": "U",
+              "title": "Unbenannt: Text"
+            }
+          },
+          "backgroundOpacity": 100,
+          "multiple": true
+        },
+        {
+          "x": 89.70976253298153,
+          "y": 44.60093896713615,
+          "width": 6.589973614775726,
+          "height": 2.3683377308707128,
+          "dropZones": [
+            "1",
+            "10"
+          ],
+          "type": {
+            "library": "H5P.AdvancedText 1.1",
+            "params": {
+              "text": "<p>A-Moll</p>\n"
+            },
+            "metadata": {
+              "contentType": "Text",
+              "license": "U",
+              "title": "Unbenannt: Text"
+            },
+            "subContentId": "c2ff1ca7-2a38-4f2f-8ff9-894bbbf8dc9b"
+          },
+          "backgroundOpacity": 100,
+          "multiple": true
+        },
+        {
+          "x": 89.70976253298153,
+          "y": 51.64319248826291,
+          "width": 6.589973614775726,
+          "height": 2.3683377308707128,
+          "dropZones": [
+            "2"
+          ],
+          "type": {
+            "library": "H5P.AdvancedText 1.1",
+            "params": {
+              "text": "<p>F-Moll</p>\n"
+            },
+            "metadata": {
+              "contentType": "Text",
+              "license": "U",
+              "title": "Unbenannt: Text"
+            },
+            "subContentId": "245f4e05-77cf-4088-a81f-a8762bda60c8"
+          },
+          "backgroundOpacity": 100,
+          "multiple": true
+        },
+        {
+          "x": 89.70976253298153,
+          "y": 58.68544600938967,
+          "width": 6.589973614775726,
+          "height": 2.3683377308707128,
+          "dropZones": [
+            "11",
+            "3"
+          ],
+          "type": {
+            "library": "H5P.AdvancedText 1.1",
+            "params": {
+              "text": "<p>A-Dur</p>\n"
+            },
+            "metadata": {
+              "contentType": "Text",
+              "license": "U",
+              "title": "Unbenannt: Text"
+            },
+            "subContentId": "c44b116c-974c-499f-a833-4b8239f14005"
+          },
+          "backgroundOpacity": 100,
+          "multiple": true
+        },
+        {
+          "x": 89.70976253298153,
+          "y": 9.389671361502348,
+          "width": 6.589973614775726,
+          "height": 2.3683377308707128,
+          "dropZones": [
+            "4"
+          ],
+          "type": {
+            "library": "H5P.AdvancedText 1.1",
+            "params": {
+              "text": "<p>D-Dur</p>\n"
+            },
+            "metadata": {
+              "contentType": "Text",
+              "license": "U",
+              "title": "Unbenannt: Text"
+            },
+            "subContentId": "2fa2d652-69cb-4a74-b55b-47af76eef234"
+          },
+          "backgroundOpacity": 100,
+          "multiple": false
+        },
+        {
+          "x": 89.70976253298153,
+          "y": 16.431924882629108,
+          "width": 6.589973614775726,
+          "height": 2.81523746701847,
+          "dropZones": [
+            "5"
+          ],
+          "type": {
+            "library": "H5P.AdvancedText 1.1",
+            "params": {
+              "text": "<p>E-Dur</p>\n"
+            },
+            "metadata": {
+              "contentType": "Text",
+              "license": "U",
+              "title": "Unbenannt: Text"
+            },
+            "subContentId": "14a1d708-929f-4da9-a491-1ce71fd5be58"
+          },
+          "backgroundOpacity": 100,
+          "multiple": false
+        },
+        {
+          "x": 89.70976253298153,
+          "y": 23.474178403755868,
+          "width": 6.589973614775726,
+          "height": 2.3683377308707128,
+          "dropZones": [
+            "6"
+          ],
+          "type": {
+            "library": "H5P.AdvancedText 1.1",
+            "params": {
+              "text": "<p>G-Dur</p>\n"
+            },
+            "metadata": {
+              "contentType": "Text",
+              "license": "U",
+              "title": "Unbenannt: Text"
+            },
+            "subContentId": "433a67cf-d1f0-4f1d-a5d2-025a56947a95"
+          },
+          "backgroundOpacity": 100,
+          "multiple": false
+        },
+        {
+          "x": 89.70976253298153,
+          "y": 30.51643192488263,
+          "width": 6.589973614775726,
+          "height": 2.3683377308707128,
+          "dropZones": [
+            "9",
+            "7"
+          ],
+          "type": {
+            "library": "H5P.AdvancedText 1.1",
+            "params": {
+              "text": "<p>G-Moll</p>\n"
+            },
+            "metadata": {
+              "contentType": "Text",
+              "license": "U",
+              "title": "Unbenannt: Text"
+            },
+            "subContentId": "8be8b6a8-fd26-4db0-b083-d603040b5840"
+          },
+          "backgroundOpacity": 100,
+          "multiple": true
+        }
+      ],
+      "dropZones": [
+        {
+          "x": 14.511873350923482,
+          "y": 7.042253521126761,
+          "width": 9.49868073878628,
+          "height": 5.280343007915567,
+          "correctElements": [
+            "1"
+          ],
+          "showLabel": false,
+          "backgroundOpacity": 100,
+          "tipsAndFeedback": {
+            "tip": ""
+          },
+          "single": false,
+          "autoAlign": false,
+          "label": "<div>F-Dur</div>\n"
+        },
+        {
+          "x": 14.511873350923482,
+          "y": 32.863849765258216,
+          "width": 9.49868073878628,
+          "height": 5.280343007915567,
+          "correctElements": [
+            "2"
+          ],
+          "showLabel": false,
+          "backgroundOpacity": 100,
+          "tipsAndFeedback": {
+            "tip": ""
+          },
+          "single": false,
+          "autoAlign": false,
+          "label": "<div>A-Moll</div>\n"
+        },
+        {
+          "x": 14.511873350923482,
+          "y": 56.33802816901409,
+          "width": 9.49868073878628,
+          "height": 5.280343007915567,
+          "correctElements": [
+            "3"
+          ],
+          "showLabel": false,
+          "backgroundOpacity": 100,
+          "tipsAndFeedback": {
+            "tip": ""
+          },
+          "single": false,
+          "autoAlign": false,
+          "label": "<div>F-Moll</div>\n"
+        },
+        {
+          "x": 14.511873350923482,
+          "y": 79.81220657276995,
+          "width": 9.49868073878628,
+          "height": 5.280343007915567,
+          "correctElements": [
+            "4"
+          ],
+          "showLabel": false,
+          "backgroundOpacity": 100,
+          "tipsAndFeedback": {
+            "tip": ""
+          },
+          "single": false,
+          "autoAlign": false,
+          "label": "<div>A-Dur</div>\n"
+        },
+        {
+          "x": 38.25857519788918,
+          "y": 7.042253521126761,
+          "width": 9.49868073878628,
+          "height": 5.280343007915567,
+          "correctElements": [
+            "5"
+          ],
+          "showLabel": false,
+          "backgroundOpacity": 100,
+          "tipsAndFeedback": {
+            "tip": ""
+          },
+          "single": false,
+          "autoAlign": false,
+          "label": "<div>D-Dur</div>\n"
+        },
+        {
+          "x": 38.25857519788918,
+          "y": 32.863849765258216,
+          "width": 9.49868073878628,
+          "height": 5.280343007915567,
+          "correctElements": [
+            "6"
+          ],
+          "showLabel": false,
+          "backgroundOpacity": 100,
+          "tipsAndFeedback": {
+            "tip": ""
+          },
+          "single": false,
+          "autoAlign": false,
+          "label": "<div>E-Dur</div>\n"
+        },
+        {
+          "x": 38.25857519788918,
+          "y": 56.33802816901409,
+          "width": 9.49868073878628,
+          "height": 5.280343007915567,
+          "correctElements": [
+            "7"
+          ],
+          "showLabel": false,
+          "backgroundOpacity": 100,
+          "tipsAndFeedback": {
+            "tip": ""
+          },
+          "single": false,
+          "autoAlign": false,
+          "label": "<div>G-Dur</div>\n"
+        },
+        {
+          "x": 38.25857519788918,
+          "y": 79.81220657276995,
+          "width": 9.49868073878628,
+          "height": 5.280343007915567,
+          "correctElements": [
+            "8"
+          ],
+          "showLabel": false,
+          "backgroundOpacity": 100,
+          "tipsAndFeedback": {
+            "tip": ""
+          },
+          "single": false,
+          "autoAlign": false,
+          "label": "<div>G-Moll</div>\n"
+        },
+        {
+          "x": 63.324538258575195,
+          "y": 7.042253521126761,
+          "width": 9.49868073878628,
+          "height": 5.280343007915567,
+          "correctElements": [
+            "0"
+          ],
+          "showLabel": false,
+          "backgroundOpacity": 100,
+          "tipsAndFeedback": {
+            "tip": ""
+          },
+          "single": false,
+          "autoAlign": false,
+          "label": "<div>C-Dur</div>\n"
+        },
+        {
+          "x": 63.324538258575195,
+          "y": 32.863849765258216,
+          "width": 9.49868073878628,
+          "height": 5.280343007915567,
+          "correctElements": [
+            "8"
+          ],
+          "showLabel": false,
+          "backgroundOpacity": 100,
+          "tipsAndFeedback": {
+            "tip": ""
+          },
+          "single": false,
+          "autoAlign": false,
+          "label": "<div>G-Moll</div>\n"
+        },
+        {
+          "x": 63.324538258575195,
+          "y": 56.33802816901409,
+          "width": 9.49868073878628,
+          "height": 5.280343007915567,
+          "correctElements": [
+            "2"
+          ],
+          "showLabel": false,
+          "backgroundOpacity": 100,
+          "tipsAndFeedback": {
+            "tip": ""
+          },
+          "single": false,
+          "autoAlign": false,
+          "label": "<div>A-Moll</div>\n"
+        },
+        {
+          "x": 63.324538258575195,
+          "y": 79.81220657276995,
+          "width": 9.49868073878628,
+          "height": 5.280343007915567,
+          "correctElements": [
+            "4"
+          ],
+          "showLabel": false,
+          "backgroundOpacity": 100,
+          "tipsAndFeedback": {
+            "tip": ""
+          },
+          "single": false,
+          "autoAlign": false,
+          "label": "<div>A-Dur</div>\n"
+        }
+      ]
+    }
+  },
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "behaviour": {
+    "enableRetry": true,
+    "enableCheckButton": true,
+    "singlePoint": false,
+    "applyPenalties": true,
+    "enableScoreExplanation": true,
+    "dropZoneHighlighting": "never",
+    "autoAlignSpacing": 2,
+    "enableFullScreen": true,
+    "showScorePoints": true,
+    "showTitle": true,
+    "backgroundOpacity": "100"
+  },
+  "grabbablePrefix": "Ziehbares Element {num} von {total}.",
+  "grabbableSuffix": "Abgelegt in Ablagezone {num}.",
+  "dropzonePrefix": "Ablagezone {num} von {total}.",
+  "noDropzone": "Keine Ablagezone.",
+  "tipLabel": "Hinweis zeigen",
+  "tipAvailable": "Hinweis verfügbar",
+  "correctAnswer": "Richtige Antwort",
+  "wrongAnswer": "Falsche Antwort",
+  "feedbackHeader": "Rückmeldung",
+  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+  "scoreExplanationButtonLabel": "Zeige Erklärung der Punktevergabe",
+  "localize": {
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden"
+  },
+  "submit": "Submit",
+  "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+  "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+}

@@ -1,0 +1,152 @@
+{
+  "cards": [
+    {
+      "image": {
+        "path": "images/review-bruch-1.jpg",
+        "mime": "image/jpeg",
+        "width": 420,
+        "height": 240
+      },
+      "imageAlt": "1/8",
+      "match": {
+        "path": "images/review-dezimalzahl-1.jpg",
+        "mime": "image/jpeg",
+        "width": 420,
+        "height": 240
+      },
+      "matchAlt": "0,125"
+    },
+    {
+      "image": {
+        "path": "images/review-bruch-2.jpg",
+        "mime": "image/jpeg",
+        "width": 420,
+        "height": 240
+      },
+      "imageAlt": "3/8",
+      "match": {
+        "path": "images/review-dezimalzahl-2.jpg",
+        "mime": "image/jpeg",
+        "width": 420,
+        "height": 240
+      },
+      "matchAlt": "0,375"
+    },
+    {
+      "image": {
+        "path": "images/review-bruch-3.jpg",
+        "mime": "image/jpeg",
+        "width": 420,
+        "height": 240
+      },
+      "imageAlt": "5/8",
+      "match": {
+        "path": "images/review-dezimalzahl-3.jpg",
+        "mime": "image/jpeg",
+        "width": 420,
+        "height": 240
+      },
+      "matchAlt": "0,625"
+    },
+    {
+      "image": {
+        "path": "images/review-bruch-4.jpg",
+        "mime": "image/jpeg",
+        "width": 420,
+        "height": 240
+      },
+      "imageAlt": "7/8",
+      "match": {
+        "path": "images/review-dezimalzahl-4.jpg",
+        "mime": "image/jpeg",
+        "width": 420,
+        "height": 240
+      },
+      "matchAlt": "0,875"
+    },
+    {
+      "image": {
+        "path": "images/review-bruch-5.jpg",
+        "mime": "image/jpeg",
+        "width": 420,
+        "height": 240
+      },
+      "imageAlt": "7/20",
+      "match": {
+        "path": "images/review-dezimalzahl-5.jpg",
+        "mime": "image/jpeg",
+        "width": 420,
+        "height": 240
+      },
+      "matchAlt": "0,35"
+    },
+    {
+      "image": {
+        "path": "images/review-bruch-6.jpg",
+        "mime": "image/jpeg",
+        "width": 420,
+        "height": 240
+      },
+      "imageAlt": "9/25",
+      "match": {
+        "path": "images/review-dezimalzahl-6.jpg",
+        "mime": "image/jpeg",
+        "width": 420,
+        "height": 240
+      },
+      "matchAlt": "0,36"
+    },
+    {
+      "image": {
+        "path": "images/review-bruch-7.jpg",
+        "mime": "image/jpeg",
+        "width": 420,
+        "height": 240
+      },
+      "imageAlt": "17/50",
+      "match": {
+        "path": "images/review-dezimalzahl-7.jpg",
+        "mime": "image/jpeg",
+        "width": 420,
+        "height": 240
+      },
+      "matchAlt": "0,34"
+    },
+    {
+      "image": {
+        "path": "images/review-bruch-8.jpg",
+        "mime": "image/jpeg",
+        "width": 420,
+        "height": 240
+      },
+      "imageAlt": "3/125",
+      "match": {
+        "path": "images/review-dezimalzahl-8.jpg",
+        "mime": "image/jpeg",
+        "width": 420,
+        "height": 240
+      },
+      "matchAlt": "0,024"
+    }
+  ],
+  "behaviour": {
+    "useGrid": true,
+    "allowRetry": true,
+    "numCardsToUse": 6
+  },
+  "lookNFeel": {
+    "themeColor": "#909090"
+  },
+  "l10n": {
+    "cardTurns": "Aufgedeckte Karten",
+    "timeSpent": "Benötigte Zeit",
+    "feedback": "Gut gemacht!",
+    "tryAgain": "Neu starten",
+    "closeLabel": "Schließen",
+    "label": "Memory. Finde die passenden Karten.",
+    "done": "Alle Paare wurden gefunden.",
+    "cardPrefix": "Karte %num:",
+    "cardUnturned": "Verdeckt.",
+    "cardMatched": "Paar gefunden."
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "behaviour": {
+    "autoContinue": true,
+    "timeoutCorrect": 2000,
+    "timeoutWrong": 3000,
+    "soundEffectsEnabled": true,
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "passPercentage": 100
+  },
+  "l10n": {
+    "nextButtonLabel": "Weiter",
+    "showSolutionButtonLabel": "Lösung anzeigen",
+    "retryButtonLabel": "Wiederholen",
+    "solutionViewTitle": "Lösung",
+    "correctText": "Richtig!",
+    "incorrectText": "Falsch!",
+    "muteButtonLabel": "Stumm schalten",
+    "closeButtonLabel": "Schließen",
+    "slideOfTotal": "Seite :num von :total",
+    "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+    "solutionListQuestionNumber": "Frage :num",
+    "shouldSelect": "Should have been selected",
+    "shouldNotSelect": "Should not have been selected",
+    "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+    "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+  },
+  "choices": [
+    {
+      "question": "Welchen Zeitraum umfasst der musikalische Barock ungefähr?",
+      "answers": [
+        "von 1600 bis 1750",
+        "von 1400 bis 1650",
+        "von 1500 bis 1600"
+      ],
+      "subContentId": "6d9c8795-0626-43c6-aa21-80e4e18e9b7a"
+    },
+    {
+      "question": "Finde die richtige zeitliche Reihenfolge:",
+      "answers": [
+        "Mittelalter – Renaissance – Barock",
+        "Renaissance – Mittelalter – Barock",
+        "Barock – Renaissance – Mittelalter"
+      ],
+      "subContentId": "2be0462b-7ac8-4c99-bfc2-121d75279f65"
+    },
+    {
+      "question": "Die Oper entstand in",
+      "answers": [
+        "Florenz",
+        "Berlin",
+        "Paris"
+      ],
+      "subContentId": "32fddf5a-fb80-47b6-bdc9-8a84d0bd5239"
+    },
+    {
+      "question": "Wovon handelt geistliche Musik?",
+      "answers": [
+        "Von religiösen Themen",
+        "Ausschließlich von weltlichen Theaterstücken",
+        "Ausschließlich von Gesellschaftstänzen"
+      ],
+      "subContentId": "9bfeddec-aaca-46ad-a4b1-0eff977c5566"
+    },
+    {
+      "question": "Johann Sebastian Bach war …",
+      "answers": [
+        "Kirchenmusiker in Leipzig",
+        "Hofkapellmeister in Wien",
+        "freier Komponist in England"
+      ],
+      "subContentId": "7b7919d1-595b-4a18-a175-f9a54dc2ad56"
+    },
+    {
+      "question": "Zu welcher Gattung gehört Monteverdis L’Orfeo (1607)?",
+      "answers": [
+        "Oper",
+        "Sinfonie",
+        "Sonate"
+      ],
+      "subContentId": "ba2390ce-b2af-44f4-9c2e-c14366784d87"
+    },
+    {
+      "question": "Was ist ein Präludium?",
+      "answers": [
+        "ein Vorspiel",
+        "Teil einer Oper",
+        "Kirchenmusik (geistliche Musik)"
+      ],
+      "subContentId": "da953979-133c-4534-9a14-ab38ec2d9542"
+    },
+    {
+      "question": "Georg Friedrich Händel arbeitete lange in …",
+      "answers": [
+        "England",
+        "Frankreich",
+        "Spanien"
+      ],
+      "subContentId": "6104067b-fbea-406e-8bd1-635b914f239b"
+    },
+    {
+      "question": "Worauf stützt sich die Begleitung beim Generalbass?",
+      "answers": [
+        "Auf eine Bassstimme, zu der Akkorde gespielt werden",
+        "Auf eine zweite Sopranstimme",
+        "Auf eine unbegleitete Melodie"
+      ],
+      "subContentId": "3e5c6c15-58bf-45db-af84-510d0c0a17cd"
+    },
+    {
+      "question": "Wer spielt im Concerto grosso dem gesamten Orchester gegenüber?",
+      "answers": [
+        "Eine kleine Solistengruppe",
+        "Ein Chor",
+        "Ein zweites Orchester"
+      ],
+      "subContentId": "1a0e1172-c543-4bfc-b51f-5275d7ff7839"
+    },
+    {
+      "question": "Was unterscheidet Sonate und Kantate dem Namen nach?",
+      "answers": [
+        "Die Sonate ist ein Spielstück, die Kantate ein Singstück.",
+        "Die Sonate ist ein Singstück, die Kantate ein Spielstück.",
+        "Beides sind ausschließlich Opern."
+      ],
+      "subContentId": "1658cee0-1ac8-4281-8b02-5b0a5b7850f3"
+    }
+  ]
+}

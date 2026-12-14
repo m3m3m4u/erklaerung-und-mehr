@@ -1,0 +1,736 @@
+{
+  "interactiveVideo": {
+    "video": {
+      "startScreenOptions": {
+        "title": "Interactive Video",
+        "hideStartTitle": false
+      },
+      "textTracks": {
+        "videoTrack": [
+          {
+            "label": "Subtitles",
+            "kind": "subtitles",
+            "srcLang": "en"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "https://youtu.be/yayJRSCvMFg",
+          "mime": "video/YouTube",
+          "copyright": {
+            "license": "U"
+          }
+        }
+      ]
+    },
+    "assets": {
+      "interactions": [
+        {
+          "x": 77.510917030568,
+          "y": 1.9377729257642,
+          "width": 8.6899563318777,
+          "height": 16.593886462882,
+          "duration": {
+            "from": 43.24,
+            "to": 69.42
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Next question",
+                "showSolutionButtonLabel": "Show solution",
+                "retryButtonLabel": "Retry",
+                "solutionViewTitle": "Solution list",
+                "correctText": "Correct!",
+                "incorrectText": "Incorrect!",
+                "muteButtonLabel": "Mute feedback sound",
+                "closeButtonLabel": "Close",
+                "slideOfTotal": "Slide :num of :total",
+                "scoreBarLabel": "You got :num out of :total points",
+                "solutionListQuestionNumber": "Question :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+              },
+              "choices": [
+                {
+                  "question": "Wie heißt Haydns Geburtsort?",
+                  "answers": [
+                    "Rohrau",
+                    "Wien",
+                    "Salzburg",
+                    "Bonn"
+                  ],
+                  "subContentId": "f7562168-91b9-4473-b20f-526ddc5e0e7b"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "e4023808-1860-48ac-a0a8-b769d4a22172"
+          },
+          "pause": false,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 78.602620087336,
+          "y": 1.9377729257642,
+          "width": 8.2532751091703,
+          "height": 17.903930131004,
+          "duration": {
+            "from": 72.951,
+            "to": 99.131
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Next question",
+                "showSolutionButtonLabel": "Show solution",
+                "retryButtonLabel": "Retry",
+                "solutionViewTitle": "Solution list",
+                "correctText": "Correct!",
+                "incorrectText": "Incorrect!",
+                "muteButtonLabel": "Mute feedback sound",
+                "closeButtonLabel": "Close",
+                "slideOfTotal": "Slide :num of :total",
+                "scoreBarLabel": "You got :num out of :total points",
+                "solutionListQuestionNumber": "Question :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+              },
+              "choices": [
+                {
+                  "question": "An welcher Kirche wurde Haydn Chorknabe?",
+                  "answers": [
+                    "Stephansdom in Wien",
+                    "Dom zu St. Pölten",
+                    "Dom zu Salzburg",
+                    "Stephansdom in Passau"
+                  ],
+                  "subContentId": "146111c6-4e6e-478f-9e3b-2cfe053888fe"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Untitled Single Choice Set"
+            },
+            "subContentId": "e42b9136-0779-40d3-9d7e-69c079833ac1"
+          },
+          "pause": false,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 77.510917030568,
+          "y": 1.9377729257642,
+          "width": 8.6899563318777,
+          "height": 20.524017467249,
+          "duration": {
+            "from": 104.186,
+            "to": 130.366
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Next question",
+                "showSolutionButtonLabel": "Show solution",
+                "retryButtonLabel": "Retry",
+                "solutionViewTitle": "Solution list",
+                "correctText": "Correct!",
+                "incorrectText": "Incorrect!",
+                "muteButtonLabel": "Mute feedback sound",
+                "closeButtonLabel": "Close",
+                "slideOfTotal": "Slide :num of :total",
+                "scoreBarLabel": "You got :num out of :total points",
+                "solutionListQuestionNumber": "Question :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+              },
+              "choices": [
+                {
+                  "question": "Für welches Land wird eine Melodie Haydns heute als Nationalhymne verwendet?",
+                  "answers": [
+                    "Deutschland",
+                    "Österreich",
+                    "England",
+                    "Italien"
+                  ],
+                  "subContentId": "45f7c3df-300c-40ca-9cc2-96a94e53394a"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Untitled Single Choice Set"
+            },
+            "subContentId": "6f2a64bf-a394-4925-a641-007dde8159ed"
+          },
+          "pause": false,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 77.510917030568,
+          "y": 3.8755458515284,
+          "width": 8.6899563318777,
+          "height": 17.467248908297,
+          "duration": {
+            "from": 134.042,
+            "to": 160.222
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Next question",
+                "showSolutionButtonLabel": "Show solution",
+                "retryButtonLabel": "Retry",
+                "solutionViewTitle": "Solution list",
+                "correctText": "Correct!",
+                "incorrectText": "Incorrect!",
+                "muteButtonLabel": "Mute feedback sound",
+                "closeButtonLabel": "Close",
+                "slideOfTotal": "Slide :num of :total",
+                "scoreBarLabel": "You got :num out of :total points",
+                "solutionListQuestionNumber": "Question :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+              },
+              "choices": [
+                {
+                  "question": "Haydn schrieb viele",
+                  "answers": [
+                    "Sinfonien",
+                    "Opern",
+                    "Lieder"
+                  ],
+                  "subContentId": "8a4a69b9-6855-4f4c-9d58-aa369471a5e6"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "50620431-cf3b-4ef3-b95e-8b09fd391360"
+          },
+          "pause": false,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 77.510917030568,
+          "y": 3.8755458515284,
+          "width": 8.6899563318777,
+          "height": 19.213973799127,
+          "duration": {
+            "from": 196.053,
+            "to": 222.233
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Next question",
+                "showSolutionButtonLabel": "Show solution",
+                "retryButtonLabel": "Retry",
+                "solutionViewTitle": "Solution list",
+                "correctText": "Correct!",
+                "incorrectText": "Incorrect!",
+                "muteButtonLabel": "Mute feedback sound",
+                "closeButtonLabel": "Close",
+                "slideOfTotal": "Slide :num of :total",
+                "scoreBarLabel": "You got :num out of :total points",
+                "solutionListQuestionNumber": "Question :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+              },
+              "choices": [
+                {
+                  "question": "Haydn reiste nach...",
+                  "answers": [
+                    "London",
+                    "Paris",
+                    "Rom",
+                    "Berlin"
+                  ],
+                  "subContentId": "3f0ac42e-9cae-4600-a2c1-ef4a6006e858"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "94185ede-0549-4a13-9740-81d58436b09b"
+          },
+          "pause": false,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 74.235807860262,
+          "y": 1.937984496124,
+          "width": 10,
+          "height": 15.28384279476,
+          "duration": {
+            "from": 226.76,
+            "to": 252.94
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Next question",
+                "showSolutionButtonLabel": "Show solution",
+                "retryButtonLabel": "Retry",
+                "solutionViewTitle": "Solution list",
+                "correctText": "Correct!",
+                "incorrectText": "Incorrect!",
+                "muteButtonLabel": "Mute feedback sound",
+                "closeButtonLabel": "Close",
+                "slideOfTotal": "Slide :num of :total",
+                "scoreBarLabel": "You got :num out of :total points",
+                "solutionListQuestionNumber": "Question :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+              },
+              "choices": [
+                {
+                  "question": "Die Schöpfung ist ein",
+                  "answers": [
+                    "Oratorium",
+                    "Klavierstück",
+                    "Lied"
+                  ],
+                  "subContentId": "1c5d9c02-a4e4-4038-8296-54eb08fa39c3"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "2f796296-1849-455c-81af-25b0ea414008"
+          },
+          "pause": false,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 2.1834061135371,
+          "y": 3.8759689922481,
+          "width": 28.384279475983,
+          "height": 13.53711790393,
+          "duration": {
+            "from": 258,
+            "to": 278
+          },
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "media": {
+                "disableImageZooming": false
+              },
+              "answers": [
+                {
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "",
+                    "notChosenFeedback": ""
+                  },
+                  "text": "<div>Sinfonie mit dem Paukenschlag</div>\n"
+                },
+                {
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "",
+                    "notChosenFeedback": ""
+                  },
+                  "text": "<div>Sinfonie mit dem Trommelschlag</div>\n"
+                },
+                {
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "",
+                    "notChosenFeedback": ""
+                  },
+                  "text": "<div>Sinfonie mit dem Hammerschlag</div>\n"
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry",
+                "tipsLabel": "Show tip",
+                "scoreBarLabel": "You got :num out of :total points",
+                "tipAvailable": "Tip available",
+                "feedbackAvailable": "Feedback available",
+                "readFeedback": "Read feedback",
+                "wrongAnswer": "Wrong answer",
+                "correctAnswer": "Correct answer",
+                "shouldCheck": "Should have been checked",
+                "shouldNotCheck": "Should not have been checked",
+                "noInput": "Please answer before viewing the solution",
+                "submitAnswerButton": "Submit",
+                "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+              },
+              "confirmCheck": {
+                "header": "Finish ?",
+                "body": "Are you sure you wish to finish ?",
+                "cancelLabel": "Cancel",
+                "confirmLabel": "Finish"
+              },
+              "confirmRetry": {
+                "header": "Retry ?",
+                "body": "Are you sure you wish to retry ?",
+                "cancelLabel": "Cancel",
+                "confirmLabel": "Confirm"
+              },
+              "question": "Wie heißt das Musikstück, das du hörst?"
+            },
+            "subContentId": "6ec17345-1858-4051-b81e-e6c61a7b46cc",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "Aufgabe"
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        }
+      ],
+      "endscreens": [
+        {
+          "time": 293,
+          "label": "4:53 Submit screen"
+        }
+      ]
+    },
+    "summary": {
+      "task": {
+        "library": "H5P.Summary 1.10",
+        "params": {
+          "intro": "Choose the correct statement.",
+          "summaries": [
+            {
+              "subContentId": "f88e9521-539a-4795-9f7d-34c547a9775e",
+              "tip": ""
+            }
+          ],
+          "overallFeedback": [
+            {
+              "from": 0,
+              "to": 100
+            }
+          ],
+          "solvedLabel": "Progress:",
+          "scoreLabel": "Wrong answers:",
+          "resultLabel": "Your result",
+          "labelCorrect": "Correct.",
+          "labelIncorrect": "Incorrect! Please try again.",
+          "alternativeIncorrectLabel": "Incorrect",
+          "labelCorrectAnswers": "Correct answers.",
+          "tipButtonLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "progressText": "Progress :num of :total"
+        },
+        "subContentId": "03a6587f-500b-4bcd-8907-eacbebc3ae3b",
+        "metadata": {
+          "contentType": "Summary",
+          "license": "U",
+          "title": "Untitled Summary"
+        }
+      },
+      "displayAt": 3
+    }
+  },
+  "override": {
+    "autoplay": false,
+    "loop": false,
+    "showBookmarksmenuOnLoad": false,
+    "showRewind10": true,
+    "deactivateSound": false,
+    "preventSkippingMode": "both"
+  },
+  "l10n": {
+    "interaction": "Interaction",
+    "play": "Play",
+    "pause": "Pause",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "quality": "Video Quality",
+    "captions": "Captions",
+    "close": "Close",
+    "fullscreen": "Fullscreen",
+    "exitFullscreen": "Exit Fullscreen",
+    "summary": "Open summary dialog",
+    "bookmarks": "Bookmarks",
+    "endscreen": "Submit screen",
+    "defaultAdaptivitySeekLabel": "Continue",
+    "continueWithVideo": "Continue with video",
+    "playbackRate": "Playback Rate",
+    "rewind10": "Rewind 10 Seconds",
+    "navDisabled": "Navigation is disabled",
+    "sndDisabled": "Sound is disabled",
+    "requiresCompletionWarning": "You need to answer all the questions correctly before continuing.",
+    "back": "Back",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds",
+    "currentTime": "Current time:",
+    "totalTime": "Total time:",
+    "singleInteractionAnnouncement": "Interaction appeared:",
+    "multipleInteractionsAnnouncement": "Multiple interactions appeared.",
+    "videoPausedAnnouncement": "Video is paused",
+    "content": "Content",
+    "answered": "@answered answered",
+    "endcardTitle": "@answered Question(s) answered",
+    "endcardInformation": "You have answered @answered questions, click below to submit your answers.",
+    "endcardInformationNoAnswers": "You have not answered any questions.",
+    "endcardInformationMustHaveAnswer": "You have to answer at least one question before you can submit your answers.",
+    "endcardSubmitButton": "Submit Answers",
+    "endcardSubmitMessage": "Your answers have been submitted!",
+    "endcardTableRowAnswered": "Answered questions",
+    "endcardTableRowScore": "Score",
+    "endcardAnsweredScore": "answered",
+    "endCardTableRowSummaryWithScore": "You got @score out of @total points for the @question that appeared after @minutes minutes and @seconds seconds.",
+    "endCardTableRowSummaryWithoutScore": "You have answered the @question that appeared after @minutes minutes and @seconds seconds.",
+    "more": "More player options",
+    "navForwardDisabled": "Navigating forward is disabled",
+    "endcardInformationOnSubmitButtonDisabled": "You have answered @answered questions.",
+    "videoProgressBar": "Video progress"
+  }
+}

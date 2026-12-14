@@ -1,0 +1,681 @@
+{
+  "introPage": {
+    "showIntroPage": false,
+    "startButtonText": "Starte Quiz",
+    "introduction": ""
+  },
+  "progressType": "dots",
+  "passPercentage": 50,
+  "disableBackwardsNavigation": false,
+  "randomQuestions": true,
+  "endGame": {
+    "showResultPage": true,
+    "showSolutionButton": true,
+    "noResultMessage": "Beendet",
+    "message": "Dein Ergebnis:",
+    "overallFeedback": [
+      {
+        "from": 0,
+        "to": 100
+      }
+    ],
+    "solutionButtonText": "Lösung zeigen",
+    "retryButtonText": "Wiederholen",
+    "finishButtonText": "Beenden",
+    "showAnimations": false,
+    "skippable": false,
+    "skipButtonText": "Video überspringen",
+    "showRetryButton": true,
+    "scoreBarLabel": "You got @finals out of @totals points",
+    "submitButtonText": "Submit"
+  },
+  "override": {
+    "checkButton": true
+  },
+  "texts": {
+    "prevButton": "Zurück",
+    "nextButton": "Weiter",
+    "finishButton": "Beenden",
+    "textualProgress": "Aktuelle Frage: @current von @total Fragen",
+    "jumpToQuestion": "Frage %d von %total",
+    "questionLabel": "Frage",
+    "readSpeakerProgress": "Frage @current von @total",
+    "unansweredText": "Unbeantwortet",
+    "answeredText": "Beantwortet",
+    "currentQuestionText": "Aktuelle Frage",
+    "submitButton": "Submit",
+    "navigationLabel": "Questions"
+  },
+  "questions": [
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "Wie heißt der markierte Ton? Wähle beide möglichen Namen.",
+        "answers": [
+          {
+            "text": "cis",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "fis",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "ces",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "des",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "type": {
+            "params": {
+              "contentName": "Bild",
+              "file": {
+                "path": "images/file-5ead1f74e781d.JPG",
+                "mime": "image/jpeg",
+                "copyright": {
+                  "license": "U"
+                },
+                "width": 378,
+                "height": 378
+              },
+              "decorative": false
+            },
+            "library": "H5P.Image 1.1",
+            "metadata": {
+              "contentType": "Image",
+              "license": "U",
+              "title": "Unbenannt: Image"
+            },
+            "subContentId": "b33d4d51-c84e-4e64-8951-eaf932eb6235"
+          },
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+          "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+          "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+          "submitAnswerButton": "Submit"
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "150c46ab-8f30-4659-8604-6afb6e34cfcb",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "Wie heißt der markierte Ton? Wähle beide möglichen Namen.",
+        "answers": [
+          {
+            "text": "dis",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "cis",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "des",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "es",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "type": {
+            "params": {
+              "contentName": "Bild",
+              "file": {
+                "path": "images/file-5ead20083b845.JPG",
+                "mime": "image/jpeg",
+                "copyright": {
+                  "license": "U"
+                },
+                "width": 378,
+                "height": 378
+              },
+              "decorative": false
+            },
+            "library": "H5P.Image 1.1",
+            "metadata": {
+              "contentType": "Image",
+              "license": "U",
+              "title": "Unbenannt: Image"
+            },
+            "subContentId": "34cf0a46-f262-4315-95c8-65b550822dd5"
+          },
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+          "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+          "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+          "submitAnswerButton": "Submit"
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "88afa42a-8e73-4bc8-9082-d02c6fc27537",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "Wie heißt der markierte Ton? Wähle beide möglichen Namen.",
+        "answers": [
+          {
+            "text": "gis",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "as",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "ges",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "ais",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "type": {
+            "params": {
+              "contentName": "Bild",
+              "file": {
+                "path": "images/file-5ead2017b80b4.JPG",
+                "mime": "image/jpeg",
+                "copyright": {
+                  "license": "U"
+                },
+                "width": 378,
+                "height": 378
+              },
+              "decorative": false
+            },
+            "library": "H5P.Image 1.1",
+            "metadata": {
+              "contentType": "Image",
+              "license": "U",
+              "title": "Unbenannt: Image"
+            },
+            "subContentId": "e614de0e-c64f-46d2-8210-68dccba4efd3"
+          },
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+          "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+          "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+          "submitAnswerButton": "Submit"
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "11dddf3d-aef8-4ba8-aa14-f7cbebd6dd5f",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "Wie heißt der markierte Ton? Wähle beide möglichen Namen.",
+        "answers": [
+          {
+            "text": "cis",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "des",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "fis",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "ges",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "type": {
+            "params": {
+              "contentName": "Bild",
+              "file": {
+                "path": "images/file-5ead2021ca3d1.JPG",
+                "mime": "image/jpeg",
+                "copyright": {
+                  "license": "U"
+                },
+                "width": 378,
+                "height": 378
+              },
+              "decorative": false
+            },
+            "library": "H5P.Image 1.1",
+            "metadata": {
+              "contentType": "Image",
+              "license": "U",
+              "title": "Unbenannt: Image"
+            },
+            "subContentId": "921c9164-8c0e-4668-a5ad-d359d8ac350f"
+          },
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+          "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+          "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+          "submitAnswerButton": "Submit"
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "978b0738-aa54-4058-a50c-58873da2d82a",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "Wie heißt der markierte Ton? Wähle beide möglichen Namen.",
+        "answers": [
+          {
+            "text": "b",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "hes",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "his",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "ais",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "type": {
+            "params": {
+              "contentName": "Bild",
+              "file": {
+                "path": "images/file-5ead203d8caa2.JPG",
+                "mime": "image/jpeg",
+                "copyright": {
+                  "license": "U"
+                },
+                "width": 378,
+                "height": 378
+              },
+              "decorative": false
+            },
+            "library": "H5P.Image 1.1",
+            "metadata": {
+              "contentType": "Image",
+              "license": "U",
+              "title": "Unbenannt: Image"
+            },
+            "subContentId": "be76b5d4-81b2-4b25-af29-0b55356e0584"
+          },
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+          "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+          "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+          "submitAnswerButton": "Submit"
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "44c3af03-f6a2-4a56-853a-3abd345f6819",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    }
+  ]
+}

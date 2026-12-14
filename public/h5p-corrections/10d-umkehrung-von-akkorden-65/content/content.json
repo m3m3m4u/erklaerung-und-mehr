@@ -1,0 +1,112 @@
+{
+  "taskDescription": "Finde die Paare: Beide Notenbilder zeigen denselben Dreiklang im Violinschlüssel, aber in verschiedener Lage.",
+  "cards": [
+    {
+      "image": {
+        "path": "images/image-5eb26d4ab4ed1.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5eb26d5a1b27b.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eb26d8287cf5.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5eb26d84c5973.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eb26d8849574.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5eb26d8a828d4.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eb26d8dd4e9a.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5eb26d900764c.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eb26f00e99bc.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5eb26f0384a1f.jpg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    }
+  ],
+  "behaviour": false,
+  "l10n": {
+    "checkAnswer": "Check",
+    "tryAgain": "Retry",
+    "showSolution": "Show Solution",
+    "score": "You got @score of @total points"
+  }
+}

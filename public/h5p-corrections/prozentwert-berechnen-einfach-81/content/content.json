@@ -1,0 +1,40 @@
+{
+  "taskDescription": "<p>Ziehe die Lösungen in die richtigen Felder!</p>\n",
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "checkAnswer": "Überprüfen",
+  "tryAgain": "Wiederholen",
+  "showSolution": "Lösung anzeigen",
+  "dropZoneIndex": "Ablagefeld @index.",
+  "empty": "Ablagefeld @index ist leer.",
+  "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+  "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+  "tipLabel": "Tipp anzeigen",
+  "correctText": "Richtig!",
+  "incorrectText": "Falsch!",
+  "resetDropTitle": "Ablagefelder zurücksetzen",
+  "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+  "grabbed": "Ziehbarer Text wurde aufgenommen.",
+  "cancelledDragging": "Ziehen abgebrochen.",
+  "correctAnswer": "Korrekte Antwort:",
+  "feedbackHeader": "Rückmeldung",
+  "behaviour": {
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "enableCheckButton": true,
+    "instantFeedback": false
+  },
+  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+  "textField": "25 % von 40 € sind *10 € *.\n20 % von 30 € sind *6 € *.\n10 % von 400 € sind *40 € *.\n50 % von 500 € sind *250 € *.\n20 % von 400 € sind *80 € *.\n10 % von 80 € sind *8 € *.\n75 % von 60 € sind *45 € *.\n30 % von 200 € sind *60 € *.\n12 % von 1 000 € sind *120 € *.\n40 % von 200 € sind *80 € *.\n60 % von 1 000 € sind *600 € *.\n50 % von 25 € sind *12,50 € *.\n90 % von 300 € sind *270 € *.\n3 % von 600 € sind *18 € *.\n150 % von 20 € sind *30 € *.\n10 % von 250 € sind *25 € *.\n25 % von 80 € sind *20 € *.\n25 % von 600 € sind *150 € *.\n70 % von 20 € sind *14 € *.\n99 % von 200 € sind *198 € *.",
+  "media": {
+    "disableImageZooming": false
+  },
+  "submitAnswer": "Submit",
+  "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+  "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+  "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+}

@@ -1,0 +1,163 @@
+{
+  "behaviour": {
+    "useGrid": false,
+    "allowRetry": true
+  },
+  "lookNFeel": {
+    "themeColor": "#ffffff"
+  },
+  "l10n": {
+    "cardTurns": "Aufgedeckte Karten",
+    "timeSpent": "Benötigte Zeit",
+    "feedback": "Gut gemacht!",
+    "tryAgain": "Neu starten",
+    "closeLabel": "Schließen",
+    "label": "Noten-Memory im Violinschlüssel. Finde die passenden Notennamen.",
+    "done": "Alle Paare wurden gefunden.",
+    "cardPrefix": "Karte %num:",
+    "cardUnturned": "Verdeckt.",
+    "cardMatched": "Paar gefunden."
+  },
+  "cards": [
+    {
+      "match": {
+        "path": "images/match-5eac22c50a366.jpeg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 250,
+        "height": 250
+      },
+      "image": {
+        "path": "images/image-5eac44dc0ce87.jpeg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eac44e5b89e4.jpeg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5eac41a8137bc.jpeg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 254,
+        "height": 254
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eac44ea56844.jpeg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5eac41b894cc8.jpeg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 247,
+        "height": 254
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eac41bfc4e8d.jpeg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 238,
+        "height": 240
+      },
+      "match": {
+        "path": "images/match-5eac41c5115b3.jpeg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 241,
+        "height": 246
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eac443868828.jpeg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 232,
+        "height": 240
+      },
+      "match": {
+        "path": "images/match-5eac41d9c9f82.jpeg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 263,
+        "height": 265
+      }
+    },
+    {
+      "match": {
+        "path": "images/match-5eac41e4b6cd9.jpeg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 254,
+        "height": 255
+      },
+      "image": {
+        "path": "images/image-5eac41ee726c9.jpeg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 239,
+        "height": 242
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eac41fb7af75.jpeg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 242,
+        "height": 242
+      },
+      "match": {
+        "path": "images/match-5eac42028ea18.jpeg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 253,
+        "height": 252
+      }
+    }
+  ]
+}

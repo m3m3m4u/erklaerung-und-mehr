@@ -1,0 +1,1330 @@
+{
+  "interactiveVideo": {
+    "video": {
+      "startScreenOptions": {
+        "title": "Interactive Video",
+        "hideStartTitle": false
+      },
+      "textTracks": {
+        "videoTrack": [
+          {
+            "label": "Subtitles",
+            "kind": "subtitles",
+            "srcLang": "en"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "https://youtu.be/CCvLM4qPAUQ",
+          "mime": "video/YouTube",
+          "copyright": {
+            "license": "U"
+          }
+        }
+      ]
+    },
+    "assets": {
+      "interactions": [
+        {
+          "x": 69.868995633188,
+          "y": 31.052886948083,
+          "width": 12.052401746725,
+          "height": 15.505460380987,
+          "duration": {
+            "from": 69.5,
+            "to": 69.5
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Welchen Rhythmus hast du gehört?",
+                  "answers": [
+                    "B",
+                    "A",
+                    "C",
+                    "D"
+                  ],
+                  "subContentId": "ee155246-9e56-4a91-b877-36c890e140f2"
+                }
+              ]
+            },
+            "subContentId": "0975586a-b946-4404-80ba-62bc71fdd408",
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Übung 1"
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": "",
+              "seekTo": 59.5
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 69.868995633188,
+          "y": 31.052886948083,
+          "width": 12.052401746725,
+          "height": 15.502183406114,
+          "duration": {
+            "from": 79.5,
+            "to": 79.5
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Welchen Rhythmus hast du gehört?",
+                  "answers": [
+                    "C",
+                    "A",
+                    "B",
+                    "D"
+                  ],
+                  "subContentId": "911fd5db-a3a3-4d96-bc81-4ef003b0bd1b"
+                }
+              ]
+            },
+            "subContentId": "5060ed14-5a27-4879-b5af-57a6dbe3f7b0",
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Übung 2"
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "seekTo": 69.5,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 69.868995633188,
+          "y": 31.052886948083,
+          "width": 12.052401746725,
+          "height": 15.502183406114,
+          "duration": {
+            "from": 89.5,
+            "to": 89.5
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Welchen Rhythmus hast du gehört?",
+                  "answers": [
+                    "C",
+                    "A",
+                    "B",
+                    "D"
+                  ],
+                  "subContentId": "911fd5db-a3a3-4d96-bc81-4ef003b0bd1b"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Übung 3"
+            },
+            "subContentId": "90b442ea-f745-4d21-8ba8-29ca1be1ea9d"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "seekTo": 79.5,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 69.868995633188,
+          "y": 31.052886948083,
+          "width": 12.052401746725,
+          "height": 15.502183406114,
+          "duration": {
+            "from": 99.5,
+            "to": 99.5
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Welchen Rhythmus hast du gehört?",
+                  "answers": [
+                    "<p>D</p>\n",
+                    "A",
+                    "B",
+                    "<p>C</p>\n"
+                  ],
+                  "subContentId": "911fd5db-a3a3-4d96-bc81-4ef003b0bd1b"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Übung 4"
+            },
+            "subContentId": "bf78462e-10a5-41f6-aa61-e64642f9c08d"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "seekTo": 89.5,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 69.868995633188,
+          "y": 31.052886948083,
+          "width": 12.052401746725,
+          "height": 15.502183406114,
+          "duration": {
+            "from": 109.5,
+            "to": 109.5
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Welchen Rhythmus hast du gehört?",
+                  "answers": [
+                    "<p>A</p>\n",
+                    "<p>D</p>\n",
+                    "B",
+                    "<p>C</p>\n"
+                  ],
+                  "subContentId": "911fd5db-a3a3-4d96-bc81-4ef003b0bd1b"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Übung 5"
+            },
+            "subContentId": "b336af30-758b-4394-a779-aa7d20a1fb02"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "seekTo": 99.5,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 69.868995633188,
+          "y": 31.052886948083,
+          "width": 12.052401746725,
+          "height": 15.502183406114,
+          "duration": {
+            "from": 119.5,
+            "to": 119.5
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Welchen Rhythmus hast du gehört?",
+                  "answers": [
+                    "<p>D</p>\n",
+                    "<p>A</p>\n",
+                    "B",
+                    "<p>C</p>\n"
+                  ],
+                  "subContentId": "911fd5db-a3a3-4d96-bc81-4ef003b0bd1b"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Übung 6"
+            },
+            "subContentId": "776c5a88-6a67-4e03-aacb-d155e151d9ac"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "seekTo": 109.5,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 69.868995633188,
+          "y": 31.052886948083,
+          "width": 12.052401746725,
+          "height": 15.502183406114,
+          "duration": {
+            "from": 129.5,
+            "to": 129.5
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Welchen Rhythmus hast du gehört?",
+                  "answers": [
+                    "<p>B</p>\n",
+                    "<p>A</p>\n",
+                    "<p>D</p>\n",
+                    "<p>C</p>\n"
+                  ],
+                  "subContentId": "911fd5db-a3a3-4d96-bc81-4ef003b0bd1b"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Übung 7"
+            },
+            "subContentId": "8512ad8a-6692-4118-858d-b054c1ff24bd"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "seekTo": 119.5,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 69.868995633188,
+          "y": 31.052886948083,
+          "width": 12.052401746725,
+          "height": 15.502183406114,
+          "duration": {
+            "from": 139.5,
+            "to": 139.5
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Welchen Rhythmus hast du gehört?",
+                  "answers": [
+                    "<p>C</p>\n",
+                    "<p>A</p>\n",
+                    "<p>D</p>\n",
+                    "<p>B</p>\n"
+                  ],
+                  "subContentId": "911fd5db-a3a3-4d96-bc81-4ef003b0bd1b"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Übung 8"
+            },
+            "subContentId": "0bebba69-2b04-4352-9b26-c36ed15ad32a"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "seekTo": 129.5,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 69.868995633188,
+          "y": 31.052886948083,
+          "width": 12.052401746725,
+          "height": 15.502183406114,
+          "duration": {
+            "from": 149.5,
+            "to": 149.5
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Welchen Rhythmus hast du gehört?",
+                  "answers": [
+                    "<p>A</p>\n",
+                    "<p>C</p>\n",
+                    "<p>D</p>\n",
+                    "<p>B</p>\n"
+                  ],
+                  "subContentId": "911fd5db-a3a3-4d96-bc81-4ef003b0bd1b"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Übung 9"
+            },
+            "subContentId": "c937bbe4-0dda-4b0f-858b-648cbbd6e226"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "seekTo": 139.5,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 69.868995633188,
+          "y": 31.052886948083,
+          "width": 12.052401746725,
+          "height": 15.502183406114,
+          "duration": {
+            "from": 189.5,
+            "to": 189.5
+          },
+          "libraryTitle": "Drag Text",
+          "action": {
+            "library": "H5P.DragText 1.10",
+            "params": {
+              "taskDescription": "<p>In welcher Reihenfolge wurden die Rhythmen gespielt?</p>\n",
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswer": "Überprüfen",
+              "tryAgain": "Wiederholen",
+              "showSolution": "Lösung anzeigen",
+              "dropZoneIndex": "Ablagefeld @index.",
+              "empty": "Ablagefeld @index ist leer.",
+              "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+              "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+              "tipLabel": "Tipp anzeigen",
+              "correctText": "Richtig!",
+              "incorrectText": "Falsch!",
+              "resetDropTitle": "Ablagefelder zurücksetzen",
+              "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+              "grabbed": "Ziehbarer Text wurde aufgenommen.",
+              "cancelledDragging": "Ziehen abgebrochen.",
+              "correctAnswer": "Korrekte Antwort:",
+              "feedbackHeader": "Rückmeldung",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "instantFeedback": false
+              },
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "textField": "*C* / *B* / *A* / *D*.",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswer": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "subContentId": "e9511e21-97c2-43c2-ad57-b42f7c65139e",
+            "metadata": {
+              "contentType": "Drag the Words",
+              "license": "U",
+              "title": "Übung 10"
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "seekTo": 149.5,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 69.868995633188,
+          "y": 31.052886948083,
+          "width": 12.052401746725,
+          "height": 15.502183406114,
+          "duration": {
+            "from": 229.5,
+            "to": 229.5
+          },
+          "libraryTitle": "Drag Text",
+          "action": {
+            "library": "H5P.DragText 1.10",
+            "params": {
+              "taskDescription": "<p>In welcher Reihenfolge wurden die Rhythmen gespielt?</p>\n",
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswer": "Überprüfen",
+              "tryAgain": "Wiederholen",
+              "showSolution": "Lösung anzeigen",
+              "dropZoneIndex": "Ablagefeld @index.",
+              "empty": "Ablagefeld @index ist leer.",
+              "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+              "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+              "tipLabel": "Tipp anzeigen",
+              "correctText": "Richtig!",
+              "incorrectText": "Falsch!",
+              "resetDropTitle": "Ablagefelder zurücksetzen",
+              "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+              "grabbed": "Ziehbarer Text wurde aufgenommen.",
+              "cancelledDragging": "Ziehen abgebrochen.",
+              "correctAnswer": "Korrekte Antwort:",
+              "feedbackHeader": "Rückmeldung",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "instantFeedback": false
+              },
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "textField": "*B* / *A* / *C* / *D*.",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswer": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "metadata": {
+              "contentType": "Drag the Words",
+              "license": "U",
+              "title": "Übung 11"
+            },
+            "subContentId": "4282bded-1460-4193-83cc-ffa4d9867986"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "seekTo": 189.5,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 69.868995633188,
+          "y": 31.052886948083,
+          "width": 12.052401746725,
+          "height": 15.502183406114,
+          "duration": {
+            "from": 269.5,
+            "to": 269.5
+          },
+          "libraryTitle": "Drag Text",
+          "action": {
+            "library": "H5P.DragText 1.10",
+            "params": {
+              "taskDescription": "<p>In welcher Reihenfolge wurden die Rhythmen gespielt?</p>\n",
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswer": "Überprüfen",
+              "tryAgain": "Wiederholen",
+              "showSolution": "Lösung anzeigen",
+              "dropZoneIndex": "Ablagefeld @index.",
+              "empty": "Ablagefeld @index ist leer.",
+              "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+              "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+              "tipLabel": "Tipp anzeigen",
+              "correctText": "Richtig!",
+              "incorrectText": "Falsch!",
+              "resetDropTitle": "Ablagefelder zurücksetzen",
+              "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+              "grabbed": "Ziehbarer Text wurde aufgenommen.",
+              "cancelledDragging": "Ziehen abgebrochen.",
+              "correctAnswer": "Korrekte Antwort:",
+              "feedbackHeader": "Rückmeldung",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "instantFeedback": false
+              },
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "textField": "*B* / *A* / *C* / *D*.",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswer": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "metadata": {
+              "contentType": "Drag the Words",
+              "license": "U",
+              "title": "Übung 12"
+            },
+            "subContentId": "484c4f4b-f6ac-40e7-9fdf-eeb8e4e05c08"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "seekTo": 229.5,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 69.868995633188,
+          "y": 31.052886948083,
+          "width": 12.052401746725,
+          "height": 15.502183406114,
+          "duration": {
+            "from": 309.5,
+            "to": 309.5
+          },
+          "libraryTitle": "Drag Text",
+          "action": {
+            "library": "H5P.DragText 1.10",
+            "params": {
+              "taskDescription": "<p>In welcher Reihenfolge wurden die Rhythmen gespielt?</p>\n",
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswer": "Überprüfen",
+              "tryAgain": "Wiederholen",
+              "showSolution": "Lösung anzeigen",
+              "dropZoneIndex": "Ablagefeld @index.",
+              "empty": "Ablagefeld @index ist leer.",
+              "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+              "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+              "tipLabel": "Tipp anzeigen",
+              "correctText": "Richtig!",
+              "incorrectText": "Falsch!",
+              "resetDropTitle": "Ablagefelder zurücksetzen",
+              "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+              "grabbed": "Ziehbarer Text wurde aufgenommen.",
+              "cancelledDragging": "Ziehen abgebrochen.",
+              "correctAnswer": "Korrekte Antwort:",
+              "feedbackHeader": "Rückmeldung",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "instantFeedback": false
+              },
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "textField": "*B* / *C* / *D* / *A*.",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswer": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "metadata": {
+              "contentType": "Drag the Words",
+              "license": "U",
+              "title": "Übung 13"
+            },
+            "subContentId": "ccd17b2e-c716-456f-80f1-2e185324f5f9"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "seekTo": 269.5,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 69.868995633188,
+          "y": 31.052886948083,
+          "width": 12.052401746725,
+          "height": 15.502183406114,
+          "duration": {
+            "from": 349.5,
+            "to": 349.5
+          },
+          "libraryTitle": "Drag Text",
+          "action": {
+            "library": "H5P.DragText 1.10",
+            "params": {
+              "taskDescription": "<p>In welcher Reihenfolge wurden die Rhythmen gespielt?</p>\n",
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswer": "Überprüfen",
+              "tryAgain": "Wiederholen",
+              "showSolution": "Lösung anzeigen",
+              "dropZoneIndex": "Ablagefeld @index.",
+              "empty": "Ablagefeld @index ist leer.",
+              "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+              "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+              "tipLabel": "Tipp anzeigen",
+              "correctText": "Richtig!",
+              "incorrectText": "Falsch!",
+              "resetDropTitle": "Ablagefelder zurücksetzen",
+              "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+              "grabbed": "Ziehbarer Text wurde aufgenommen.",
+              "cancelledDragging": "Ziehen abgebrochen.",
+              "correctAnswer": "Korrekte Antwort:",
+              "feedbackHeader": "Rückmeldung",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "instantFeedback": false
+              },
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "textField": "*B* / *A* / *D* / *C*.",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswer": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "metadata": {
+              "contentType": "Drag the Words",
+              "license": "U",
+              "title": "Übung 14"
+            },
+            "subContentId": "6769d2e0-6538-45c8-85f7-526a3591902c"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "seekTo": 269.5,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 69.868995633188,
+          "y": 31.052886948083,
+          "width": 12.052401746725,
+          "height": 15.502183406114,
+          "duration": {
+            "from": 389.5,
+            "to": 389.5
+          },
+          "libraryTitle": "Drag Text",
+          "action": {
+            "library": "H5P.DragText 1.10",
+            "params": {
+              "taskDescription": "<p>In welcher Reihenfolge wurden die Rhythmen gespielt?</p>\n",
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswer": "Überprüfen",
+              "tryAgain": "Wiederholen",
+              "showSolution": "Lösung anzeigen",
+              "dropZoneIndex": "Ablagefeld @index.",
+              "empty": "Ablagefeld @index ist leer.",
+              "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+              "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+              "tipLabel": "Tipp anzeigen",
+              "correctText": "Richtig!",
+              "incorrectText": "Falsch!",
+              "resetDropTitle": "Ablagefelder zurücksetzen",
+              "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+              "grabbed": "Ziehbarer Text wurde aufgenommen.",
+              "cancelledDragging": "Ziehen abgebrochen.",
+              "correctAnswer": "Korrekte Antwort:",
+              "feedbackHeader": "Rückmeldung",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "instantFeedback": false
+              },
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "textField": "*A* / *C* / *B* / *D*.",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswer": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "metadata": {
+              "contentType": "Drag the Words",
+              "license": "U",
+              "title": "Übung 15"
+            },
+            "subContentId": "e9a7b254-24c4-41d0-8168-4b33a1c2476e"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "seekTo": 269.5,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        }
+      ],
+      "endscreens": [
+        {
+          "time": 152.197209,
+          "label": "2:32 Antwortübermittlung"
+        },
+        {
+          "time": 390.561,
+          "label": "6:30 Antwortübermittlung"
+        }
+      ]
+    },
+    "summary": {
+      "task": {
+        "library": "H5P.Summary 1.10",
+        "params": {
+          "intro": "Choose the correct statement.",
+          "summaries": [
+            {
+              "subContentId": "9a9c50f7-8216-4734-91fd-b7cea917c601",
+              "tip": ""
+            }
+          ],
+          "overallFeedback": [
+            {
+              "from": 0,
+              "to": 100
+            }
+          ],
+          "solvedLabel": "Fortschritt:",
+          "scoreLabel": "Falsche Antworten:",
+          "resultLabel": "Dein Ergebnis",
+          "labelCorrect": "Richtig.",
+          "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+          "alternativeIncorrectLabel": "Falsch",
+          "labelCorrectAnswers": "Richtige Antwort(en).",
+          "tipButtonLabel": "Tipp anzeigen",
+          "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+          "progressText": "Fortschritt :num von :total"
+        },
+        "subContentId": "42f0469a-6f0e-4139-a73e-28932bb94457",
+        "metadata": {
+          "contentType": "Summary",
+          "license": "U",
+          "title": "Untitled Summary",
+          "defaultLanguage": "de"
+        }
+      },
+      "displayAt": 3
+    }
+  },
+  "override": {
+    "autoplay": false,
+    "loop": false,
+    "showBookmarksmenuOnLoad": false,
+    "showRewind10": true,
+    "deactivateSound": false,
+    "preventSkippingMode": "both"
+  },
+  "l10n": {
+    "interaction": "Interaktion",
+    "play": "Abspielen",
+    "pause": "Pause",
+    "mute": "Stummschalten",
+    "unmute": "Lautschalten",
+    "quality": "Videoqualität",
+    "captions": "Untertitel",
+    "close": "Schließen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "summary": "Zusammenfassung",
+    "bookmarks": "Lesezeichen",
+    "endscreen": "Einsendebildschirm",
+    "defaultAdaptivitySeekLabel": "Fortfahren",
+    "continueWithVideo": "Video fortsetzen",
+    "playbackRate": "Abspielgeschwindigkeit",
+    "rewind10": "10 Sekunden zurückspulen",
+    "navDisabled": "Vor- und Zurückspulen ist deaktiviert",
+    "sndDisabled": "Ton ist deaktiviert",
+    "requiresCompletionWarning": "Es müssen alle Fragen richtig beantwortet werden, um weitermachen zu können.",
+    "back": "Zurück",
+    "hours": "Stunden",
+    "minutes": "Minuten",
+    "seconds": "Sekunden",
+    "currentTime": "Aktuelle Zeit:",
+    "totalTime": "Gesamtzeit:",
+    "singleInteractionAnnouncement": "Interaktion ist erschienen:",
+    "multipleInteractionsAnnouncement": "Mehrere Interaktionen sind erscheinen.",
+    "videoPausedAnnouncement": "Video ist angehalten",
+    "content": "Inhalt",
+    "answered": "@answered beantwortet",
+    "endcardTitle": "@answered Frage(n) beantwortet",
+    "endcardInformation": "Du hast @answered Fragen beantwortet. Klicke unten, um deine Ergebnisse abzusenden.",
+    "endcardInformationNoAnswers": "Du hast noch keine Fragen beantwortet.",
+    "endcardInformationMustHaveAnswer": "Du musst mindestens eine Frage beantworten, um deine Antworten absenden zu können.",
+    "endcardSubmitButton": "Antworten absenden",
+    "endcardSubmitMessage": "Deine Antworten wurden abgeschickt!",
+    "endcardTableRowAnswered": "Beantwortete Fragen",
+    "endcardTableRowScore": "Punkte",
+    "endcardAnsweredScore": "beantwortet",
+    "endCardTableRowSummaryWithScore": "Du hast @score von @total Punkten für die @question erhalten, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+    "endCardTableRowSummaryWithoutScore": "Du hast die @question beantwortet, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+    "more": "More player options",
+    "navForwardDisabled": "Navigating forward is disabled",
+    "endcardInformationOnSubmitButtonDisabled": "You have answered @answered questions.",
+    "videoProgressBar": "Video progress"
+  }
+}

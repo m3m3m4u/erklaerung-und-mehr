@@ -1,0 +1,116 @@
+{
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "behaviour": {
+    "autoContinue": true,
+    "timeoutCorrect": 2000,
+    "timeoutWrong": 3000,
+    "soundEffectsEnabled": true,
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "passPercentage": 100
+  },
+  "l10n": {
+    "nextButtonLabel": "Weiter",
+    "showSolutionButtonLabel": "Lösung anzeigen",
+    "retryButtonLabel": "Wiederholen",
+    "solutionViewTitle": "Lösung",
+    "correctText": "Richtig!",
+    "incorrectText": "Falsch!",
+    "muteButtonLabel": "Stumm schalten",
+    "closeButtonLabel": "Schließen",
+    "slideOfTotal": "Seite :num von :total",
+    "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+    "solutionListQuestionNumber": "Frage :num",
+    "shouldSelect": "Should have been selected",
+    "shouldNotSelect": "Should not have been selected",
+    "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+    "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+  },
+  "choices": [
+    {
+      "question": "Urliste (Zeugnisnoten): 3,1,4,5,3,4,2,1,2,1,4 - Wie hoch ist die absolute Häufigkeit für die Note 1?",
+      "answers": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "subContentId": "efbd0b3c-2c25-4162-a8e2-777127521e0f"
+    },
+    {
+      "question": "Urliste (Zeugnisnoten): 3,1,4,5,3,4,2,1,2,1,4 - Wie hoch ist die absolute Häufigkeit für die Note 5?",
+      "answers": [
+        "1",
+        "0",
+        "2",
+        "3"
+      ],
+      "subContentId": "dd3d176b-ba57-4133-9f12-69c3ad6e694a"
+    },
+    {
+      "question": "Von 20 Schülern haben 3 die Note \"Gut\". Wie hoch ist die relative Häufigkeit?",
+      "answers": [
+        "3/20",
+        "3",
+        "20/3",
+        "17/20"
+      ],
+      "subContentId": "65eed1a6-f390-479e-8f8e-76661d3460ad"
+    },
+    {
+      "question": "Von 20 Schülern haben 7 die Note \"Gut\". Wie hoch ist die relative Häufigkeit?",
+      "answers": [
+        "7/20",
+        "20/7",
+        "2/20",
+        "7"
+      ],
+      "subContentId": "26085c00-d723-497f-8743-094636b7e926"
+    },
+    {
+      "question": "Die relative Häufigkeit ist 0,13. Wie hoch ist die prozentuelle Häufigkeit?",
+      "answers": [
+        "13 %",
+        "100 %",
+        "1,3 %",
+        "0,13 %"
+      ],
+      "subContentId": "91a5c96c-a596-4369-aa74-cc212617f91b"
+    },
+    {
+      "question": "Urliste (Zeugnisnoten): 3,1,4,5,3,4,2,1,2,1,4 - Durch welche Zahl muss dividiert werden, um die relative Häufigkeit zu berechnen?",
+      "answers": [
+        "11",
+        "5",
+        "20",
+        "100"
+      ],
+      "subContentId": "877cb034-0217-4b3e-b9a7-64efdd0b58fe"
+    },
+    {
+      "question": "Die relative Häufigkeit ist 0,2. Wie hoch ist die prozentuelle Häufigkeit?",
+      "answers": [
+        "20 %",
+        "2 %",
+        "0,2 %",
+        "80 %"
+      ],
+      "subContentId": "ef7cd524-ae7d-4868-a507-fb6104c21ee7"
+    },
+    {
+      "question": "Die relative Häufigkeit ist 1/4. Wie hoch ist die prozentuelle Häufigkeit?",
+      "answers": [
+        "25 %",
+        "4 %",
+        "40 %",
+        "75 %"
+      ],
+      "subContentId": "c080e5a9-7f6a-4e8c-aed0-f4f609d176a0"
+    }
+  ]
+}

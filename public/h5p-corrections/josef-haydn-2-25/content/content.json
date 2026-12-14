@@ -1,0 +1,1563 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.268764341703549,
+            "y": 8.60922306066489,
+            "width": 82.80869665648991,
+            "height": 71.02609025048534,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\">Geographie Österreichs</span></p>\n\n<p><span style=\"font-size:3em;\"><strong>Städte in Österreich</strong></span></p>\n\n<p><span style=\"font-size:1.5em;\">Flüsse und Seen</span></p>\n\n<p><span style=\"font-size:1.5em;\">Erklärvideo und Übungen</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "a7cd6682-29cf-4642-9f77-871ab54cf467"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99634108019922,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/DXfR5Z_tfI0",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "8a0170ec-4019-4030-9d76-1ce81edc4199",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1791762278023663,
+            "y": 4.304611530332445,
+            "width": 44.6731126699485,
+            "height": 12.913834590997334,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Städte in Vorarlberg</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "3685e744-f37b-4fe7-85dc-6928e348ff68"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.173499473728941,
+            "y": 19.37075188649601,
+            "width": 52.300229467256784,
+            "height": 80.6255891937032,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Namen der Städte in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "1 - *Bregenz*\n2 - *Dornbirn*\n3 - *Hohenems*\n4 - *Feldkirch*\n5 - *Bludenz*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Städte in Vorarlberg"
+              },
+              "subContentId": "50434f99-1bb2-44bc-b3dd-6325426accdd"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 63.19611060626862,
+            "y": 0,
+            "width": 36.42739790622412,
+            "height": 99.99634108019922,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60cdcdd087cca.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 680,
+                  "height": 945
+                },
+                "decorative": false,
+                "expandImage": "Bild vergrößern",
+                "minimizeImage": "Bild verkleinern"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Vorarlberg - Städte",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "f15cf5e8-b378-4bd8-a898-d1e787bcfc1e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1791762278023663,
+            "y": 4.304611530332445,
+            "width": 44.6731126699485,
+            "height": 12.913834590997334,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Städte in Tirol</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "69fc1141-029d-41d5-89a5-3cef81ec6624"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1791762278023663,
+            "y": 15.066140356163558,
+            "width": 64.81501308541672,
+            "height": 72.01636613303832,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60d38afe9bb73.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 1280,
+                  "height": 720
+                },
+                "decorative": false,
+                "expandImage": "Bild vergrößern",
+                "minimizeImage": "Bild verkleinern"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Tirol - Städte",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "ce4a0f78-f9f2-4cb7-8137-53cdca72403a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 71.89652129771042,
+            "y": 15.063319740480518,
+            "width": 23.96550709923681,
+            "height": 73.16469588233396,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Hätte gewählt werden müssen",
+                  "shouldNotSelect": "Hätte nicht gewählt werden sollen"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 1?",
+                    "answers": [
+                      "Innsbruck",
+                      "Hall in Tirol",
+                      "Landeck",
+                      "Kufstein"
+                    ],
+                    "subContentId": "9bd41b5d-0fb3-45bb-9c8d-165243b2a813"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 2?",
+                    "answers": [
+                      "Kufstein",
+                      "Schwaz",
+                      "Imst",
+                      "Reutte"
+                    ],
+                    "subContentId": "4027d677-8cc3-42d2-bbce-a00bd18045a7"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 3?",
+                    "answers": [
+                      "Reutte",
+                      "Wörgl",
+                      "Telfs",
+                      "Landeck"
+                    ],
+                    "subContentId": "011bba3e-1475-45dc-b4ee-821ba2c08a4e"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 4?",
+                    "answers": [
+                      "Landeck",
+                      "Kitzbühel",
+                      "Hall in Tirol",
+                      "Imst"
+                    ],
+                    "subContentId": "3c8d24fa-c389-4215-9ae7-c223a137f976"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 5?",
+                    "answers": [
+                      "Imst",
+                      "Lienz",
+                      "Schwaz",
+                      "Telfs"
+                    ],
+                    "subContentId": "43097e95-c1ee-4d2d-bc3d-cd6f6750441c"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 6?",
+                    "answers": [
+                      "Telfs",
+                      "Innsbruck",
+                      "Wörgl",
+                      "Hall in Tirol"
+                    ],
+                    "subContentId": "5bdabd22-596d-40a7-9b1f-fa6cf54c32b7"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 7?",
+                    "answers": [
+                      "Hall in Tirol",
+                      "Kufstein",
+                      "Kitzbühel",
+                      "Schwaz"
+                    ],
+                    "subContentId": "98d80f45-dd88-4280-a6bc-29744d17e219"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 8?",
+                    "answers": [
+                      "Schwaz",
+                      "Reutte",
+                      "Lienz",
+                      "Wörgl"
+                    ],
+                    "subContentId": "cd058ab2-92fe-4284-a053-d8de86f220bb"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 9?",
+                    "answers": [
+                      "Wörgl",
+                      "Landeck",
+                      "Innsbruck",
+                      "Kitzbühel"
+                    ],
+                    "subContentId": "6661a9f5-7c3c-4c94-ae6d-2b0d3fb64cfb"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 10?",
+                    "answers": [
+                      "Kitzbühel",
+                      "Imst",
+                      "Kufstein",
+                      "Lienz"
+                    ],
+                    "subContentId": "3613feb9-e1f8-4747-828c-8d4b05666341"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 11?",
+                    "answers": [
+                      "Lienz",
+                      "Telfs",
+                      "Reutte",
+                      "Innsbruck"
+                    ],
+                    "subContentId": "b183b28a-b2ae-4f4f-89c6-ac9bdde5a3e2"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Städte im Tirol"
+              },
+              "subContentId": "36800c41-c0f8-4164-9dac-9fd710551771"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1678227196555158,
+            "y": 4.304611530332445,
+            "width": 46.852288897750874,
+            "height": 17.21844612132978,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Städte Salzburgs</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "85d31901-fcbe-455e-81c5-0cba60d0b759"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1753953570471287,
+            "y": 15.066140356163558,
+            "width": 47.94187701165205,
+            "height": 81.95205523677515,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60d43a0c767ba.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 832,
+                  "height": 720
+                },
+                "decorative": false,
+                "expandImage": "Bild vergrößern",
+                "minimizeImage": "Bild verkleinern"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Salzburg - Städte",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "89363e95-df25-4740-947f-a171116c6d8f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 53.38033816456703,
+            "y": 4.304611530332445,
+            "width": 46.61584827703431,
+            "height": 95.69172954986676,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Namen der Städte in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "1 - *Salzburg*\n2 - *Hallein*\n3 - *Bischofshofen*\n4 - *St. Johann im Pongau*\n5 - *Saalfelden*\n6 - *Zell am See*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Städte Salzburgs"
+              },
+              "subContentId": "ca371e71-d1b8-43c8-a83e-02ef3846c1d5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.173499473728941,
+            "y": 2.1523057651662225,
+            "width": 49.03146512555324,
+            "height": 12.913834590997334,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Städte in Oberösterreich</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "2214f6cf-4717-4dca-bf79-ebc87a84ba0c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.173499473728941,
+            "y": 10.761528825831112,
+            "width": 50.364175248156315,
+            "height": 86.0922306066489,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60dc81b26caf5.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 832,
+                  "height": 720
+                },
+                "decorative": false,
+                "expandImage": "Bild vergrößern",
+                "minimizeImage": "Bild verkleinern"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Oberösterreich - Städte",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "39f9a719-5e50-4b04-8e2d-88a5e935170c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 54.4755921366605,
+            "y": 10.761528825831112,
+            "width": 39.99888862012382,
+            "height": 55.95994989432178,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Hätte gewählt werden müssen",
+                  "shouldNotSelect": "Hätte nicht gewählt werden sollen"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. (1)?",
+                    "answers": [
+                      "Linz",
+                      "Bad Ischl",
+                      "Braunau am Inn",
+                      "Traun"
+                    ],
+                    "subContentId": "1fa170a4-3fb7-4adb-bc1b-96f458cb2db6"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. (2)?",
+                    "answers": [
+                      "Wels",
+                      "Vöcklabruck",
+                      "Ried im Innkreis",
+                      "Leonding"
+                    ],
+                    "subContentId": "c2329ae9-31ee-48b5-b46d-868dee594b74"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. (3)?",
+                    "answers": [
+                      "Steyr",
+                      "Linz",
+                      "Bad Ischl",
+                      "Braunau am Inn"
+                    ],
+                    "subContentId": "3f1962bd-ac7c-4a4c-85c0-fd6d7ffd2e9e"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. (4)?",
+                    "answers": [
+                      "Traun",
+                      "Wels",
+                      "Vöcklabruck",
+                      "Ried im Innkreis"
+                    ],
+                    "subContentId": "5bf762d0-c73b-4ba7-814d-34f078a47bc2"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. (5)?",
+                    "answers": [
+                      "Leonding",
+                      "Steyr",
+                      "Linz",
+                      "Bad Ischl"
+                    ],
+                    "subContentId": "9742a6d1-53c5-4e97-86b5-60cfad7a8c02"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. (6)?",
+                    "answers": [
+                      "Braunau am Inn",
+                      "Traun",
+                      "Wels",
+                      "Vöcklabruck"
+                    ],
+                    "subContentId": "cb5aa25e-2651-4deb-93d2-b5a3337e92d7"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. (7)?",
+                    "answers": [
+                      "Ried im Innkreis",
+                      "Leonding",
+                      "Steyr",
+                      "Linz"
+                    ],
+                    "subContentId": "d4de8814-045f-445a-a9ec-34c9c25b0ccb"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. (8)?",
+                    "answers": [
+                      "Bad Ischl",
+                      "Braunau am Inn",
+                      "Traun",
+                      "Wels"
+                    ],
+                    "subContentId": "278620dc-f1ec-424a-82df-5cb3ccc1b94a"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. (9)?",
+                    "answers": [
+                      "Vöcklabruck",
+                      "Ried im Innkreis",
+                      "Leonding",
+                      "Steyr"
+                    ],
+                    "subContentId": "a3278921-c068-4463-ab31-1fc4a7de7272"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Städte in Oberösterreich"
+              },
+              "subContentId": "3393c23a-de00-45d6-a4c0-cb7c572871a4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.173499473728941,
+            "y": 6.456917295498668,
+            "width": 38.135583986541405,
+            "height": 15.066140356163558,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Städte Niederösterreichs</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "f1ce8a34-f7a7-4503-b362-0298c7170530"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1791762278023663,
+            "y": 30.132280712327116,
+            "width": 39.22517210044259,
+            "height": 62.41686718982045,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Hätte gewählt werden müssen",
+                  "shouldNotSelect": "Hätte nicht gewählt werden sollen"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 1?",
+                    "answers": [
+                      "St. Pölten",
+                      "Schwechat",
+                      "Klosterneuburg",
+                      "Krems"
+                    ],
+                    "subContentId": "9e056f3e-8d65-4a8c-8f33-c87907d70566"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 2?",
+                    "answers": [
+                      "Waidhofen an der Ybbs",
+                      "Mödling",
+                      "Schwechat",
+                      "Tulln"
+                    ],
+                    "subContentId": "267d1aec-0f3b-47e5-8847-46f11e7ce4ee"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 3?",
+                    "answers": [
+                      "Amstetten",
+                      "Wiener Neustadt",
+                      "Mödling",
+                      "Klosterneuburg"
+                    ],
+                    "subContentId": "c07b3608-4ba1-412f-9f20-d1da1baef5fa"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 4?",
+                    "answers": [
+                      "Krems",
+                      "St. Pölten",
+                      "Wiener Neustadt",
+                      "Schwechat"
+                    ],
+                    "subContentId": "cf1e9e09-872f-46bb-86fb-21f08dcaf595"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 5?",
+                    "answers": [
+                      "Tulln",
+                      "Waidhofen an der Ybbs",
+                      "St. Pölten",
+                      "Mödling"
+                    ],
+                    "subContentId": "4dc23334-b5e7-42d1-ada3-d1bae4a047ed"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 6?",
+                    "answers": [
+                      "Klosterneuburg",
+                      "Amstetten",
+                      "Waidhofen an der Ybbs",
+                      "Wiener Neustadt"
+                    ],
+                    "subContentId": "a9ca1c53-0444-4b17-88d1-f446c6d16934"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 7?",
+                    "answers": [
+                      "Schwechat",
+                      "Krems",
+                      "Amstetten",
+                      "St. Pölten"
+                    ],
+                    "subContentId": "f60786fb-1a3e-4b1d-b5d5-3603096f08b1"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 8?",
+                    "answers": [
+                      "Mödling",
+                      "Tulln",
+                      "Krems",
+                      "Waidhofen an der Ybbs"
+                    ],
+                    "subContentId": "6482ac35-5017-4f7c-9301-aadb819b3f74"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 9?",
+                    "answers": [
+                      "Wiener Neustadt",
+                      "Klosterneuburg",
+                      "Tulln",
+                      "Amstetten"
+                    ],
+                    "subContentId": "4b177264-6491-4670-9521-aeb6662e49bf"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Städte Niederösterreichs"
+              },
+              "subContentId": "201270e8-efee-458d-b782-65f0115f8049"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 45.51024269369474,
+            "y": 0,
+            "width": 54.49043207020198,
+            "height": 99.99634108019922,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60d4f03b8d459.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 775,
+                  "height": 720
+                },
+                "decorative": false,
+                "expandImage": "Bild vergrößern",
+                "minimizeImage": "Bild verkleinern"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Niederösterreich - Städte",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "0b8c15e7-8c5b-44d7-9cd0-244474171bd0"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1753953570471287,
+            "y": 2.1523057651662225,
+            "width": 44.671260370154876,
+            "height": 15.066140356163558,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Städte des Burgenlandes</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "52b6d3a3-3843-4fec-bb8a-a799263920cf"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1791762278023663,
+            "y": 15.066140356163558,
+            "width": 52.29837716746315,
+            "height": 80.71146619373334,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Namen der Städte in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "1 - *Eisenstadt*\n2 - *Neusiedl am See*\n3 - *Mattersburg*\n4 - *Oberwart*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Städte des Burgenlandes"
+              },
+              "subContentId": "509e8d28-85a1-4662-ab72-7bd1f1f869ee"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 67.55446306187335,
+            "y": 0,
+            "width": 31.92084665789897,
+            "height": 99.99634108019922,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60d55890e4e89.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 454,
+                  "height": 720
+                },
+                "decorative": false,
+                "expandImage": "Bild vergrößern",
+                "minimizeImage": "Bild verkleinern"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Burgenland - Städte",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "42549d95-5e9e-4c8b-af40-3772bd57cd60"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1791762278023663,
+            "y": 2.1523057651662225,
+            "width": 44.6731126699485,
+            "height": 12.913834590997334,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Städte der Steiermark</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "21a97e05-1cf4-4597-81e0-36fc02441123"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1791762278023663,
+            "y": 12.913834590997334,
+            "width": 59.92728292457508,
+            "height": 83.47653341024238,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60d6304550c0c.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 1021,
+                  "height": 720
+                },
+                "decorative": false,
+                "expandImage": "Bild vergrößern",
+                "minimizeImage": "Bild verkleinern"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Steiermark - Städte",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "3c5510f5-1478-45ac-8f67-fea2b6c2d851"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 64.28188516177114,
+            "y": 2.1523057651662225,
+            "width": 34.86681964483786,
+            "height": 95.69172954986676,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Namen der Städte in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "1 - *Graz*\n2 - *Kapfenberg*\n3 - *Leoben*\n4 - *Bruck an der Mur*\n5 - *Knittelfeld*\n6 - *Feldbach*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Städte der Steiermark"
+              },
+              "subContentId": "7d9db15d-de8c-4efb-a377-5be9766b939f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1791762278023663,
+            "y": 6.456917295498667,
+            "width": 44.6731126699485,
+            "height": 12.913834590997334,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Städte Kärntens</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "69be2258-0df7-433c-9aa3-e31d2b11ff53"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1791762278023663,
+            "y": 19.370751886496002,
+            "width": 61.84654123217069,
+            "height": 57.74227429845593,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60d6383cd56c3.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 1280,
+                  "height": 605
+                },
+                "decorative": false,
+                "expandImage": "Bild vergrößern",
+                "minimizeImage": "Bild verkleinern"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Kärnten - Städte",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "2786d705-6ee9-4472-94aa-cc6195084d88"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 65.37343453427734,
+            "y": 4.304611530332445,
+            "width": 34.624713165929016,
+            "height": 95.69172954986676,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Namen der Städte in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "1 - *Klagenfurt*\n2 - *Villach*\n3 - *Feldkirchen*\n4 - *Spittal an der Drau*\n5 - *Wolfsberg*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Städte Kärntens"
+              },
+              "subContentId": "d2d4bebd-a335-4d3a-b835-fea32483bf02"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

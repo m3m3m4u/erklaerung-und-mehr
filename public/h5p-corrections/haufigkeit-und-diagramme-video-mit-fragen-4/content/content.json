@@ -1,0 +1,627 @@
+{
+  "interactiveVideo": {
+    "video": {
+      "startScreenOptions": {
+        "title": "Interaktives Video",
+        "hideStartTitle": false
+      },
+      "textTracks": {
+        "videoTrack": [
+          {
+            "label": "Untertitel",
+            "kind": "subtitles",
+            "srcLang": "en"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "https://youtu.be/R0gFGx_jonk",
+          "mime": "video/YouTube",
+          "copyright": {
+            "license": "U"
+          }
+        }
+      ]
+    },
+    "assets": {
+      "interactions": [
+        {
+          "x": 10.657193605683837,
+          "y": 12.658227848101266,
+          "width": 31.875,
+          "height": 18.5,
+          "duration": {
+            "from": 131.139,
+            "to": 131.139
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "choices": [
+                {
+                  "subContentId": "f335743b-b55d-454b-816f-7eb28a97f6ff",
+                  "question": "<p>Durch welche Zahl wird bei der relativen Häufigkeit dividiert?</p>\n",
+                  "answers": [
+                    "<p>durch die Anzahl der Werte</p>\n",
+                    "<p>durch den größten Wert</p>\n",
+                    "<p>durch den kleinsten Wert</p>\n",
+                    "<p>durch den Durchschnittswert</p>\n"
+                  ]
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+              }
+            },
+            "subContentId": "fdc9054d-21a0-4872-bf12-197a6ad68722",
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 8.880994671403197,
+          "y": 6.329113924050633,
+          "width": 32.5,
+          "height": 18.75,
+          "duration": {
+            "from": 156.084,
+            "to": 156.084
+          },
+          "libraryTitle": "Fill in the Blanks",
+          "action": {
+            "library": "H5P.Blanks 1.14",
+            "params": {
+              "media": {
+                "disableImageZooming": false
+              },
+              "text": "<p>Trage die richtige Zahl ein!</p>\n",
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "showSolutions": "Lösung anzeigen",
+              "tryAgain": "Wiederholen",
+              "checkAnswer": "Überprüfen",
+              "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+              "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+              "answerIsWrong": "&#039;:ans&#039; ist falsch",
+              "answeredCorrectly": "Korrekt beantwortet",
+              "answeredIncorrectly": "Falsch beantwortet",
+              "solutionLabel": "Korrekte Antwort:",
+              "inputLabel": "Lücke @num von @total",
+              "inputHasTipLabel": "Tipp verfügbar",
+              "tipLabel": "Tipp",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "autoCheck": false,
+                "caseSensitive": true,
+                "showSolutionsRequiresInput": true,
+                "separateLines": false,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "acceptSpellingErrors": false
+              },
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "confirmCheck": {
+                "header": "Beenden?",
+                "body": "Ganz sicher beenden?",
+                "cancelLabel": "Abbrechen",
+                "confirmLabel": "Beenden"
+              },
+              "confirmRetry": {
+                "header": "Wiederholen?",
+                "body": "Ganz sicher wiederholen?",
+                "cancelLabel": "Abbrechen",
+                "confirmLabel": "Bestätigen"
+              },
+              "questions": [
+                "<p>Von der relativen Häufigkeit kommst du auf die prozentuelle Häufigkeit, wenn du das Komma um *2/zwei* Stellen nach rechts verschiebst.</p>\n"
+              ],
+              "submitAnswer": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+              "a11yCheckingModeHeader": "Checking mode"
+            },
+            "subContentId": "7aee29a2-30da-441c-a41a-59120cd59411",
+            "metadata": {
+              "contentType": "Fill in the Blanks",
+              "license": "U",
+              "title": "Aufgabe"
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 36.77944862155388,
+          "y": 46.88195991091314,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 197.48,
+            "to": 207.48
+          },
+          "libraryTitle": "Label",
+          "action": {
+            "library": "H5P.Nil 1.0",
+            "params": {},
+            "subContentId": "24effd86-1a1e-460e-bbb7-e6761683e3c1",
+            "metadata": {
+              "contentType": "Label",
+              "license": "U"
+            }
+          },
+          "label": "Lorem ipsum dolor sit amet...",
+          "pause": false,
+          "displayType": "button",
+          "buttonOnMobile": false
+        },
+        {
+          "x": 7.104795737122558,
+          "y": 9.493670886075948,
+          "width": 35.02428057553957,
+          "height": 19.75,
+          "duration": {
+            "from": 193.194,
+            "to": 203.194
+          },
+          "libraryTitle": "Image",
+          "action": {
+            "library": "H5P.Image 1.1",
+            "params": {
+              "contentName": "Bild",
+              "file": {
+                "path": "images/file-5ea87a4d0315e.jpg",
+                "mime": "image/jpeg",
+                "copyright": {
+                  "license": "U"
+                },
+                "width": 1280,
+                "height": 720
+              },
+              "decorative": false
+            },
+            "subContentId": "65b8d98d-690e-469c-9a0c-7e75784d08f5",
+            "metadata": {
+              "contentType": "Image",
+              "license": "U",
+              "title": "Unbenannt: Image"
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgba(0,0,0,0)",
+            "boxShadow": true
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "goto": {
+            "url": {
+              "protocol": "http://"
+            },
+            "visualize": true,
+            "type": "timecode",
+            "time": 222
+          },
+          "label": ""
+        },
+        {
+          "x": 5.328596802841918,
+          "y": 9.493670886075948,
+          "width": 35.1875,
+          "height": 19.75,
+          "duration": {
+            "from": 79,
+            "to": 79
+          },
+          "libraryTitle": "Fill in the Blanks",
+          "action": {
+            "library": "H5P.Blanks 1.14",
+            "params": {
+              "media": {
+                "disableImageZooming": false
+              },
+              "text": "<p>Trage die fehlenden Wörter ein!</p>\n",
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "showSolutions": "Lösung anzeigen",
+              "tryAgain": "Wiederholen",
+              "checkAnswer": "Überprüfen",
+              "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+              "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+              "answerIsWrong": "&#039;:ans&#039; ist falsch",
+              "answeredCorrectly": "Korrekt beantwortet",
+              "answeredIncorrectly": "Falsch beantwortet",
+              "solutionLabel": "Korrekte Antwort:",
+              "inputLabel": "Lücke @num von @total",
+              "inputHasTipLabel": "Tipp verfügbar",
+              "tipLabel": "Tipp",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "autoCheck": false,
+                "caseSensitive": true,
+                "showSolutionsRequiresInput": true,
+                "separateLines": false,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "acceptSpellingErrors": false
+              },
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "confirmCheck": {
+                "header": "Beenden?",
+                "body": "Ganz sicher beenden?",
+                "cancelLabel": "Abbrechen",
+                "confirmLabel": "Beenden"
+              },
+              "confirmRetry": {
+                "header": "Wiederholen?",
+                "body": "Ganz sicher wiederholen?",
+                "cancelLabel": "Abbrechen",
+                "confirmLabel": "Bestätigen"
+              },
+              "questions": [
+                "<p>Die Anzahl der Personen, bei denen ein bestimmtes Merkmal vorkommt, heißt *absolute* Häufigkeit dieses Merkmals.</p>\n"
+              ],
+              "submitAnswer": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+              "a11yCheckingModeHeader": "Checking mode"
+            },
+            "subContentId": "ed283031-ec76-472c-88ce-72e83cac6319",
+            "metadata": {
+              "contentType": "Fill in the Blanks",
+              "license": "U",
+              "title": "Aufgabe"
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 7.104795737122558,
+          "y": 9.493670886075948,
+          "width": 35.1875,
+          "height": 19.75,
+          "duration": {
+            "from": 187.552,
+            "to": 187.552
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+              },
+              "choices": [
+                {
+                  "question": "<p>Welches Diagramm stellt Anteile als Ausschnitte eines Kreises dar?</p>\n",
+                  "answers": [
+                    "<p>Kreisdiagramm</p>\n",
+                    "<p>Liniendiagramm</p>\n",
+                    "<p>Balkendiagramm</p>\n",
+                    "<p>Säulendiagramm</p>\n"
+                  ],
+                  "subContentId": "0383a942-985a-40b7-89bf-de6700009c2e"
+                }
+              ]
+            },
+            "subContentId": "dc15a05a-b734-4801-92e7-a89ec1379a35",
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 7.104795737122558,
+          "y": 9.493670886075948,
+          "width": 35.1875,
+          "height": 19.75,
+          "duration": {
+            "from": 34.23,
+            "to": 34.23
+          },
+          "libraryTitle": "True/False Question",
+          "action": {
+            "library": "H5P.TrueFalse 1.8",
+            "params": {
+              "media": {
+                "disableImageZooming": false
+              },
+              "correct": "false",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false
+              },
+              "l10n": {
+                "trueText": "Wahr",
+                "falseText": "Falsch",
+                "score": "Du hast @score von @total Punkten erreicht.",
+                "checkAnswer": "Überprüfen",
+                "showSolutionButton": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "wrongAnswerMessage": "Falsche Antwort",
+                "correctAnswerMessage": "Richtige Antwort",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "submitAnswer": "Submit",
+                "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+              },
+              "confirmCheck": {
+                "header": "Beenden?",
+                "body": "Ganz sicher beenden?",
+                "cancelLabel": "Abbrechen",
+                "confirmLabel": "Beenden"
+              },
+              "confirmRetry": {
+                "header": "Wiederholen?",
+                "body": "Ganz sicher wiederholen?",
+                "cancelLabel": "Abbrechen",
+                "confirmLabel": "Bestätigen"
+              },
+              "question": "<p>Eine Urliste ist von sich aus der Größe nach sortiert.</p>\n"
+            },
+            "subContentId": "12d86c6f-12af-42e0-9d38-4cda5b8c9e0b",
+            "metadata": {
+              "contentType": "True/False Question",
+              "license": "U",
+              "title": "Aufgabe"
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        }
+      ],
+      "endscreens": [
+        {
+          "time": 209.17,
+          "label": "3:29 Antwortübermittlung"
+        }
+      ]
+    },
+    "summary": {
+      "task": {
+        "library": "H5P.Summary 1.10",
+        "params": {
+          "intro": "Wähle die korrekte Aussage.",
+          "summaries": [
+            {
+              "subContentId": "c546b27c-eaf7-4968-a8e2-1c9e518afbc9",
+              "tip": ""
+            }
+          ],
+          "overallFeedback": [
+            {
+              "from": 0,
+              "to": 100
+            }
+          ],
+          "solvedLabel": "Fortschritt:",
+          "scoreLabel": "Falsche Antworten:",
+          "resultLabel": "Dein Ergebnis",
+          "labelCorrect": "Richtig.",
+          "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+          "alternativeIncorrectLabel": "Falsch",
+          "labelCorrectAnswers": "Richtige Antwort(en).",
+          "tipButtonLabel": "Tipp anzeigen",
+          "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+          "progressText": "Fortschritt :num von :total"
+        },
+        "subContentId": "1727d722-f26c-43d1-8fa6-860259bdd8ac",
+        "metadata": {
+          "contentType": "Summary",
+          "license": "U",
+          "title": "Unbenannt: Summary"
+        }
+      },
+      "displayAt": 30
+    }
+  },
+  "override": {
+    "autoplay": false,
+    "loop": false,
+    "showBookmarksmenuOnLoad": false,
+    "showRewind10": true,
+    "deactivateSound": false,
+    "preventSkippingMode": "both"
+  },
+  "l10n": {
+    "interaction": "Interaktion",
+    "play": "Abspielen",
+    "pause": "Pause",
+    "mute": "Stummschalten",
+    "unmute": "Lautschalten",
+    "quality": "Videoqualität",
+    "captions": "Untertitel",
+    "close": "Schließen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "summary": "Zusammenfassung",
+    "bookmarks": "Lesezeichen",
+    "endscreen": "Einsendebildschirm",
+    "defaultAdaptivitySeekLabel": "Fortfahren",
+    "continueWithVideo": "Video fortsetzen",
+    "playbackRate": "Abspielgeschwindigkeit",
+    "rewind10": "10 Sekunden zurückspulen",
+    "navDisabled": "Vor- und Zurückspulen ist deaktiviert",
+    "sndDisabled": "Ton ist deaktiviert",
+    "requiresCompletionWarning": "Es müssen alle Fragen richtig beantwortet werden, um weitermachen zu können.",
+    "back": "Zurück",
+    "hours": "Stunden",
+    "minutes": "Minuten",
+    "seconds": "Sekunden",
+    "currentTime": "Aktuelle Zeit:",
+    "totalTime": "Gesamtzeit:",
+    "singleInteractionAnnouncement": "Interaktion ist erschienen:",
+    "multipleInteractionsAnnouncement": "Mehrere Interaktionen sind erscheinen.",
+    "videoPausedAnnouncement": "Video ist angehalten",
+    "content": "Inhalt",
+    "answered": "@answered beantwortet",
+    "endcardTitle": "@answered Frage(n) beantwortet",
+    "endcardInformation": "Du hast @answered Fragen beantwortet. Klicke unten, um deine Ergebnisse abzusenden.",
+    "endcardInformationNoAnswers": "Du hast noch keine Fragen beantwortet.",
+    "endcardInformationMustHaveAnswer": "Du musst mindestens eine Frage beantworten, um deine Antworten absenden zu können.",
+    "endcardSubmitButton": "Antworten absenden",
+    "endcardSubmitMessage": "Deine Antworten wurden abgeschickt!",
+    "endcardTableRowAnswered": "Beantwortete Fragen",
+    "endcardTableRowScore": "Punkte",
+    "endcardAnsweredScore": "beantwortet",
+    "endCardTableRowSummaryWithScore": "Du hast @score von @total Punkten für die @question erhalten, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+    "endCardTableRowSummaryWithoutScore": "Du hast die @question beantwortet, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+    "more": "More player options",
+    "navForwardDisabled": "Navigating forward is disabled",
+    "endcardInformationOnSubmitButtonDisabled": "You have answered @answered questions.",
+    "videoProgressBar": "Video progress"
+  }
+}

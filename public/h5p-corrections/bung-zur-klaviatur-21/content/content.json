@@ -1,0 +1,132 @@
+{
+  "taskDescription": "Verbinde jeden Tonbuchstaben mit der richtigen weißen Klaviertaste!",
+  "cards": [
+    {
+      "image": {
+        "path": "images/image-5eacd45801e4f.jpg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 311,
+        "height": 133
+      },
+      "match": {
+        "path": "images/match-5eacd470ca6dc.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 254,
+        "height": 255
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eacd6579b273.jpg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 311,
+        "height": 133
+      },
+      "match": {
+        "path": "images/match-5eacd65e521e3.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 247,
+        "height": 254
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eacd6653a3ba.jpg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 311,
+        "height": 133
+      },
+      "match": {
+        "path": "images/match-5eacd66993412.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 254,
+        "height": 254
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eacd6eb94d8e.jpg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 311,
+        "height": 133
+      },
+      "match": {
+        "path": "images/match-5eacd6f542218.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 250,
+        "height": 250
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eacd704c7a39.jpg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 311,
+        "height": 133
+      },
+      "match": {
+        "path": "images/match-5eacd708cf6d1.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 263,
+        "height": 265
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eacd7112bb3c.jpg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 311,
+        "height": 133
+      },
+      "match": {
+        "path": "images/match-5eacd714bdbbf.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 253,
+        "height": 252
+      }
+    }
+  ],
+  "behaviour": false,
+  "l10n": {
+    "checkAnswer": "Check",
+    "tryAgain": "Retry",
+    "showSolution": "Show Solution",
+    "score": "You got @score of @total points"
+  }
+}

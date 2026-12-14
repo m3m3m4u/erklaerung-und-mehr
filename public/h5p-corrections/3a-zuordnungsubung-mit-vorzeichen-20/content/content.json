@@ -1,0 +1,133 @@
+{
+  "taskDescription": "Ordne jeder Note im Violinschlüssel den passenden Namen zu!",
+  "cards": [
+    {
+      "image": {
+        "path": "images/image-5ead184372335.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5ead184625b31.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5ead184addbdf.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/gis.png",
+        "mime": "image/png",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "matchAlt": "gis"
+    },
+    {
+      "image": {
+        "path": "images/image-5ead1850eee3d.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5ead1852d5109.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5ead18562631a.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5ead1859ee6dd.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5ead185ce79c5.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5ead185f159c8.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5ead1867e1910.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5ead186a0a670.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    }
+  ],
+  "behaviour": true,
+  "l10n": {
+    "checkAnswer": "Check",
+    "tryAgain": "Retry",
+    "showSolution": "Show Solution",
+    "score": "You got @score of @total points"
+  }
+}

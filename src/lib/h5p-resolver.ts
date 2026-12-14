@@ -4,6 +4,7 @@ import fs from 'fs/promises';
 import fsSync from 'fs';
 import { applyH5PCompatibilityPatches, extractLibrariesFromZip } from './h5p';
 import h5pMappingsData from './h5p-mappings.json';
+import { getReviewedH5P } from './reviewed-h5p';
 
 export interface ResolvedH5P {
   found: boolean;
@@ -207,12 +208,13 @@ export async function resolveH5P(rawQuery: string): Promise<ResolvedH5P> {
       }
     }
 
+    const contentPath = `/h5p-content/${baseSlug}`;
     return {
       found: true,
       id: resolvedId,
-      title,
+      title: getReviewedH5P(contentPath)?.title ?? title,
       slug: baseSlug,
-      contentPath: `/h5p-content/${baseSlug}`,
+      contentPath,
       sourceFile: relPath,
     };
   }

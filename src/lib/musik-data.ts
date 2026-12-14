@@ -118,8 +118,13 @@ export const musikTopics: Record<string, MusikTopic> = {
     "exercises": [
       {
         "id": "14",
-        "title": "Tonhöhe-Memory - einfache Version",
+        "title": "Tonhöhen-Memory: Einstieg",
         "folder": "tonhohe-memory-einfache-version-14"
+      },
+      {
+        "id": "15",
+        "title": "Tonhöhen-Memory: einfache Version",
+        "folder": "tonhohe-memory-einfache-version-2-15"
       },
       {
         "id": "16",
@@ -167,11 +172,6 @@ export const musikTopics: Record<string, MusikTopic> = {
         "id": "12",
         "title": "Intervalle in der Musik",
         "folder": "intervalle-in-der-musik-12"
-      },
-      {
-        "id": "19",
-        "title": "Akkorde - Dur und Moll (Vertiefung)",
-        "folder": "lautstarke-und-tempo-in-der-musik-19"
       },
       {
         "id": "60",
@@ -503,6 +503,11 @@ export const musikTopics: Record<string, MusikTopic> = {
     ],
     "exercises": [
       {
+        "id": "19",
+        "title": "Lautstärke und Tempo in der Musik",
+        "folder": "lautstarke-und-tempo-in-der-musik-19"
+      },
+      {
         "id": "102",
         "title": "Rhythmusübung 1 (Grundlagen)",
         "folder": "rhythmusubung-1-102"
@@ -625,8 +630,13 @@ export const musikTopics: Record<string, MusikTopic> = {
         "folder": "barock-66"
       },
       {
+        "id": "67",
+        "title": "Musik der Wiener Klassik",
+        "folder": "klassik-67"
+      },
+      {
         "id": "68",
-        "title": "Romantik",
+        "title": "Musik in der Romantik (Quiz)",
         "folder": "romantik-68"
       },
       {

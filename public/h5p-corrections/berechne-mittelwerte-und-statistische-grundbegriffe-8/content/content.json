@@ -1,0 +1,116 @@
+{
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "behaviour": {
+    "autoContinue": true,
+    "timeoutCorrect": 2000,
+    "timeoutWrong": 3000,
+    "soundEffectsEnabled": true,
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "passPercentage": 100
+  },
+  "l10n": {
+    "nextButtonLabel": "Weiter",
+    "showSolutionButtonLabel": "Lösung anzeigen",
+    "retryButtonLabel": "Wiederholen",
+    "solutionViewTitle": "Lösung",
+    "correctText": "Richtig!",
+    "incorrectText": "Falsch!",
+    "muteButtonLabel": "Stumm schalten",
+    "closeButtonLabel": "Schließen",
+    "slideOfTotal": "Seite :num von :total",
+    "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+    "solutionListQuestionNumber": "Frage :num",
+    "shouldSelect": "Should have been selected",
+    "shouldNotSelect": "Should not have been selected",
+    "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+    "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+  },
+  "choices": [
+    {
+      "question": "Wie lautet das Maximum dieser geordneten Liste? 12 15 15 16 19 19 19",
+      "answers": [
+        "19",
+        "12",
+        "15",
+        "16"
+      ],
+      "subContentId": "24bb1bb5-48d5-42d7-99ea-c6e01a1407da"
+    },
+    {
+      "question": "Wie lautet das Minimum dieser geordneten Liste? 12 15 15 16 19 19 19",
+      "answers": [
+        "12",
+        "15",
+        "19",
+        "16"
+      ],
+      "subContentId": "02374514-2787-4c67-820c-6373c8ae3a9b"
+    },
+    {
+      "question": "Wie lautet die Spannweite dieser geordneten Liste? 12 15 15 16 19 19 19",
+      "answers": [
+        "7",
+        "8",
+        "9",
+        "12"
+      ],
+      "subContentId": "a6339381-6426-4c6a-a90f-12e82e96de04"
+    },
+    {
+      "question": "Wie lautet der Zentralwert (Median) dieser geordneten Liste? 12 15 15 16 19 19 19",
+      "answers": [
+        "16",
+        "12",
+        "15",
+        "19"
+      ],
+      "subContentId": "2bff4d6e-bca2-4f4e-9acd-f9859714ea54"
+    },
+    {
+      "question": "Wie lautet der Modalwert (Modus) dieser geordneten Liste? 12 15 15 16 19 19 19",
+      "answers": [
+        "19",
+        "12",
+        "15",
+        "16"
+      ],
+      "subContentId": "dda60cb2-8bb5-4011-9659-d58e837f79ee"
+    },
+    {
+      "question": "Wie lautet das erste Quartil der Liste 12, 15, 15, 16, 19, 19, 19? Bestimme den Median der unteren Hälfte ohne den mittleren Wert.",
+      "answers": [
+        "15",
+        "12",
+        "16",
+        "19"
+      ],
+      "subContentId": "b4a53ba3-06a8-4b81-bf09-f7a9966dc20a"
+    },
+    {
+      "question": "Wie lautet das dritte Quartil der Liste 12, 15, 15, 16, 19, 19, 19? Bestimme den Median der oberen Hälfte ohne den mittleren Wert.",
+      "answers": [
+        "19",
+        "18",
+        "17",
+        "16"
+      ],
+      "subContentId": "ca08ad25-ee43-4481-a31e-aee195d93278"
+    },
+    {
+      "question": "Berechne den arithmetischen Mittelwert der Liste 12, 15, 15, 16, 19, 19, 19. Runde auf eine Dezimalstelle.",
+      "answers": [
+        "16,4",
+        "12,5",
+        "13,5",
+        "19,3"
+      ],
+      "subContentId": "a7390a59-2cb0-42a7-8edb-0da58522dd82"
+    }
+  ]
+}

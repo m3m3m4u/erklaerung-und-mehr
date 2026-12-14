@@ -40,6 +40,11 @@ export const geographieTopics: Record<string, GeographieTopic> = {
     ],
     "exercises": [
       {
+        "id": "25",
+        "title": "Städte in Österreich",
+        "folder": "josef-haydn-2-25"
+      },
+      {
         "id": "414",
         "title": "Bundesländer und wichtige Städte Österreichs",
         "folder": "bundeslander-und-wichtige-stadte-sterreichs-414"
@@ -7671,11 +7676,6 @@ export const geographieTopics: Record<string, GeographieTopic> = {
         "folder": "baar-1549"
       },
       {
-        "id": "josef-haydn-2-25",
-        "title": "Städte in Österreich",
-        "folder": "josef-haydn-2-25"
-      },
-      {
         "id": "krems-1720",
         "title": "Krems",
         "folder": "krems-1720"
@@ -10391,11 +10391,6 @@ export const geographieTopics: Record<string, GeographieTopic> = {
         "folder": "herausforderungen-bei-der-leitung-von-remote-teams"
       },
       {
-        "id": "herausheben-gemeinsamer-faktoren-92",
-        "title": "Herausheben gemeinsamer Faktoren",
-        "folder": "herausheben-gemeinsamer-faktoren-92"
-      },
-      {
         "id": "herkunft-des-begriffs-bug-durch-eine-echte-motte",
         "title": "Herkunft des Begriffs Bug durch eine echte Motte",
         "folder": "herkunft-des-begriffs-bug-durch-eine-echte-motte"
@@ -10684,11 +10679,6 @@ export const geographieTopics: Record<string, GeographieTopic> = {
         "id": "kirsten-boie-geschichten-aus-der-moewenweg-welt",
         "title": "Kirsten Boie - Geschichten aus der Möwenweg-Welt",
         "folder": "kirsten-boie-geschichten-aus-der-moewenweg-welt"
-      },
-      {
-        "id": "klassik-67",
-        "title": "Klassik",
-        "folder": "klassik-67"
       },
       {
         "id": "klosterneuburg-1435",
@@ -11234,11 +11224,6 @@ export const geographieTopics: Record<string, GeographieTopic> = {
         "id": "modling-1783",
         "title": "Mödling",
         "folder": "modling-1783"
-      },
-      {
-        "id": "monom-mal-binom-87",
-        "title": "Monom mal Binom",
-        "folder": "monom-mal-binom-87"
       },
       {
         "id": "moskau-1790",

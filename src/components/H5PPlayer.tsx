@@ -1,6 +1,8 @@
 'use client';
 
 import React, { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
+import { getReviewedH5P } from '@/lib/reviewed-h5p';
 import TeacherExerciseAssigner from './TeacherExerciseAssigner';
 
 export interface XAPIStatement {
@@ -48,6 +50,7 @@ export default function H5PPlayer({
   exerciseId,
   onXAPIStatement,
 }: H5PPlayerProps) {
+  const reviewedExercise = getReviewedH5P(h5pJsonPath);
   const containerRef = useRef<HTMLDivElement>(null);
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const isHtmlExercise = h5pJsonPath.endsWith('.html') || h5pJsonPath.startsWith('/html/') || h5pJsonPath.includes('.html');
@@ -793,6 +796,19 @@ export default function H5PPlayer({
             Video direkt auf YouTube ansehen ↗
           </a>
         </div>
+      )}
+
+      {reviewedExercise && (
+        <nav className="h5p-follow-up" aria-label="Weitere Übungen">
+          <Link href={reviewedExercise.subject.href}>
+            <span>Weitere Übungen im Fachbereich</span>
+            <strong>{reviewedExercise.subject.title}</strong>
+          </Link>
+          <Link href={reviewedExercise.next.href}>
+            <span>Nächste empfohlene Übung</span>
+            <strong>{reviewedExercise.next.title}</strong>
+          </Link>
+        </nav>
       )}
 
       {/* Restart confirmation overlay dialog */}

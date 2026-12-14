@@ -1,0 +1,1486 @@
+{
+  "interactiveVideo": {
+    "video": {
+      "startScreenOptions": {
+        "title": "Interactive Video",
+        "hideStartTitle": false
+      },
+      "textTracks": {
+        "videoTrack": [
+          {
+            "label": "Subtitles",
+            "kind": "subtitles",
+            "srcLang": "en"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "https://youtu.be/Rvpjh8mvQOA",
+          "mime": "video/YouTube",
+          "copyright": {
+            "license": "U"
+          }
+        }
+      ]
+    },
+    "assets": {
+      "interactions": [
+        {
+          "x": 53.493449781659,
+          "y": 25.242718446602,
+          "width": 13.973799126638,
+          "height": 11.7903930131,
+          "duration": {
+            "from": 61,
+            "to": 61
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "<p>Welcher Notenschlüssel ist im Video zu sehen?</p>\n",
+                  "answers": [
+                    "Violinschlüssel",
+                    "<p>Altschlüssel</p>\n",
+                    "Bassschlüssel"
+                  ],
+                  "subContentId": "8194e478-16d8-4182-ba06-e81e120c5896"
+                }
+              ]
+            },
+            "subContentId": "ab815b38-6675-428e-8be3-2c588b75224a",
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 53.493449781659,
+          "y": 25.24260660215,
+          "width": 13.973799126638,
+          "height": 11.7903930131,
+          "duration": {
+            "from": 70.38,
+            "to": 70.38
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "<p>Welcher Notenschlüssel ist im Video zu sehen?</p>\n",
+                  "answers": [
+                    "Bassschlüssel",
+                    "G-Schlüssel",
+                    "Violinschlüssel"
+                  ],
+                  "subContentId": "c06e6082-e7a5-4948-8811-e2b5d4aaad29"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "8f1a3f1b-a5f9-4962-ab47-017d1b467eba"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 40.393013100437,
+          "y": 58.250857394393,
+          "width": 10.043668122271,
+          "height": 8.7336244541485,
+          "duration": {
+            "from": 125,
+            "to": 125
+          },
+          "libraryTitle": "Mark the Words",
+          "action": {
+            "library": "H5P.MarkTheWords 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswerButton": "Überprüfen",
+              "tryAgainButton": "Wiederholen",
+              "showSolutionButton": "Lösung anzeigen",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "showScorePoints": true
+              },
+              "correctAnswer": "Richtig!",
+              "incorrectAnswer": "Falsch!",
+              "missedAnswer": "Nicht gefunden!",
+              "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "a11yFullTextLabel": "Gesamter lesbarer Text",
+              "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+              "a11ySolutionModeHeader": "Lösungsmodus",
+              "a11yCheckingHeader": "Antworten überprüfen-Modus",
+              "taskDescription": "<p>Antwort:</p>\n",
+              "textField": "<p>c d e *f* g a h&nbsp;</p>\n",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswerButton": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "subContentId": "bfbd96c2-fa46-4d20-8b79-7e9f0f06a7ff",
+            "metadata": {
+              "contentType": "Mark the Words",
+              "license": "U",
+              "title": "Aufgabe"
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 52.400384095038,
+          "y": 58.250857394393,
+          "width": 10.917030567686,
+          "height": 8.7336244541485,
+          "duration": {
+            "from": 135.314,
+            "to": 135.314
+          },
+          "libraryTitle": "Mark the Words",
+          "action": {
+            "library": "H5P.MarkTheWords 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswerButton": "Überprüfen",
+              "tryAgainButton": "Wiederholen",
+              "showSolutionButton": "Lösung anzeigen",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "showScorePoints": true
+              },
+              "correctAnswer": "Richtig!",
+              "incorrectAnswer": "Falsch!",
+              "missedAnswer": "Nicht gefunden!",
+              "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "a11yFullTextLabel": "Gesamter lesbarer Text",
+              "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+              "a11ySolutionModeHeader": "Lösungsmodus",
+              "a11yCheckingHeader": "Antworten überprüfen-Modus",
+              "taskDescription": "<p>Antwort:</p>\n",
+              "textField": "<p>c d *e* f g a h&nbsp;</p>\n",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswerButton": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "metadata": {
+              "contentType": "Mark the Words",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "ae6e6e36-8d39-4373-b502-edd229c49b26"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 67.685589519651,
+          "y": 58.252427184466,
+          "width": 10.043668122271,
+          "height": 8.7336244541485,
+          "duration": {
+            "from": 145.165,
+            "to": 145.165
+          },
+          "libraryTitle": "Mark the Words",
+          "action": {
+            "library": "H5P.MarkTheWords 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswerButton": "Überprüfen",
+              "tryAgainButton": "Wiederholen",
+              "showSolutionButton": "Lösung anzeigen",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "showScorePoints": true
+              },
+              "correctAnswer": "Richtig!",
+              "incorrectAnswer": "Falsch!",
+              "missedAnswer": "Nicht gefunden!",
+              "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "a11yFullTextLabel": "Gesamter lesbarer Text",
+              "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+              "a11ySolutionModeHeader": "Lösungsmodus",
+              "a11yCheckingHeader": "Antworten überprüfen-Modus",
+              "taskDescription": "<p>Antwort:</p>\n",
+              "textField": "<p>*c* d e f g a h&nbsp;</p>\n",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswerButton": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "metadata": {
+              "contentType": "Mark the Words",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "8a4ccebf-d9e8-4c82-915e-819a37abe7c5"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 6.5488540449517,
+          "y": 58.250857394393,
+          "width": 10.480349344978,
+          "height": 8.7336244541485,
+          "duration": {
+            "from": 155.484,
+            "to": 155.484
+          },
+          "libraryTitle": "Mark the Words",
+          "action": {
+            "library": "H5P.MarkTheWords 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswerButton": "Überprüfen",
+              "tryAgainButton": "Wiederholen",
+              "showSolutionButton": "Lösung anzeigen",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "showScorePoints": true
+              },
+              "correctAnswer": "Richtig!",
+              "incorrectAnswer": "Falsch!",
+              "missedAnswer": "Nicht gefunden!",
+              "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "a11yFullTextLabel": "Gesamter lesbarer Text",
+              "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+              "a11ySolutionModeHeader": "Lösungsmodus",
+              "a11yCheckingHeader": "Antworten überprüfen-Modus",
+              "taskDescription": "<p>Antwort:</p>\n",
+              "textField": "<p>c d e f g *a* h&nbsp;</p>\n",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswerButton": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "metadata": {
+              "contentType": "Mark the Words",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "61be550e-b634-4635-91fc-72cd992c86a4"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 45.851528384279,
+          "y": 58.252427184466,
+          "width": 10.480349344978,
+          "height": 8.7336244541485,
+          "duration": {
+            "from": 181.16,
+            "to": 181.16
+          },
+          "libraryTitle": "Mark the Words",
+          "action": {
+            "library": "H5P.MarkTheWords 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswerButton": "Überprüfen",
+              "tryAgainButton": "Wiederholen",
+              "showSolutionButton": "Lösung anzeigen",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "showScorePoints": true
+              },
+              "correctAnswer": "Richtig!",
+              "incorrectAnswer": "Falsch!",
+              "missedAnswer": "Nicht gefunden!",
+              "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "a11yFullTextLabel": "Gesamter lesbarer Text",
+              "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+              "a11ySolutionModeHeader": "Lösungsmodus",
+              "a11yCheckingHeader": "Antworten überprüfen-Modus",
+              "taskDescription": "<p>Antwort:</p>\n",
+              "textField": "<p>c d e f g a *h*</p>\n",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswerButton": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "metadata": {
+              "contentType": "Mark the Words",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "8ce92378-5c5f-41be-a829-33ed3b8275d4"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 45.851528384279,
+          "y": 58.252427184466,
+          "width": 10.480349344978,
+          "height": 8.7336244541485,
+          "duration": {
+            "from": 190.14,
+            "to": 190.14
+          },
+          "libraryTitle": "Mark the Words",
+          "action": {
+            "library": "H5P.MarkTheWords 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswerButton": "Überprüfen",
+              "tryAgainButton": "Wiederholen",
+              "showSolutionButton": "Lösung anzeigen",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "showScorePoints": true
+              },
+              "correctAnswer": "Richtig!",
+              "incorrectAnswer": "Falsch!",
+              "missedAnswer": "Nicht gefunden!",
+              "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "a11yFullTextLabel": "Gesamter lesbarer Text",
+              "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+              "a11ySolutionModeHeader": "Lösungsmodus",
+              "a11yCheckingHeader": "Antworten überprüfen-Modus",
+              "taskDescription": "<p>Antwort:</p>\n",
+              "textField": "<p>c d e f *g* a h&nbsp;</p>\n",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswerButton": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "metadata": {
+              "contentType": "Mark the Words",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "9ba9ba84-9005-463f-800c-b1434852fa6c"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 62.227074235808,
+          "y": 58.252427184466,
+          "width": 10.480349344978,
+          "height": 8.7336244541485,
+          "duration": {
+            "from": 197.23,
+            "to": 197.23
+          },
+          "libraryTitle": "Mark the Words",
+          "action": {
+            "library": "H5P.MarkTheWords 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswerButton": "Überprüfen",
+              "tryAgainButton": "Wiederholen",
+              "showSolutionButton": "Lösung anzeigen",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "showScorePoints": true
+              },
+              "correctAnswer": "Richtig!",
+              "incorrectAnswer": "Falsch!",
+              "missedAnswer": "Nicht gefunden!",
+              "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "a11yFullTextLabel": "Gesamter lesbarer Text",
+              "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+              "a11ySolutionModeHeader": "Lösungsmodus",
+              "a11yCheckingHeader": "Antworten überprüfen-Modus",
+              "taskDescription": "<p>Antwort:</p>\n",
+              "textField": "<p>c *d* e f g a h&nbsp;</p>\n",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswerButton": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "metadata": {
+              "contentType": "Mark the Words",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "12eae571-737d-4766-bbf6-5ef77114e3c4"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 6.5488540449517,
+          "y": 58.250857394393,
+          "width": 10.480349344978,
+          "height": 8.7336244541485,
+          "duration": {
+            "from": 205.28,
+            "to": 205.28
+          },
+          "libraryTitle": "Mark the Words",
+          "action": {
+            "library": "H5P.MarkTheWords 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswerButton": "Überprüfen",
+              "tryAgainButton": "Wiederholen",
+              "showSolutionButton": "Lösung anzeigen",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "showScorePoints": true
+              },
+              "correctAnswer": "Richtig!",
+              "incorrectAnswer": "Falsch!",
+              "missedAnswer": "Nicht gefunden!",
+              "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "a11yFullTextLabel": "Gesamter lesbarer Text",
+              "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+              "a11ySolutionModeHeader": "Lösungsmodus",
+              "a11yCheckingHeader": "Antworten überprüfen-Modus",
+              "taskDescription": "<p>Antwort:</p>\n",
+              "textField": "<p>c d *e* f g a h&nbsp;</p>\n",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswerButton": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "metadata": {
+              "contentType": "Mark the Words",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "e1f81e2d-9fa4-47b6-bff6-2162ef77caac"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 6.5488540449517,
+          "y": 58.250857394393,
+          "width": 10.480349344978,
+          "height": 8.7336244541485,
+          "duration": {
+            "from": 212,
+            "to": 212
+          },
+          "libraryTitle": "Mark the Words",
+          "action": {
+            "library": "H5P.MarkTheWords 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "checkAnswerButton": "Überprüfen",
+              "tryAgainButton": "Wiederholen",
+              "showSolutionButton": "Lösung anzeigen",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "showScorePoints": true
+              },
+              "correctAnswer": "Richtig!",
+              "incorrectAnswer": "Falsch!",
+              "missedAnswer": "Nicht gefunden!",
+              "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+              "a11yFullTextLabel": "Gesamter lesbarer Text",
+              "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+              "a11ySolutionModeHeader": "Lösungsmodus",
+              "a11yCheckingHeader": "Antworten überprüfen-Modus",
+              "taskDescription": "<p>Antwort:</p>\n",
+              "textField": "<p>c d e *f* g a h&nbsp;</p>\n",
+              "media": {
+                "disableImageZooming": false
+              },
+              "submitAnswerButton": "Submit",
+              "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+              "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+              "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+            },
+            "metadata": {
+              "contentType": "Mark the Words",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "8e769c7b-ce57-4ddc-b0cf-fe54e8660398"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 5.5676855895197,
+          "y": 38.834951456311,
+          "width": 35.370633154457,
+          "height": 12.227074235808,
+          "duration": {
+            "from": 308,
+            "to": 308
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Antwort:",
+                  "answers": [
+                    "c d e f g a h c",
+                    "c d a g f e c d",
+                    "c d e f a c d f"
+                  ],
+                  "subContentId": "96ea62de-886f-4160-99f4-0539f0a3c409"
+                }
+              ]
+            },
+            "subContentId": "f8313b95-e1db-4fba-8a9f-4f4ac1b8acf3",
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 5.4585152838428,
+          "y": 38.83308954808,
+          "width": 35.370633154457,
+          "height": 12.227074235808,
+          "duration": {
+            "from": 316,
+            "to": 316
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Antwort:",
+                  "answers": [
+                    "mit Strichen",
+                    "mit Punkten",
+                    "mit Sternen"
+                  ],
+                  "subContentId": "dd48a5ad-2a51-4401-8455-d0cd08de4031"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "2d9693c6-2456-4cfe-b4c8-5a9ea824d27d"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 5.4585152838428,
+          "y": 38.830673017877,
+          "width": 35.371179039301,
+          "height": 13.100436681223,
+          "duration": {
+            "from": 324.31,
+            "to": 324.31
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Antwort:",
+                  "answers": [
+                    "Oktav",
+                    "Tonleiter",
+                    "Terz",
+                    "Quint"
+                  ],
+                  "subContentId": "a868a1c0-91cd-4867-a910-f4e788f31012"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "9e769f96-b3ea-4169-a98d-0274501d3f8f"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 65.502183406114,
+          "y": 25.230476568186,
+          "width": 11.353711790393,
+          "height": 13.973799126638,
+          "duration": {
+            "from": 330.85,
+            "to": 330.85
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Antwort:",
+                  "answers": [
+                    "Dach",
+                    "Haus",
+                    "Auto",
+                    "Hund"
+                  ],
+                  "subContentId": "c49c2f65-7389-414d-a355-207e94484000"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "2cedec10-cfe1-4df8-b02f-55f4b44d6e63"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 65.502183406114,
+          "y": 25.230476568186,
+          "width": 11.353711790393,
+          "height": 13.973799126638,
+          "duration": {
+            "from": 338,
+            "to": 338
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Antwort:",
+                  "answers": [
+                    "Affe",
+                    "Hase",
+                    "Ebbe",
+                    "Otto"
+                  ],
+                  "subContentId": "048e9348-5244-4d2d-8ba1-85623e1db0ed"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "f6dc7c9e-bea6-404e-8694-7bbe481c60c4"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 65.502183406114,
+          "y": 25.230476568186,
+          "width": 11.353711790393,
+          "height": 13.973799126638,
+          "duration": {
+            "from": 346.34,
+            "to": 346.34
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Antwort:",
+                  "answers": [
+                    "Fee",
+                    "See",
+                    "Tee"
+                  ],
+                  "subContentId": "37ca86a6-c0fb-4cf1-abe3-357bb613e1f5"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "3c3a25b7-938c-4185-bb4d-09a1cb05eb65"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 65.502183406114,
+          "y": 25.230476568186,
+          "width": 11.353711790393,
+          "height": 13.973799126638,
+          "duration": {
+            "from": 353,
+            "to": 353
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Antwort:",
+                  "answers": [
+                    "Fach",
+                    "Dach",
+                    "Affe",
+                    "Ebbe"
+                  ],
+                  "subContentId": "4fb55b34-cd3e-4ba8-896c-14c476c18e95"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Aufgabe"
+            },
+            "subContentId": "1525acb7-98e1-463c-868f-139ea788e394"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        }
+      ],
+      "endscreens": [
+        {
+          "time": 354.27,
+          "label": "5:54 Submit screen"
+        }
+      ]
+    },
+    "summary": {
+      "task": {
+        "library": "H5P.Summary 1.10",
+        "params": {
+          "intro": "Choose the correct statement.",
+          "summaries": [
+            {
+              "subContentId": "02b9cff0-423a-41f3-8f48-62d958bf6c9e",
+              "tip": ""
+            }
+          ],
+          "overallFeedback": [
+            {
+              "from": 0,
+              "to": 100
+            }
+          ],
+          "solvedLabel": "Fortschritt:",
+          "scoreLabel": "Falsche Antworten:",
+          "resultLabel": "Dein Ergebnis",
+          "labelCorrect": "Richtig.",
+          "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+          "alternativeIncorrectLabel": "Falsch",
+          "labelCorrectAnswers": "Richtige Antwort(en).",
+          "tipButtonLabel": "Tipp anzeigen",
+          "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+          "progressText": "Fortschritt :num von :total"
+        },
+        "subContentId": "bd8ae11a-48ae-4e9f-a9be-591e959fd2a4",
+        "metadata": {
+          "contentType": "Summary",
+          "license": "U",
+          "title": "Untitled Summary",
+          "defaultLanguage": "de"
+        }
+      },
+      "displayAt": 3
+    }
+  },
+  "override": {
+    "autoplay": false,
+    "loop": false,
+    "showBookmarksmenuOnLoad": false,
+    "showRewind10": true,
+    "deactivateSound": false,
+    "preventSkippingMode": "both"
+  },
+  "l10n": {
+    "interaction": "Interaktion",
+    "play": "Abspielen",
+    "pause": "Pause",
+    "mute": "Stummschalten",
+    "unmute": "Lautschalten",
+    "quality": "Videoqualität",
+    "captions": "Untertitel",
+    "close": "Schließen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "summary": "Zusammenfassung",
+    "bookmarks": "Lesezeichen",
+    "endscreen": "Einsendebildschirm",
+    "defaultAdaptivitySeekLabel": "Fortfahren",
+    "continueWithVideo": "Video fortsetzen",
+    "playbackRate": "Abspielgeschwindigkeit",
+    "rewind10": "10 Sekunden zurückspulen",
+    "navDisabled": "Vor- und Zurückspulen ist deaktiviert",
+    "sndDisabled": "Ton ist deaktiviert",
+    "requiresCompletionWarning": "Es müssen alle Fragen richtig beantwortet werden, um weitermachen zu können.",
+    "back": "Zurück",
+    "hours": "Stunden",
+    "minutes": "Minuten",
+    "seconds": "Sekunden",
+    "currentTime": "Aktuelle Zeit:",
+    "totalTime": "Gesamtzeit:",
+    "singleInteractionAnnouncement": "Interaktion ist erschienen:",
+    "multipleInteractionsAnnouncement": "Mehrere Interaktionen sind erscheinen.",
+    "videoPausedAnnouncement": "Video ist angehalten",
+    "content": "Inhalt",
+    "answered": "@answered beantwortet",
+    "endcardTitle": "@answered Frage(n) beantwortet",
+    "endcardInformation": "Du hast @answered Fragen beantwortet. Klicke unten, um deine Ergebnisse abzusenden.",
+    "endcardInformationNoAnswers": "Du hast noch keine Fragen beantwortet.",
+    "endcardInformationMustHaveAnswer": "Du musst mindestens eine Frage beantworten, um deine Antworten absenden zu können.",
+    "endcardSubmitButton": "Antworten absenden",
+    "endcardSubmitMessage": "Deine Antworten wurden abgeschickt!",
+    "endcardTableRowAnswered": "Beantwortete Fragen",
+    "endcardTableRowScore": "Punkte",
+    "endcardAnsweredScore": "beantwortet",
+    "endCardTableRowSummaryWithScore": "Du hast @score von @total Punkten für die @question erhalten, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+    "endCardTableRowSummaryWithoutScore": "Du hast die @question beantwortet, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+    "more": "More player options",
+    "navForwardDisabled": "Navigating forward is disabled",
+    "endcardInformationOnSubmitButtonDisabled": "You have answered @answered questions.",
+    "videoProgressBar": "Video progress"
+  }
+}

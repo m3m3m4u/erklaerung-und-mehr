@@ -1,0 +1,40 @@
+{
+  "taskDescription": "Ziehe die Wörter in die richtigen Felder!",
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "checkAnswer": "Überprüfen",
+  "tryAgain": "Wiederholen",
+  "showSolution": "Lösung anzeigen",
+  "dropZoneIndex": "Ablagefeld @index.",
+  "empty": "Ablagefeld @index ist leer.",
+  "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+  "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+  "tipLabel": "Tipp anzeigen",
+  "correctText": "Richtig!",
+  "incorrectText": "Falsch!",
+  "resetDropTitle": "Ablagefelder zurücksetzen",
+  "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+  "grabbed": "Ziehbarer Text wurde aufgenommen.",
+  "cancelledDragging": "Ziehen abgebrochen.",
+  "correctAnswer": "Korrekte Antwort:",
+  "feedbackHeader": "Rückmeldung",
+  "behaviour": {
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "enableCheckButton": true,
+    "instantFeedback": false
+  },
+  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+  "textField": "Musik in der Romantik\n\nIm 19. Jahrhundert löst das Bürgertum den Adel als wichtigsten Kulturträger ab. \nIm Zentrum des romantischen Denkens stehen nicht Wissen und *Verstand*, sondern *Gefühl* und Ahnung. Themen wie Natur, nationale Volkskunst, Traum, Sehnsucht und Tod bestimmen Kunst, Literatur und Musik.\nSinfonieorchester werden immer *größer*. Die Sinfonie der Klassik wird weiterentwickelt. Die Komponisten nutzen den Klangfarbenreichtum der immer weiter entwickelten Instrumente.\nWichtig werden Werke mit *außermusikalischen* Programmen. Bei dieser Programmmusik werden *Bilder*, Gedichte, usw. mit Musik dargestellt. \nDie großen Opernkomponisten der Romantik sind Richard *Wagner* (Bayreuth, Deutschland) und Giuseppe *Verdi* (Italien). Typisch für die Romantik sind mit dem *Klavier* begleitete Sololieder. In kleinen Salons wurde für ein kleines Publikum Musik gemacht. \nStars der Romantik und *Virtuosen* (Meister) auf ihrem Instrument waren Franz *Liszt* (Klavier) und Niccolò *Paganini* (Geige). Beide komponierten sehr schwierige Stücke.",
+  "media": {
+    "disableImageZooming": false
+  },
+  "submitAnswer": "Submit",
+  "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+  "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+  "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+}

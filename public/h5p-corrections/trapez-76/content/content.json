@@ -1,0 +1,67 @@
+{
+  "cards": [
+    {
+      "text": "Berechne den Flächeninhalt eines Trapezes mit den parallelen Seiten 7 cm und 3 cm und der Höhe 4 cm. Gib die Zahl in cm² an.",
+      "answer": "20"
+    },
+    {
+      "text": "Berechne den Flächeninhalt eines Trapezes mit den parallelen Seiten 7 cm und 5 cm und der Höhe 4 cm. Gib die Zahl in cm² an.",
+      "answer": "24"
+    },
+    {
+      "image": {
+        "path": "images/image-5eb3087a6bc4b.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "answer": "12",
+      "tip": ""
+    },
+    {
+      "image": {
+        "path": "images/image-5eb3088f15d62.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "answer": "42",
+      "tip": ""
+    },
+    {
+      "image": {
+        "path": "images/image-5eb308c17e950.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "answer": "12",
+      "tip": ""
+    }
+  ],
+  "progressText": "Karte @card von @total",
+  "next": "Weiter",
+  "previous": "Vorherig",
+  "checkAnswerText": "Überprüfen",
+  "showSolutionsRequiresInput": true,
+  "defaultAnswerText": "Your answer",
+  "correctAnswerText": "Correct",
+  "incorrectAnswerText": "Incorrect",
+  "showSolutionText": "Correct answer",
+  "results": "Results",
+  "ofCorrect": "@score of @total correct",
+  "showResults": "Show results",
+  "answerShortText": "A:",
+  "retry": "Retry",
+  "caseSensitive": false,
+  "description": "Berechne die gesuchte Größe. Gib die Lösung ohne Maßeinheit an!"
+}

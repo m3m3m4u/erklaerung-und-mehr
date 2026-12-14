@@ -1,0 +1,205 @@
+{
+  "cards": [
+    {
+      "image": {
+        "path": "images/image-5eb083d14d151.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/ganze-zahl-2.jpg",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "matchAlt": "2"
+    },
+    {
+      "image": {
+        "path": "images/image-5eb083daa58ad.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5eb083dda2d10.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eb083e23980a.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5eb083e4c457f.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eb083e9d7e26.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5eb083ee22e80.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eb083f2ad61c.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5eb083f650a5c.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eb083fa74844.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5eb083fd0eaf9.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eb0840215d9e.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5eb0840660de9.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eb0840b232fa.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5eb0840dcbbe2.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    },
+    {
+      "image": {
+        "path": "images/image-5eb0841273406.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "match": {
+        "path": "images/match-5eb084153782b.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      }
+    }
+  ],
+  "behaviour": {
+    "useGrid": true,
+    "allowRetry": true,
+    "numCardsToUse": 6
+  },
+  "lookNFeel": {
+    "themeColor": "#909090"
+  },
+  "l10n": {
+    "cardTurns": "Züge",
+    "timeSpent": "Benötigte Zeit",
+    "feedback": "Gut gemacht!",
+    "tryAgain": "Nochmal spielen",
+    "closeLabel": "Schließen",
+    "label": "Memory - Finde die Kartenpaare!",
+    "done": "Du hast alle Kartenpaare gefunden!",
+    "cardPrefix": "Karte %num:",
+    "cardUnturned": "Zugedeckt.",
+    "cardMatched": "Paar gefunden."
+  }
+}
