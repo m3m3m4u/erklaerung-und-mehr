@@ -1,0 +1,176 @@
+{
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "behaviour": {
+    "autoContinue": true,
+    "timeoutCorrect": 2000,
+    "timeoutWrong": 3000,
+    "soundEffectsEnabled": true,
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "passPercentage": 100
+  },
+  "l10n": {
+    "nextButtonLabel": "Weiter",
+    "showSolutionButtonLabel": "Lösung anzeigen",
+    "retryButtonLabel": "Wiederholen",
+    "solutionViewTitle": "Lösung",
+    "correctText": "Richtig!",
+    "incorrectText": "Falsch!",
+    "muteButtonLabel": "Stumm schalten",
+    "closeButtonLabel": "Schließen",
+    "slideOfTotal": "Seite :num von :total",
+    "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+    "solutionListQuestionNumber": "Frage :num",
+    "shouldSelect": "Should have been selected",
+    "shouldNotSelect": "Should not have been selected",
+    "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+    "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+  },
+  "choices": [
+    {
+      "question": "Ein Vater hat 3 Töchter und 1 Sohn. Wie viel Prozent seiner Kinder sind Töchter?",
+      "answers": [
+        "75",
+        "77",
+        "38",
+        "71"
+      ],
+      "subContentId": "80ee819a-9b01-4340-aa3b-bb53d8927c12"
+    },
+    {
+      "question": "Von 20 Schularbeiten gibt es 15 Nicht genügend. Wie viel Prozent sind dann negativ?",
+      "answers": [
+        "75",
+        "77",
+        "38",
+        "71"
+      ],
+      "subContentId": "189fd2af-6ed5-4e77-96ac-9d8f6d95f388"
+    },
+    {
+      "question": "5 Personen kommen mit dem Fahrrad und 15 Personen mit dem Auto. Wie viel Prozent kommen mit dem Fahrrad?",
+      "answers": [
+        "25",
+        "27",
+        "13",
+        "21"
+      ],
+      "subContentId": "547b75c1-7587-4ccf-a9b3-3a9831a1b1a6"
+    },
+    {
+      "question": "Ein Vater hat 4 Töchter und 1 Sohn. Wie viel Prozent seiner Kinder sind Töchter?",
+      "answers": [
+        "80",
+        "82",
+        "40",
+        "76"
+      ],
+      "subContentId": "8ac95211-44cf-467f-88ff-1e7135a2f76d"
+    },
+    {
+      "question": "Von 24 Schularbeiten gibt es 6 Nicht genügend. Wie viel Prozent sind dann negativ?",
+      "answers": [
+        "25",
+        "27",
+        "13",
+        "21"
+      ],
+      "subContentId": "67847ec6-793a-4943-901b-fff1016ba3e1"
+    },
+    {
+      "question": "7 Personen kommen mit dem Fahrrad und 28 Personen mit dem Auto. Wie viel Prozent kommen mit dem Fahrrad?",
+      "answers": [
+        "20",
+        "22",
+        "10",
+        "16"
+      ],
+      "subContentId": "e84c50f8-8b9e-4e32-9700-7f46ce648592"
+    },
+    {
+      "question": "Ein Vater hat 1 Tochter und 1 Sohn. Wie viel Prozent seiner Kinder sind Töchter?",
+      "answers": [
+        "50",
+        "52",
+        "25",
+        "46"
+      ],
+      "subContentId": "76fdd1c6-a8a9-4cd7-9861-493d56429575"
+    },
+    {
+      "question": "Von 25 Schularbeiten gibt es 5 Nicht genügend. Wie viel Prozent sind dann negativ?",
+      "answers": [
+        "20",
+        "22",
+        "10",
+        "16"
+      ],
+      "subContentId": "f4f9ab0f-4aca-436c-af04-c7a48609d783"
+    },
+    {
+      "question": "30 Personen kommen mit dem Fahrrad und 20 Personen mit dem Auto. Wie viel Prozent kommen mit dem Fahrrad?",
+      "answers": [
+        "60",
+        "62",
+        "30",
+        "56"
+      ],
+      "subContentId": "7f71da91-2fec-4a9e-9655-c5d2b7fd35fd"
+    },
+    {
+      "question": "Von 20 Schularbeiten gibt es 2 Nicht genügend. Wie viel Prozent sind dann negativ?",
+      "answers": [
+        "10",
+        "12",
+        "5",
+        "6"
+      ],
+      "subContentId": "16e63748-145a-47cb-a606-b6cc8e174fc3"
+    },
+    {
+      "question": "14 Personen kommen mit dem Fahrrad und 21 Personen mit dem Auto. Wie viel Prozent kommen mit dem Fahrrad?",
+      "answers": [
+        "40",
+        "42",
+        "20",
+        "36"
+      ],
+      "subContentId": "9a937823-9252-4756-a3b9-7334b13309b2"
+    },
+    {
+      "question": "Von 25 Schularbeiten gibt es 10 Nicht genügend. Wie viel Prozent sind dann negativ?",
+      "answers": [
+        "40",
+        "42",
+        "20",
+        "36"
+      ],
+      "subContentId": "37a749a2-4ee5-429b-8f59-55de99880dd6"
+    },
+    {
+      "question": "3 Personen kommen mit dem Fahrrad und 17 Personen mit dem Auto. Wie viel Prozent kommen mit dem Fahrrad?",
+      "answers": [
+        "15",
+        "17",
+        "8",
+        "11"
+      ],
+      "subContentId": "8d3f94fe-b130-4725-9e3e-d0ae70c74f3f"
+    },
+    {
+      "question": "Von 16 Schularbeiten gibt es 4 Nicht genügend. Wie viel Prozent sind dann negativ?",
+      "answers": [
+        "25",
+        "27",
+        "13",
+        "21"
+      ],
+      "subContentId": "effbd272-5e6e-43e7-8b74-5d50fb68279f"
+    }
+  ]
+}

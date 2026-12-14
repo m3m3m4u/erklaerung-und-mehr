@@ -1,0 +1,2226 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.5335689045936394,
+            "y": 6.993006993006993,
+            "width": 95.40636042402826,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>Klima, Wetter und Klimazonen</strong></span></p>\n\n<p><span style=\"font-size: 29.25px;\">Unterschied Wetter - Klima</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Klimazonen</span></p>\n\n<p><span style=\"font-size: 29.25px;\">polare Zone, gemäßigte Zone, subtropische Zone, tropische Zone </span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "02ebe441-296d-4d49-94bc-bc5c7964d09f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/V1Q08wcV-Ps",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "cb7a3315-9c89-4098-bd86-156492423dfb",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Fragen zum Video</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "4637722f-a63d-4cbe-8493-ff28f72c5aa0"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 17.482517482517483,
+            "width": 90.10600706713781,
+            "height": 48.95104895104895,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Die Wissenschaft, die sich mit dem Wetter beschäftigt, heißt ...",
+                    "answers": [
+                      "Meteorologie",
+                      "Astrologie",
+                      "Astronomie"
+                    ],
+                    "subContentId": "17f6e3c6-8c1e-4ca9-a230-48e1ae914dd8"
+                  },
+                  {
+                    "question": "Klimadiagramme stellen Niederschläge und ... dar.",
+                    "answers": [
+                      "Temperaturen",
+                      "Winde",
+                      "Wellen"
+                    ],
+                    "subContentId": "2ee765a8-e6c9-4a5c-9c04-9e4009d5382e"
+                  },
+                  {
+                    "question": "Die Sonnenstrahlen treffen mit verschiedenen ... auf die Erde.",
+                    "answers": [
+                      "Winkeln",
+                      "Kurven",
+                      "Ecken"
+                    ],
+                    "subContentId": "babfb2c8-d678-445b-95b5-886c6df8d016"
+                  },
+                  {
+                    "question": "Um Nord- und Südpol treffen die Sonnenstrahlen sehr ... auf die Erde.",
+                    "answers": [
+                      "flach",
+                      "steil",
+                      "schnell"
+                    ],
+                    "subContentId": "54d6302b-56b5-4492-ac47-4167eb46e38c"
+                  },
+                  {
+                    "question": "Im Norden und Süden der Erde um die Pole liegt die ... Zone.",
+                    "answers": [
+                      "polare",
+                      "subtropische",
+                      "gemäßigte"
+                    ],
+                    "subContentId": "06d03957-27cb-4503-84c8-32df295c001b"
+                  },
+                  {
+                    "question": "Warme Sommer und kalte Winter gibt es vor allem in der ... Zone.",
+                    "answers": [
+                      "gemäßigten",
+                      "tropischen",
+                      "subtropischen"
+                    ],
+                    "subContentId": "e729a30b-96a8-4af5-bca8-8e8dfd7613c8"
+                  },
+                  {
+                    "question": "In der ... Zone gibt es Regen- und Trockenzeiten.",
+                    "answers": [
+                      "subtropischen",
+                      "polaren",
+                      "tropischen"
+                    ],
+                    "subContentId": "2ace2dd8-44fa-4cd8-b40c-f035116096a6"
+                  },
+                  {
+                    "question": "Um den Äquator liegt die ... Zone.",
+                    "answers": [
+                      "Äquator",
+                      "Wendekreis",
+                      "Polarkreis"
+                    ],
+                    "subContentId": "05f5d9ef-71d4-4637-bb1d-93736db6f934"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video (Wetter und Klima)"
+              },
+              "subContentId": "239d27cb-723a-4948-96ad-e1a9a7533f41"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/bsqZ2mCk8EM",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "a0919373-80c3-4ace-b540-a363fda4fca9",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Fragen zum Video</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "c0e2d187-5453-482b-9321-d1230b14a7b6"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 17.482517482517483,
+            "width": 90.10600706713781,
+            "height": 48.95104895104895,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Die polare Klimazone liegt im Norden und Süden um die ...",
+                    "answers": [
+                      "Pole",
+                      "Wendekreise",
+                      "Wüsten"
+                    ],
+                    "subContentId": "a6c6b892-f344-4bb4-86e8-c6aaf9c7dc0e"
+                  },
+                  {
+                    "question": "Am ... geht die Sonne nicht unter.",
+                    "answers": [
+                      "Polartag",
+                      "Sonnentag",
+                      "Sommertag"
+                    ],
+                    "subContentId": "a3318549-bc0c-42dd-86ee-67c21acb1a91"
+                  },
+                  {
+                    "question": "Wenn der Boden das ganze Jahr gefroren bleibt, dann nennt man das ...",
+                    "answers": [
+                      "Permafrostboden",
+                      "Immerfrostboden",
+                      "Dauerfrostboden"
+                    ],
+                    "subContentId": "9912483a-ad81-4e34-8caf-2eb76ab54c71"
+                  },
+                  {
+                    "question": "Gebiete in der polaren Zone, in der nur wenige Pflanzen wachsen und in denen die Landschaft sehr kahl ist, nennt man ...",
+                    "answers": [
+                      "Tundra",
+                      "Taiga",
+                      "Tunga"
+                    ],
+                    "subContentId": "267a016e-d18e-4b34-ada3-26e67e0c1601"
+                  },
+                  {
+                    "question": "Die großen Nadelwaldgebiete Nordeuropas nenn man ...",
+                    "answers": [
+                      "Taiga",
+                      "Tundra",
+                      "Tunga"
+                    ],
+                    "subContentId": "3f3973cb-6778-4852-afab-f1f4c2744d2f"
+                  },
+                  {
+                    "question": "Tiere in der polaren Zone ernähren sich vor allem durch ...",
+                    "answers": [
+                      "Fische",
+                      "Nadelbäume",
+                      "Schnecken"
+                    ],
+                    "subContentId": "678c0619-2cff-4c1e-aebf-e08741aabf1d"
+                  },
+                  {
+                    "question": "Welches dieser Tiere in der polaren Zone der Nordhalbkugel?",
+                    "answers": [
+                      "Eisbär",
+                      "Pinguin",
+                      "Zebra"
+                    ],
+                    "subContentId": "4f69d142-fd67-4c38-8e28-05c54a4a3e2a"
+                  },
+                  {
+                    "question": "Welches dieser Tiere in der polaren Zone der Südhalbkugel?",
+                    "answers": [
+                      "Pinguin",
+                      "Eisbär",
+                      "Zebra"
+                    ],
+                    "subContentId": "722feffb-e33e-4f28-948b-d7b4122e3e68"
+                  },
+                  {
+                    "question": "Wie heißt die Übersetzung für Eskimo?",
+                    "answers": [
+                      "Rohfischfresser",
+                      "Fleischfresser",
+                      "Robbenfresser"
+                    ],
+                    "subContentId": "4a701989-2ab5-4924-9336-b7a53b1d2355"
+                  },
+                  {
+                    "question": "Wie sollen die Bewohner der polaren Zone im nördlichen Kanada und in Grönland genannt werden?",
+                    "answers": [
+                      "Inuit",
+                      "Indianer",
+                      "Eskimo"
+                    ],
+                    "subContentId": "6175fc33-074d-420a-b3ac-dbbcbaf234ea"
+                  },
+                  {
+                    "question": "Warum ging die Titanic unter?",
+                    "answers": [
+                      "Eisberg",
+                      "Walfisch",
+                      "Zusammenstoß mit einem anderen Schiff"
+                    ],
+                    "subContentId": "7f4462ee-222d-4627-b11c-b26f1004a9dc"
+                  },
+                  {
+                    "question": "Auf der Antarktis gibt es keine Bewohner. Es gibt aber Menschen, die sich auf ... aufhalten.",
+                    "answers": [
+                      "Forschungsstationen",
+                      "großen Hotelanlagen",
+                      "Industrieanlagen"
+                    ],
+                    "subContentId": "cfbf0d46-3596-43ef-a8a3-d5da94546572"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video (polare Zone)"
+              },
+              "subContentId": "d7cae888-1120-422c-9173-803a3269141f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/HUKHANxol_0",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "fe2c5aeb-5cb0-4a6e-9b92-2cc3410c5a8b",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 17.482517482517483,
+            "width": 90.10600706713781,
+            "height": 48.95104895104895,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "<p>Die gemäßigte Klimazone befindet sich zwischen der polaren und der ... Zone.</p>\n",
+                    "answers": [
+                      "subtropischen",
+                      "gemäßigten",
+                      "subpolaren"
+                    ],
+                    "subContentId": "65665736-d6bc-42b9-b23b-38a0d0e85880"
+                  },
+                  {
+                    "question": "In der gemäßigten Klimazone gibt es ganzjährig ...",
+                    "answers": [
+                      "Niederschlag",
+                      "Schnee",
+                      "Hitze"
+                    ],
+                    "subContentId": "f955ed3a-783d-4ae4-be8b-442733babc04"
+                  },
+                  {
+                    "question": "Die ozeanische Klimazone herrscht vor allem am ...",
+                    "answers": [
+                      "Meer",
+                      "Berg",
+                      "Nordpol"
+                    ],
+                    "subContentId": "de7a23ed-7ca7-4aaf-8048-bf03916801e8"
+                  },
+                  {
+                    "question": "Zwischen der ozeanischen und kontinentalen Klimazone spricht man von ...",
+                    "answers": [
+                      "Übergangsklima",
+                      "Zwischenklima",
+                      "Durchschnittsklima"
+                    ],
+                    "subContentId": "f024e51d-5149-4a46-bef5-e1750fda7593"
+                  },
+                  {
+                    "question": "Gebiete mit kontinentalem Klima haben eine ... Entfernung zum Meer.",
+                    "answers": [
+                      "große",
+                      "kleine",
+                      "mittlere"
+                    ],
+                    "subContentId": "defab4ae-8d9e-4075-811f-89d142c04d7a"
+                  },
+                  {
+                    "question": "Beim kontinentalen Klima sind die Sommer sehr ...",
+                    "answers": [
+                      "kalt",
+                      "mild",
+                      "heiß"
+                    ],
+                    "subContentId": "6c04b1e3-ca3f-444b-a953-4e576fdc270f"
+                  },
+                  {
+                    "question": "Steppen haben sehr fruchtbare Böden, die sich gut zum ... eignen.",
+                    "answers": [
+                      "Ackerbau",
+                      "Fischfang",
+                      "Olivenanbau"
+                    ],
+                    "subContentId": "c16ef004-a500-4d12-a0c5-7b966d5e2378"
+                  },
+                  {
+                    "question": "Die ... in der gemäßigten Zone dauert mindestens 6 Monate.",
+                    "answers": [
+                      "Vegetationsperiode",
+                      "Regenzeit",
+                      "Sommerzeit"
+                    ],
+                    "subContentId": "e0a1721d-0d90-4367-a254-0ecaaf946d2f"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video (gemäßigte Zone)"
+              },
+              "subContentId": "5c588570-e3e8-40a8-9a4f-c9a35e302cc8"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Fragen zum Video</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "c86b1772-e6b7-41c5-aeef-ac134e23da7d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/oLW5e9r0NVc",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "811ccd9c-cf40-4d03-8419-9def14665e39",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Fragen zum Video</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "a84a1dff-ac03-485d-a0ed-ec64f7801e37"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 17.482517482517483,
+            "width": 90.10600706713781,
+            "height": 48.95104895104895,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Die Subtropen befinden sich zwischen den Tropen und der ... Zone",
+                    "answers": [
+                      "gemäßigten",
+                      "subpolaren",
+                      "polaren"
+                    ],
+                    "subContentId": "f703b694-c90f-48dd-91e7-c3e9fa92ebdd"
+                  },
+                  {
+                    "question": "Der Wind in den Subtropen heißt ...",
+                    "answers": [
+                      "Passat",
+                      "Monsun",
+                      "Wirbelsturm"
+                    ],
+                    "subContentId": "d76a4ec5-570e-4dcf-b5cc-8de420d57d7c"
+                  },
+                  {
+                    "question": "Die Niederschlagsmengen der Subtropen an der Küste sind ... als im Landesinneren.",
+                    "answers": [
+                      "höher",
+                      "niedriger",
+                      "viel niedriger"
+                    ],
+                    "subContentId": "57b8d33d-7839-4d8f-8725-e589511c00fa"
+                  },
+                  {
+                    "question": "Zitrusfrüchte und Olivenbäume werden als ... bezeichnet.",
+                    "answers": [
+                      "Hartlaubgewächse",
+                      "Dunkellaubgewächse",
+                      "Wachslaubgewächse"
+                    ],
+                    "subContentId": "9474d8d1-2f6d-4a59-b46b-1264618260bd"
+                  },
+                  {
+                    "question": "Wüsten bilden ungefähr ein ... der Landfläche der Erde.",
+                    "answers": [
+                      "Fünftel",
+                      "Drittel",
+                      "Zehntel"
+                    ],
+                    "subContentId": "38aa60f5-5555-41f9-aae6-702010591f75"
+                  },
+                  {
+                    "question": "Man unterscheidet Steinwüsten, Kieswüsten und ...",
+                    "answers": [
+                      "Sandwüsten",
+                      "Erdwüsten",
+                      "Kieselwüsten"
+                    ],
+                    "subContentId": "28387e4a-aaac-4f29-86ee-5970e61e772a"
+                  },
+                  {
+                    "question": "Hohe Berge aus Sandkörnern in den Wüsten nennt man ...",
+                    "answers": [
+                      "Dünen",
+                      "Moränen",
+                      "Passat"
+                    ],
+                    "subContentId": "8f9fee6f-edaf-4bcc-8c52-edddb25ae6b2"
+                  },
+                  {
+                    "question": "Wüstenvölker ohne festen Wohnsitz nennt man ...",
+                    "answers": [
+                      "Nomaden",
+                      "Inuit",
+                      "Indianer"
+                    ],
+                    "subContentId": "b26fc1bf-0564-41bc-94c6-0bc30982a3fa"
+                  },
+                  {
+                    "question": "Eine grüne Insel in der Wüste nennt man ...",
+                    "answers": [
+                      "Oase",
+                      "Passat",
+                      "Düne"
+                    ],
+                    "subContentId": "cdb0e536-5d1d-4757-8364-a10586dad05f"
+                  },
+                  {
+                    "question": "Die Zweige der ... spenden den anderen Pflanzen der Oase Schatten, wodurch sie besser wachsen können.",
+                    "answers": [
+                      "Dattelpalme",
+                      "Olivenbäume",
+                      "Zitronenbäume"
+                    ],
+                    "subContentId": "bc0dee65-4aba-4be6-8f42-b952b442ac9b"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video (subtropische Zone)"
+              },
+              "subContentId": "5e662277-57fe-4cd6-8ebc-14bbf018deca"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/QfU9YHpbt7U",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "cd3abb50-1e33-4ed1-9d38-328e9b79f9b5",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Fragen zum Video</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "a84a1dff-ac03-485d-a0ed-ec64f7801e37"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 17.482517482517483,
+            "width": 90.10600706713781,
+            "height": 48.95104895104895,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Die tropische Klimazone liegt nördlich und südlich des ...",
+                    "answers": [
+                      "Äquators",
+                      "Nordpols",
+                      "Wendekreises"
+                    ],
+                    "subContentId": "cf5b2bf7-3501-498b-a5a8-0ac35f5ebf81"
+                  },
+                  {
+                    "question": "In der tropischen Zone gibt es täglich mehr als 10 Stunden ...",
+                    "answers": [
+                      "Sonnenschein",
+                      "Niederschläge",
+                      "starken Wind"
+                    ],
+                    "subContentId": "1f8f8f71-2fd8-420d-994c-4ddd6d414be6"
+                  },
+                  {
+                    "question": "In der tropischen Zone wächst der tropische ...",
+                    "answers": [
+                      "Regenwald",
+                      "Mischwald",
+                      "Nadelwald"
+                    ],
+                    "subContentId": "1a8cb98d-e13d-4448-8b09-9df7ea8ab555"
+                  },
+                  {
+                    "question": "Man unterscheidet immerfeuchte und ... Tropen.",
+                    "answers": [
+                      "wechselfeuchte",
+                      "zwischenfeuchte",
+                      "dauerndfeuchte"
+                    ],
+                    "subContentId": "67db9db5-e611-4055-920b-a7ace388fd92"
+                  },
+                  {
+                    "question": "In den Tropen gibt es keine ...",
+                    "answers": [
+                      "Jahreszeiten",
+                      "Niederschläge",
+                      "Bäume"
+                    ],
+                    "subContentId": "34b86e7c-82c7-4d24-89b6-86d9416d74e4"
+                  },
+                  {
+                    "question": "In den wechselfeuchten Tropen gibt es Regenzeiten und ...",
+                    "answers": [
+                      "Trockenzeiten",
+                      "Sonnenzeiten",
+                      "Sommerzeiten"
+                    ],
+                    "subContentId": "b711e7fc-815e-49fa-b898-f22cfbfd5024"
+                  },
+                  {
+                    "question": "Die ... bildet den Übergang zwischen Wüste der Subtropen und dem tropischen Regenwald.",
+                    "answers": [
+                      "Savanne",
+                      "Steppe",
+                      "Küste"
+                    ],
+                    "subContentId": "0a670c39-6aec-46cc-b13f-167d00310441"
+                  },
+                  {
+                    "question": "Es gibt drei Arten von Savannen: die Feuchtsavanne, die Trockensavanne und die ...",
+                    "answers": [
+                      "Dornbuschsavanne",
+                      "Langbuchsavanne",
+                      "Blattbuschsavanne"
+                    ],
+                    "subContentId": "ed6d2029-4d41-4b22-be09-4cc7c6d1d039"
+                  },
+                  {
+                    "question": "Der Wind der tropischen Zone heißt ...",
+                    "answers": [
+                      "Monsun",
+                      "Passat",
+                      "Wirbelsturm"
+                    ],
+                    "subContentId": "966ec172-a75e-49e9-bb4c-b5bbbf8bea06"
+                  },
+                  {
+                    "question": "Das Amazonasgebiet liegt in ...",
+                    "answers": [
+                      "Südamerika",
+                      "Afrika",
+                      "Asien"
+                    ],
+                    "subContentId": "0bd8fb0d-4245-4770-9075-783a11b51b4e"
+                  },
+                  {
+                    "question": "Der Amazonas ist der ... Fluss der Erde.",
+                    "answers": [
+                      "wasserreichste",
+                      "längste",
+                      "schnellste"
+                    ],
+                    "subContentId": "1d6e5110-b9ed-4c27-9750-19c3ac2f7d60"
+                  },
+                  {
+                    "question": "Das Amazonasgebiet wird auch ... Lunge der Erde genannt.",
+                    "answers": [
+                      "grüne",
+                      "braune",
+                      "blaue"
+                    ],
+                    "subContentId": "0db0265f-33a7-4e2e-99d2-e1ecb33998fc"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video (tropische Zone)"
+              },
+              "subContentId": "5e662277-57fe-4cd6-8ebc-14bbf018deca"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Klimazonen</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "454dcf69-888d-4b62-80bd-ea6136b6734b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7491166077738516,
+            "y": 88.05944055944056,
+            "width": 74.20494699646643,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:left;\"><span style=\"font-size:0.875em;\"><span><span><span><span>Bildquelle: LordToran</span></span> <span><span>/ CC BY-SA 3.0<br>\nhttps://commons.wikimedia.org/wiki/File:Klimag%C3%BCrtel-der-erde.svg</span></span></span></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "7b7433f2-07f6-4480-889c-6b76d2aa5fee"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 13.986013986013987,
+            "width": 71.37809187279152,
+            "height": 69.93006993006993,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f8c1262923b4.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 509,
+                  "height": 252,
+                  "originalImage": {
+                    "path": "images/file-5f8c11bbf228d.png",
+                    "mime": "image/png",
+                    "height": 722,
+                    "width": 1346
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "49d10d55-a83b-45f0-a852-1bae5a4e5b16",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Klimagürtel-der-erde.svg",
+                "authors": [
+                  {
+                    "name": "LordToran",
+                    "role": "Author"
+                  }
+                ],
+                "source": "https://commons.wikimedia.org/wiki/File:Klimag%C3%BCrtel-der-erde.svg",
+                "licenseVersion": "3.0",
+                "yearFrom": 2007,
+                "yearTo": 2007
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 75.26501766784452,
+            "y": 14.685314685314687,
+            "width": 22.968197879858657,
+            "height": 66.43356643356644,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Welche Klimazone ist orangerot markiert?",
+                    "answers": [
+                      "tropische Zone",
+                      "polare Zone",
+                      "subpolare Zone",
+                      "gemäßigte Zone"
+                    ],
+                    "subContentId": "ee335d6c-c6bd-470e-adc0-140536de213c"
+                  },
+                  {
+                    "question": "Welche Klimazone ist gelb markiert?",
+                    "answers": [
+                      "subpolare Zone",
+                      "tropische Zone",
+                      "polare Zone",
+                      "gemäßigte Zone"
+                    ],
+                    "subContentId": "1c6d5711-abba-406f-b5c6-5ac493d67d0a"
+                  },
+                  {
+                    "question": "Welche Klimazone ist grün/lila markiert?",
+                    "answers": [
+                      "gemäßigte Zone",
+                      "subpolare Zone",
+                      "tropische Zone",
+                      "polare Zone"
+                    ],
+                    "subContentId": "95739a2f-643a-45a2-b97a-4d3b89c02775"
+                  },
+                  {
+                    "question": "Welche Klimazone ist blau markiert?",
+                    "answers": [
+                      "polare Zone",
+                      "gemäßigte Zone",
+                      "subpolare Zone",
+                      "tropische Zone"
+                    ],
+                    "subContentId": "1805d6ec-a804-4b7f-ada5-807c5efbdeaf"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Klimadiagramm"
+              },
+              "subContentId": "e3879145-c79c-49a6-95dd-bb06434b2484"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Klimadiagramme</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "514cb28a-1196-421a-be6c-64b688260da7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 48.93992932862191,
+            "y": 0,
+            "width": 51.06007067137809,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f8c101ed4e0e.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "subContentId": "4f27ce76-67da-478a-aef5-2e07b0ea0a6b",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Klimadiagramm",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "source": "http://erklaerung-und-mehr.org",
+                "yearFrom": 2020,
+                "yearTo": 2020
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 14.038461538461538,
+            "width": 44.169611307420496,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Zu welcher Klimazone passt dieses Klimadiagramm?",
+                    "answers": [
+                      "gemäßigte Zone",
+                      "tropische Zone",
+                      "subtropische Zone (mediterranes Klima)",
+                      "subtropische Zone (Wüste)"
+                    ],
+                    "subContentId": "57afee19-544d-440b-92fc-afd80837e119"
+                  }
+                ]
+              },
+              "subContentId": "698d1db8-e545-4e16-a2a1-bc0fabb0000d",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Klimadiagramm"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Klimadiagramme</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "514cb28a-1196-421a-be6c-64b688260da7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 48.723498233215544,
+            "y": 0,
+            "width": 50.80223274927877,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f8c10ba5eccb.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "subContentId": "4f27ce76-67da-478a-aef5-2e07b0ea0a6b",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Klimadiagramm",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020,
+                "yearTo": 2020,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 14.038461538461538,
+            "width": 44.169611307420496,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Zu welcher Klimazone passt dieses Klimadiagramm?",
+                    "answers": [
+                      "tropische Zone",
+                      "subtropische Zone (mediterranes Klima)",
+                      "subtropische Zone (Wüste)",
+                      "polare Zone"
+                    ],
+                    "subContentId": "4e65c0e6-5d8c-43be-9dd0-44ec745b14fa"
+                  }
+                ]
+              },
+              "subContentId": "698d1db8-e545-4e16-a2a1-bc0fabb0000d",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Klimadiagramm"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Klimadiagramme</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "514cb28a-1196-421a-be6c-64b688260da7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 49.01960784313726,
+            "y": 0,
+            "width": 50.625221485344,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f8c10ddb9a9b.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "subContentId": "4f27ce76-67da-478a-aef5-2e07b0ea0a6b",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Klimadiagramm",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020,
+                "yearTo": 2020,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 14.038461538461538,
+            "width": 44.169611307420496,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Zu welcher Klimazone passt dieses Klimadiagramm?",
+                    "answers": [
+                      "polare Zone",
+                      "tropische Zone",
+                      "subtropische Zone (mediterranes Klima)",
+                      "subtropische Zone (Wüste)"
+                    ],
+                    "subContentId": "43ae44a3-09b4-492b-abc6-f520eb889626"
+                  }
+                ]
+              },
+              "subContentId": "698d1db8-e545-4e16-a2a1-bc0fabb0000d",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Klimadiagramm"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Klimadiagramme</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "514cb28a-1196-421a-be6c-64b688260da7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 48.723498233215544,
+            "y": 0,
+            "width": 50.625221485344,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f8c10f999f8b.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "subContentId": "4f27ce76-67da-478a-aef5-2e07b0ea0a6b",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Klimadiagramm",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020,
+                "yearTo": 2002,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 14.038461538461538,
+            "width": 44.169611307420496,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Zu welcher Klimazone passt dieses Klimadiagramm?",
+                    "answers": [
+                      "subtropische Zone (mediterranes Klima)",
+                      "polare Zone",
+                      "tropische Zone",
+                      "subtropische Zone (Wüste)"
+                    ],
+                    "subContentId": "919975d1-1042-4d74-b7eb-e4890d2a9211"
+                  }
+                ]
+              },
+              "subContentId": "698d1db8-e545-4e16-a2a1-bc0fabb0000d",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Klimadiagramm"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Klimadiagramme</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "514cb28a-1196-421a-be6c-64b688260da7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 48.723498233215544,
+            "y": 0,
+            "width": 50.625221485344,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f8c11179b0a8.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "subContentId": "4f27ce76-67da-478a-aef5-2e07b0ea0a6b",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Klimadiagramm",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020,
+                "yearTo": 2020,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 14.038461538461538,
+            "width": 44.169611307420496,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Zu welcher Klimazone passt dieses Klimadiagramm?",
+                    "answers": [
+                      "subtropische Zone (Wüste)",
+                      "subtropische Zone (mediterranes Klima)",
+                      "polare Zone",
+                      "tropische Zone"
+                    ],
+                    "subContentId": "0912fad2-21f0-4525-b23b-b4a0ebb6590a"
+                  }
+                ]
+              },
+              "subContentId": "698d1db8-e545-4e16-a2a1-bc0fabb0000d",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Klimadiagramm"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

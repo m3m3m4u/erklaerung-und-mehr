@@ -143,6 +143,16 @@ export const informatikTopics: Record<string, InformatikTopic> = {
     ],
     "exercises": [
       {
+        "id": "469",
+        "title": "Computer und Gesundheit",
+        "folder": "computer-und-gesundheit-469"
+      },
+      {
+        "id": "467",
+        "title": "Das Binärsystem",
+        "folder": "das-binarsystem-467"
+      },
+      {
         "id": "5393",
         "title": "Geschichte des Computers",
         "folder": "geschichte-des-computers-2-5393"

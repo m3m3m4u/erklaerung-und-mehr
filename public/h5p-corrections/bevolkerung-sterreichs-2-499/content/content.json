@@ -1,0 +1,701 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.268764341703549,
+            "y": 8.60922306066489,
+            "width": 82.80869665648991,
+            "height": 71.02609025048534,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\">Geographie Österreichs</span></p>\n\n<p><span style=\"font-size:3em;\"><strong>Bevölkerung Österreichs</strong></span></p>\n\n<p><span style=\"font-size:1.5em;\">Erklärvideo und Übungen</span></p>\n<p><a href=\"https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/bevoelkerungsstand/bevoelkerung-zu-jahres-/-quartalsanfang.html\">Statistik Austria: Bevölkerung zum Jahresbeginn</a></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "58f50f8a-a0c5-439f-ac7e-b246e482c02b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99634108019922,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/VbXTqs-5VmA",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "79a49cdd-a054-4177-8b93-a5466bc96b6f",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.268764341703549,
+            "y": 8.60922306066489,
+            "width": 40.31476021434377,
+            "height": 10.761528825831112,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Fragen zum Video</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "08f0475b-ce2d-4cd0-84be-4040e465607f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.268764341703549,
+            "y": 19.370751886496002,
+            "width": 87.16704911209465,
+            "height": 60.26456142465423,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Die Bevölkerung in Österreich wird immer ...",
+                    "answers": [
+                      "älter",
+                      "jünger",
+                      "geringer"
+                    ],
+                    "subContentId": "0b17900e-86ec-422a-b7f7-37417988fc01"
+                  },
+                  {
+                    "question": "<p>In welchem Bundesland nahm die Bevölkerung 2025 prozentuell am stärksten zu?</p>\n",
+                    "answers": [
+                      "<p>Wien</p>\n",
+                      "<p>Burgenland</p>\n",
+                      "<p>Kärnten</p>\n"
+                    ],
+                    "subContentId": "32dd4f79-f427-4974-8124-c1b9e2ff4365"
+                  },
+                  {
+                    "question": "<p>Wie hoch war die durchschnittliche Bevölkerungsdichte Österreichs Anfang 2026 ungefähr?</p>\n",
+                    "answers": [
+                      "<p>110 Personen pro km²</p>\n",
+                      "<p>11 Personen pro km²</p>\n",
+                      "<p>1 100 Personen pro km²</p>\n"
+                    ],
+                    "subContentId": "c58c9b10-7c41-40dc-9b56-14a08c21d1a3"
+                  },
+                  {
+                    "question": "Das Bundesland mit der höchsten Bevölkerungsdichte ist ...",
+                    "answers": [
+                      "Wien",
+                      "Vorarlberg",
+                      "Tirol"
+                    ],
+                    "subContentId": "28086dae-ad65-4b70-8420-143f75d63fe1"
+                  },
+                  {
+                    "question": "<p>Wie viele Menschen lebten Anfang 2026 ungefähr in Österreich?</p>\n",
+                    "answers": [
+                      "<p>9,2 Millionen</p>\n",
+                      "<p>7,2 Millionen</p>\n",
+                      "<p>12,2 Millionen</p>\n"
+                    ],
+                    "subContentId": "66889171-080a-4677-99f5-0731c7d6d716"
+                  },
+                  {
+                    "question": "<p>Was ist ein Ballungsraum?</p>\n",
+                    "answers": [
+                      "<p>Ein dicht besiedelter Raum mit einer Stadt und einem eng verflochtenen Umland.</p>\n",
+                      "<p>Eine Ansammlung von Berggipfeln.</p>\n",
+                      "<p>Jede beliebige einzelne Ortschaft.</p>\n"
+                    ],
+                    "subContentId": "98b3b49b-dc87-406f-8a48-d93378b13304"
+                  }
+                ]
+              },
+              "subContentId": "60f36534-3710-4796-8b29-5dccdf0fad3c",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2612026001930747,
+            "y": 20.54780486335011,
+            "width": 61.69977924944813,
+            "height": 66.7214787201529,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60d7a178e52b4.PNG",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 1018,
+                  "height": 559
+                },
+                "decorative": false
+              },
+              "subContentId": "baf8cbc8-a81b-46f3-a1bf-831dc71e5070",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Reliefkarte Österreich",
+                "authors": [
+                  {
+                    "name": "Tschubby",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "3.0",
+                "yearFrom": 2018,
+                "yearTo": 2018,
+                "source": "https://de.wikipedia.org/wiki/Datei:Reliefkarte_%C3%96sterreich.png",
+                "licenseExtras": "zugeschnitten\nZahlen hinzugefügt"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.268764341703549,
+            "y": 8.60922306066489,
+            "width": 40.31476021434377,
+            "height": 10.761528825831112,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Ballungsräume Österreichs</strong></span></p>\n"
+              },
+              "subContentId": "674b1ffd-b744-4f1e-b491-5b70e92a60eb",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 67.54498364528241,
+            "y": 21.523057651662224,
+            "width": 31.59805530313431,
+            "height": 77.48300754598401,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Welcher Ballungsraum liegt bei (1)?",
+                    "answers": [
+                      "Wien",
+                      "St. Pölten - Krems",
+                      "Klagenfurt - Villach",
+                      "Bregenz - Dornbirn - Feldkirch"
+                    ],
+                    "subContentId": "fba46f93-3471-409c-9088-0bdf2811784f"
+                  },
+                  {
+                    "question": "Welcher Ballungsraum liegt bei (2)?",
+                    "answers": [
+                      "Innsbruck - Kufstein",
+                      "Salzburg - Hallein",
+                      "St. Pölten - Krems",
+                      "Klagenfurt - Villach"
+                    ],
+                    "subContentId": "b2c3b164-bd28-4f5f-b594-4dd8e8e50286"
+                  },
+                  {
+                    "question": "Welcher Ballungsraum liegt bei (3)?",
+                    "answers": [
+                      "Linz - Wels - Steyr",
+                      "Wien",
+                      "Salzburg - Hallein",
+                      "St. Pölten - Krems"
+                    ],
+                    "subContentId": "e66d53a2-d0cc-4ed8-8654-f7233ba43bca"
+                  },
+                  {
+                    "question": "Welcher Ballungsraum liegt bei (4)?",
+                    "answers": [
+                      "Graz - Leoben - Kapfenberg",
+                      "Innsbruck - Kufstein",
+                      "Wien",
+                      "Salzburg - Hallein"
+                    ],
+                    "subContentId": "d872f9f7-4fa9-49f8-9440-b9862c78940b"
+                  },
+                  {
+                    "question": "Welcher Ballungsraum liegt bei (5)?",
+                    "answers": [
+                      "Bregenz - Dornbirn - Feldkirch",
+                      "Linz - Wels - Steyr",
+                      "Innsbruck - Kufstein",
+                      "Wien"
+                    ],
+                    "subContentId": "c527d820-e95d-4f9d-bd3e-e1a5396bbff7"
+                  },
+                  {
+                    "question": "Welcher Ballungsraum liegt bei (6)?",
+                    "answers": [
+                      "Klagenfurt - Villach",
+                      "Graz - Leoben - Kapfenberg",
+                      "Linz - Wels - Steyr",
+                      "Innsbruck - Kufstein"
+                    ],
+                    "subContentId": "8ab9f57a-ab0b-4b8d-9562-e20f1d70ad2e"
+                  },
+                  {
+                    "question": "Welcher Ballungsraum liegt bei (7)?",
+                    "answers": [
+                      "St. Pölten - Krems",
+                      "Bregenz - Dornbirn - Feldkirch",
+                      "Graz - Leoben - Kapfenberg",
+                      "Linz - Wels - Steyr"
+                    ],
+                    "subContentId": "01a9d4df-7eb0-4111-a251-ca564ca835b4"
+                  },
+                  {
+                    "question": "Welcher Ballungsraum liegt bei (8)?",
+                    "answers": [
+                      "Salzburg - Hallein",
+                      "Klagenfurt - Villach",
+                      "Bregenz - Dornbirn - Feldkirch",
+                      "Graz - Leoben - Kapfenberg"
+                    ],
+                    "subContentId": "da333501-0323-4c05-bea6-c8928809ff8d"
+                  },
+                  {
+                    "question": "Welcher Ballungsraum liegt bei (1)?",
+                    "answers": [
+                      "Wiener Becken",
+                      "niederösterreischer Zentralraum",
+                      "Klagenfurter Becken",
+                      "Rheintal"
+                    ],
+                    "subContentId": "6f4ede4b-f238-4311-8bf3-51742c036313"
+                  },
+                  {
+                    "question": "Welcher Ballungsraum liegt bei (2)?",
+                    "answers": [
+                      "unteres Inntal",
+                      "salzburger Zentralraum",
+                      "niederösterreischer Zentralraum",
+                      "Klagenfurter Becken"
+                    ],
+                    "subContentId": "8459349b-95ca-460c-a447-8e6d3d8e2f79"
+                  },
+                  {
+                    "question": "Welcher Ballungsraum liegt bei (3)?",
+                    "answers": [
+                      "oberösterreichischer Zentralraum",
+                      "Wiener Becken",
+                      "salzburger Zentralraum",
+                      "niederösterreischer Zentralraum"
+                    ],
+                    "subContentId": "485f0693-91d8-4d45-baf5-1ecec529c8bc"
+                  },
+                  {
+                    "question": "Welcher Ballungsraum liegt bei (4)?",
+                    "answers": [
+                      "Grazer Becken und Mur-Mürz-Furche",
+                      "unteres Inntal",
+                      "Wiener Becken",
+                      "salzburger Zentralraum"
+                    ],
+                    "subContentId": "1793c22b-149c-4c68-9710-163a594cd9c0"
+                  },
+                  {
+                    "question": "Welcher Ballungsraum liegt bei (5)?",
+                    "answers": [
+                      "Rheintal",
+                      "oberösterreichischer Zentralraum",
+                      "unteres Inntal",
+                      "Wiener Becken"
+                    ],
+                    "subContentId": "d92e796c-ea29-4b5a-82c4-96a7ff6cbcd0"
+                  },
+                  {
+                    "question": "Welcher Ballungsraum liegt bei (6)?",
+                    "answers": [
+                      "Klagenfurter Becken",
+                      "Grazer Becken und Mur-Mürz-Furche",
+                      "oberösterreichischer Zentralraum",
+                      "unteres Inntal"
+                    ],
+                    "subContentId": "9bab6a57-f8c6-47a2-9a2c-b877ad219492"
+                  },
+                  {
+                    "question": "Welcher Ballungsraum liegt bei (7)?",
+                    "answers": [
+                      "niederösterreischer Zentralraum",
+                      "Rheintal",
+                      "Grazer Becken und Mur-Mürz-Furche",
+                      "oberösterreichischer Zentralraum"
+                    ],
+                    "subContentId": "9dd83b96-4eaa-4de9-91b3-cf7a53399d82"
+                  },
+                  {
+                    "question": "Welcher Ballungsraum liegt bei (8)?",
+                    "answers": [
+                      "salzburger Zentralraum",
+                      "Klagenfurter Becken",
+                      "Rheintal",
+                      "Grazer Becken und Mur-Mürz-Furche"
+                    ],
+                    "subContentId": "b57aa6df-47c7-4fe7-90c5-f06181d5f584"
+                  }
+                ]
+              },
+              "subContentId": "02d51038-d95a-4bd4-a9d9-152b823e04fc",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Ballungsräume"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.263087587630124,
+            "y": 8.60922306066489,
+            "width": 66.46487494797216,
+            "height": 10.761528825831112,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Bevölkerungsverteilung in Zahlen</strong></span></p>\n"
+              },
+              "subContentId": "674b1ffd-b744-4f1e-b491-5b70e92a60eb",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.263087587630124,
+            "y": 21.523057651662224,
+            "width": 64.2856987201698,
+            "height": 73.17839601565156,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Zahlen in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "Die Bevölkerungsdichte beschreibt, wie viele Menschen durchschnittlich auf einem *Quadratkilometer* leben. Ende 2025 wohnte ungefähr ein Fünftel der österreichischen Bevölkerung im Bundesland *Wien*. Zu einem Ballungsraum kann auch das nahe *Umland* einer Stadt gehören. Beispiele sind das *Wiener Becken* und der oberösterreichische *Zentralraum*.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "subContentId": "d9e8f7e5-f93b-4752-a715-7c7ed02b8fb2",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Drag Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

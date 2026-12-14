@@ -1,0 +1,1077 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 3.5157189542483653,
+            "y": 7.004172043010754,
+            "width": 54.46623093681917,
+            "height": 53.76344086021505,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:2.25em;\">Fest, flüssig, gasförmig</span></strong></p>\n\n<p><span style=\"font-size:1.75em;\">Teilchenmodell</span></p>\n\n<p><span style=\"font-size:1.75em;\">Kohäsion</span></p>\n\n<p><span style=\"font-size:1.75em;\">Adhäsion</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "909f3349-1013-4c5b-bc43-731be6ba6d93"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 65.359477124183,
+            "y": 68.81720430107525,
+            "width": 29.411764705882355,
+            "height": 21.50537634408602,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgb(138, 138, 138)",
+                  "borderWidth": "3",
+                  "borderStyle": "solid",
+                  "borderColor": "#000",
+                  "borderRadius": "0"
+                },
+                "type": "rectangle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              },
+              "subContentId": "34bfe941-67eb-409f-b8ff-bd3f04e616f9"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 66.44880174291939,
+            "y": 75.26881720430106,
+            "width": 26.143790849673202,
+            "height": 10.75268817204301,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:center;\"><span style=\"font-size:1.75em;\"><strong>ZUM VIDEO</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "e51ebeef-4fe5-4492-adfe-0bba151976fd"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 65.359477124183,
+            "y": 68.81720430107526,
+            "width": 29.193899782135077,
+            "height": 21.50537634408602,
+            "goToSlide": 2,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "title": "ZUM VIDEO"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/GXgZNr5yYm0",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "deed03c2-a797-42cb-add5-e43f6aae8129",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 7.019230769230769,
+            "width": 90.10600706713781,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.25em;\"><strong>Beantworte die Fragen zum Thema \"Fest, flüssig und gasförmig\"!</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0f413582-3520-4aa8-8b92-be5768aacda3"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 17.482517482517483,
+            "width": 95.40636042402826,
+            "height": 73.42657342657343,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Fest, flüssig und gasförmig sind ...",
+                    "answers": [
+                      "Aggregatzustände",
+                      "Addregatzustände",
+                      "Abbregatzustände"
+                    ],
+                    "subContentId": "c543692e-019f-44fc-9340-32d19de8e2cc"
+                  },
+                  {
+                    "question": "Warum bleiben die kleinsten Teilchen bei festen Körpern an ihren Plätzen?",
+                    "answers": [
+                      "es gibt anziehende Kräfte zwischen den Teilchen",
+                      "sie kleben zusammen",
+                      "sie sind fest verbunden"
+                    ],
+                    "subContentId": "78f95c9f-3d52-420c-80da-7af81b7d8094"
+                  },
+                  {
+                    "question": "Wenn feste Stoffe flüssig werden, dann nennt man das ...",
+                    "answers": [
+                      "schmelzen",
+                      "kondensieren",
+                      "gefrieren"
+                    ],
+                    "subContentId": "3fc9f880-e1af-46f9-95ae-15f6c43274c6"
+                  },
+                  {
+                    "question": "Wenn flüssige Stoffe gasförmig werden, dann nennt man das ...",
+                    "answers": [
+                      "verdampfen",
+                      "schmelzen",
+                      "kondensieren"
+                    ],
+                    "subContentId": "4384a867-5a3b-4876-b5a7-642c8f91c8cd"
+                  },
+                  {
+                    "question": "Was passiert mit den kleinsten Teilchen, wenn ein Stoff wärmer wird?",
+                    "answers": [
+                      "sie werden schneller",
+                      "sie werden kleiner",
+                      "sie werden durchsichtig"
+                    ],
+                    "subContentId": "bef74b65-227f-4692-b066-f74a0c74d86e"
+                  },
+                  {
+                    "question": "Wo wirkt Kohäsionskraft?",
+                    "answers": [
+                      "zwischen Teilchen eines Stoffes",
+                      "zwischen festen und flüssigen Stoffen",
+                      "zwischen flüssigen und gasförmigen Stoffen"
+                    ],
+                    "subContentId": "0fc91364-8c89-4671-bbc8-612c9c55308c"
+                  },
+                  {
+                    "question": "Wo wirkt Adhäsionskraft?",
+                    "answers": [
+                      "zwischen festen und flüssigen Stoffen",
+                      "zwischen zwei flüssigen Stoffen",
+                      "zwischen flüssigen und gasförmigen Stoffen"
+                    ],
+                    "subContentId": "7f2c1d15-1f0d-4c56-a654-febac70c72cb"
+                  },
+                  {
+                    "question": "Wie nennt man den Effekt, wenn Flüssigkeit in engen Röhrchen oder einem Schwamm nach oben gezogen wird?",
+                    "answers": [
+                      "Kapillarwirkung",
+                      "Kondenswirkung",
+                      "Kapitalwirkung"
+                    ],
+                    "subContentId": "0690ea8b-2bed-4166-978b-ef59eadb1bcc"
+                  }
+                ]
+              },
+              "subContentId": "a6f42049-724e-4572-8e65-27d6a8185046",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 7.019230769230769,
+            "width": 90.10600706713781,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.25em;\"><strong>Kohäsion oder Adhäsion?</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "8fd8e078-f757-4183-966f-4426d73a4f44"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7535335689045937,
+            "y": 63.29090909090909,
+            "width": 30.035335689045937,
+            "height": 32.86713286713287,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wassertropfen",
+                    "answers": [
+                      "Kohäsion",
+                      "Adhäsion"
+                    ],
+                    "subContentId": "ccabc500-678a-4232-8856-fff8ff182108"
+                  }
+                ]
+              },
+              "subContentId": "9b4aa519-4e1d-43b0-b63b-82e5f1da4ab3",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 17.482517482517483,
+            "width": 29.321395249430008,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f230b7524b62.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 960,
+                  "height": 663
+                },
+                "decorative": false
+              },
+              "subContentId": "b024f38c-66b2-431e-bc26-d61425a83151",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 35.3356890459364,
+            "y": 62.93706293706294,
+            "width": 30.035335689045937,
+            "height": 32.86713286713287,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Schwamm",
+                    "answers": [
+                      "Adhäsion",
+                      "Kohäsion"
+                    ],
+                    "subContentId": "78bf6c75-cf6c-4fd1-a23f-7a3f9ca2d8b4"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              },
+              "subContentId": "29961bcd-341b-4569-84c5-c97767f373a2"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 35.3356890459364,
+            "y": 17.482517482517483,
+            "width": 30.035335689045937,
+            "height": 39.51048951048951,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f230be3a44ad.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 960,
+                  "height": 640
+                },
+                "decorative": false
+              },
+              "subContentId": "ecfab924-c026-407b-9c9d-7b56176e834b",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 68.90459363957596,
+            "y": 62.93706293706294,
+            "width": 30.035335689045937,
+            "height": 32.86713286713287,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wasserläufer",
+                    "answers": [
+                      "Kohäsion",
+                      "Adhäsion"
+                    ],
+                    "subContentId": "0df12cb0-ae0e-4d70-b0cb-04d21c226e19"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              },
+              "subContentId": "8ef44b5e-e76f-46d3-85e3-cb041ad7f301"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 68.90459363957596,
+            "y": 17.482517482517483,
+            "width": 24.836855649195275,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f230c4e9f88c.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 509,
+                  "height": 415,
+                  "originalImage": {
+                    "path": "images/file-5f230c45094bc.jpg",
+                    "mime": "image/jpeg",
+                    "height": 671,
+                    "width": 960
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "c6634577-4285-48b8-9037-8345cb8ad14e",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 7.019230769230769,
+            "width": 90.10600706713781,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.25em;\"><strong>Kohäsion oder Adhäsion?</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "8fd8e078-f757-4183-966f-4426d73a4f44"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7535335689045937,
+            "y": 63.29090909090909,
+            "width": 30.035335689045937,
+            "height": 32.86713286713287,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Klebstoff",
+                    "answers": [
+                      "Adhäsion",
+                      "Kohäsion"
+                    ],
+                    "subContentId": "f1d77627-08e3-408d-88b7-4f5039ca999f"
+                  }
+                ]
+              },
+              "subContentId": "9b4aa519-4e1d-43b0-b63b-82e5f1da4ab3",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 17.482517482517483,
+            "width": 30.3751328912064,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f230e19806c9.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 960,
+                  "height": 640
+                },
+                "decorative": false
+              },
+              "subContentId": "b024f38c-66b2-431e-bc26-d61425a83151",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 35.3356890459364,
+            "y": 62.93706293706294,
+            "width": 30.035335689045937,
+            "height": 32.86713286713287,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Kreide an der Tafel",
+                    "answers": [
+                      "Adhäsion",
+                      "Kohäsion"
+                    ],
+                    "subContentId": "663fb938-42ba-427f-922e-592d4161ba69"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              },
+              "subContentId": "29961bcd-341b-4569-84c5-c97767f373a2"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 35.3356890459364,
+            "y": 17.482517482517483,
+            "width": 30.050362929019975,
+            "height": 39.51048951048951,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f230e398f5c8.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 640,
+                  "height": 426
+                },
+                "decorative": false
+              },
+              "subContentId": "ecfab924-c026-407b-9c9d-7b56176e834b",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 68.90459363957596,
+            "y": 62.93706293706294,
+            "width": 30.035335689045937,
+            "height": 32.86713286713287,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Kristall",
+                    "answers": [
+                      "Kohäsion",
+                      "Adhäsion"
+                    ],
+                    "subContentId": "dcccb973-cb2c-471a-9c96-eb883017aa8d"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              },
+              "subContentId": "8ef44b5e-e76f-46d3-85e3-cb041ad7f301"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 68.90459363957596,
+            "y": 17.482517482517483,
+            "width": 27.000118125516796,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f230eb37199c.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 960,
+                  "height": 720
+                },
+                "decorative": false
+              },
+              "subContentId": "c6634577-4285-48b8-9037-8345cb8ad14e",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "confirmDialogHeader": "Submit your answers",
+    "confirmDialogText": "This will submit your results, do you want to continue?",
+    "confirmDialogConfirmText": "Submit and see results",
+    "accessibilityProgressBarLabel": "Choose slide to display",
+    "slideshowNavigationLabel": "Slideshow navigation"
+  }
+}

@@ -1,0 +1,1261 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.268764341703549,
+            "y": 8.60922306066489,
+            "width": 82.80869665648991,
+            "height": 71.02609025048534,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\">Geographie Österreichs</span></p>\n\n<p><span style=\"font-size:3em;\"><strong>Klima und Wetter Österreichs</strong></span></p>\n\n<p><span style=\"font-size:1.5em;\">Erklärvideo und Übungen</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d1579fc5-d9ef-4856-87bc-e139dc23b1bd"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99634108019922,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/ytSoAhh8B4c",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "ca20b3ee-4fa1-43a0-ac8e-84cc06c645cf",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.268764341703549,
+            "y": 8.60922306066489,
+            "width": 40.31476021434377,
+            "height": 10.761528825831112,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Fragen zum Video</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "7d251c2e-8707-4082-a61e-6a6ff19183c2"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.268764341703549,
+            "y": 19.370751886496002,
+            "width": 87.16704911209465,
+            "height": 60.26456142465423,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Die ... haben einen großen Einfluss auf das Klima und Wetter in Österreich.",
+                    "answers": [
+                      "Alpen",
+                      "Seen",
+                      "Flüsse"
+                    ],
+                    "subContentId": "bb698288-d118-49d6-96d3-bfb164d2ab60"
+                  },
+                  {
+                    "question": "Das Wetter ist ...",
+                    "answers": [
+                      "der momentane Zustand an einem Ort",
+                      "das gleiche wie das Klima",
+                      "das Klima an einem Ort über einen längeren Zeitraum"
+                    ],
+                    "subContentId": "a9d01d00-5d87-4b32-8890-e94b4ce32474"
+                  },
+                  {
+                    "question": "Die Wissenschaft des Wetters ist die ...",
+                    "answers": [
+                      "Meteorologie",
+                      "Neurologie",
+                      "Pharmazie"
+                    ],
+                    "subContentId": "200ffddb-85af-4438-9871-af3b9d06f982"
+                  },
+                  {
+                    "question": "Das Klima ist ...",
+                    "answers": [
+                      "das Wetter an einem Ort über einen längeren Zeitraum",
+                      "das gleiche wie das Wetter",
+                      "der momentane Zustand an einem Ort"
+                    ],
+                    "subContentId": "bd0ea9e2-cc74-46fa-94ad-b2fe8cf0e2dc"
+                  },
+                  {
+                    "question": "Beim alpinen Klima sind die Sommer ...",
+                    "answers": [
+                      "kurz und nicht sehr warm",
+                      "lang aber nicht sehr warm",
+                      "lang und sehr warm"
+                    ],
+                    "subContentId": "a180ad61-096d-4eec-b26c-5c927612c06b"
+                  },
+                  {
+                    "question": "Beim alpinen Klima fällt ...",
+                    "answers": [
+                      "viel Niederschlag",
+                      "wenig Niederschlag",
+                      "fast kein Niederschlag"
+                    ],
+                    "subContentId": "922c6a79-0099-407c-ad9e-601c5a948bb6"
+                  },
+                  {
+                    "question": "Beim atlantischen Klima herrscht ...",
+                    "answers": [
+                      "Westwind",
+                      "Ostwind",
+                      "Nordwind"
+                    ],
+                    "subContentId": "f75fe9b7-f82e-4583-b9ab-8fd7f3776846"
+                  },
+                  {
+                    "question": "Das pannonische Klima ist ein ...",
+                    "answers": [
+                      "kontinentales Klima",
+                      "ozeanisches Klima",
+                      "tropisches Klima"
+                    ],
+                    "subContentId": "2d72011c-eec8-4f4c-a551-9d1549ae694e"
+                  },
+                  {
+                    "question": "Gebiete mit illyrischem Klima findet man im ... Österreichs.",
+                    "answers": [
+                      "Süden",
+                      "Westen",
+                      "Norden"
+                    ],
+                    "subContentId": "048049d3-2778-4ad3-892c-70984dafe66a"
+                  },
+                  {
+                    "question": "Beim illyrischen Klima gibt es ... aber milde Winter.",
+                    "answers": [
+                      "feuchte",
+                      "trockene",
+                      "windige"
+                    ],
+                    "subContentId": "4187d276-12f5-4e48-947b-d0329e05209d"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "05519e39-e14d-4fc8-9ba5-8b39076f421e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.268764341703549,
+            "y": 4.304611530332445,
+            "width": 41.40434832824496,
+            "height": 8.60922306066489,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Verschiedene Klimazonen</strong></span></p>\n"
+              },
+              "subContentId": "4b7b063b-438c-4734-b94d-c4371b865626",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.053763440860214,
+            "width": 62.152003759732395,
+            "height": 64.56917295498667,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-61c890de4b2c5.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 983,
+                  "height": 517,
+                  "originalImage": {
+                    "path": "images/file-60d758222aa51.jpg",
+                    "mime": "image/jpeg",
+                    "height": 6255,
+                    "width": 3300
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "ed64cef5-9cf2-45d2-878c-25137174b743",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Klimazonen Österreichs",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 65.359477124183,
+            "y": 17.204301075268816,
+            "width": 34.656856015289094,
+            "height": 73.17839601565156,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ordne die Farben richtig zu!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "*blau* - alpines Klima\n*grün* - atlantisches Klima\n*gelb* - pannonisches Klima\n*orange* - illyrisches Klima",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "subContentId": "7609ff29-0e20-43fe-9040-2cddcc467ff0",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Klimazonen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.268764341703549,
+            "y": 4.304611530332445,
+            "width": 41.40434832824496,
+            "height": 8.60922306066489,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Alpines Klima</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "aa6599e9-13d6-482d-816a-661203c7284d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.264983470948312,
+            "y": 15.066140356163556,
+            "width": 94.79416590940292,
+            "height": 81.78761907631646,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "answers": [
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>kurze Sommer</div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>wenig Schnee</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>kalte, schneereiche Winter</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>viel Niederschlag</div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>trockenes Frühjahr</div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "auto",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "showSolutionButton": "Lösung anzeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis anzeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung vorlesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "submitAnswerButton": "Absenden"
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "question": "<p>Welche Eigenschaften hat das alpine Klima?</p>\n"
+              },
+              "subContentId": "68d4af63-2a4b-41b8-9f5f-d26161656f1f",
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "U",
+                "title": "Alpines Klima"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.268764341703549,
+            "y": 4.304611530332445,
+            "width": 41.40434832824496,
+            "height": 8.60922306066489,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Atlantisches Klima</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "aa6599e9-13d6-482d-816a-661203c7284d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.264983470948312,
+            "y": 15.066140356163558,
+            "width": 94.79416590940292,
+            "height": 81.78761907631646,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "answers": [
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>feuchte Luftmassen vom Atlantik</div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>je östlicher, desto trockener</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>je östlicher, desto kälter</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>umso höher, desto feuchter und kälter</div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>trockenes Frühjahr</div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "auto",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "showSolutionButton": "Lösung anzeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis anzeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung vorlesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "submitAnswerButton": "Absenden"
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "question": "<p>Welche Eigenschaften hat das atlantische Klima?</p>\n"
+              },
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "U",
+                "title": "Atlantisches Klima"
+              },
+              "subContentId": "31a612eb-aedf-44f3-b6d3-b1e70ad79004"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.268764341703549,
+            "y": 4.304611530332445,
+            "width": 41.40434832824496,
+            "height": 8.60922306066489,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Pannonisches Klima</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "aa6599e9-13d6-482d-816a-661203c7284d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.264983470948312,
+            "y": 15.066140356163558,
+            "width": 94.79416590940292,
+            "height": 81.78761907631646,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "answers": [
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Das pannonische Klima ist ein atlantisches Klima.</div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Sommer sind feucht und mild.</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Es gibt große Unterschiede zwischen den Jahreszeiten.</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>die Winter sind kalt, es fällt aber wenig Schnee</div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>sehr viel Niederschlag</div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "auto",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "showSolutionButton": "Lösung anzeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis anzeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung vorlesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "submitAnswerButton": "Absenden"
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "question": "<p>Welche Eigenschaften hat das pannonische Klima?</p>\n"
+              },
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "U",
+                "title": "Pannonisches Klima"
+              },
+              "subContentId": "dd7f136a-1634-43da-b2da-56fdafc2128f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.268764341703549,
+            "y": 4.304611530332445,
+            "width": 41.40434832824496,
+            "height": 8.60922306066489,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Illyrisches Klima</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "aa6599e9-13d6-482d-816a-661203c7284d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.268764341703549,
+            "y": 15.066140356163558,
+            "width": 94.79416590940292,
+            "height": 81.78761907631646,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "answers": [
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Luftmassen kommen aus dem Mittelmeerraum</div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Sommer sind feucht und kühl</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>milder aber feuchter Herbst</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>viele Sonne in Frühling und Herbst</div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>feuchte Luft vom Atlantik</div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "auto",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "showSolutionButton": "Lösung anzeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis anzeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung vorlesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "submitAnswerButton": "Absenden"
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "question": "<p>Welche Eigenschaften hat das illyrische Klima?</p>\n"
+              },
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "U",
+                "title": "Illyrisches Klima"
+              },
+              "subContentId": "54dfe5db-45e2-499b-8098-c8b6a7b5e1a6"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.268764341703549,
+            "y": 4.304611530332445,
+            "width": 41.40434832824496,
+            "height": 8.60922306066489,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Klimadiagramme zuordnen</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "aa6599e9-13d6-482d-816a-661203c7284d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 52.300229467256784,
+            "y": 2.1523057651662225,
+            "width": 46.341489989954,
+            "height": 96.85375943248002,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60d94bdabc224.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 551,
+                  "height": 583,
+                  "originalImage": {
+                    "path": "images/file-60d94baba96fc.jpg",
+                    "mime": "image/jpeg",
+                    "height": 720,
+                    "width": 1280
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "f7c90dd5-7c7d-4c4d-bf83-576378ba6e7e",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Klimadiagramme Österreich",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2612026001930747,
+            "y": 12.913834590997336,
+            "width": 46.852288897750874,
+            "height": 87.08250648920188,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ordne jedem Klimadiagramm eine Klimazone zu!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "1 - *atlantisches Klima*\n2 - *alpines Klima*\n3 - *illyrisches Klima*\n4 - *pannonisches Klima*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "subContentId": "18df61f2-e50d-4d0e-a684-258c3dfefabd",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Klimadiagramme"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

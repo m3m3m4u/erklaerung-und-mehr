@@ -1,0 +1,1348 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.5335689045936394,
+            "y": 6.993006993006993,
+            "width": 93.63957597173145,
+            "height": 91.60839160839161,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:2.25em;\">Das Wetter</span></strong></p>\n\n<p><span style=\"font-size: 29.25px;\">Energie der Sonne auf der Erde</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Luftdruck und Wind</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Wolken und Niedersschläge</span></p>\n\n<p>&nbsp;</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "c533d9b5-4287-4215-9eaf-276beb6e5b3f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/N1iNxLQ8Ljc",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "05e95ff7-df0a-4ea9-bedb-ef10b28d2702",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Beantworte folgende Fragen zum Video!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0a948d95-d9d8-45d3-b078-081ead50e176"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 20.97902097902098,
+            "width": 93.63957597173145,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Die Energie der Sonne entsteht durch das Verschmelzen von Kernen von zwei …",
+                    "answers": [
+                      "Wasserstoffatomen",
+                      "Sauerstoffatomen",
+                      "Stickstoffatomen"
+                    ],
+                    "subContentId": "d6e6ccad-96a0-47a9-a209-e3a7b2bfd382"
+                  },
+                  {
+                    "question": "Dadurch entsteht …",
+                    "answers": [
+                      "Helium",
+                      "Stickstoff",
+                      "Sauerstoff"
+                    ],
+                    "subContentId": "57abead7-ea00-42fd-91db-39cdcd87f7a7"
+                  },
+                  {
+                    "question": "Die Energie der Sonne gelangt durch … zur Erde.",
+                    "answers": [
+                      "Wärmestrahlung",
+                      "Wärmeströmung",
+                      "Wärmeleitung"
+                    ],
+                    "subContentId": "45aff52d-176b-460d-af82-c951c1b15f50"
+                  },
+                  {
+                    "question": "Ein … der Energie, die auf die Erde trifft, wird direkt reflektiert.",
+                    "answers": [
+                      "Drittel",
+                      "Viertel",
+                      "Fünftel"
+                    ],
+                    "subContentId": "16856369-7680-4e3a-b044-392220058ed4"
+                  },
+                  {
+                    "question": "Die Erde gibt gleich viel Energie ab, wie sie aufnimmt. Sie befindet sich im …",
+                    "answers": [
+                      "Gleichgewicht",
+                      "Ausgleich",
+                      "Austausch"
+                    ],
+                    "subContentId": "ffd6e5d3-d9c0-4a43-8751-261abcb5c107"
+                  },
+                  {
+                    "question": "Durch die Krümmung der Erde erreichen die Sonnenstrahlen manche Gebiete in einem flacheren …",
+                    "answers": [
+                      "Winkel",
+                      "Strahl",
+                      "Gebirge"
+                    ],
+                    "subContentId": "58e83c1f-de2d-4796-802b-2d498a05662e"
+                  },
+                  {
+                    "question": "… sorgen dafür, dass sich der Boden nicht zu rasch erwärmt oder zu schnell auskühlt.",
+                    "answers": [
+                      "Pflanzen",
+                      "Tiere",
+                      "Menschen"
+                    ],
+                    "subContentId": "4ed3fd5e-678b-408a-9131-504db556c5c7"
+                  },
+                  {
+                    "question": "Eis und … reflektieren einen Großteil der Energie.",
+                    "answers": [
+                      "Schnee",
+                      "Wald",
+                      "Wasser"
+                    ],
+                    "subContentId": "bc61200c-0c71-4356-85a6-ba23c85dd606"
+                  },
+                  {
+                    "question": "Mit … kann die Sonnenenergie direkt genutzt werden.",
+                    "answers": [
+                      "Solaranlagen",
+                      "Wasserkraftwerken",
+                      "Atomkraftwerken"
+                    ],
+                    "subContentId": "4f35d322-d587-46ff-be66-884981dfd35f"
+                  },
+                  {
+                    "question": "Kohle, Erdgas und Erdöl sind … Energieträger.",
+                    "answers": [
+                      "fossile",
+                      "alte",
+                      "unendliche"
+                    ],
+                    "subContentId": "09bceda2-43f0-445c-89da-adc34b4e1ab8"
+                  },
+                  {
+                    "question": "Kohle, Erdgas und Erdöl haben Energie gespeichert, die … von der Sonne aufgenommen haben.",
+                    "answers": [
+                      "Pflanzen",
+                      "Tiere",
+                      "Flüsse"
+                    ],
+                    "subContentId": "33769728-4d9d-41b2-82f8-9366792ff70c"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "dd50ac04-0dcd-46f0-acda-8046e4fb2942"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 99.00990099009901,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/8Yr89iZD9fs",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "e5393028-3bbe-4246-9118-3a9b3752bc95",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Beantworte folgende Fragen zum Video!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0a948d95-d9d8-45d3-b078-081ead50e176"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 20.97902097902098,
+            "width": 93.63957597173145,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wind, der vom Meer an Land strömt, nennt man …",
+                    "answers": [
+                      "Seewind",
+                      "Meerwind",
+                      "Landwind"
+                    ],
+                    "subContentId": "cbedc0dd-cbe3-4122-8b8c-763334fab40f"
+                  },
+                  {
+                    "question": "Wind, der vom Land aufs Meer strömt, nennt man ...",
+                    "answers": [
+                      "Landwind",
+                      "Seewind",
+                      "Meerwind"
+                    ],
+                    "subContentId": "e4d8710d-c179-44e6-aa2e-6112ca79fbe6"
+                  },
+                  {
+                    "question": "Bei warmer Luft ist der Druck geringer, weil warme Luft eine gringere … hat.",
+                    "answers": [
+                      "Dichte",
+                      "Härte",
+                      "Geschwindigkeit"
+                    ],
+                    "subContentId": "a8fe32bb-2686-4f48-92a8-f5a17a6cfc68"
+                  },
+                  {
+                    "question": "In … herrscht meist schönes Wetter.",
+                    "answers": [
+                      "Hochdruckgebieten",
+                      "Tiefdruckgebieten",
+                      "Mitteldruckgebieten"
+                    ],
+                    "subContentId": "385d5d93-cae1-4731-a1e7-6de6d4f1970d"
+                  },
+                  {
+                    "question": "In Tiefdruckgebieten strömt die Luft nach … und kühlt ab.",
+                    "answers": [
+                      "oben",
+                      "unten",
+                      "Westen"
+                    ],
+                    "subContentId": "090c8d07-6e8e-413c-88c5-2b028b264027"
+                  },
+                  {
+                    "question": "Durch die Erdrotation wird die Luft, die vom Äquator Richtung Norden weht, nach … abgelenkt.",
+                    "answers": [
+                      "Osten",
+                      "Westen",
+                      "Süden"
+                    ],
+                    "subContentId": "087ddf14-6936-45e7-910c-122f49ef01f5"
+                  },
+                  {
+                    "question": "Tiefdruckgebiete mit sehr niederen Temperaturen können sich zu … entwickeln.",
+                    "answers": [
+                      "Wirbelstürmen",
+                      "Föhn",
+                      "Westwind"
+                    ],
+                    "subContentId": "16263fc6-63e3-4e09-9ac2-f8afa0e474ea"
+                  },
+                  {
+                    "question": "Ein Tornado über dem Meer, der Wasser nach oben zieht, wird auch … genannt.",
+                    "answers": [
+                      "Wasserhose",
+                      "Meerhose",
+                      "Seehose"
+                    ],
+                    "subContentId": "51466ca0-9e88-4baf-8c16-e0b017401273"
+                  },
+                  {
+                    "question": "Beim … Ostwind strömt kalte Luft von den Polen richtung Äquator",
+                    "answers": [
+                      "polaren",
+                      "tropischen",
+                      "subtropischen"
+                    ],
+                    "subContentId": "1e188113-64a5-40db-9ea4-0c5a1f1e9110"
+                  },
+                  {
+                    "question": "Mitteleuropa befindet sich in der …",
+                    "answers": [
+                      "Westwindzone",
+                      "Ostwindzone",
+                      "Passatzone"
+                    ],
+                    "subContentId": "86e6f04b-7706-4a17-938f-1eb4b4db2712"
+                  },
+                  {
+                    "question": "Der … sorgt für einen Druckausgleich zwischen Hochdruck- und Tiefdruckgebieten",
+                    "answers": [
+                      "Jetstream",
+                      "Westwind",
+                      "Passat"
+                    ],
+                    "subContentId": "79154ac7-14fc-4dce-b2d4-e1224a9ead32"
+                  },
+                  {
+                    "question": "Der Föhn kommt im … vor.",
+                    "answers": [
+                      "Gebirge",
+                      "Mittelmeerraum",
+                      "Küstengebiet"
+                    ],
+                    "subContentId": "84d2eeaf-1116-4ae6-b39a-9b9e73a63a6c"
+                  },
+                  {
+                    "question": "Beim Föhn wird die Luft …, wenn sie vom Berg nach unten sinkt.",
+                    "answers": [
+                      "wärmer",
+                      "kälter",
+                      "langsamer"
+                    ],
+                    "subContentId": "81a36aef-97e5-49ba-9f59-e37913dc11cd"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "dd50ac04-0dcd-46f0-acda-8046e4fb2942"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/vU-0oLdri68",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "baa1f749-5e0f-4235-b972-bf7aefc7af4e",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Beantworte folgende Fragen zum Video!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0a948d95-d9d8-45d3-b078-081ead50e176"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 20.97902097902098,
+            "width": 93.63957597173145,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Für Wolken und Niederschlag ist die … verantwortlich.",
+                    "answers": [
+                      "Sonne",
+                      "Erdrotation",
+                      "Plattenbewegung"
+                    ],
+                    "subContentId": "cb8ed38c-586a-4cbf-aa3c-c738c8b3c2ed"
+                  },
+                  {
+                    "question": "Umso … die Luft ist, desto mehr Wasser kann sie aufnehmen.",
+                    "answers": [
+                      "wärmer",
+                      "kälter",
+                      "windiger"
+                    ],
+                    "subContentId": "ca1323f8-d1fb-4b66-b494-5b90a14578de"
+                  },
+                  {
+                    "question": "Wenn Luft abkühlt, dann … ein Teil des Wassers.",
+                    "answers": [
+                      "kondensiert",
+                      "verdampft",
+                      "verdunstet"
+                    ],
+                    "subContentId": "daac7d91-a5ff-4b51-8330-d51c46833f22"
+                  },
+                  {
+                    "question": "Wassertropfen entstehen meistens an kleinen …",
+                    "answers": [
+                      "Staubteilchen",
+                      "Luftteilchen",
+                      "Windteilchen"
+                    ],
+                    "subContentId": "d78358ac-5ded-4a44-8267-55953906655c"
+                  },
+                  {
+                    "question": "Cirrostratus werden auch … genannt.",
+                    "answers": [
+                      "Schleierwolken",
+                      "Schäfchenwolken",
+                      "Gewitterwolken"
+                    ],
+                    "subContentId": "90e5d407-e981-4188-bce9-a751956b2d96"
+                  },
+                  {
+                    "question": "Cirrostratus bestehen aus …",
+                    "answers": [
+                      "Eiskristallen",
+                      "Schneekristallen",
+                      "Wasserkristallen"
+                    ],
+                    "subContentId": "43721858-0441-47cc-b2a9-305ac7cf0018"
+                  },
+                  {
+                    "question": "Cirrocumulus sind sehr kleine Wolken, verbinden sich aber oft zu größeren …",
+                    "answers": [
+                      "Wolkenfeldern",
+                      "Gewitterwolken",
+                      "Schäfchenwolken"
+                    ],
+                    "subContentId": "d0b51904-65ae-46b3-9a52-6e6dc0fb0cfa"
+                  },
+                  {
+                    "question": "Altostratus sind sehr flach und ausgedehnt und lassen dadurch … durch.",
+                    "answers": [
+                      "Sonnenstrahlen",
+                      "Wind",
+                      "Regentropfen"
+                    ],
+                    "subContentId": "21afc009-fe6c-4383-a938-b94b9d7ea868"
+                  },
+                  {
+                    "question": "Altocumulus bestehen aus vielen kleinen Wolken. In der Nähe der Sonne sehen sie weiß, ansonsten sehen sie … aus.",
+                    "answers": [
+                      "grau",
+                      "blau",
+                      "gelb"
+                    ],
+                    "subContentId": "774c789c-2834-4894-b312-4722ad199da4"
+                  },
+                  {
+                    "question": "Die Cumulus werden auch … genannt.",
+                    "answers": [
+                      "Schäfchenwolken",
+                      "Schleierwolken",
+                      "Gewitterwolken"
+                    ],
+                    "subContentId": "2470ccf0-f430-40a5-a0a6-bbd531cebd4b"
+                  },
+                  {
+                    "question": "Nimbustratus sind typische",
+                    "answers": [
+                      "Regenwolken",
+                      "Schönwetterwolken",
+                      "Gewitterwolken"
+                    ],
+                    "subContentId": "ce0c319c-bd4d-4a8c-9dbf-4d43d2bacd40"
+                  },
+                  {
+                    "question": "Cumulonimbus sind … und verursachen Regen, Hagel oder Schnee.",
+                    "answers": [
+                      "Gewitterwolken",
+                      "Schäfchenwolken",
+                      "Schleierwolken"
+                    ],
+                    "subContentId": "c47e9353-726a-4454-8640-510bfb2e78bb"
+                  },
+                  {
+                    "question": "Niederschläge entstehen, wenn Wolken sehr viel … auf engem Raum enthalten.",
+                    "answers": [
+                      "Wasser",
+                      "Luft",
+                      "Wind"
+                    ],
+                    "subContentId": "7039548d-9694-4406-a22e-88038c9fdf3a"
+                  },
+                  {
+                    "question": "Regentropfen fallen zu Boden, sobald sie schwerer als … sind.",
+                    "answers": [
+                      "Luft",
+                      "Schnee",
+                      "Hagel"
+                    ],
+                    "subContentId": "b13fd7a6-36da-4fd7-a97d-ba0b02e5947f"
+                  },
+                  {
+                    "question": "Wenn sich gefrorene Wassertropfen in Gewitterwolken durch den Wind mehrmals auf- und abbewegen, dann entsteht …",
+                    "answers": [
+                      "Hagel",
+                      "Schnee",
+                      "starker Regen"
+                    ],
+                    "subContentId": "f3e9d0f0-b478-4b19-8c23-7ec2e54dbe47"
+                  },
+                  {
+                    "question": "Wenn Wasser in Bodennähe kondensiert, dann bildet sich …",
+                    "answers": [
+                      "Tau",
+                      "Reif",
+                      "Hagel"
+                    ],
+                    "subContentId": "094a1ec5-a56b-402b-b465-ab10cef37431"
+                  },
+                  {
+                    "question": "Wenn Wasser aus der Luft auf Blättern gefriert, dann bildet sich …",
+                    "answers": [
+                      "Reif",
+                      "Tau",
+                      "Hagel"
+                    ],
+                    "subContentId": "a8bec624-43b6-493f-9e00-b3ee239a52f5"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "dd50ac04-0dcd-46f0-acda-8046e4fb2942"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Kraftwerke und Energieträger: Energie der Sonne auf der Erde</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0a948d95-d9d8-45d3-b078-081ead50e176"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.6336633663366338,
+            "y": 19.80392156862745,
+            "width": 79.20792079207921,
+            "height": 75.16339869281046,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Welche Energie passt zu den Stichworten?</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "*Wasserkraftwerk*: Staumauer - Fluss - potentielle Energie - Niederschläge - Quellen\n*Erdöl*: Bohrturm - Benzin und Diesel - Raffinerie\n*Kohle*: Bergwerk - Überreste von Pflanzen - Verbrennung - Stahlerzeugung\n*Solarenergie*: Photovoltaik - Hausdach - warmes Wasser - vor allem im Sommer\n*Windenergie*: große Räder - Luftbewegungen - Windparks auf dem Meer\n*Erdgas*: Heizung - Verbrennung - Leitung in der Erde - Pipeline",
+                "submitAnswer": "Submit",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "subContentId": "66cd7908-7a46-40bc-9305-3b469c7f96af",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Nutzung der Sonnenenergie"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 4.301075268817204,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Windsysteme</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0a948d95-d9d8-45d3-b078-081ead50e176"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1748692810457517,
+            "y": 15.031354838709676,
+            "width": 86.05664488017429,
+            "height": 82.58064516129032,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Wie heißen diese Windsysteme? Ordne zu!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "*Polarere Ostwind*: weht vom Nordpol Richtung Äquator\n*Westwindzone*: weht vom Äquator Richtung Pol\n*Jetstream*: weht wellenförmig in West-Ost-Richtung\n*Föhn*: warmer Wind im Gebirge und in Gebirgstälern\n*Tornado*: Windhose oder Wasserhose\n*Seewind*: weht vom Meer an Land\n*Landwind*: weht vom Land ans Meer",
+                "submitAnswer": "Submit",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "subContentId": "66cd7908-7a46-40bc-9305-3b469c7f96af",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Windsysteme"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.6501650165016504,
+            "y": 3.2679738562091503,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Wolken</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0a948d95-d9d8-45d3-b078-081ead50e176"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.641914191419142,
+            "y": 13.137254901960786,
+            "width": 63.6963696369637,
+            "height": 81.69934640522875,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f9f9a6dd251b.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 549,
+                  "height": 354,
+                  "originalImage": {
+                    "path": "images/file-5f9f9a584f500.jpg",
+                    "mime": "image/jpeg",
+                    "height": 720,
+                    "width": 1280
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "58352605-8984-45d2-86b3-81b85f05f798",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Cloud types en.svg",
+                "authors": [
+                  {
+                    "name": "Valentin de Bruyn / Coton / derivative work: Furfur",
+                    "role": "Author"
+                  }
+                ],
+                "changes": [
+                  {
+                    "date": "24-11-20 20:17:43",
+                    "author": "erklaerung-und-mehr.org",
+                    "log": "Nummern hinzugefügt"
+                  }
+                ],
+                "licenseVersion": "3.0",
+                "source": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Cloud_types_de.svg",
+                "yearFrom": 2013,
+                "yearTo": 2013
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 67.65676567656766,
+            "y": 13.071895424836601,
+            "width": 27.22772277227723,
+            "height": 71.89542483660131,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Wolke mit der Nummer 1?",
+                    "answers": [
+                      "Cumulonimbus",
+                      "Stratocumulus",
+                      "Altostratus"
+                    ],
+                    "subContentId": "e56fd9db-52cb-4df5-be9f-bb23f82bd21e"
+                  },
+                  {
+                    "question": "Wie heißt die Wolke mit der Nummer 2?",
+                    "answers": [
+                      "Cirrocumulus",
+                      "Cumulus",
+                      "Nimbostratus"
+                    ],
+                    "subContentId": "2ee332b6-e3ca-4ce5-bf50-075b4946e169"
+                  },
+                  {
+                    "question": "Wie heißt die Wolke mit der Nummer 3?",
+                    "answers": [
+                      "Cirroastratus",
+                      "Stratus",
+                      "Stratocumulus"
+                    ],
+                    "subContentId": "e6482c62-5de8-449a-8be3-d9074d7827c7"
+                  },
+                  {
+                    "question": "Wie heißt die Wolke mit der Nummer 4?",
+                    "answers": [
+                      "Cirrus",
+                      "Cumulonimbus",
+                      "Cumulus"
+                    ],
+                    "subContentId": "8d0afc9e-74a5-4662-9048-da78bdbd41ba"
+                  },
+                  {
+                    "question": "Wie heißt die Wolke mit der Nummer 5?",
+                    "answers": [
+                      "Altocumulus",
+                      "Cirrocumulus",
+                      "Stratus"
+                    ],
+                    "subContentId": "37754b25-8eb6-4a7d-8b8d-0217888f1e82"
+                  },
+                  {
+                    "question": "Wie heißt die Wolke mit der Nummer 6?",
+                    "answers": [
+                      "Altostratus",
+                      "Cirroastratus",
+                      "Cumulonimbus"
+                    ],
+                    "subContentId": "c8b05424-d7ea-443b-a3b8-3e2c49a88898"
+                  },
+                  {
+                    "question": "Wie heißt die Wolke mit der Nummer 7?",
+                    "answers": [
+                      "Nimbostratus",
+                      "Cirrus",
+                      "Cirrocumulus"
+                    ],
+                    "subContentId": "67f8f458-6139-4b62-bc2a-6251d6e258fb"
+                  },
+                  {
+                    "question": "Wie heißt die Wolke mit der Nummer 8?",
+                    "answers": [
+                      "Stratocumulus",
+                      "Altocumulus",
+                      "Cirroastratus"
+                    ],
+                    "subContentId": "dece2f97-dbf1-4ca1-8f06-7a4093828317"
+                  },
+                  {
+                    "question": "Wie heißt die Wolke mit der Nummer 9?",
+                    "answers": [
+                      "Cumulus",
+                      "Altostratus",
+                      "Cirrus"
+                    ],
+                    "subContentId": "e25c61fe-8d9f-441b-a5a5-574b186993a6"
+                  },
+                  {
+                    "question": "Wie heißt die Wolke mit der Nummer 10?",
+                    "answers": [
+                      "Stratus",
+                      "Nimbostratus",
+                      "Altocumulus"
+                    ],
+                    "subContentId": "7a870ff2-bef1-4746-b8bc-c905d92c8c75"
+                  }
+                ]
+              },
+              "subContentId": "d4375f3e-a79a-4fd9-b261-15acdb041ceb",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Wolken"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "confirmDialogHeader": "Submit your answers",
+    "confirmDialogText": "This will submit your results, do you want to continue?",
+    "confirmDialogConfirmText": "Submit and see results",
+    "accessibilityProgressBarLabel": "Choose slide to display",
+    "slideshowNavigationLabel": "Slideshow navigation"
+  }
+}

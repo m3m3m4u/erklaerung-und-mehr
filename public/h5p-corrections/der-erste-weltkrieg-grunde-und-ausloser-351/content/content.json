@@ -1,0 +1,848 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.520318021201413,
+            "y": 7.019230769230771,
+            "width": 93.63957597173145,
+            "height": 91.60839160839161,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>Der Erste Weltkrieg</strong></span><br><span style=\"font-size:2.25em;\"><strong>Gründe und Auslöser</strong></span></p><p>Erklärvideo und Übungen</p>"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "b2fab901-f43b-4179-a7a1-06333f64771f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 6.451612903225806,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Wichtige Begriffe, die im Video vorkommen (Teil 1)</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "38e5e8c7-dbf3-4f48-8e8c-fcf74357ecef"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.6501650165016504,
+            "y": 16.33986928104575,
+            "width": 75.90759075907592,
+            "height": 83.00653594771242,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Kennst du alle Begriffe? Ziehe die Wörter in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "*Expansion* - Vergrößerung des beherrschten Gebiets\n*Industrialisierung* - Entstehung von Industrie durch Erfindung der Dampfmaschine\n*Anspruch* - berechtigte Forderung von etwas\n*Revanche* - erneuter Wettkampf / Krieg nach einer Niederlage\n*Konkurrenz* - im Wettkampf gegeneinander stehend",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Begriffe"
+              },
+              "subContentId": "250b6092-15c8-42a6-994a-dcb05323f8d9"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 6.451612903225806,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Wichtige Begriffe, die im Video vorkommen (Teil 2)</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "38e5e8c7-dbf3-4f48-8e8c-fcf74357ecef"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.637788778877888,
+            "y": 16.462418300653596,
+            "width": 79.20792079207921,
+            "height": 83.00653594771242,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Kennst du alle Begriffe? Ziehe die Wörter in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "*Bündnis* - Zusammenschluss und Zusammenarbeit verschiedener Länder\n*Attentat* - versuchter Mordanschlag an bestimmte, meist bekannte Person\n*Schutzmacht* - Staat, der einem anderen Staat auf irgend eine Art schützt\n*Ultimatum* - Forderung, in einer bestimmten Zeit etwas zu machen\n*Truppen mobilisieren* - eine Armee kampfbereit machen",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Begriffe"
+              },
+              "subContentId": "250b6092-15c8-42a6-994a-dcb05323f8d9"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/8mwDDVVHs8s",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "eb3c7650-4333-4cd2-834d-70ae9d7a1904",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006994,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Beantworte folgende Fragen zum Video!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "47b49414-5c1b-4440-b515-668381df1481"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 20.97902097902098,
+            "width": 93.63957597173145,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Der ... der europäischen Länder führte zu einer Konkurrenzsituation.",
+                    "answers": [
+                      "Imperialismus",
+                      "Sozialismus",
+                      "Absolutismus"
+                    ],
+                    "subContentId": "7d59298c-f96e-4ba7-89d2-7b8d69d84649"
+                  },
+                  {
+                    "question": "Vor dem ersten Weltkrieg wurde vor allem in ... immer wieder über die Kolonien gestritten.",
+                    "answers": [
+                      "Afrika",
+                      "Australien",
+                      "Asien"
+                    ],
+                    "subContentId": "41b36e02-00bf-407f-a0f8-ce3f9bbf1d54"
+                  },
+                  {
+                    "question": "Wo gab es sehr große Spannungen vor dem ersten Weltkrieg?",
+                    "answers": [
+                      "am Balkan",
+                      "in Skandinavien",
+                      "in Westeuropa"
+                    ],
+                    "subContentId": "95965ac7-7106-4158-8d19-59a8b3c1c857"
+                  },
+                  {
+                    "question": "Wer annektierte Bosnien und Herzegowina?",
+                    "answers": [
+                      "Österreich-Ungarn",
+                      "Deutschland",
+                      "Russland"
+                    ],
+                    "subContentId": "26bba9b9-a105-4232-b067-27888dd933eb"
+                  },
+                  {
+                    "question": "Wer sah sich als Schutzmacht aller Serbiens und aller Slawen?",
+                    "answers": [
+                      "Russland",
+                      "Österreich-Ungarn",
+                      "Deutschland"
+                    ],
+                    "subContentId": "6bb38c2b-a4b5-4eff-adfd-678164df0d92"
+                  },
+                  {
+                    "question": "Welches Land fühlte sich durch die Ausrüstung der deutschen Flotte bedroht?",
+                    "answers": [
+                      "England",
+                      "Russland",
+                      "Frankreich"
+                    ],
+                    "subContentId": "4849ad93-91b6-4133-9b19-814f543c72af"
+                  },
+                  {
+                    "question": "Die Konkurrenzsituation zwischen Deutschland und Frankreich wird auch als ... bezeichnet.",
+                    "answers": [
+                      "Erbfeindschaft",
+                      "ewige Feindschaft",
+                      "dauernde Feindschaft"
+                    ],
+                    "subContentId": "5f6625ad-aaaf-41a3-8a1f-803d37cbe941"
+                  },
+                  {
+                    "question": "England, Russland und ... bildeten die Triple-Entente.",
+                    "answers": [
+                      "Frankreich",
+                      "Spanien",
+                      "Italien"
+                    ],
+                    "subContentId": "2d80f60e-29f1-437d-9f67-5763e468d683"
+                  },
+                  {
+                    "question": "Der Dreibund bestand aus Österreich-Ungarn, Deutschland und ...",
+                    "answers": [
+                      "Italien",
+                      "Frankreich",
+                      "Dänemark"
+                    ],
+                    "subContentId": "ea6af4ce-ea4b-4496-b686-9c6f9870dc24"
+                  },
+                  {
+                    "question": "Als Auslöser des ersten Weltkriegs gilt das Attentat an Franz Ferdinand und seine Frau in ...",
+                    "answers": [
+                      "Sarajevo",
+                      "Belgrad",
+                      "Zagreb"
+                    ],
+                    "subContentId": "c773f3eb-1d9e-4088-8238-ed41fa512a59"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "a9696ede-ebcb-40ac-8722-70b1ee697ea8"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 43.56435643564357,
+            "y": 0.32679738562091504,
+            "width": 56.43564356435644,
+            "height": 99.67320261437908,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5fcea855ae1e7.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 549,
+                  "height": 492,
+                  "originalImage": {
+                    "path": "images/file-5fcea7d5c090c.png",
+                    "mime": "image/png",
+                    "height": 600,
+                    "width": 609
+                  }
+                },
+                "decorative": false,
+                "expandImage": "Bild vergrößern",
+                "minimizeImage": "Bild verkleinern"
+              },
+              "subContentId": "75047581-bf1e-4907-a03a-742a07c3782f",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Alianzen in Europa 1914",
+                "authors": [
+                  {
+                    "name": "Furfur",
+                    "role": "Author"
+                  }
+                ],
+                "source": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Alianzen_in_Europa_1914.svg",
+                "yearFrom": 2014,
+                "yearTo": 2014,
+                "licenseVersion": "3.0"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7594884488448845,
+            "y": 7.026143790849673,
+            "width": 34.65346534653465,
+            "height": 16.33986928104575,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Bündnisse vor </span></strong><br>\n<strong><span style=\"font-size:1.5em;\">dem 1. Weltkrieg</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "889ff5d8-b448-4496-9a5e-75a95b8a4550"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.6501650165016504,
+            "y": 26.143790849673202,
+            "width": 31.353135313531354,
+            "height": 62.091503267973856,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Zu welchem Bündnis gehörte England?",
+                    "answers": [
+                      "Entente",
+                      "Dreibund",
+                      "neutral"
+                    ],
+                    "subContentId": "145fbdd9-da3c-49db-818d-6ca5d6868b25"
+                  },
+                  {
+                    "question": "Zu welchem Bündnis gehörte Österreich-Ungarn",
+                    "answers": [
+                      "Dreibund",
+                      "Entente",
+                      "neutral"
+                    ],
+                    "subContentId": "919e7486-88c7-40a8-a0e2-6dcac32b6b1c"
+                  },
+                  {
+                    "question": "Zu welchem Bündnis gehörte Spanien?",
+                    "answers": [
+                      "neutral",
+                      "Dreibund",
+                      "Entente"
+                    ],
+                    "subContentId": "c9c29769-2d85-495a-91d7-2b8fe89c2da6"
+                  },
+                  {
+                    "question": "Zu welchem Bündnis gehörte Russland?",
+                    "answers": [
+                      "Entente",
+                      "Dreibund",
+                      "neutral"
+                    ],
+                    "subContentId": "84c25acc-b6e5-48b0-88f4-e7390ca651ce"
+                  },
+                  {
+                    "question": "Zu welchem Bündnis gehörte Deutschland?",
+                    "answers": [
+                      "Dreibund",
+                      "neutral",
+                      "Entente"
+                    ],
+                    "subContentId": "93ea99d5-7c50-45e6-9f9d-ba9cc18ea5ae"
+                  },
+                  {
+                    "question": "Zu welchem Bündnis gehörte das Schweden?",
+                    "answers": [
+                      "neutral",
+                      "Dreibund",
+                      "Entente"
+                    ],
+                    "subContentId": "b9c1eafd-39f3-46f6-9f4d-aa5e82c8af29"
+                  }
+                ]
+              },
+              "subContentId": "0f1505bf-1348-4329-8db9-ac9c60e07547",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Bündnissystem"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.287953795379538,
+            "y": 3.2843137254901964,
+            "width": 92.40924092409242,
+            "height": 94.77124183006536,
+            "action": {
+              "library": "H5P.Summary 1.10",
+              "params": {
+                "intro": "<p>Was geschah zuerst?</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "solvedLabel": "Fortschritt:",
+                "scoreLabel": "Falsche Antworten:",
+                "resultLabel": "Dein Ergebnis",
+                "labelCorrect": "Richtig.",
+                "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+                "alternativeIncorrectLabel": "Falsch",
+                "labelCorrectAnswers": "Richtige Antwort(en).",
+                "tipButtonLabel": "Tipp anzeigen",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "progressText": "Fortschritt :num von :total",
+                "summaries": [
+                  {
+                    "summary": [
+                      "Attentat von Sarajevo",
+                      "Ultimatum von Österreich an Serbien",
+                      "Kriegserklärung von Österreich an Serbien",
+                      "Mobilmachung von Russland",
+                      "Kriegserklärung von Deutschland an Russland",
+                      "Angriff von Deutschland auf Frankreich über Belgien",
+                      "Kriegserklärung von England"
+                    ],
+                    "subContentId": "c16c46da-17a2-4355-a721-e40898f3ea31",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Ultimatum von Österreich an Serbien",
+                      "Kriegserklärung von Österreich an Serbien",
+                      "Mobilmachung von Russland",
+                      "Kriegserklärung von Deutschland an Russland",
+                      "Angriff von Deutschland auf Frankreich über Belgien",
+                      "Kriegserklärung von England"
+                    ],
+                    "subContentId": "7b5b83de-b4ea-4b31-b463-e9d98b59fe5c",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Kriegserklärung von Österreich an Serbien",
+                      "Mobilmachung von Russland",
+                      "Kriegserklärung von Deutschland an Russland",
+                      "Angriff von Deutschland auf Frankreich über Belgien",
+                      "Kriegserklärung von England"
+                    ],
+                    "subContentId": "8636581c-803d-405b-b76f-1428c98a2c74",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Mobilmachung von Russland",
+                      "Kriegserklärung von Deutschland an Russland",
+                      "Angriff von Deutschland auf Frankreich über Belgien",
+                      "Kriegserklärung von England"
+                    ],
+                    "subContentId": "d68e7790-1190-454c-96bb-92cda5814988",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Kriegserklärung von Deutschland an Russland",
+                      "Angriff von Deutschland auf Frankreich über Belgien",
+                      "Kriegserklärung von England"
+                    ],
+                    "subContentId": "05395af7-f0fb-44e7-a421-2811f0f176ba",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Angriff von Deutschland auf Frankreich über Belgien",
+                      "Kriegserklärung von England"
+                    ],
+                    "subContentId": "e1416fbd-8976-42bf-88da-bf312e4e1c85",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Kriegserklärung von England"
+                    ],
+                    "subContentId": "b4adf4fd-90bd-47e7-aea7-9ad769b972cc",
+                    "tip": ""
+                  }
+                ]
+              },
+              "subContentId": "9a797611-ce3c-468d-b383-e5235c0e3747",
+              "metadata": {
+                "contentType": "Summary",
+                "license": "U",
+                "title": "Was geschau zuerst?"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 4.358352455604733,
+            "y": 6.456917295498667,
+            "width": 79.41176470588236,
+            "height": 75.86206896551725,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size: 39px;\">Trauermarsch</span></p>\n\n<p><span style=\"font-size:1.5em;\">von Frédéric Chopin</span></p>\n\n<p>&nbsp;</p>\n\n<p><span style=\"font-size:2.25em;\">Video mit Musik und Informationen</span></p>\n\n<p><span style=\"font-size:2.25em;\">Aufgaben und Fragen zum Werk</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "f7833db7-c04f-40b7-a326-cadb7a96da46"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/q9nAqUbQNvg",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "c82d339b-2052-44aa-9af8-22ddcaf5de24",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.571428571428571,
+            "y": 9.406231628453849,
+            "width": 55.95238095238095,
+            "height": 9.411764705882353,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\"><strong>Allgemeine Fragen zum Video</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0cb36a18-b9d8-4360-9033-3777fa403be1"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.571428571428571,
+            "y": 21.176470588235293,
+            "width": 91.66666666666666,
+            "height": 49.411764705882355,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Der Trauermarsch ist der 3. Satz einer ...",
+                    "answers": [
+                      "Klaviersonate",
+                      "Klaviersinfonie",
+                      "Klavieretüde"
+                    ],
+                    "subContentId": "90f9a214-136c-4cdb-b1e2-6723efd28e7d"
+                  },
+                  {
+                    "question": "Der Trauermarsch beginnt mit sich zwei abwechselnden ...",
+                    "answers": [
+                      "Mollakkorden",
+                      "Durakkorde",
+                      "Septakkorden"
+                    ],
+                    "subContentId": "aa6858cb-f3fc-4436-96b2-55db75a94b6b"
+                  },
+                  {
+                    "question": "Die ersten Akkorde erinnern an ...",
+                    "answers": [
+                      "Kirchenglocken",
+                      "ein Glockenspiel",
+                      "Vogelgesang"
+                    ],
+                    "subContentId": "a245e078-06f2-498f-92e2-b777e3dd1744"
+                  },
+                  {
+                    "question": "Die Melodie besteht am Anfang aus ...",
+                    "answers": [
+                      "wenigen Tönen",
+                      "einigen Tonleitern",
+                      "aus lauter verschiedenen Tönen"
+                    ],
+                    "subContentId": "252f7394-85f8-45d3-a18a-299f112f04b4"
+                  },
+                  {
+                    "question": "Frédéric Chopin wurde 1810 in ... geboren.",
+                    "answers": [
+                      "Polen",
+                      "Frankreich",
+                      "Tschechien"
+                    ],
+                    "subContentId": "8c71cee9-89a3-45f7-be6a-f73742b1eb32"
+                  },
+                  {
+                    "question": "Frédéric Chopin trat schon mit 8 Jahren in den Salons der ... auf.",
+                    "answers": [
+                      "Adeligen",
+                      "Bischöfe",
+                      "Bauern"
+                    ],
+                    "subContentId": "ed53f5bb-9bb4-4ee4-920e-e3aed9ce9ec4"
+                  },
+                  {
+                    "question": "1831 ging Frédéric Chopin nach ...",
+                    "answers": [
+                      "Frankreich",
+                      "England",
+                      "Deutschland"
+                    ],
+                    "subContentId": "763e5ec9-69d8-4aef-8b65-5a869f7c1331"
+                  },
+                  {
+                    "question": "Frédéric Chopin ist vor allem für seine ... bekannt.",
+                    "answers": [
+                      "Klavierstücke",
+                      "Sinfonien",
+                      "Streichquartette"
+                    ],
+                    "subContentId": "d86e87cb-3dbe-4aa8-8970-55aaf3cd4197"
+                  },
+                  {
+                    "question": "Frédéric Chopin gehört zur Epoche ...",
+                    "answers": [
+                      "Romantik",
+                      "Klassik",
+                      "Barock"
+                    ],
+                    "subContentId": "bba88e08-d1ed-414d-9c1c-976309d7c535"
+                  },
+                  {
+                    "question": "Frédéric Chopin starb im Alter von ... in Paris.",
+                    "answers": [
+                      "39 Jahren",
+                      "59 Jahren",
+                      "79 Jahren"
+                    ],
+                    "subContentId": "35b92a34-8ec8-4a02-896f-e8996a6a6955"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "1bdb1a1f-af6b-479d-9ab7-533fb39ac084"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

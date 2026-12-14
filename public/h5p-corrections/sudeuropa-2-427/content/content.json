@@ -1,0 +1,1562 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 6.4655172413793105,
+            "width": 40,
+            "height": 40,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:3em;\">Südeuropa</span></strong></p>\n\n<p><span style=\"font-size:1.5em;\">Erklärvideo und Übungen</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "420cbbfb-2a65-4441-9a49-9793d7e43c42"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/82STGGDDv6A",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "98667ea6-caa6-431c-bb9f-ac98e0e743f4",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 32.6702614379085,
+            "y": 2.1551724137931036,
+            "width": 64.27015250544663,
+            "height": 51.724137931034484,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 1?",
+                    "answers": [
+                      "Portugal",
+                      "Griechenland",
+                      "Vatikan",
+                      "Spanien"
+                    ],
+                    "subContentId": "a5e5752e-e217-47c8-9785-bc2ad727b71f"
+                  },
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 2?",
+                    "answers": [
+                      "Spanien",
+                      "Türkei",
+                      "Italien",
+                      "Andorra"
+                    ],
+                    "subContentId": "edc5fe17-031c-426f-981f-24c2a8496826"
+                  },
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 3?",
+                    "answers": [
+                      "Andorra",
+                      "Zypern",
+                      "Malta",
+                      "San Marino"
+                    ],
+                    "subContentId": "183a0e03-ed41-4bde-8409-ef717ad6f648"
+                  },
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 4?",
+                    "answers": [
+                      "San Marino",
+                      "Portugal",
+                      "Griechenland",
+                      "Vatikan"
+                    ],
+                    "subContentId": "114d910b-7fa8-4705-9970-f0a854b17b9f"
+                  },
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 5?",
+                    "answers": [
+                      "Vatikan",
+                      "Spanien",
+                      "Türkei",
+                      "Zypern"
+                    ],
+                    "subContentId": "fddbe53c-e823-4c8c-8b4a-e974010b0b7e"
+                  },
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 6?",
+                    "answers": [
+                      "Italien",
+                      "Andorra",
+                      "Zypern",
+                      "Malta"
+                    ],
+                    "subContentId": "faf2e1c9-beba-4b8b-898e-871669b6a864"
+                  },
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 7?",
+                    "answers": [
+                      "Malta",
+                      "San Marino",
+                      "Portugal",
+                      "Griechenland"
+                    ],
+                    "subContentId": "7fe912c6-aa03-4b7c-a29e-a743de429e1c"
+                  },
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 8?",
+                    "answers": [
+                      "Griechenland",
+                      "Vatikan",
+                      "Spanien",
+                      "Türkei"
+                    ],
+                    "subContentId": "49563907-ad26-486a-86c0-24073cfc813d"
+                  },
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 9?",
+                    "answers": [
+                      "Türkei",
+                      "Italien",
+                      "Andorra"
+                    ],
+                    "subContentId": "16e2e884-f581-4148-91d4-7dfb89968457"
+                  },
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 10?",
+                    "answers": [
+                      "Zypern",
+                      "Malta",
+                      "San Marino",
+                      "Portugal"
+                    ],
+                    "subContentId": "5568ef4e-dfa3-4eb5-8fe7-4391d20bb131"
+                  }
+                ]
+              },
+              "subContentId": "af4b4fd0-444c-4cd3-badd-910e2016b37e",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Länder"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 17.429193899782135,
+            "y": 49.56896551724138,
+            "width": 79.8474945533769,
+            "height": 47.62931034482759,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-601e25735afa1.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 756,
+                  "height": 227
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Europe laea location map.svg",
+                "authors": [
+                  {
+                    "name": "Alexrk2",
+                    "role": "Author"
+                  }
+                ],
+                "changes": [
+                  {
+                    "date": "03-02-21 12:48:05",
+                    "author": "erklaerung-und-mehr.org",
+                    "log": "Zahlen ergänzt\nBild zugeschnitten"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2010,
+                "yearTo": 2010,
+                "source": "https://commons.wikimedia.org/wiki/File:Europe_laea_location_map.svg"
+              },
+              "subContentId": "1ddcf570-7ffa-48ea-9751-37b58f6ca3b1"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 4.310344827586207,
+            "width": 35.729847494553375,
+            "height": 8.620689655172415,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Länder Südeuropas</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "78c30b95-09cc-412b-b545-845e901f1d51"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 33.33333333333333,
+            "y": 2.3529411764705883,
+            "width": 64.27015250544663,
+            "height": 51.724137931034484,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 1?",
+                    "answers": [
+                      "Lissabon",
+                      "Nikosia",
+                      "Palermo",
+                      "Mailand"
+                    ],
+                    "subContentId": "543ea0c6-cc32-4981-8987-5fad76ff7f28"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 2?",
+                    "answers": [
+                      "Porto",
+                      "Istanbul",
+                      "Athen",
+                      "Venedig"
+                    ],
+                    "subContentId": "3d97c997-0351-41da-8ce1-ad80a218f552"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 3?",
+                    "answers": [
+                      "Madrid",
+                      "Lissabon",
+                      "Thessaloniki",
+                      "Rom"
+                    ],
+                    "subContentId": "feea2fb8-07f1-4def-a89c-718987e95870"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 4?",
+                    "answers": [
+                      "Andorra la Valetta",
+                      "Porto",
+                      "Nikosia",
+                      "Neapel"
+                    ],
+                    "subContentId": "15df8e43-c618-4418-b1cc-9ba0cef767b9"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 5?",
+                    "answers": [
+                      "Sevilla",
+                      "Madrid",
+                      "Istanbul",
+                      "Palermo"
+                    ],
+                    "subContentId": "0b549e0f-20b9-4b56-a30c-4851bab7755e"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 6?",
+                    "answers": [
+                      "Valencia",
+                      "Andorra la Valetta",
+                      "Lissabon",
+                      "Athen"
+                    ],
+                    "subContentId": "f195e915-6dcc-4303-88d0-b55501815f8f"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 7?",
+                    "answers": [
+                      "Barcelona",
+                      "Sevilla",
+                      "Porto",
+                      "Thessaloniki"
+                    ],
+                    "subContentId": "60fd7f76-6e7f-4788-a1f7-232f5197217a"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 8?",
+                    "answers": [
+                      "Turin",
+                      "Valencia",
+                      "Madrid",
+                      "Nikosia"
+                    ],
+                    "subContentId": "9737dba0-7d0d-4623-bd7a-402211dbef37"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 9?",
+                    "answers": [
+                      "Genua",
+                      "Barcelona",
+                      "Andorra la Valetta",
+                      "Istanbul"
+                    ],
+                    "subContentId": "5c366dd5-d694-44c8-b559-c5b71aa3dfdc"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 10?",
+                    "answers": [
+                      "Mailand",
+                      "Turin",
+                      "Sevilla",
+                      "Lissabon"
+                    ],
+                    "subContentId": "92208469-399e-4a3e-b152-51cbe4fcf064"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 11?",
+                    "answers": [
+                      "Venedig",
+                      "Genua",
+                      "Valencia",
+                      "Porto"
+                    ],
+                    "subContentId": "487de2f5-7107-47f4-8104-4620519347c3"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 12?",
+                    "answers": [
+                      "Rom",
+                      "Mailand",
+                      "Barcelona",
+                      "Madrid"
+                    ],
+                    "subContentId": "16cf238a-a75f-4794-8161-bf53672d2621"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 13?",
+                    "answers": [
+                      "Neapel",
+                      "Venedig",
+                      "Turin",
+                      "Andorra la Valetta"
+                    ],
+                    "subContentId": "9222a0fc-b8a3-4025-8a91-e2fcaffa189f"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 14?",
+                    "answers": [
+                      "Palermo",
+                      "Rom",
+                      "Genua",
+                      "Sevilla"
+                    ],
+                    "subContentId": "1bcf082a-4371-433d-bd75-6b6744d0b89c"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 15?",
+                    "answers": [
+                      "Athen",
+                      "Neapel",
+                      "Mailand",
+                      "Valencia"
+                    ],
+                    "subContentId": "ada2cfd8-d720-4cea-bd04-3b379cafa006"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 16?",
+                    "answers": [
+                      "Thessaloniki",
+                      "Palermo",
+                      "Venedig",
+                      "Barcelona"
+                    ],
+                    "subContentId": "dc099433-b810-4572-befc-f07a31df7653"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 17?",
+                    "answers": [
+                      "Nikosia",
+                      "Athen",
+                      "Rom",
+                      "Turin"
+                    ],
+                    "subContentId": "9163f975-3edf-4805-92b1-b6db9cd86382"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 18?",
+                    "answers": [
+                      "Istanbul",
+                      "Thessaloniki",
+                      "Neapel",
+                      "Genua"
+                    ],
+                    "subContentId": "c862e297-a067-429d-b26b-9e1e9c04a061"
+                  }
+                ]
+              },
+              "subContentId": "af4b4fd0-444c-4cd3-badd-910e2016b37e",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Städte"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 17.857142857142858,
+            "y": 49.411764705882355,
+            "width": 80.30399803362197,
+            "height": 47.62931034482759,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-601e2843848a7.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 756,
+                  "height": 227
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Europe laea location map.svg",
+                "authors": [
+                  {
+                    "name": "Alexrk2",
+                    "role": "Author"
+                  }
+                ],
+                "changes": [
+                  {
+                    "date": "03-02-21 12:48:05",
+                    "author": "erklaerung-und-mehr.org",
+                    "log": "Zahlen ergänzt\nBild zugeschnitten"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2010,
+                "yearTo": 2010,
+                "source": "https://commons.wikimedia.org/wiki/File:Europe_laea_location_map.svg"
+              },
+              "subContentId": "1ddcf570-7ffa-48ea-9751-37b58f6ca3b1"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 4.310344827586207,
+            "width": 35.729847494553375,
+            "height": 8.620689655172415,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Städte Südeuropas</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "78c30b95-09cc-412b-b545-845e901f1d51"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 33.769063180827885,
+            "y": 2.1551724137931036,
+            "width": 64.27015250544663,
+            "height": 51.724137931034484,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 1?",
+                    "answers": [
+                      "Tejo",
+                      "Marmarameer",
+                      "Libysches Meer",
+                      "Ligurisches Meer"
+                    ],
+                    "subContentId": "2822bec4-0db7-4994-a129-302ee13fa523"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 2?",
+                    "answers": [
+                      "Ebro",
+                      "Schwarzes Meer",
+                      "Ägäisches Meer",
+                      "Thyrrenisches Meer"
+                    ],
+                    "subContentId": "7c61bcf4-7a22-42c9-b209-938305440ec0"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 3?",
+                    "answers": [
+                      "Po",
+                      "Tejo",
+                      "Marmarameer",
+                      "Adriatisches Meer"
+                    ],
+                    "subContentId": "86ef2a44-925b-452d-8e2b-4462f2831532"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 4?",
+                    "answers": [
+                      "Ligurisches Meer",
+                      "Ebro",
+                      "Schwarzes Meer",
+                      "Ionisches Meer"
+                    ],
+                    "subContentId": "4051e493-b9c8-454b-929b-8ff5a2a3b182"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 5?",
+                    "answers": [
+                      "Thyrrenisches Meer",
+                      "Po",
+                      "Tejo",
+                      "Libysches Meer"
+                    ],
+                    "subContentId": "a5d38ba7-49d5-4f60-84a2-9b17db9f795c"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 6?",
+                    "answers": [
+                      "Adriatisches Meer",
+                      "Ligurisches Meer",
+                      "Ebro",
+                      "Ägäisches Meer"
+                    ],
+                    "subContentId": "51ffbb0f-3614-4d9b-8adb-cbc2ec593f51"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 7?",
+                    "answers": [
+                      "Ionisches Meer",
+                      "Thyrrenisches Meer",
+                      "Po",
+                      "Marmarameer"
+                    ],
+                    "subContentId": "1313b143-dcd3-4b88-a419-786aa5215f03"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 8?",
+                    "answers": [
+                      "Libysches Meer",
+                      "Adriatisches Meer",
+                      "Ligurisches Meer",
+                      "Schwarzes Meer"
+                    ],
+                    "subContentId": "fd07bff9-d72f-40ea-ae6f-290aa0f46f85"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 9?",
+                    "answers": [
+                      "Ägäisches Meer",
+                      "Ionisches Meer",
+                      "Thyrrenisches Meer",
+                      "Tejo"
+                    ],
+                    "subContentId": "c04511d2-5ec1-437c-95d7-049835905af1"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 10?",
+                    "answers": [
+                      "Marmarameer",
+                      "Libysches Meer",
+                      "Adriatisches Meer",
+                      "Ebro"
+                    ],
+                    "subContentId": "2e2ec3df-8e9b-4e96-93fd-fe38ace5642d"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 11?",
+                    "answers": [
+                      "Schwarzes Meer",
+                      "Ägäisches Meer",
+                      "Ionisches Meer",
+                      "Po"
+                    ],
+                    "subContentId": "82bb9bf5-75fa-424d-92f3-62917245a75c"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. A?",
+                    "answers": [
+                      "Pyrenäen",
+                      "Kreta",
+                      "Sizilien",
+                      "Sardinien"
+                    ],
+                    "subContentId": "9e763a8a-8bb6-4042-962f-d8b43c1a6388"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. B?",
+                    "answers": [
+                      "Alpen",
+                      "Pyrenäen",
+                      "Pelepones",
+                      "Sizilien"
+                    ],
+                    "subContentId": "bf5979e4-78de-40aa-b78c-4b4d82f384a5"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. C?",
+                    "answers": [
+                      "Apennin",
+                      "Alpen",
+                      "Kreta",
+                      "Pelepones"
+                    ],
+                    "subContentId": "1522d3c2-66dc-4eb1-9ef6-1147f68dc9ff"
+                  },
+                  {
+                    "question": "Wie heißt die Insel / Halbinsel mit der Nr. D?",
+                    "answers": [
+                      "Balearen",
+                      "Apennin",
+                      "Pyrenäen",
+                      "Kreta"
+                    ],
+                    "subContentId": "590e2db9-ac14-4f39-9722-c0eb22ae93db"
+                  },
+                  {
+                    "question": "Wie heißt die Insel / Halbinsel mit der Nr. E?",
+                    "answers": [
+                      "Sardinien",
+                      "Balearen",
+                      "Alpen",
+                      "Pyrenäen"
+                    ],
+                    "subContentId": "0dd7c713-217f-4d30-a82a-1d85e5f8af6a"
+                  },
+                  {
+                    "question": "Wie heißt die Insel / Halbinsel mit der Nr. F?",
+                    "answers": [
+                      "Sizilien",
+                      "Sardinien",
+                      "Apennin",
+                      "Alpen"
+                    ],
+                    "subContentId": "cc4aaddf-ca25-4510-8d08-648ba45ff787"
+                  },
+                  {
+                    "question": "Wie heißt die Insel / Halbinsel mit der Nr. G?",
+                    "answers": [
+                      "Pelepones",
+                      "Sizilien",
+                      "Balearen",
+                      "Apennin"
+                    ],
+                    "subContentId": "30f3f510-1b63-4111-94f2-c3c6542b6a2a"
+                  },
+                  {
+                    "question": "Wie heißt die Insel / Halbinsel mit der Nr. H?",
+                    "answers": [
+                      "Kreta",
+                      "Pelepones",
+                      "Sardinien",
+                      "Balearen"
+                    ],
+                    "subContentId": "801b02ce-0225-4bf8-b516-8052aad249a7"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Gewässer, Berge, Inseln, ..."
+              },
+              "subContentId": "c0f97143-dec8-4bd5-a15c-e52ead4614de"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1748692810457517,
+            "y": 4.317823275862069,
+            "width": 35.729847494553375,
+            "height": 45.258620689655174,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Gewässer<br>\nBerge</strong></span><br>\n<span style=\"font-size:1.5em;\"><strong>Inseln<br>\nHalbinseln</strong></span></p>\n\n<p><span style=\"font-size:1.5em;\"><strong>Südeuropas</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "b0d732f7-0c42-4d3a-adaf-8a33ccb7e208"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 15.24302832244009,
+            "y": 49.71853448275862,
+            "width": 82.78867102396515,
+            "height": 49.13793103448276,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-601e2b2e77712.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 756,
+                  "height": 227
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Europe_relief_laea_location_map",
+                "authors": [
+                  {
+                    "name": "Alexrk2",
+                    "role": "Author"
+                  }
+                ],
+                "changes": [
+                  {
+                    "date": "03-02-21 12:48:05",
+                    "author": "erklaerung-und-mehr.org",
+                    "log": "Zahlen ergänzt\nBild zugeschnitten"
+                  }
+                ],
+                "licenseVersion": "3.0",
+                "yearFrom": 2010,
+                "yearTo": 2010,
+                "source": "https://commons.wikimedia.org/wiki/File:Europe_relief_laea_location_map.jpg"
+              },
+              "subContentId": "19e32881-514f-4f70-9528-96556d6ac714"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 19.396551724137932,
+            "width": 34.045727702459686,
+            "height": 74.56896551724138,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-601e2ccbe94c8.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 340,
+                  "height": 377
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "PD",
+                "title": "Flaggen",
+                "authors": [
+                  {
+                    "name": "http://erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "83524ce7-30ea-4430-9c00-39e42a99052a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 44.66230936819172,
+            "y": 23.70689655172414,
+            "width": 51.19825708061002,
+            "height": 62.71551724137932,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 1?",
+                    "answers": [
+                      "Zypern",
+                      "Italien",
+                      "Portugal",
+                      "Malta"
+                    ],
+                    "subContentId": "aa72f082-57b3-466f-966e-8b0b0858277d"
+                  },
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 2?",
+                    "answers": [
+                      "San Marino",
+                      "Vatikan",
+                      "Türkei",
+                      "Portugal"
+                    ],
+                    "subContentId": "2bc11899-8da9-4c82-8dd2-89098a0e988b"
+                  },
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 3?",
+                    "answers": [
+                      "Spanien",
+                      "Zypern",
+                      "Italien",
+                      "Türkei"
+                    ],
+                    "subContentId": "44d61312-2377-441e-a6a2-d8ffe834f30a"
+                  },
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 4?",
+                    "answers": [
+                      "Andorra",
+                      "San Marino",
+                      "Vatikan",
+                      "Italien"
+                    ],
+                    "subContentId": "3fc40f4f-6043-49b7-8d4d-01dbb3b42406"
+                  },
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 5?",
+                    "answers": [
+                      "Griechenland",
+                      "Spanien",
+                      "Zypern",
+                      "Vatikan"
+                    ],
+                    "subContentId": "25859ddf-695b-41b9-bbb5-9cd9a28768cf"
+                  },
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 6?",
+                    "answers": [
+                      "Malta",
+                      "Andorra",
+                      "San Marino",
+                      "Zypern"
+                    ],
+                    "subContentId": "f3966337-d952-4f37-b8ef-ef857c305158"
+                  },
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 7?",
+                    "answers": [
+                      "Portugal",
+                      "Griechenland",
+                      "Spanien",
+                      "San Marino"
+                    ],
+                    "subContentId": "f3eb9d7d-ad57-4941-98df-4a3d9db4e272"
+                  },
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 8?",
+                    "answers": [
+                      "Türkei",
+                      "Malta",
+                      "Andorra",
+                      "Spanien"
+                    ],
+                    "subContentId": "d52cbc3c-9534-4f53-9c46-075c5252decd"
+                  },
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 9?",
+                    "answers": [
+                      "Italien",
+                      "Portugal",
+                      "Griechenland",
+                      "Andorra"
+                    ],
+                    "subContentId": "5c5c237f-6cfa-444c-8d1c-037987e1fe68"
+                  },
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 10?",
+                    "answers": [
+                      "Vatikan",
+                      "Türkei",
+                      "Malta",
+                      "Griechenland"
+                    ],
+                    "subContentId": "55f67ff1-3fc6-43ad-ae41-9e952f6cde59"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Flaggen"
+              },
+              "subContentId": "d2644ac3-7f74-4a67-a85a-86c47b3e2cfc"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 6.4655172413793105,
+            "width": 39.21568627450981,
+            "height": 8.620689655172415,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Flaggen Südeuropas</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "aeb0cbe0-54a6-4e14-80bc-a6cf384c11bc"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1763333333333335,
+            "y": 6.470588235294119,
+            "width": 29.76190476190476,
+            "height": 8.705882352941176,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Fragen zu Südeuropa</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "793c391a-6ae5-447a-a7c3-d5a2c01c8bb2"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.380952380952381,
+            "y": 21.176470588235293,
+            "width": 94.04761904761904,
+            "height": 61.1764705882353,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Zu Portugal gehören auch Inselgruppen (Madeira, Azoren) im ...",
+                    "answers": [
+                      "Atlantik",
+                      "Mittelmeer",
+                      "Schwarzen Meer"
+                    ],
+                    "subContentId": "284108c5-0d59-459a-9739-d1713e34564f"
+                  },
+                  {
+                    "question": "Spanien bildet zusammen mit Portugal die ...",
+                    "answers": [
+                      "iberische Halbinsel",
+                      "Balkanhalbinsel",
+                      "Apenninhalbinsel"
+                    ],
+                    "subContentId": "fd5a5529-6c28-4f10-8fab-d6979e1bf09b"
+                  },
+                  {
+                    "question": "Welche Inseln gehören zu Spanien?",
+                    "answers": [
+                      "Balearen, Kanaren",
+                      "Korsika, Sardinien",
+                      "Madeira, Azoren"
+                    ],
+                    "subContentId": "05ba9dfb-a1f8-4d64-a3e2-b35f8273b474"
+                  },
+                  {
+                    "question": "Zu Spanien gehören die Städte Ceuta und Melilla in ...",
+                    "answers": [
+                      "Afrika",
+                      "Asien",
+                      "Nordamerika"
+                    ],
+                    "subContentId": "9463edf2-01fd-4eea-94e1-140aa6da3e50"
+                  },
+                  {
+                    "question": "Die Pyrenäen liegen an der spanischen Grenze zu ...",
+                    "answers": [
+                      "Frankreich",
+                      "Afrika",
+                      "Portugal"
+                    ],
+                    "subContentId": "1faa8a71-9d9d-4827-98f2-e011180c2009"
+                  },
+                  {
+                    "question": "In den Pyrenäen liegt der Kleinstaat ...",
+                    "answers": [
+                      "Andorra",
+                      "San Marino",
+                      "Malta"
+                    ],
+                    "subContentId": "461c1e9f-1f73-478c-a0fa-da51b86ef2af"
+                  },
+                  {
+                    "question": "Italien hat die die Form eines ...",
+                    "answers": [
+                      "Stiefels",
+                      "T-Shirts",
+                      "Apfels"
+                    ],
+                    "subContentId": "75ace157-a9d4-44a6-8d4e-37048cb792f3"
+                  },
+                  {
+                    "question": "Im Norden Italiens liegen die ...",
+                    "answers": [
+                      "Alpen",
+                      "Pyrenäen",
+                      "Karpaten"
+                    ],
+                    "subContentId": "214d5f0e-e80d-4857-a62d-fb144353cd5e"
+                  },
+                  {
+                    "question": "Zwischen dem italienischen Festland, Sardinien und Sizilien liegt das ...",
+                    "answers": [
+                      "Tyrrhenische Meer",
+                      "Ägäische Meer",
+                      "Ionische Meer"
+                    ],
+                    "subContentId": "2d86d55b-bf80-422f-a62e-725ff445b1d2"
+                  },
+                  {
+                    "question": "Zwischen Italien und der Balkanhalbinsel liegt das ...",
+                    "answers": [
+                      "Adriatische Meer",
+                      "Tyrrhenische Meer",
+                      "Ägäische Meer"
+                    ],
+                    "subContentId": "c15150a9-2b48-41ab-9613-0577db6e352d"
+                  },
+                  {
+                    "question": "im Süden von Genua liegt das ...",
+                    "answers": [
+                      "Ligurische Meer",
+                      "Adriatische Meer",
+                      "Tyrrhenische Meer"
+                    ],
+                    "subContentId": "dbc1f074-3633-48d1-a1be-064b678304ee"
+                  },
+                  {
+                    "question": "Im Süden Italiens liegt das ...",
+                    "answers": [
+                      "Ionische Meer",
+                      "Ligurische Meer",
+                      "Adriatische Meer"
+                    ],
+                    "subContentId": "db3c4230-e925-4c8d-b314-4b2a8d8add6a"
+                  },
+                  {
+                    "question": "Zwischen Griechenland und der Türkei liegt das ...",
+                    "answers": [
+                      "Ägäische Meer",
+                      "Ionische Meer",
+                      "Ligurische Meer"
+                    ],
+                    "subContentId": "f4765ac4-9259-4641-bde2-5de5147e410e"
+                  },
+                  {
+                    "question": "Die Hauptstadt Griechenlands liegt auf der Halbinsel ...",
+                    "answers": [
+                      "Peleponnes",
+                      "Kreta",
+                      "Bosporus"
+                    ],
+                    "subContentId": "c38299e4-62a9-4569-98ae-aafd01962609"
+                  },
+                  {
+                    "question": "Der Nordteil Zyperns ist seit 1974 von der ... besetzt.",
+                    "answers": [
+                      "Türkei",
+                      "Griechenland",
+                      "Bulgarien"
+                    ],
+                    "subContentId": "224cef47-25fe-451d-883d-f35a9cfc577f"
+                  },
+                  {
+                    "question": "Der Stadtstaat Vatikan liegt in ...",
+                    "answers": [
+                      "Rom",
+                      "Neapel",
+                      "Mailand"
+                    ],
+                    "subContentId": "4065b09e-5184-4251-ad18-8dbbe7a1bc66"
+                  },
+                  {
+                    "question": "Zu welchem Land gehören die Städte Sevilla, Valencia und Barcelona?",
+                    "answers": [
+                      "Spanien",
+                      "Portugal",
+                      "Griechenland"
+                    ],
+                    "subContentId": "6afb317f-e3ab-4bd2-bf6d-fed2bc28f968"
+                  },
+                  {
+                    "question": "Zu welchem Land gehören die Städte Mailand, Turin, Genua und Neapel?",
+                    "answers": [
+                      "Italien",
+                      "Spanien",
+                      "Portugal"
+                    ],
+                    "subContentId": "965b54f3-9775-4128-8b0c-a710d87751df"
+                  },
+                  {
+                    "question": "Zu welchem Land gehört die Stadt Thessaloniki?",
+                    "answers": [
+                      "Griechenland",
+                      "Italien",
+                      "Spanien"
+                    ],
+                    "subContentId": "ffd3a011-efb8-4176-9ee0-71d6a8f6bc9b"
+                  },
+                  {
+                    "question": "Zu welchem Land gehört die Stadt Porto?",
+                    "answers": [
+                      "Portugal",
+                      "Griechenland",
+                      "Italien"
+                    ],
+                    "subContentId": "6c78e849-9815-4670-ab02-c879cbfe96a4"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zu Südeuropa"
+              },
+              "subContentId": "6ddf9a80-0b3f-40c1-85bf-6449920b78ff"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

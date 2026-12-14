@@ -1,0 +1,898 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 4.087193460490464,
+            "y": 8.064516129032258,
+            "width": 93.63957597173145,
+            "height": 91.60839160839161,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>Das österreichische Kaiserreich</strong></span></p>\n\n<p><span style=\"font-size: 29.25px;\">Erklärvideo und Übungen</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "15850977-74d2-46a9-9da1-92522260029e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 6.451612903225805,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Wichtige Begriffe, die im Video vorkommen</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "ca04abef-dfc0-4ea6-b3c1-5ed74010f89b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1693869209809264,
+            "y": 16.90034946236559,
+            "width": 80.38147138964578,
+            "height": 83.06451612903226,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Kennst du alle Begriffe? Ziehe die Wörter in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "*Adelsgeschlecht* - adelige Familie\n*homogen* - einheitlich\n*Aufstände* - Widerstand gegen bestehende Regierung\n*bankrott* - pleite, nicht mehr zahlungsfähig\n*aufstreben* - der Wille, vorwärts zu kommen, größer zu werden\n*annektieren* - etwas in Besitz nehmen",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Begriffe"
+              },
+              "subContentId": "235f9ba3-82c0-4a67-bc88-e321524341f8"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/YIMcumau6j4",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "bc2ecc66-7107-4533-a9ac-a3966b8d1061",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 1.3623978201634879,
+            "y": 21.50537634408602,
+            "width": 93.63957597173145,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Der erste Kaiser Österreichs hieß ...",
+                    "answers": [
+                      "Franz",
+                      "Ferdinand",
+                      "Leopold"
+                    ],
+                    "subContentId": "0e4d88c6-6955-4481-8157-b734f8aab39e"
+                  },
+                  {
+                    "question": "Der erste Kaiser Österreichs war zugleich der letzte Kaiser des Heiligen ... Reiches.",
+                    "answers": [
+                      "Römischen",
+                      "Deutschen",
+                      "Französischen"
+                    ],
+                    "subContentId": "0735f18f-5836-4c22-81b4-1a9451886625"
+                  },
+                  {
+                    "question": "Zu welchem Adelsgeschlecht gehören die Kaiser von Österreich?",
+                    "answers": [
+                      "Habsburger",
+                      "Hohenzoller",
+                      "Windsors"
+                    ],
+                    "subContentId": "7ef23e4f-2788-4a1f-8538-66a3c10a8084"
+                  },
+                  {
+                    "question": "In den ersten Jahren des Kaisertums gab es Gebietsverluste nach Niederlagen gegen ...",
+                    "answers": [
+                      "Napoleon",
+                      "Kaiser Wilhelm",
+                      "Ludwig XVI."
+                    ],
+                    "subContentId": "94a368fd-de1f-42e9-a7da-0facf635c8f0"
+                  },
+                  {
+                    "question": "Beim ... Kongress wurden die alte Ordnung von vor Napoleon wiederhergestellt.",
+                    "answers": [
+                      "Wiener",
+                      "Berliner",
+                      "Pariser"
+                    ],
+                    "subContentId": "f9379b83-92ba-4fba-9f6b-8c1a5771858f"
+                  },
+                  {
+                    "question": "Nach einer Niederlage gegen Preußen und Italien schied Österreich aus dem deutschen ... aus.",
+                    "answers": [
+                      "Bund",
+                      "Reich",
+                      "Staat"
+                    ],
+                    "subContentId": "7b9b9e06-afee-4a17-9bc6-a0c27d33ab96"
+                  },
+                  {
+                    "question": "Die Doppelmonarchie Österreich-Ungarn wird auch ... genannt.",
+                    "answers": [
+                      "Donaumonarchie",
+                      "Sisi-Monarchie",
+                      "Franz-Josef-Monarchie"
+                    ],
+                    "subContentId": "efda3b8f-1ace-470c-9e6a-1f3854f0cc38"
+                  },
+                  {
+                    "question": "Der österreichische Kaiser war in der Doppelmonarchie auch ... von Ungarn.",
+                    "answers": [
+                      "König",
+                      "Fürst",
+                      "Erzherzog"
+                    ],
+                    "subContentId": "6e432ebd-6d9f-4639-8d2d-fb402ee2d55a"
+                  },
+                  {
+                    "question": "In der zweiten Hälfte des 19. Jahrhunderts regierte Kaiser Franz ... in Österreich-Ungarn.",
+                    "answers": [
+                      "Josef",
+                      "Friedrich",
+                      "Johann"
+                    ],
+                    "subContentId": "3c917285-2eff-454f-8859-23dd3b33d14f"
+                  },
+                  {
+                    "question": "Österreich und Ungarn hatten gemeinsame Außenpolitik, Militärpolitik und ...",
+                    "answers": [
+                      "Finanzpolitik",
+                      "Schulpolitik",
+                      "Sozialpolitik"
+                    ],
+                    "subContentId": "901820c7-f2b1-438f-a15e-2b85cd0d4bea"
+                  },
+                  {
+                    "question": "<p>Wie hieß das Reich, in dem 1908 die jungtürkische Revolution stattfand?</p>\n",
+                    "answers": [
+                      "<p>Osmanisches Reich</p>\n",
+                      "<p>Russisches Reich</p>\n",
+                      "<p>Deutsches Reich</p>\n"
+                    ],
+                    "subContentId": "0c7c973b-4c31-4495-9ac7-c35aa65bfedf"
+                  },
+                  {
+                    "question": "Als Auslöser des ersten Weltkriegs gilt das Attentat auf den österreichischen Thronfolger in ...",
+                    "answers": [
+                      "Sarajevo",
+                      "Belgrad",
+                      "Zagreb"
+                    ],
+                    "subContentId": "56814577-24f8-4d92-b0f1-57af4f99545d"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "a9db143e-f0f6-4dd5-a247-ab7cc1f3bdc5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006994,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Beantworte folgende Fragen zum Video!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "ea5d4813-3b51-4d56-9bd0-724f574c67d9"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 1.3585272479564032,
+            "y": 5.3610752688172045,
+            "width": 54.35967302452316,
+            "height": 16.129032258064516,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Gebietsverluste von Österreich-Ungarn<br>\nnach dem ersten Weltkrieg</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "eb9bd16b-258a-4f94-886f-7ea8d5237a8b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0.9536784741144414,
+            "y": 24.193548387096772,
+            "width": 9.536784741144414,
+            "height": 9.946236559139784,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">1914</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "c56850ff-a763-4f16-8a00-00fc1c9f92f6"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 36.37602179836512,
+            "y": 24.193548387096772,
+            "width": 9.536784741144414,
+            "height": 9.946236559139784,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">1918</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "e7e293d6-8919-49ef-808c-523f6e619375"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0.2724795640326976,
+            "y": 33.87096774193548,
+            "width": 34.65346534653465,
+            "height": 64.70588235294117,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5fcf4ad99fcbe.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 371,
+                  "height": 357
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Veränderungen der politischen Grenzen Europas durch den Ersten Weltkrieg",
+                "authors": [
+                  {
+                    "name": "Furfur",
+                    "role": "Author"
+                  }
+                ],
+                "changes": [
+                  {
+                    "date": "08-12-20 10:46:37",
+                    "author": "erklaerung-und-mehr.org",
+                    "log": "Ausschnitt der Karte"
+                  }
+                ],
+                "licenseVersion": "3.0",
+                "yearFrom": 2014,
+                "yearTo": 2014,
+                "source": "https://de.wikipedia.org/wiki/Erster_Weltkrieg#/media/Datei:Europa_1914.svg"
+              },
+              "subContentId": "82792a4f-47c8-4993-8a4d-7f557401eace"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 35.55858310626703,
+            "y": 34.40860215053763,
+            "width": 32.95103206309602,
+            "height": 64.05228758169935,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5fd7a53ca8b0f.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 377,
+                  "height": 371
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Veränderungen der politischen Grenzen Europas durch den Ersten Weltkrieg",
+                "authors": [
+                  {
+                    "name": "Furfur",
+                    "role": "Author"
+                  }
+                ],
+                "changes": [
+                  {
+                    "date": "08-12-20 10:46:06",
+                    "author": "erklaerung-und-mehr.org",
+                    "log": "Ausschnitt der Karte"
+                  }
+                ],
+                "licenseVersion": "3.0",
+                "yearFrom": 2014,
+                "yearTo": 2014,
+                "source": "https://de.wikipedia.org/wiki/Erster_Weltkrieg#/media/Datei:Europa_1929.svg"
+              },
+              "subContentId": "56aec6ee-31bd-42d2-8133-963a3c926b36"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 69.4299727520436,
+            "y": 2.6690806451612907,
+            "width": 30.517711171662125,
+            "height": 97.31182795698925,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "answers": [
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Rumänien</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Tschechoslowakei</div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Deutschland</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<p>Königreich der Serben, Kroaten und Slowenen</p>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Schweiz</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Italien</div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "auto",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "showSolutionButton": "Lösung anzeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis anzeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung vorlesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "submitAnswerButton": "Absenden",
+                  "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "question": "<p>An welche Staaten gingen nach dem Ersten Weltkrieg Gebiete der ehemaligen Habsburgermonarchie?</p>\n"
+              },
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "U",
+                "title": "Gebietsverluste Österreich-Ungarn"
+              },
+              "subContentId": "4a2e2902-ed58-4e9a-aab5-0d58511cefc9"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.3003300330033007,
+            "y": 3.2679738562091503,
+            "width": 90.92409240924093,
+            "height": 94.77124183006536,
+            "action": {
+              "library": "H5P.Summary 1.10",
+              "params": {
+                "intro": "<p>Was passierte zuerst?</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "solvedLabel": "Fortschritt:",
+                "scoreLabel": "Falsche Antworten:",
+                "resultLabel": "Dein Ergebnis",
+                "labelCorrect": "Richtig.",
+                "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+                "alternativeIncorrectLabel": "Falsch",
+                "labelCorrectAnswers": "Richtige Antwort(en).",
+                "tipButtonLabel": "Tipp anzeigen",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "progressText": "Fortschritt :num von :total",
+                "summaries": [
+                  {
+                    "summary": [
+                      "Kaiser Franz I. wird Kaiser von Österreich",
+                      "Österreich ist nach den Kriegen gegen Napoleon bankrott",
+                      "Ausscheiden aus dem deutschen Bund",
+                      "Franz Josef I. wird Kaiser von Österreich",
+                      "Ausgleich mit Ungarn",
+                      "Expansion am Balkan",
+                      "Zerfall von Österreich-Ungarn"
+                    ],
+                    "subContentId": "223d03e0-d943-474f-be7b-d0c63392d50c",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Österreich ist nach den Kriegen gegen Napoleon bankrott",
+                      "Ausscheiden aus dem deutschen Bund",
+                      "Franz Josef I. wird Kaiser von Österreich",
+                      "Ausgleich mit Ungarn",
+                      "Expansion am Balkan",
+                      "Zerfall von Österreich-Ungarn"
+                    ],
+                    "subContentId": "0106f6f1-de62-4c1f-b2e6-9f083964cfb3",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Ausscheiden aus dem deutschen Bund",
+                      "Franz Josef I. wird Kaiser von Österreich",
+                      "Ausgleich mit Ungarn",
+                      "Expansion am Balkan",
+                      "Zerfall von Österreich-Ungarn"
+                    ],
+                    "subContentId": "4765300f-4276-46c9-b5bc-ac776bec0d5a",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Franz Josef I. wird Kaiser von Österreich",
+                      "Ausgleich mit Ungarn",
+                      "Expansion am Balkan",
+                      "Zerfall von Österreich-Ungarn"
+                    ],
+                    "subContentId": "4b9ec931-1b8d-4e63-a6ea-2d6dddc09817",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Ausgleich mit Ungarn",
+                      "Expansion am Balkan",
+                      "Zerfall von Österreich-Ungarn"
+                    ],
+                    "subContentId": "cb67bdd5-abc5-4c09-96cb-ff219f401794",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Expansion am Balkan",
+                      "Zerfall von Österreich-Ungarn"
+                    ],
+                    "subContentId": "e3b88ee4-7366-4708-b062-e888a80d23a6",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Zerfall von Österreich-Ungarn"
+                    ],
+                    "subContentId": "e12d33d1-0458-414a-b450-d0d4662f9807",
+                    "tip": ""
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Summary",
+                "license": "U",
+                "title": "Was passierte zuerst?"
+              },
+              "subContentId": "9db9ac97-0396-4d1a-b79c-8a198498c613"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

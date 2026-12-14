@@ -1,0 +1,1425 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 6.4655172413793105,
+            "width": 40,
+            "height": 40,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:3em;\">Südosteuropa</span></strong></p>\n\n<p><span style=\"font-size:1.5em;\">Erklärvideo und Übungen</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "3261f43f-0435-4d59-b007-c4643b3f35ac"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/VqXvCp5Al5o",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "85e52ad2-3207-477a-b29c-f69798c1c270",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1748692810457517,
+            "y": 2.1551724137931036,
+            "width": 59.150326797385624,
+            "height": 94.82758620689656,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-601d320cceec7.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 491,
+                  "height": 397
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Europe laea location map.svg",
+                "authors": [
+                  {
+                    "name": "Alexrk2",
+                    "role": "Author"
+                  }
+                ],
+                "changes": [
+                  {
+                    "date": "03-02-21 12:48:05",
+                    "author": "erklaerung-und-mehr.org",
+                    "log": "Zahlen ergänzt\nBild zugeschnitten"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2010,
+                "yearTo": 2010,
+                "source": "https://commons.wikimedia.org/wiki/File:Europe_laea_location_map.svg"
+              },
+              "subContentId": "12ef1125-61b5-4333-b812-c6784508b018"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 64.25315904139434,
+            "y": 2.1551724137931036,
+            "width": 35.729847494553375,
+            "height": 8.620689655172415,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Länder Südosteuropas</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "385f1993-b7f2-49ce-9826-2968aee0e308"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 64.28571428571428,
+            "y": 14.117647058823529,
+            "width": 33.551198257080614,
+            "height": 62.50000000000001,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 1?",
+                    "answers": [
+                      "Slowenien",
+                      "Montenegro",
+                      "Nordmazedonien",
+                      "Rumänien"
+                    ],
+                    "subContentId": "52935cab-8d08-41b1-8147-b19e0b42c8b4"
+                  },
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 2?",
+                    "answers": [
+                      "Kroatien",
+                      "Albanien",
+                      "Kosovo",
+                      "Bulgarien"
+                    ],
+                    "subContentId": "96cd7200-0231-4e1e-984c-d64463b495ff"
+                  },
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 3?",
+                    "answers": [
+                      "Bosnien",
+                      "Slowenien",
+                      "Montenegro",
+                      "Nordmazedonien"
+                    ],
+                    "subContentId": "9327097d-0494-43f3-96c0-01899aebcadd"
+                  },
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 4?",
+                    "answers": [
+                      "Serbien",
+                      "Kroatien",
+                      "Albanien",
+                      "Kosovo"
+                    ],
+                    "subContentId": "d9cb1999-a836-48e6-8326-491733ce0942"
+                  },
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 5?",
+                    "answers": [
+                      "Rumänien",
+                      "Bosnien",
+                      "Slowenien",
+                      "Montenegro"
+                    ],
+                    "subContentId": "cdb2c098-3384-451a-add6-cd1a5e278726"
+                  },
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 6?",
+                    "answers": [
+                      "Bulgarien",
+                      "Serbien",
+                      "Kroatien",
+                      "Albanien"
+                    ],
+                    "subContentId": "e72f297f-b5fd-4c8f-88a0-0063614dc88a"
+                  },
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 7?",
+                    "answers": [
+                      "Nordmazedonien",
+                      "Rumänien",
+                      "Bosnien",
+                      "Slowenien"
+                    ],
+                    "subContentId": "378da266-15a9-4e0a-bcb5-9e5c03934e96"
+                  },
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 8?",
+                    "answers": [
+                      "Kosovo",
+                      "Bulgarien",
+                      "Serbien",
+                      "Kroatien"
+                    ],
+                    "subContentId": "4d9dfd63-e621-4571-96fe-2d65390f6e4e"
+                  },
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 9?",
+                    "answers": [
+                      "Montenegro",
+                      "Nordmazedonien",
+                      "Rumänien",
+                      "Bosnien"
+                    ],
+                    "subContentId": "0dc8083c-8e88-4571-8ace-79a06e20de7b"
+                  },
+                  {
+                    "question": "Wie heißt das Land mit der Nummer 10?",
+                    "answers": [
+                      "Albanien",
+                      "Kosovo",
+                      "Bulgarien",
+                      "Serbien"
+                    ],
+                    "subContentId": "30b38eea-7058-4988-bf89-8e334c7fcdde"
+                  }
+                ]
+              },
+              "subContentId": "cbddc434-a4e1-410b-b000-1953d3f8aafc",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Länder"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1748692810457517,
+            "y": 2.1551724137931036,
+            "width": 59.04139433551198,
+            "height": 94.82758620689656,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-601d5aa6b4f37.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 491,
+                  "height": 397
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Europe laea location map.svg",
+                "authors": [
+                  {
+                    "name": "Alexrk2",
+                    "role": "Author"
+                  }
+                ],
+                "changes": [
+                  {
+                    "date": "03-02-21 12:48:05",
+                    "author": "erklaerung-und-mehr.org",
+                    "log": "Zahlen ergänzt\nBild zugeschnitten"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2010,
+                "yearTo": 2010,
+                "source": "https://commons.wikimedia.org/wiki/File:Europe_laea_location_map.svg"
+              },
+              "subContentId": "12ef1125-61b5-4333-b812-c6784508b018"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 64.25315904139434,
+            "y": 2.1551724137931036,
+            "width": 35.729847494553375,
+            "height": 8.620689655172415,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Städte Südosteuropas</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "385f1993-b7f2-49ce-9826-2968aee0e308"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 64.27015250544663,
+            "y": 12.931034482758621,
+            "width": 33.551198257080614,
+            "height": 62.50000000000001,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 1?",
+                    "answers": [
+                      "Laibach",
+                      "Sofia",
+                      "Tirana",
+                      "Podgorica"
+                    ],
+                    "subContentId": "73feefae-31e1-42e1-95c2-d83b1d4630f3"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 2?",
+                    "answers": [
+                      "Marburg",
+                      "Bukarest",
+                      "Skopje",
+                      "Tirana"
+                    ],
+                    "subContentId": "8ff432d0-7af0-4c36-a920-8b68ad1e8d81"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 3?",
+                    "answers": [
+                      "Rijeka",
+                      "Laibach",
+                      "Sofia",
+                      "Skopje"
+                    ],
+                    "subContentId": "0987f985-19d8-4dbb-bf85-4c137a2601cd"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 4?",
+                    "answers": [
+                      "Zagreb",
+                      "Marburg",
+                      "Bukarest",
+                      "Sofia"
+                    ],
+                    "subContentId": "4fba4f09-ee5d-49bb-b024-fb9155bafb17"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 5?",
+                    "answers": [
+                      "Osijek",
+                      "Rijeka",
+                      "Laibach",
+                      "Bukarest"
+                    ],
+                    "subContentId": "cf740e45-6af3-404c-a2da-447b0c60f3d6"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 6?",
+                    "answers": [
+                      "Split",
+                      "Zagreb",
+                      "Marburg",
+                      "Laibach"
+                    ],
+                    "subContentId": "4a478970-6d80-4b4a-9136-9d769508f085"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 7?",
+                    "answers": [
+                      "Sarajevo",
+                      "Osijek",
+                      "Rijeka",
+                      "Marburg"
+                    ],
+                    "subContentId": "9b1a2edb-5d6a-48d6-98b8-7b51827e49fb"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 8?",
+                    "answers": [
+                      "Belgrad",
+                      "Split",
+                      "Zagreb",
+                      "Rijeka"
+                    ],
+                    "subContentId": "2ef3dad7-eb56-4f9e-bb1b-93d4024f63bd"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 9?",
+                    "answers": [
+                      "Pristina",
+                      "Sarajevo",
+                      "Osijek",
+                      "Zagreb"
+                    ],
+                    "subContentId": "7e452f85-db18-400d-8c14-8d101401de54"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 10?",
+                    "answers": [
+                      "Podgorica",
+                      "Belgrad",
+                      "Split",
+                      "Osijek"
+                    ],
+                    "subContentId": "be0d0b74-f098-4b9a-8082-575b34189000"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 11?",
+                    "answers": [
+                      "Tirana",
+                      "Pristina",
+                      "Sarajevo",
+                      "Split"
+                    ],
+                    "subContentId": "cab1a614-52be-4b1c-b8f7-f287a38cc7b1"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 12?",
+                    "answers": [
+                      "Skopje",
+                      "Podgorica",
+                      "Belgrad",
+                      "Sarajevo"
+                    ],
+                    "subContentId": "c59a0afd-5aa1-4392-8e29-4b19335264df"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 13?",
+                    "answers": [
+                      "Sofia",
+                      "Tirana",
+                      "Pristina",
+                      "Belgrad"
+                    ],
+                    "subContentId": "0d2653c3-a4b8-423b-8a37-2d381cb8fbc3"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 14?",
+                    "answers": [
+                      "Bukarest",
+                      "Skopje",
+                      "Podgorica",
+                      "Pristina"
+                    ],
+                    "subContentId": "c1a9f99f-f363-46fc-963d-f5fab41661f0"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Städte"
+              },
+              "subContentId": "b634caf5-a9a9-4961-94ba-57ceee94eef1"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.171089324618736,
+            "y": 2.1551724137931036,
+            "width": 58.82352941176471,
+            "height": 94.18103448275863,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-601d5bdf926e1.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 490,
+                  "height": 396,
+                  "originalImage": {
+                    "path": "images/file-601d5ada6f8ec.JPG",
+                    "mime": "image/jpeg",
+                    "height": 397,
+                    "width": 491
+                  }
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Europe_relief_laea_location_map",
+                "authors": [
+                  {
+                    "name": "Alexrk2",
+                    "role": "Author"
+                  }
+                ],
+                "changes": [
+                  {
+                    "date": "03-02-21 12:48:05",
+                    "author": "erklaerung-und-mehr.org",
+                    "log": "Zahlen ergänzt\nBild zugeschnitten"
+                  }
+                ],
+                "licenseVersion": "3.0",
+                "yearFrom": 2010,
+                "yearTo": 2010,
+                "source": "https://commons.wikimedia.org/wiki/File:Europe_relief_laea_location_map.jpg"
+              },
+              "subContentId": "12ef1125-61b5-4333-b812-c6784508b018"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 64.21906318082789,
+            "y": 2.1551724137931036,
+            "width": 35.729847494553375,
+            "height": 17.24137931034483,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Gewässer und Gebirge Südosteuropas</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "385f1993-b7f2-49ce-9826-2968aee0e308"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 64.27015250544663,
+            "y": 21.551724137931036,
+            "width": 33.551198257080614,
+            "height": 62.50000000000001,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 1?",
+                    "answers": [
+                      "Adriatisches Meer",
+                      "Donau",
+                      "Schwarzes Meer",
+                      "Ägäisches Meer"
+                    ],
+                    "subContentId": "0dd9d023-5c82-4abe-8239-36d2dc2235d2"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 2?",
+                    "answers": [
+                      "Ägäisches Meer",
+                      "Adriatisches Meer",
+                      "Donau",
+                      "Schwarzes Meer"
+                    ],
+                    "subContentId": "ac9e1b22-2d07-4580-adc6-ee51027c3d72"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 3?",
+                    "answers": [
+                      "Schwarzes Meer",
+                      "Ägäisches Meer",
+                      "Adriatisches Meer",
+                      "Donau"
+                    ],
+                    "subContentId": "230aeb02-9c5b-4eef-a0d2-bbc1ce91d926"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 4?",
+                    "answers": [
+                      "Donau",
+                      "Schwarzes Meer",
+                      "Ägäisches Meer",
+                      "Adriatisches Meer"
+                    ],
+                    "subContentId": "94e1b831-c180-451b-80d9-17ca30d5a50a"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. 5?",
+                    "answers": [
+                      "Alpen",
+                      "Karpaten",
+                      "Balkan",
+                      "Dinarisches Gebirge"
+                    ],
+                    "subContentId": "aaea97a1-e8b3-4355-850b-870be4bb5d7d"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. 6?",
+                    "answers": [
+                      "Dinarisches Gebirge",
+                      "Alpen",
+                      "Karpaten",
+                      "Balkan"
+                    ],
+                    "subContentId": "033e5f66-81e7-4f4d-898c-ecc16d06fcb4"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. 7?",
+                    "answers": [
+                      "Balkan",
+                      "Dinarisches Gebirge",
+                      "Alpen",
+                      "Karpaten"
+                    ],
+                    "subContentId": "372ffec7-8af1-473d-a03a-2a394ba377ea"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. 8?",
+                    "answers": [
+                      "Karpaten",
+                      "Balkan",
+                      "Dinarisches Gebirge",
+                      "Alpen"
+                    ],
+                    "subContentId": "0caf5021-1e83-467b-8d38-e596bf8185f3"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Gewässer, Gebirge"
+              },
+              "subContentId": "03eb9652-c783-422b-b345-a595299b20f7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 19.396551724137932,
+            "width": 37.64159787164586,
+            "height": 74.56896551724138,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-601d5c535304e.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 345,
+                  "height": 346,
+                  "originalImage": {
+                    "path": "images/file-601d5c37428fa.JPG",
+                    "mime": "image/jpeg",
+                    "height": 397,
+                    "width": 491
+                  }
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "PD",
+                "title": "Flaggen",
+                "authors": [
+                  {
+                    "name": "http://erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "a5846b1f-143a-49d0-a48c-5f6379aee869"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 6.4655172413793105,
+            "width": 39.21568627450981,
+            "height": 8.620689655172415,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Flaggen Südosteuropas</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "8927fe8b-8866-4845-9c23-18632cbd1c83"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 44.66230936819172,
+            "y": 23.70689655172414,
+            "width": 51.19825708061002,
+            "height": 62.71551724137932,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 1?",
+                    "answers": [
+                      "Bulgarien",
+                      "Bosnien und Herzegowina",
+                      "Nordmazedonien",
+                      "Kosovo"
+                    ],
+                    "subContentId": "9aac196a-23db-4962-b756-a42a3ff6588f"
+                  },
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 2?",
+                    "answers": [
+                      "Slowenien",
+                      "Albanien",
+                      "Kroatien",
+                      "Rumänien"
+                    ],
+                    "subContentId": "700dc8ef-c858-4e66-87da-a468654e50c0"
+                  },
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 3?",
+                    "answers": [
+                      "Serbien",
+                      "Bulgarien",
+                      "Montenegro",
+                      "Nordmazedonien"
+                    ],
+                    "subContentId": "db7a1609-49a5-4bb5-ad0d-732dcbcd97ec"
+                  },
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 4?",
+                    "answers": [
+                      "Kosovo",
+                      "Slowenien",
+                      "Bosnien und Herzegowina",
+                      "Kroatien"
+                    ],
+                    "subContentId": "050bf71b-f084-4d31-961b-0a42e4e36b8f"
+                  },
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 5?",
+                    "answers": [
+                      "Rumänien",
+                      "Serbien",
+                      "Albanien",
+                      "Montenegro"
+                    ],
+                    "subContentId": "16d1b4f3-939a-4830-9f2a-445630bf3623"
+                  },
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 6?",
+                    "answers": [
+                      "Nordmazedonien",
+                      "Kosovo",
+                      "Bulgarien",
+                      "Bosnien und Herzegowina"
+                    ],
+                    "subContentId": "29dc684f-795f-4e17-85bf-b645a2c349e9"
+                  },
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 7?",
+                    "answers": [
+                      "Kroatien",
+                      "Rumänien",
+                      "Slowenien",
+                      "Albanien"
+                    ],
+                    "subContentId": "4e7b31a7-f7b5-4fd4-80b1-ac2db22f267c"
+                  },
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 8?",
+                    "answers": [
+                      "Montenegro",
+                      "Nordmazedonien",
+                      "Serbien",
+                      "Bulgarien"
+                    ],
+                    "subContentId": "ca35e2c0-b764-4a17-a17e-b7b3963ba23e"
+                  },
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 9?",
+                    "answers": [
+                      "Bosnien und Herzegowina",
+                      "Kroatien",
+                      "Kosovo",
+                      "Slowenien"
+                    ],
+                    "subContentId": "3df95efb-7032-4935-b7f6-15b9fbf22813"
+                  },
+                  {
+                    "question": "Wie heißt die Flagge mit der Nr. 10?",
+                    "answers": [
+                      "Albanien",
+                      "Montenegro",
+                      "Rumänien",
+                      "Serbien"
+                    ],
+                    "subContentId": "79254fc0-8fb2-472d-8382-7cf0ab97cb09"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Flaggen"
+              },
+              "subContentId": "ccfb10eb-870a-4e86-8381-c2c78daa2598"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 6.4655172413793105,
+            "width": 39.21568627450981,
+            "height": 8.620689655172415,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Fragen zu Südosteuropa</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "4db901ef-0e25-4041-beef-2aee125d4a06"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 23.65591397849462,
+            "width": 91.66666666666666,
+            "height": 63.529411764705884,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Viele Länder Südosteuropas gehörten früher zu ...",
+                    "answers": [
+                      "Jugoslawien",
+                      "der Tschechoslowakei",
+                      "Russland"
+                    ],
+                    "subContentId": "3432e2b0-6bd7-45da-9cca-e5abbd12d572"
+                  },
+                  {
+                    "question": "Der deutsche Name von Ljubljana ist ...",
+                    "answers": [
+                      "Laibach",
+                      "Marburg",
+                      "Zagreb"
+                    ],
+                    "subContentId": "1af0031a-783c-4be6-837d-0ce5ac1e711a"
+                  },
+                  {
+                    "question": "Kroatien hat eine lange Küste am ... Meer.",
+                    "answers": [
+                      "Adriatischen",
+                      "Ionischen",
+                      "Ägäischen"
+                    ],
+                    "subContentId": "1e3a6244-2f80-4723-b72a-f33b8617bbfd"
+                  },
+                  {
+                    "question": "Welche dieser kroatischen Städte liegt nicht an der Küste?",
+                    "answers": [
+                      "Osijek",
+                      "Rijeka",
+                      "Split"
+                    ],
+                    "subContentId": "e5aaa130-a381-40c2-b39f-6c393740c1ce"
+                  },
+                  {
+                    "question": "Welches Land Südosteuropas liegt teilweise in den Alpen?",
+                    "answers": [
+                      "Slowenien",
+                      "Kroatien",
+                      "Albanien"
+                    ],
+                    "subContentId": "ec10dddd-3715-4773-9035-1b6fdd7b1bbb"
+                  },
+                  {
+                    "question": "In Bosnien und Herzegowina liegt das ...",
+                    "answers": [
+                      "Dinarische Gebirge",
+                      "Balkangebirge",
+                      "Kaukasusgebirge"
+                    ],
+                    "subContentId": "52cd957e-3069-4684-a4e4-f230e714575d"
+                  },
+                  {
+                    "question": "Welcher Fluss fließt durch Belgrad?",
+                    "answers": [
+                      "Donau",
+                      "Don",
+                      "Rhein"
+                    ],
+                    "subContentId": "3b9c4d4d-a416-4da0-8467-f654456a31f5"
+                  },
+                  {
+                    "question": "Albanien ist eines der ... Länder Europas.",
+                    "answers": [
+                      "ärmsten",
+                      "reichsten",
+                      "größten"
+                    ],
+                    "subContentId": "4ddde98f-5201-4a6b-b722-ad9e1ade37a1"
+                  },
+                  {
+                    "question": "Welches Gebirge befindet sich in Bulgarien?",
+                    "answers": [
+                      "Balkangebirge",
+                      "Karpaten",
+                      "Alpen"
+                    ],
+                    "subContentId": "652a1920-c377-40ca-ad26-21b01b358ca2"
+                  },
+                  {
+                    "question": "Welches Gebirge befindet sich in Rumänien?",
+                    "answers": [
+                      "Karpaten",
+                      "Dinarisches Gebirge",
+                      "Balkangebirge"
+                    ],
+                    "subContentId": "2661c331-7fd5-47da-81ec-8c761e92c462"
+                  },
+                  {
+                    "question": "Wie heißt die Hauptstadt von Slowenien?",
+                    "answers": [
+                      "Laibach",
+                      "Sofia",
+                      "Skopje"
+                    ],
+                    "subContentId": "df4fbf2a-0ad0-421d-b34f-bd8f579108cf"
+                  },
+                  {
+                    "question": "Wie heißt die Hauptstadt von Kroatien?",
+                    "answers": [
+                      "Zagreb",
+                      "Sarajevo",
+                      "Bukarest"
+                    ],
+                    "subContentId": "bd48023c-0c17-485d-b6c8-71c1a71fa0b1"
+                  },
+                  {
+                    "question": "Wie heißt die Hauptstadt von Serbien?",
+                    "answers": [
+                      "Belgrad",
+                      "Laibach",
+                      "Sofia"
+                    ],
+                    "subContentId": "a33ba230-a503-4d0f-b84e-558ab5b23a2f"
+                  },
+                  {
+                    "question": "Wie heißt die Hauptstadt von Montenegro?",
+                    "answers": [
+                      "Podgorica",
+                      "Zagreb",
+                      "Sarajevo"
+                    ],
+                    "subContentId": "0d1cdf89-466e-4294-9c87-8195be5a9316"
+                  },
+                  {
+                    "question": "Wie heißt die Hauptstadt des Kosovo?",
+                    "answers": [
+                      "Pristina",
+                      "Belgrad",
+                      "Laibach"
+                    ],
+                    "subContentId": "68c4c5ca-5d72-49b2-85e8-5875fdb243aa"
+                  },
+                  {
+                    "question": "Wie heißt die Hauptstadt von Nordmazedonien?",
+                    "answers": [
+                      "Skopje",
+                      "Podgorica",
+                      "Zagreb"
+                    ],
+                    "subContentId": "b7a16e7e-c3e2-43a9-b2fe-ca24661fd5e2"
+                  },
+                  {
+                    "question": "Wie heißt die Hauptstadt von Rumänien?",
+                    "answers": [
+                      "Bukarest",
+                      "Pristina",
+                      "Belgrad"
+                    ],
+                    "subContentId": "1be1df1c-4549-4bca-b8f7-4eb9de51d53f"
+                  },
+                  {
+                    "question": "Wie heißt die Hauptstadt von Bulgarien?",
+                    "answers": [
+                      "Sofia",
+                      "Skopje",
+                      "Podgorica"
+                    ],
+                    "subContentId": "85b8f6d2-9cfc-4beb-9169-1c2990cac086"
+                  },
+                  {
+                    "question": "Wie heißt die Hauptstadt von Bosnien und Herzegowina?",
+                    "answers": [
+                      "Sarajevo",
+                      "Bukarest",
+                      "Pristina"
+                    ],
+                    "subContentId": "5b4512f0-fc42-443a-8eba-08cf9999892f"
+                  },
+                  {
+                    "question": "Welches dieser Länder war nicht Teil Jugoslawiens?",
+                    "answers": [
+                      "Bulgarien",
+                      "Kosovo",
+                      "Montenegro"
+                    ],
+                    "subContentId": "5e087455-0ac2-4903-a3e3-0bcba614d4be"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen"
+              },
+              "subContentId": "0bf0b814-2d14-4af8-8cbd-a4316810d982"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

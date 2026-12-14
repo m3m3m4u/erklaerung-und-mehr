@@ -1,0 +1,600 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 2.8688162544169615,
+            "y": 8.588286713286713,
+            "width": 95.40636042402826,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>Bundesländer Deutschlands</strong></span></p>\n\n<p><span style=\"font-size: 29.25px;\">Hauptstädte</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Wappen</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Besonderheiten</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "58f9e1c8-6669-4797-a343-a5f5f57975b7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 111.110625,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/7O2nYUatolQ",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "4371e71c-536a-4898-9a28-3784e02dca92",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 58.657243816254415,
+            "y": -0.3496503496503497,
+            "width": 41.342756183745585,
+            "height": 100.34965034965036,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f4e9439c506b.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 363,
+                  "height": 444,
+                  "originalImage": {
+                    "path": "images/file-5f4e942183231.jpg",
+                    "mime": "image/jpeg",
+                    "height": 476,
+                    "width": 378
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "42314307-eed4-4bf7-97af-6cbc40e5c453",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 51.236749116607776,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Übung: Bundesländler</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "ce15850d-a6ef-4c5d-ad31-b37f41d454da"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7314487632508837,
+            "y": 17.727272727272723,
+            "width": 53.003533568904594,
+            "height": 62.93706293706294,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 1?",
+                    "answers": [
+                      "Bayern",
+                      "Hamburg",
+                      "Mecklenburg-Vorpommern"
+                    ],
+                    "subContentId": "37612b97-4ab0-4024-95a7-b3eca9ec4100"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 2?",
+                    "answers": [
+                      "Baden-Württemberg",
+                      "Sachsen-Anhalt",
+                      "Brandenburg"
+                    ],
+                    "subContentId": "bf1ad8a1-2b61-4da2-9483-834c36e92f57"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 3?",
+                    "answers": [
+                      "Saarland",
+                      "Bayern",
+                      "Berlin"
+                    ],
+                    "subContentId": "2c4c3bfe-8925-4a7a-a02b-b93b925e2c3f"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 4?",
+                    "answers": [
+                      "Rheinland-Pfalz",
+                      "Baden-Württemberg",
+                      "Hamburg"
+                    ],
+                    "subContentId": "571aebc4-1a74-4bf0-85c7-3be3e27c88df"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 5?",
+                    "answers": [
+                      "Nordrhein-Westfahlen",
+                      "Saarland",
+                      "Sachsen-Anhalt"
+                    ],
+                    "subContentId": "75238e1e-e9a2-4470-8dcb-d4f97ccb6362"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 6?",
+                    "answers": [
+                      "Hessen",
+                      "Rheinland-Pfalz",
+                      "Bayern"
+                    ],
+                    "subContentId": "c1fe3950-809b-4809-9b6d-744c750e795b"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 7?",
+                    "answers": [
+                      "Thüringen",
+                      "Nordrhein-Westfahlen",
+                      "Baden-Württemberg"
+                    ],
+                    "subContentId": "7231a314-2e1e-44c3-9c5f-108504530400"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 8?",
+                    "answers": [
+                      "Sachsen",
+                      "Hessen",
+                      "Saarland"
+                    ],
+                    "subContentId": "52d2e385-30b1-4ba2-9533-33f22ddbdbf4"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 9?",
+                    "answers": [
+                      "Niedersachsen",
+                      "Thüringen",
+                      "Rheinland-Pfalz"
+                    ],
+                    "subContentId": "49afdafb-b25c-43eb-983c-f4409293be38"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 10?",
+                    "answers": [
+                      "Bremen",
+                      "Sachsen",
+                      "Nordrhein-Westfahlen"
+                    ],
+                    "subContentId": "1bd64500-e0c3-49a1-be71-aa13d52c20a1"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 11?",
+                    "answers": [
+                      "Schleswig-Holstein",
+                      "Niedersachsen",
+                      "Hessen"
+                    ],
+                    "subContentId": "97553ad8-f4f4-45d4-9070-324047224f1d"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 12?",
+                    "answers": [
+                      "Mecklenburg-Vorpommern",
+                      "Bremen",
+                      "Thüringen"
+                    ],
+                    "subContentId": "65b4d89b-5fca-4d26-b67c-bae8d05426a8"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 13?",
+                    "answers": [
+                      "Brandenburg",
+                      "Schleswig-Holstein",
+                      "Sachsen"
+                    ],
+                    "subContentId": "1f512f49-5d02-4090-a186-728c57c029c1"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 14?",
+                    "answers": [
+                      "Berlin",
+                      "Mecklenburg-Vorpommern",
+                      "Niedersachsen"
+                    ],
+                    "subContentId": "fc5e3fbd-2381-4d0e-9ab2-64644f3f9345"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 15?",
+                    "answers": [
+                      "Hamburg",
+                      "Brandenburg",
+                      "Bremen"
+                    ],
+                    "subContentId": "3e024ff3-4dc5-4294-8489-65b3d1fc9430"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 16?",
+                    "answers": [
+                      "Sachsen-Anhalt",
+                      "Berlin",
+                      "Schleswig-Holstein"
+                    ],
+                    "subContentId": "77de0565-1ec6-4bcc-b1be-cd810c5ad1bb"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Großlandschaften"
+              },
+              "subContentId": "f0f413f3-5da9-444a-95b3-1e001d7f089e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 10.48951048951049,
+            "width": 51.236749116607776,
+            "height": 89.51048951048952,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "Ziehe die Wörter in die richtigen Felder!",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Baden-Württemberg *Stuttgart*\nBayern *München*\nBrandenburg *Potsdam*\nHessen *Wiesbaden*\nMecklenburg-Vorpommern *Schwerin*\nNiedersachsen *Hannover*",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "subContentId": "e3f7b687-35c7-4925-8d75-6fbf999ffb55",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Drag Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 52.676678445229676,
+            "y": 1.3986013986013985,
+            "width": 44.169611307420496,
+            "height": 98.6013986013986,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "Ziehe die Wörter in die richtigen Felder!",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Nordrhein-Westfalen *Düsseldorf*\nRheinland-Pfalz *Mainz*\nSaarland *Saarbrücken*\nSachsen *Dresden*\nSachsen-Anhalt *Magdeburg*\nSchleswig-Holstein *Kiel*\nThüringen *Erfurt*",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Drag Text"
+              },
+              "subContentId": "8f880ba3-2dc9-4900-911e-9be8682cd8fd"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 0,
+            "width": 47.70318021201413,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Übung: Hauptstädte</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "51468966-9326-4526-ba48-5091386c86ac"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

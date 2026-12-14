@@ -1,0 +1,2467 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 2.7247956403269757,
+            "y": 5.376344086021505,
+            "width": 69.3069306930693,
+            "height": 55.55555555555556,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>The Passive Voice</strong></span><br>\n<span style=\"font-size:1.5em;\">in allen Zeitformen</span></p>\n\n<p>&nbsp;</p>\n\n<p><span style=\"font-size:1.5em;\">Erklärvideo und Übungen</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d3b4c6f1-4785-400d-8ca4-f7abb1ebbe8a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99999999999999,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/gxmRDvGgY58",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "2bca7b7c-0209-49a8-a973-e02d93ee779a",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.380952380952381,
+            "y": 9.411764705882353,
+            "width": 29.76190476190476,
+            "height": 14.117647058823529,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size: 19.5px;\">Simple Present</span></strong><br>\nGib das richtige Passiv an!</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "00d9a1b9-e250-4deb-8aa4-d85e9e92217a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.380952380952381,
+            "y": 28.235294117647058,
+            "width": 42.857142857142854,
+            "height": 56.470588235294116,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Paul writes a letter. - A letter ___ by Paul.",
+                    "answers": [
+                      "is written",
+                      "wrote",
+                      "was written"
+                    ],
+                    "subContentId": "bf76e528-6d32-4f22-889c-88cd41eadf4a"
+                  },
+                  {
+                    "question": "Mary plays basketball. - Basketball ___ by Mary.",
+                    "answers": [
+                      "is played",
+                      "played",
+                      "was played"
+                    ],
+                    "subContentId": "b150ecaa-46ae-41e7-b36e-98ad53f8925c"
+                  },
+                  {
+                    "question": "Peter takes photos. - Photos ___ by Peter.",
+                    "answers": [
+                      "is taken",
+                      "took",
+                      "was taken"
+                    ],
+                    "subContentId": "0614da9b-75ef-4d55-98e0-2e1c9c858684"
+                  },
+                  {
+                    "question": "Andy takes photos. - Photos ___ by Andy.",
+                    "answers": [
+                      "is taken",
+                      "took",
+                      "was taken"
+                    ],
+                    "subContentId": "46244b5e-dd38-4d1a-986a-703094673d1a"
+                  },
+                  {
+                    "question": "William cleans the kitchen. - The kitchen ___ by William.",
+                    "answers": [
+                      "is cleaned",
+                      "cleaned",
+                      "was cleaned"
+                    ],
+                    "subContentId": "4b5010ef-855a-44ff-a1a4-3c517cf7a113"
+                  },
+                  {
+                    "question": "John closes the window. - The window ___ by John.",
+                    "answers": [
+                      "is closed",
+                      "closed",
+                      "was closed"
+                    ],
+                    "subContentId": "b69c3b42-936e-4e15-b97a-187ad4638de6"
+                  },
+                  {
+                    "question": "Susan completes the homework. - The homework ___ by Susan.",
+                    "answers": [
+                      "is completed",
+                      "completed",
+                      "was completed"
+                    ],
+                    "subContentId": "aac62fec-15cc-46f1-8cb0-172fe780b225"
+                  },
+                  {
+                    "question": "Frank packs the bag. - The bag ___ by Frank.",
+                    "answers": [
+                      "is packed",
+                      "packed",
+                      "was packed"
+                    ],
+                    "subContentId": "422763b4-5956-4744-9c74-2ce42b308efe"
+                  },
+                  {
+                    "question": "Andrew understands German. - German ___ by Andrew.",
+                    "answers": [
+                      "is understood",
+                      "understood",
+                      "was understood"
+                    ],
+                    "subContentId": "6ba034da-41d8-4eb0-bbfb-c778fa5444fe"
+                  },
+                  {
+                    "question": "Ann reads the book. - The book ___ by Ann.",
+                    "answers": [
+                      "is read",
+                      "read",
+                      "was read"
+                    ],
+                    "subContentId": "c49f654f-7ea7-4325-94f9-0825b1a9145f"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "passiv"
+              },
+              "subContentId": "67d9d50b-124c-4548-b8f1-8444744b4eca"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 53.57142857142857,
+            "y": 9.411764705882353,
+            "width": 29.76190476190476,
+            "height": 14.117647058823529,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size: 19.5px;\">Simple Past</span></strong><br>\nGib das richtige Passiv an!</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "790baed1-7497-4ee6-a5ea-ef9ea7183a14"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 53.57142857142857,
+            "y": 28.235294117647058,
+            "width": 42.857142857142854,
+            "height": 56.470588235294116,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Paul wrote a letter. - A letter ___ by Paul.",
+                    "answers": [
+                      "was written",
+                      "is written",
+                      "wrote"
+                    ],
+                    "subContentId": "7a901541-a658-4780-8b94-e31a7ccf72d7"
+                  },
+                  {
+                    "question": "Mary played basketball. - Basketball ___ by Mary.",
+                    "answers": [
+                      "was played",
+                      "is played",
+                      "played"
+                    ],
+                    "subContentId": "c1f9ae0d-a5a9-4858-a0e0-f0c8cc90d285"
+                  },
+                  {
+                    "question": "Peter took photos. - Photos ___ by Peter.",
+                    "answers": [
+                      "was taken",
+                      "is taken",
+                      "took"
+                    ],
+                    "subContentId": "beced854-cd76-4c7d-a73f-2c1f4086fbc3"
+                  },
+                  {
+                    "question": "Andy took photos. - Photos ___ by Andy.",
+                    "answers": [
+                      "was taken",
+                      "is taken",
+                      "took"
+                    ],
+                    "subContentId": "46504ae2-45d7-46bc-b4c5-056b9c393867"
+                  },
+                  {
+                    "question": "William cleaned the kitchen. - The kitchen ___ by William.",
+                    "answers": [
+                      "was cleaned",
+                      "is cleaned",
+                      "cleaned"
+                    ],
+                    "subContentId": "49c7823e-51f1-47e7-8672-64565ff84084"
+                  },
+                  {
+                    "question": "John closed the window. - The window ___ by John.",
+                    "answers": [
+                      "was closed",
+                      "is closed",
+                      "closed"
+                    ],
+                    "subContentId": "82c7ff26-0f1f-440d-9af0-3e96197b9b75"
+                  },
+                  {
+                    "question": "Susan completed the homework. - The homework ___ by Susan.",
+                    "answers": [
+                      "was completed",
+                      "is completed",
+                      "completed"
+                    ],
+                    "subContentId": "051dc3e5-64f4-4401-a228-547c58571f5d"
+                  },
+                  {
+                    "question": "Frank packed the bag. - packed ___ by simple present.",
+                    "answers": [
+                      "was packed",
+                      "is packed",
+                      "packed"
+                    ],
+                    "subContentId": "d14e2b09-7e36-42e0-9713-aa0e7ea11d9a"
+                  },
+                  {
+                    "question": "Andrew understood German. - German ___ by Andrew.",
+                    "answers": [
+                      "was understood",
+                      "is understood",
+                      "understood"
+                    ],
+                    "subContentId": "5b0347fd-a758-4c90-b3e3-f4f1121c05fe"
+                  },
+                  {
+                    "question": "Ann read the book. - The book ___ by Ann.",
+                    "answers": [
+                      "was read",
+                      "is read",
+                      "read"
+                    ],
+                    "subContentId": "630df7b9-a323-40ab-9ba7-e555def356c6"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "passiv"
+              },
+              "subContentId": "195a6bcc-65b7-4430-94c6-0f52cf557ee2"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.380952380952381,
+            "y": 9.411764705882353,
+            "width": 29.76190476190476,
+            "height": 14.117647058823529,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size: 19.5px;\">Present Perfect</span></strong><br>\nGib das richtige Passiv an!</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "00d9a1b9-e250-4deb-8aa4-d85e9e92217a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.380952380952381,
+            "y": 28.235294117647058,
+            "width": 42.857142857142854,
+            "height": 56.470588235294116,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Paul has written a letter. - A letter ___ by Paul.",
+                    "answers": [
+                      "has been written",
+                      "was written",
+                      "wrote"
+                    ],
+                    "subContentId": "71aeb96a-e0a8-4236-a3cc-fd0ab2173a7f"
+                  },
+                  {
+                    "question": "Mary has played basketball. - Basketball ___ by Mary.",
+                    "answers": [
+                      "has been played",
+                      "was played",
+                      "played"
+                    ],
+                    "subContentId": "3a5de29c-94ce-4f60-8539-c2c46cb812b7"
+                  },
+                  {
+                    "question": "Peter has taken photos. - Photos ___ by Peter.",
+                    "answers": [
+                      "has been taken",
+                      "was taken",
+                      "took"
+                    ],
+                    "subContentId": "8c467c01-13e5-40c3-a10d-1a2fc2dab5a1"
+                  },
+                  {
+                    "question": "Andy has taken photos. - Photos ___ by Andy.",
+                    "answers": [
+                      "has been taken",
+                      "was taken",
+                      "took"
+                    ],
+                    "subContentId": "610a7d54-43e0-4ac9-a973-e12364612a21"
+                  },
+                  {
+                    "question": "William has cleaned the kitchen. - The kitchen ___ by William.",
+                    "answers": [
+                      "has been cleaned",
+                      "was cleaned",
+                      "cleaned"
+                    ],
+                    "subContentId": "a50582e0-b26a-42d6-ab0a-b86d6547bdcb"
+                  },
+                  {
+                    "question": "John has closed the window. - The window ___ by John.",
+                    "answers": [
+                      "has been closed",
+                      "was closed",
+                      "closed"
+                    ],
+                    "subContentId": "94cd6890-8cef-46f2-9f3c-9f3cf7b96bd8"
+                  },
+                  {
+                    "question": "Susan has completed the homework. - The homework ___ by Susan.",
+                    "answers": [
+                      "has been completed",
+                      "was completed",
+                      "completed"
+                    ],
+                    "subContentId": "be1c525a-5546-44cf-8468-2ec79f993b33"
+                  },
+                  {
+                    "question": "Frank has packed the bag. - is packed ___ by simple past.",
+                    "answers": [
+                      "has been packed",
+                      "was packed",
+                      "packed"
+                    ],
+                    "subContentId": "97d9cd44-2186-4e3d-a3e3-5a96c5046320"
+                  },
+                  {
+                    "question": "Andrew has understood German. - German ___ by Andrew.",
+                    "answers": [
+                      "has been understood",
+                      "was understood",
+                      "understood"
+                    ],
+                    "subContentId": "144c2931-04b0-45e2-aa12-52b17987c004"
+                  },
+                  {
+                    "question": "Ann has read the book. - The book ___ by Ann.",
+                    "answers": [
+                      "has been read",
+                      "was read",
+                      "read"
+                    ],
+                    "subContentId": "442cb65b-846b-4429-8017-f3a957eb296d"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "passiv"
+              },
+              "subContentId": "67d9d50b-124c-4548-b8f1-8444744b4eca"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 53.57142857142857,
+            "y": 9.411764705882353,
+            "width": 29.76190476190476,
+            "height": 14.117647058823529,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size: 19.5px;\">Past Perfect</span></strong><br>\nGib das richtige Passiv an!</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "790baed1-7497-4ee6-a5ea-ef9ea7183a14"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 53.57142857142857,
+            "y": 28.235294117647058,
+            "width": 42.857142857142854,
+            "height": 56.470588235294116,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Paul had written a letter. - A letter ___ by Paul.",
+                    "answers": [
+                      "had been written",
+                      "has been written",
+                      "wrote"
+                    ],
+                    "subContentId": "e4b0ba5a-f99a-4589-bfbe-d58283d75c39"
+                  },
+                  {
+                    "question": "Mary had played basketball. - Basketball ___ by Mary.",
+                    "answers": [
+                      "had been played",
+                      "has been played",
+                      "played"
+                    ],
+                    "subContentId": "b7bad7ac-b2c2-41ba-b3e4-489b01d17059"
+                  },
+                  {
+                    "question": "Peter had taken photos. - Photos ___ by Peter.",
+                    "answers": [
+                      "had been taken",
+                      "has been taken",
+                      "took"
+                    ],
+                    "subContentId": "f4c43870-977a-4e19-b980-c758581246af"
+                  },
+                  {
+                    "question": "Andy had taken photos. - Photos ___ by Andy.",
+                    "answers": [
+                      "had been taken",
+                      "has been taken",
+                      "took"
+                    ],
+                    "subContentId": "7d4cd9a5-9964-4aa7-97d5-0897a7026fde"
+                  },
+                  {
+                    "question": "William had cleaned the kitchen. - The kitchen ___ by William.",
+                    "answers": [
+                      "had been cleaned",
+                      "has been cleaned",
+                      "cleaned"
+                    ],
+                    "subContentId": "6d994f01-ac5c-42b2-9650-07d7b4a59d0b"
+                  },
+                  {
+                    "question": "John had closed the window. - The window ___ by John.",
+                    "answers": [
+                      "had been closed",
+                      "has been closed",
+                      "closed"
+                    ],
+                    "subContentId": "b6830277-4770-452a-bf42-98b72e86ead4"
+                  },
+                  {
+                    "question": "Susan had completed the homework. - The homework ___ by Susan.",
+                    "answers": [
+                      "had been completed",
+                      "has been completed",
+                      "completed"
+                    ],
+                    "subContentId": "d5e02446-dc47-471e-8eb2-8dc5fe26a46c"
+                  },
+                  {
+                    "question": "Frank had packed the bag. - was packed ___ by present perfect.",
+                    "answers": [
+                      "had been packed",
+                      "has been packed",
+                      "packed"
+                    ],
+                    "subContentId": "e5da1d7d-4d70-4e8c-ba66-a9e6a4276687"
+                  },
+                  {
+                    "question": "Andrew had understood German. - German ___ by Andrew.",
+                    "answers": [
+                      "had been understood",
+                      "has been understood",
+                      "understood"
+                    ],
+                    "subContentId": "e65956af-7da1-455e-a530-318752ddb72c"
+                  },
+                  {
+                    "question": "Ann had read the book. - The book ___ by Ann.",
+                    "answers": [
+                      "had been read",
+                      "has been read",
+                      "read"
+                    ],
+                    "subContentId": "ad323cb8-b679-45a3-8699-e5c6d5706803"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "passiv"
+              },
+              "subContentId": "195a6bcc-65b7-4430-94c6-0f52cf557ee2"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.380952380952381,
+            "y": 9.411764705882353,
+            "width": 29.76190476190476,
+            "height": 14.117647058823529,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size: 19.5px;\">Will Future</span></strong><br>\nGib das richtige Passiv an!</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "00d9a1b9-e250-4deb-8aa4-d85e9e92217a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.380952380952381,
+            "y": 28.235294117647058,
+            "width": 42.857142857142854,
+            "height": 56.470588235294116,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Paul will write a letter. - A letter ___ by Paul.",
+                    "answers": [
+                      "will be written",
+                      "has been written",
+                      "wrote"
+                    ],
+                    "subContentId": "a541b556-943e-414c-9b4e-c1af9ac8818e"
+                  },
+                  {
+                    "question": "Mary will play basketball. - Basketball ___ by Mary.",
+                    "answers": [
+                      "will be played",
+                      "has been played",
+                      "played"
+                    ],
+                    "subContentId": "bcda1c72-4a34-4766-a3ab-f09f2aabf218"
+                  },
+                  {
+                    "question": "Peter will take photos. - Photos ___ by Peter.",
+                    "answers": [
+                      "will be taken",
+                      "has been taken",
+                      "took"
+                    ],
+                    "subContentId": "9588d428-610b-4508-8679-a51172256020"
+                  },
+                  {
+                    "question": "Andy will take photos. - Photos ___ by Andy.",
+                    "answers": [
+                      "will be taken",
+                      "has been taken",
+                      "took"
+                    ],
+                    "subContentId": "9d35b059-2435-430a-935d-8523c43f1f03"
+                  },
+                  {
+                    "question": "William will clean the kitchen. - The kitchen ___ by William.",
+                    "answers": [
+                      "will be cleaned",
+                      "has been cleaned",
+                      "cleaned"
+                    ],
+                    "subContentId": "d298bc5a-31dd-42f8-992b-cbc50c7a06cb"
+                  },
+                  {
+                    "question": "John will close the window. - The window ___ by John.",
+                    "answers": [
+                      "will be closed",
+                      "has been closed",
+                      "closed"
+                    ],
+                    "subContentId": "e8df494e-73f2-4230-b121-942b14371d2d"
+                  },
+                  {
+                    "question": "Susan will complete the homework. - The homework ___ by Susan.",
+                    "answers": [
+                      "will be completed",
+                      "has been completed",
+                      "completed"
+                    ],
+                    "subContentId": "3c7902fd-5904-4b86-844c-0ad3dee72874"
+                  },
+                  {
+                    "question": "Frank will pack the bag. - has been packed ___ by past perfect.",
+                    "answers": [
+                      "will be packed",
+                      "has been packed",
+                      "packed"
+                    ],
+                    "subContentId": "e423c33d-b92f-4f75-b3f4-782d535e24b1"
+                  },
+                  {
+                    "question": "Andrew will understand German. - German ___ by Andrew.",
+                    "answers": [
+                      "will be understood",
+                      "has been understood",
+                      "understood"
+                    ],
+                    "subContentId": "88c3f0f2-ee51-4be4-81b3-7460d27afe82"
+                  },
+                  {
+                    "question": "Ann will read the book. - The book ___ by Ann.",
+                    "answers": [
+                      "will be read",
+                      "has been read",
+                      "read"
+                    ],
+                    "subContentId": "8cad6064-6288-4c43-a96f-26c814a7e5b6"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "passiv"
+              },
+              "subContentId": "67d9d50b-124c-4548-b8f1-8444744b4eca"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 53.57142857142857,
+            "y": 9.411764705882353,
+            "width": 29.76190476190476,
+            "height": 14.117647058823529,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size: 19.5px;\">Modal Verb Can</span></strong><br>\nGib das richtige Passiv an!</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "790baed1-7497-4ee6-a5ea-ef9ea7183a14"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 53.57142857142857,
+            "y": 28.235294117647058,
+            "width": 42.857142857142854,
+            "height": 56.470588235294116,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Paul can write a letter. - A letter ___ by Paul.",
+                    "answers": [
+                      "<p>can be written</p>\n",
+                      "<p>can written</p>\n",
+                      "<p>is can written</p>\n"
+                    ],
+                    "subContentId": "a99d86d6-a989-4730-b692-f01d2d0481de"
+                  },
+                  {
+                    "question": "Mary can play basketball. - Basketball ___ by Mary.",
+                    "answers": [
+                      "<p>can be played</p>\n",
+                      "<p>can played</p>\n",
+                      "<p>is can played</p>\n"
+                    ],
+                    "subContentId": "be5a3c35-1928-48e4-b9df-92782df47724"
+                  },
+                  {
+                    "question": "Peter can take photos. - Photos ___ by Peter.",
+                    "answers": [
+                      "<p>can be taken</p>\n",
+                      "<p>can taken</p>\n",
+                      "<p>is can taken</p>\n"
+                    ],
+                    "subContentId": "95fad764-5a39-4d5a-aa12-3f4b9dedc6cd"
+                  },
+                  {
+                    "question": "Andy can take photos. - Photos ___ by Andy.",
+                    "answers": [
+                      "<p>can be taken</p>\n",
+                      "<p>can taken</p>\n",
+                      "<p>is can taken</p>\n"
+                    ],
+                    "subContentId": "87078969-6f63-40db-be8f-44daf40f4ec8"
+                  },
+                  {
+                    "question": "William can clean the kitchen. - The kitchen ___ by William.",
+                    "answers": [
+                      "<p>can be cleaned</p>\n",
+                      "<p>can cleaned</p>\n",
+                      "<p>is can cleaned</p>\n"
+                    ],
+                    "subContentId": "be5a0331-48a4-483d-a223-ecc72b915855"
+                  },
+                  {
+                    "question": "John can close the window. - The window ___ by John.",
+                    "answers": [
+                      "<p>can be closed</p>\n",
+                      "<p>can closed</p>\n",
+                      "<p>is can closed</p>\n"
+                    ],
+                    "subContentId": "2eb1dc9f-63aa-4dfd-95e6-fc422d0ddfb7"
+                  },
+                  {
+                    "question": "Susan can complete the homework. - The homework ___ by Susan.",
+                    "answers": [
+                      "<p>can be completed</p>\n",
+                      "<p>can completed</p>\n",
+                      "<p>is can completed</p>\n"
+                    ],
+                    "subContentId": "980d224f-847f-4ab5-bf6d-a98491ce5021"
+                  },
+                  {
+                    "question": "<p>Frank can pack the bag. – The bag ___ by Frank.</p>\n",
+                    "answers": [
+                      "<p>can be packed</p>\n",
+                      "<p>can packed</p>\n",
+                      "<p>is can packed</p>\n"
+                    ],
+                    "subContentId": "fa96e947-74fd-41e4-bf94-5cc5cd00b925"
+                  },
+                  {
+                    "question": "Andrew can understand German. - German ___ by Andrew.",
+                    "answers": [
+                      "<p>can be understood</p>\n",
+                      "<p>can understood</p>\n",
+                      "<p>is can understood</p>\n"
+                    ],
+                    "subContentId": "493a1b60-708c-495d-a572-c3dc20e1b5d2"
+                  },
+                  {
+                    "question": "Ann can read the book. - The book ___ by Ann.",
+                    "answers": [
+                      "<p>can be read</p>\n",
+                      "<p>can read</p>\n",
+                      "<p>is can read</p>\n"
+                    ],
+                    "subContentId": "12309653-74c1-4531-add0-833196468334"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "passiv"
+              },
+              "subContentId": "195a6bcc-65b7-4430-94c6-0f52cf557ee2"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.380952380952381,
+            "y": 9.411764705882353,
+            "width": 29.76190476190476,
+            "height": 14.117647058823529,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size: 19.5px;\">Gemischte Aufgaben</span></strong><br>\nGib das richtige Passiv an!</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "00d9a1b9-e250-4deb-8aa4-d85e9e92217a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.380952380952381,
+            "y": 28.235294117647058,
+            "width": 42.857142857142854,
+            "height": 56.470588235294116,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Paul has written a letter. - A letter ___ by Paul.",
+                    "answers": [
+                      "has been written",
+                      "was written",
+                      "wrote"
+                    ],
+                    "subContentId": "370e74ff-6270-4501-874c-7649b7701e22"
+                  },
+                  {
+                    "question": "Peter will take photos. - Photos ___ by Peter.",
+                    "answers": [
+                      "will be taken",
+                      "has been taken",
+                      "took"
+                    ],
+                    "subContentId": "38dfa1bf-342e-4c9b-9a0b-d1a206b7e012"
+                  },
+                  {
+                    "question": "Andrew had understood German. - German ___ by Andrew.",
+                    "answers": [
+                      "had been understood",
+                      "has been understood",
+                      "understood"
+                    ],
+                    "subContentId": "00fd9588-c015-4017-a448-317e6e54827b"
+                  },
+                  {
+                    "question": "Paul will write a letter. - A letter ___ by Paul.",
+                    "answers": [
+                      "will be written",
+                      "has been written",
+                      "wrote"
+                    ],
+                    "subContentId": "e75e98c4-f928-4616-aa59-c16acbaed623"
+                  },
+                  {
+                    "question": "William cleans the kitchen. - The kitchen ___ by William.",
+                    "answers": [
+                      "is cleaned",
+                      "cleaned",
+                      "was cleaned"
+                    ],
+                    "subContentId": "4a7026b2-a2f5-4174-9dbf-7e714948af9e"
+                  },
+                  {
+                    "question": "Mary played basketball. - Basketball ___ by Mary.",
+                    "answers": [
+                      "was played",
+                      "is played",
+                      "played"
+                    ],
+                    "subContentId": "fea435e2-eff0-4581-b9aa-5ade15f36e9f"
+                  },
+                  {
+                    "question": "Ann has read the book. - The book ___ by Ann.",
+                    "answers": [
+                      "has been read",
+                      "was read",
+                      "read"
+                    ],
+                    "subContentId": "61c96467-fd1d-4a3e-ac56-2582c9d34030"
+                  },
+                  {
+                    "question": "Frank packs the bag. - The bag ___ by Frank.",
+                    "answers": [
+                      "is packed",
+                      "packed",
+                      "was packed"
+                    ],
+                    "subContentId": "cc623bc0-f0cc-436c-86c5-06447925bd2c"
+                  },
+                  {
+                    "question": "John closed the window. - The window ___ by John.",
+                    "answers": [
+                      "was closed",
+                      "is closed",
+                      "closed"
+                    ],
+                    "subContentId": "3eb31ce4-a79c-4987-bf5d-7b4b21fb6058"
+                  },
+                  {
+                    "question": "Andy has taken photos. - Photos ___ by Andy.",
+                    "answers": [
+                      "has been taken",
+                      "was taken",
+                      "took"
+                    ],
+                    "subContentId": "03729a25-2412-4c3a-9fdf-531cf3c1d2d0"
+                  },
+                  {
+                    "question": "Susan has completed the homework. - The homework ___ by Susan.",
+                    "answers": [
+                      "has been completed",
+                      "was completed",
+                      "completed"
+                    ],
+                    "subContentId": "3c038947-dba2-485e-a370-4a5f33448e9e"
+                  },
+                  {
+                    "question": "Ann will read the book. - The book ___ by Ann.",
+                    "answers": [
+                      "will be read",
+                      "has been read",
+                      "read"
+                    ],
+                    "subContentId": "d8675be7-9e47-4e9b-aa96-eb003275bd25"
+                  },
+                  {
+                    "question": "Ann read the book. - The book ___ by Ann.",
+                    "answers": [
+                      "was read",
+                      "is read",
+                      "read"
+                    ],
+                    "subContentId": "71278af8-801b-4c2d-9334-c141a5b06362"
+                  },
+                  {
+                    "question": "William has cleaned the kitchen. - The kitchen ___ by William.",
+                    "answers": [
+                      "has been cleaned",
+                      "was cleaned",
+                      "cleaned"
+                    ],
+                    "subContentId": "81fc5ff1-478f-4a86-bddf-4acb34ef190a"
+                  },
+                  {
+                    "question": "Peter took photos. - Photos ___ by Peter.",
+                    "answers": [
+                      "was taken",
+                      "is taken",
+                      "took"
+                    ],
+                    "subContentId": "d9cba61f-24b5-4895-9d3a-32016304b4af"
+                  },
+                  {
+                    "question": "John closes the window. - The window ___ by John.",
+                    "answers": [
+                      "is closed",
+                      "closed",
+                      "was closed"
+                    ],
+                    "subContentId": "05ad67ff-7c0c-47bb-8783-d98b71537a14"
+                  },
+                  {
+                    "question": "Frank will pack the bag. - has been packed ___ by past perfect.",
+                    "answers": [
+                      "will be packed",
+                      "has been packed",
+                      "packed"
+                    ],
+                    "subContentId": "df751540-4fdf-4d25-a030-20fd4f54c5b7"
+                  },
+                  {
+                    "question": "Ann had read the book. - The book ___ by Ann.",
+                    "answers": [
+                      "had been read",
+                      "has been read",
+                      "read"
+                    ],
+                    "subContentId": "af3355d3-fc8d-47da-b04a-28a4bf241d45"
+                  },
+                  {
+                    "question": "Andy will take photos. - Photos ___ by Andy.",
+                    "answers": [
+                      "will be taken",
+                      "has been taken",
+                      "took"
+                    ],
+                    "subContentId": "ea0285a6-47d1-4f4a-9f76-4812f20c0e5b"
+                  },
+                  {
+                    "question": "Susan had completed the homework. - The homework ___ by Susan.",
+                    "answers": [
+                      "had been completed",
+                      "has been completed",
+                      "completed"
+                    ],
+                    "subContentId": "97c1f824-4f6b-4bea-aac5-22833965a055"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "passiv"
+              },
+              "subContentId": "67d9d50b-124c-4548-b8f1-8444744b4eca"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 53.57142857142857,
+            "y": 9.411764705882353,
+            "width": 29.76190476190476,
+            "height": 14.117647058823529,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size: 19.5px;\">Gemischte Aufgaben</span></strong><br>\nGib das richtige Passiv an!</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "790baed1-7497-4ee6-a5ea-ef9ea7183a14"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 53.57142857142857,
+            "y": 28.235294117647058,
+            "width": 42.857142857142854,
+            "height": 56.470588235294116,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Paul had written a letter. - A letter ___ by Paul.",
+                    "answers": [
+                      "had been written",
+                      "has been written",
+                      "wrote"
+                    ],
+                    "subContentId": "7724cdbd-4f04-4de7-8a87-490b439c0d1c"
+                  },
+                  {
+                    "question": "Peter takes photos. - Photos ___ by Peter.",
+                    "answers": [
+                      "is taken",
+                      "took",
+                      "was taken"
+                    ],
+                    "subContentId": "9354a416-56f8-4cd8-8274-88efcd25f86e"
+                  },
+                  {
+                    "question": "Andrew will understand German. - German ___ by Andrew.",
+                    "answers": [
+                      "will be understood",
+                      "has been understood",
+                      "understood"
+                    ],
+                    "subContentId": "179ef105-87f3-47fa-8acb-cf25feddf70e"
+                  },
+                  {
+                    "question": "Susan will complete the homework. - The homework ___ by Susan.",
+                    "answers": [
+                      "will be completed",
+                      "has been completed",
+                      "completed"
+                    ],
+                    "subContentId": "55f7c3c2-d97d-45c0-9af7-aefbddb47ab0"
+                  },
+                  {
+                    "question": "William will clean the kitchen. - The kitchen ___ by William.",
+                    "answers": [
+                      "will be cleaned",
+                      "has been cleaned",
+                      "cleaned"
+                    ],
+                    "subContentId": "a3fdebf2-9cec-4aca-aab8-b6c991952349"
+                  },
+                  {
+                    "question": "Frank packed the bag. - packed ___ by simple present.",
+                    "answers": [
+                      "was packed",
+                      "is packed",
+                      "packed"
+                    ],
+                    "subContentId": "9d4a3df2-d4f6-4093-bf7f-689b183d3d6d"
+                  },
+                  {
+                    "question": "Ann reads the book. - The book ___ by Ann.",
+                    "answers": [
+                      "is read",
+                      "read",
+                      "was read"
+                    ],
+                    "subContentId": "1d04ffd7-0ff7-4651-8599-fcfade21cd14"
+                  },
+                  {
+                    "question": "Andy took photos. - Photos ___ by Andy.",
+                    "answers": [
+                      "was taken",
+                      "is taken",
+                      "took"
+                    ],
+                    "subContentId": "25732e79-bf1c-43bd-8365-1825945a7ab8"
+                  },
+                  {
+                    "question": "Paul wrote a letter. - A letter ___ by Paul.",
+                    "answers": [
+                      "was written",
+                      "is written",
+                      "wrote"
+                    ],
+                    "subContentId": "43153777-68c4-49bd-9b41-2ca6ecfc37cb"
+                  },
+                  {
+                    "question": "Mary had played basketball. - Basketball ___ by Mary.",
+                    "answers": [
+                      "had been played",
+                      "has been played",
+                      "played"
+                    ],
+                    "subContentId": "56a809f4-10b5-4ea5-a058-f8b4a97eb59f"
+                  },
+                  {
+                    "question": "Frank had packed the bag. - was packed ___ by present perfect.",
+                    "answers": [
+                      "had been packed",
+                      "has been packed",
+                      "packed"
+                    ],
+                    "subContentId": "b8628380-feb5-4529-9428-71863f57297a"
+                  },
+                  {
+                    "question": "Susan completed the homework. - The homework ___ by Susan.",
+                    "answers": [
+                      "was completed",
+                      "is completed",
+                      "completed"
+                    ],
+                    "subContentId": "8bed0cb3-7254-4eba-8040-b93ff452e394"
+                  },
+                  {
+                    "question": "John will close the window. - The window ___ by John.",
+                    "answers": [
+                      "will be closed",
+                      "has been closed",
+                      "closed"
+                    ],
+                    "subContentId": "d29aa885-99d7-4bc4-ac06-15c9ed243c50"
+                  },
+                  {
+                    "question": "Frank has packed the bag. - is packed ___ by simple past.",
+                    "answers": [
+                      "has been packed",
+                      "was packed",
+                      "packed"
+                    ],
+                    "subContentId": "3f23b1ea-af99-4459-9e3d-cfc422bf5723"
+                  },
+                  {
+                    "question": "Peter had taken photos. - Photos ___ by Peter.",
+                    "answers": [
+                      "had been taken",
+                      "has been taken",
+                      "took"
+                    ],
+                    "subContentId": "505175c0-7e4d-493a-8333-87429388a3a0"
+                  },
+                  {
+                    "question": "Susan completes the homework. - The homework ___ by Susan.",
+                    "answers": [
+                      "is completed",
+                      "completed",
+                      "was completed"
+                    ],
+                    "subContentId": "c1da4c7f-e062-4959-8485-fcc172249447"
+                  },
+                  {
+                    "question": "William had cleaned the kitchen. - The kitchen ___ by William.",
+                    "answers": [
+                      "had been cleaned",
+                      "has been cleaned",
+                      "cleaned"
+                    ],
+                    "subContentId": "b889d3a8-fdd6-4bf5-a678-6b32370e5a11"
+                  },
+                  {
+                    "question": "Mary will play basketball. - Basketball ___ by Mary.",
+                    "answers": [
+                      "will be played",
+                      "has been played",
+                      "played"
+                    ],
+                    "subContentId": "db46ec46-3e64-4ad8-b6f4-08864cf75efb"
+                  },
+                  {
+                    "question": "Mary has played basketball. - Basketball ___ by Mary.",
+                    "answers": [
+                      "has been played",
+                      "was played",
+                      "played"
+                    ],
+                    "subContentId": "fccc2b01-6aea-4182-8844-3018cc9dc534"
+                  },
+                  {
+                    "question": "Andrew has understood German. - German ___ by Andrew.",
+                    "answers": [
+                      "has been understood",
+                      "was understood",
+                      "understood"
+                    ],
+                    "subContentId": "1d980b17-71e1-4b59-a09b-30eb2ba57267"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "passiv"
+              },
+              "subContentId": "195a6bcc-65b7-4430-94c6-0f52cf557ee2"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.380952380952381,
+            "y": 9.419105882352941,
+            "width": 41.666666666666664,
+            "height": 14.117647058823529,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size: 19.5px;\">Verschiedene Zeitformen</span></strong><br>\nIn welcher Zeitform steht dieser passive Satz?</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "00d9a1b9-e250-4deb-8aa4-d85e9e92217a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.380952380952381,
+            "y": 28.264705882352942,
+            "width": 89.28571428571428,
+            "height": 56.470588235294116,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "<p>German had been understood by Andrew.</p>\n",
+                    "answers": [
+                      "<p>past perfect</p>\n",
+                      "<p>simple present</p>\n",
+                      "<p>simple past</p>\n",
+                      "<p>present perfect</p>\n",
+                      "<p>will future</p>\n"
+                    ],
+                    "subContentId": "8c4ec75c-65e9-46a2-9647-8fe9019b550f"
+                  },
+                  {
+                    "question": "<p>A letter will be written by Paul.</p>\n",
+                    "answers": [
+                      "<p>will future</p>\n",
+                      "<p>simple present</p>\n",
+                      "<p>simple past</p>\n",
+                      "<p>present perfect</p>\n",
+                      "<p>past perfect</p>\n"
+                    ],
+                    "subContentId": "ec6c83a2-49d7-48ea-9e62-1c8b233acbbb"
+                  },
+                  {
+                    "question": "<p>The kitchen is cleaned by William.</p>\n",
+                    "answers": [
+                      "<p>simple present</p>\n",
+                      "<p>simple past</p>\n",
+                      "<p>present perfect</p>\n",
+                      "<p>past perfect</p>\n",
+                      "<p>will future</p>\n"
+                    ],
+                    "subContentId": "21900129-e00f-4495-8777-ab6c5c1536dc"
+                  },
+                  {
+                    "question": "<p>Basketball was played by Mary.</p>\n",
+                    "answers": [
+                      "<p>simple past</p>\n",
+                      "<p>simple present</p>\n",
+                      "<p>present perfect</p>\n",
+                      "<p>past perfect</p>\n",
+                      "<p>will future</p>\n"
+                    ],
+                    "subContentId": "4a91f6f9-5db6-459c-b4c7-93c7144c7ca4"
+                  },
+                  {
+                    "question": "<p>The book has been read by Ann.</p>\n",
+                    "answers": [
+                      "<p>present perfect</p>\n",
+                      "<p>simple present</p>\n",
+                      "<p>simple past</p>\n",
+                      "<p>past perfect</p>\n",
+                      "<p>will future</p>\n"
+                    ],
+                    "subContentId": "401ba33b-fa16-4197-926a-e478f44643ee"
+                  },
+                  {
+                    "question": "<p>The bag is packed by Frank.</p>\n",
+                    "answers": [
+                      "<p>simple present</p>\n",
+                      "<p>simple past</p>\n",
+                      "<p>present perfect</p>\n",
+                      "<p>past perfect</p>\n",
+                      "<p>will future</p>\n"
+                    ],
+                    "subContentId": "929c49b3-e5de-4001-9661-e44b77a71c06"
+                  },
+                  {
+                    "question": "<p>The window was closed by John.</p>\n",
+                    "answers": [
+                      "<p>simple past</p>\n",
+                      "<p>simple present</p>\n",
+                      "<p>present perfect</p>\n",
+                      "<p>past perfect</p>\n",
+                      "<p>will future</p>\n"
+                    ],
+                    "subContentId": "162a4b9d-326a-4906-be03-ee25a9abbde7"
+                  },
+                  {
+                    "question": "<p>Photos have been taken by Andy.</p>\n",
+                    "answers": [
+                      "<p>present perfect</p>\n",
+                      "<p>simple present</p>\n",
+                      "<p>simple past</p>\n",
+                      "<p>past perfect</p>\n",
+                      "<p>will future</p>\n"
+                    ],
+                    "subContentId": "64c9d91a-06cf-493d-9df7-d2e5c737248c"
+                  },
+                  {
+                    "question": "<p>The homework has been completed by Susan.</p>\n",
+                    "answers": [
+                      "<p>present perfect</p>\n",
+                      "<p>simple present</p>\n",
+                      "<p>simple past</p>\n",
+                      "<p>past perfect</p>\n",
+                      "<p>will future</p>\n"
+                    ],
+                    "subContentId": "804e59c1-054b-4270-996a-4817b737446f"
+                  },
+                  {
+                    "question": "<p>The book will be read by Ann.</p>\n",
+                    "answers": [
+                      "<p>will future</p>\n",
+                      "<p>simple present</p>\n",
+                      "<p>simple past</p>\n",
+                      "<p>present perfect</p>\n",
+                      "<p>past perfect</p>\n"
+                    ],
+                    "subContentId": "2ab6ca10-3277-4e62-a76f-acaafd59a31f"
+                  },
+                  {
+                    "question": "<p>The book was read by Ann.</p>\n",
+                    "answers": [
+                      "<p>simple past</p>\n",
+                      "<p>simple present</p>\n",
+                      "<p>present perfect</p>\n",
+                      "<p>past perfect</p>\n",
+                      "<p>will future</p>\n"
+                    ],
+                    "subContentId": "29e8ff05-3225-48ce-a548-f69a591a12bf"
+                  },
+                  {
+                    "question": "<p>The kitchen has been cleaned by William.</p>\n",
+                    "answers": [
+                      "<p>present perfect</p>\n",
+                      "<p>simple present</p>\n",
+                      "<p>simple past</p>\n",
+                      "<p>past perfect</p>\n",
+                      "<p>will future</p>\n"
+                    ],
+                    "subContentId": "6b64d761-26e4-4536-ae79-372cd8bdefea"
+                  },
+                  {
+                    "question": "<p>Photos were taken by Peter.</p>\n",
+                    "answers": [
+                      "<p>simple past</p>\n",
+                      "<p>simple present</p>\n",
+                      "<p>present perfect</p>\n",
+                      "<p>past perfect</p>\n",
+                      "<p>will future</p>\n"
+                    ],
+                    "subContentId": "4d1a6d27-8bfc-4845-91d4-f89e67751578"
+                  },
+                  {
+                    "question": "<p>The window is closed by John.</p>\n",
+                    "answers": [
+                      "<p>simple present</p>\n",
+                      "<p>simple past</p>\n",
+                      "<p>present perfect</p>\n",
+                      "<p>past perfect</p>\n",
+                      "<p>will future</p>\n"
+                    ],
+                    "subContentId": "c23c2247-faf3-4bab-b0f6-76db19453bc4"
+                  },
+                  {
+                    "question": "<p>The bag will be packed by Frank.</p>\n",
+                    "answers": [
+                      "<p>will future</p>\n",
+                      "<p>simple present</p>\n",
+                      "<p>simple past</p>\n",
+                      "<p>present perfect</p>\n",
+                      "<p>past perfect</p>\n"
+                    ],
+                    "subContentId": "2b6d7c6a-a82c-449c-8fba-2b01cb748d82"
+                  },
+                  {
+                    "question": "<p>The book had been read by Ann.</p>\n",
+                    "answers": [
+                      "<p>past perfect</p>\n",
+                      "<p>simple present</p>\n",
+                      "<p>simple past</p>\n",
+                      "<p>present perfect</p>\n",
+                      "<p>will future</p>\n"
+                    ],
+                    "subContentId": "292b8077-44ef-41be-9d77-be7759fd8b0f"
+                  },
+                  {
+                    "question": "<p>Photos will be taken by Andy.</p>\n",
+                    "answers": [
+                      "<p>will future</p>\n",
+                      "<p>simple present</p>\n",
+                      "<p>simple past</p>\n",
+                      "<p>present perfect</p>\n",
+                      "<p>past perfect</p>\n"
+                    ],
+                    "subContentId": "81492957-979e-4210-a4df-30b3acbdea9c"
+                  },
+                  {
+                    "question": "<p>The homework had been completed by Susan.</p>\n",
+                    "answers": [
+                      "<p>past perfect</p>\n",
+                      "<p>simple present</p>\n",
+                      "<p>simple past</p>\n",
+                      "<p>present perfect</p>\n",
+                      "<p>will future</p>\n"
+                    ],
+                    "subContentId": "893b8995-c602-4a03-85db-69d817eb7144"
+                  },
+                  {
+                    "question": "<p>A letter had been written by Paul.</p>\n",
+                    "answers": [
+                      "<p>past perfect</p>\n",
+                      "<p>simple present</p>\n",
+                      "<p>simple past</p>\n",
+                      "<p>present perfect</p>\n",
+                      "<p>will future</p>\n"
+                    ],
+                    "subContentId": "1a6005e1-f8ab-46c5-91f5-bf2b88c0aa7c"
+                  },
+                  {
+                    "question": "<p>Photos are taken by Peter.</p>\n",
+                    "answers": [
+                      "<p>simple present</p>\n",
+                      "<p>simple past</p>\n",
+                      "<p>present perfect</p>\n",
+                      "<p>past perfect</p>\n",
+                      "<p>will future</p>\n"
+                    ],
+                    "subContentId": "b731134c-272c-4444-bd93-3ecd127df658"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Zeitform erkennen"
+              },
+              "subContentId": "67d9d50b-124c-4548-b8f1-8444744b4eca"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 2.380952380952381,
+            "y": 9.419105882352941,
+            "width": 41.666666666666664,
+            "height": 14.117647058823529,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size: 19.5px;\">Verschiedene Zeitformen</span></strong><br>\nEin Satz - verschiedene Zeiten</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "48f535d4-37b6-4e06-b596-8e2b180c92c4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.380952380952381,
+            "y": 23.53044332210999,
+            "width": 78.57142857142857,
+            "height": 76.47058823529412,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "Ziehe die Wörter in die richtigen Felder!",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Paul writes a letter. - A letter *is written* by Paul.\nPaul wrote a letter. - A letter *was written* by Paul.\nPaul has written a letter. - A letter *has been written* by Paul.\nPaul had written a letter. - A letter *had been written* by Paul.\nPaul will write a letter. - A letter *will be written* by Paul.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "c148c80a-279d-49c8-ac40-0323cfe573b3",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "ein Satz - viele Zeiten"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 2.380952380952381,
+            "y": 9.419105882352941,
+            "width": 41.666666666666664,
+            "height": 14.117647058823529,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size: 19.5px;\">Verschiedene Zeitformen</span></strong><br>\nEin Satz - verschiedene Zeiten</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "48f535d4-37b6-4e06-b596-8e2b180c92c4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.380952380952381,
+            "y": 23.53044332210999,
+            "width": 78.57142857142857,
+            "height": 76.47058823529412,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "Ziehe die Wörter in die richtigen Felder!",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Mary plays basketball. - Basketball *is played* by Mary.\nMary played basketball. - Basketball *was played* by Mary.\nMary has played basketball. - Basketball *has been played* by Mary.\nMary had played basketball. - Basketball *had been played* by Mary.\nMary will play basketball. - Basketball *will be played* by Mary.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "c148c80a-279d-49c8-ac40-0323cfe573b3",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "ein Satz - viele Zeiten"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 2.380952380952381,
+            "y": 9.419105882352941,
+            "width": 41.666666666666664,
+            "height": 14.117647058823529,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size: 19.5px;\">Verschiedene Zeitformen</span></strong><br>\nEin Satz - verschiedene Zeiten</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "48f535d4-37b6-4e06-b596-8e2b180c92c4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.380952380952381,
+            "y": 25.941176470588236,
+            "width": 64.28571428571428,
+            "height": 74.11764705882354,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p>Trage die fehlenden Wörter ein.</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>Peter takes photos. - Photos *is taken* by Peter.</p>\n\n<p>Peter took photos. - Photos *was taken* by Peter.</p>\n\n<p>Peter has taken photos. - Photos *has been taken* by Peter.</p>\n\n<p>Peter had taken photos. - Photos *had been taken* by Peter.</p>\n\n<p>Peter will take photos. - Photos *will be taken* by Peter.</p>\n"
+                ],
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv"
+              },
+              "subContentId": "3d22c831-bf64-4ba7-80bf-da35a8254e31",
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "verschiedene Zeitformen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 2.380952380952381,
+            "y": 9.419105882352941,
+            "width": 41.666666666666664,
+            "height": 14.117647058823529,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size: 19.5px;\">Verschiedene Zeitformen</span></strong><br>\nEin Satz - verschiedene Zeiten</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "48f535d4-37b6-4e06-b596-8e2b180c92c4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.380952380952381,
+            "y": 25.883838383838384,
+            "width": 64.28571428571428,
+            "height": 74.11764705882354,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p>Trage die fehlenden Wörter ein.</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>William cleans the kitchen. - The kitchen *is cleaned* by William.</p>\n\n<p>William cleaned the kitchen. - The kitchen *was cleaned* by William.</p>\n\n<p>William has cleaned the kitchen. - The kitchen *has been cleaned* by William.</p>\n\n<p>William had cleaned the kitchen. - The kitchen *had been cleaned* by William.</p>\n\n<p>William will clean the kitchen. - The kitchen *will be cleaned* by William.</p>\n"
+                ],
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv"
+              },
+              "subContentId": "3d22c831-bf64-4ba7-80bf-da35a8254e31",
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "verschiedene Zeitformen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

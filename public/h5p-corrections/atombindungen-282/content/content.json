@@ -1,0 +1,717 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 65.359477124183,
+            "y": 68.81720430107525,
+            "width": 29.411764705882355,
+            "height": 21.50537634408602,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgb(138, 138, 138)",
+                  "borderWidth": "3",
+                  "borderStyle": "solid",
+                  "borderColor": "#000",
+                  "borderRadius": "0"
+                },
+                "type": "rectangle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              },
+              "subContentId": "6d9af172-784a-4037-a17f-2d1ad562dcdd"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 66.44880174291939,
+            "y": 75.26881720430107,
+            "width": 26.143790849673202,
+            "height": 10.75268817204301,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:center;\"><span style=\"font-size:1.75em;\"><strong>ZUM VIDEO</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "43ec931d-83ac-491b-8091-28e55ae108ad"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 65.359477124183,
+            "y": 68.81720430107526,
+            "width": 29.193899782135077,
+            "height": 21.50537634408602,
+            "goToSlide": 2,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "title": "ZUM VIDEO"
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 8.607074154247377,
+            "width": 90.41394335511983,
+            "height": 51.642444925484256,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2><span style=\"font-size:1.5em;\"><strong>Atombindungen</strong></span></h2><p>Elektronenpaarbindung</p><p>Ionenbindung</p><p>metallische Bindung</p>"
+              },
+              "subContentId": "03b3c57b-2ce5-4109-aebe-c3beca456164",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/dy6pf7VpvCw",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "4f6ae1c9-5243-4550-a134-eef9c7c891c3",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.5203180212014136,
+            "y": 24.562937062937063,
+            "width": 91.87279151943463,
+            "height": 62.93706293706294,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Was ist ein \"idealer Zustand\" für Atome?",
+                    "answers": [
+                      "Die äußerste Schale ist vollständig mit Elektronen besetzt.",
+                      "Das Atom hat möglichst viele Elektronen.",
+                      "Das Atom hat möglichst wenige Elektronen."
+                    ],
+                    "subContentId": "66158827-6358-44fa-96bc-6324b05fa84e"
+                  },
+                  {
+                    "question": "Welche Elemente haben von Natur aus diesen \"idealen Zustand\"?",
+                    "answers": [
+                      "Edelgase",
+                      "Nichtmetalle",
+                      "Metalle"
+                    ],
+                    "subContentId": "6b7d5bb9-4d31-47f4-af81-82d6f5d5d13d"
+                  },
+                  {
+                    "question": "Wie heißen die Elektronen, die bei einer Atombindung eine wichtige Rolle spielen?",
+                    "answers": [
+                      "Valenzelektronen",
+                      "Voltelektronen",
+                      "Volenzelektronen"
+                    ],
+                    "subContentId": "4f9f2751-6bb7-4c68-978f-f5c1a99992ce"
+                  },
+                  {
+                    "question": "Was sind Valenzelektronen?",
+                    "answers": [
+                      "Elektronen  der äußersten Schale",
+                      "Elektronen der innersten Schale",
+                      "Elektronen der mittleren Schale"
+                    ],
+                    "subContentId": "a41bef0f-3739-44a2-a499-5759cdee1cbd"
+                  },
+                  {
+                    "question": "Wie verbinden sich Atome bei der Elektronenpaarbindung?",
+                    "answers": [
+                      "Atome teilen sich Elektronen.",
+                      "Atome geben Elektronen ab oder nehmen Elektronen auf.",
+                      "Atome geben Elektronen ab, die dann das sogenannte \"Elektronengas\" bilden."
+                    ],
+                    "subContentId": "750341ef-5054-4c0a-8644-99843bc4f7d9"
+                  },
+                  {
+                    "question": "<p>Was hält ein Ionengitter zusammen?</p>\n",
+                    "answers": [
+                      "<p>Die Anziehung zwischen positiv und negativ geladenen Ionen.</p>\n",
+                      "<p>Gemeinsam genutzte Elektronenpaare zwischen allen Nachbarn.</p>\n",
+                      "<p>Die Anziehung zwischen gleich geladenen Ionen.</p>\n"
+                    ],
+                    "subContentId": "cebf8c89-cff5-44d7-9080-6a365c5efae4"
+                  },
+                  {
+                    "question": "Wie verbinden sich Atome bei der metallischen Bindung?",
+                    "answers": [
+                      "Atome geben Elektronen ab, die dann das sogenannte \"Elektronengas\" bilden.",
+                      "Atome geben Elektronen ab oder nehmen Elektronen auf.",
+                      "Atome teilen sich Elektronen."
+                    ],
+                    "subContentId": "e88c12d6-9b0a-4a58-9bdf-0768ccfa3213"
+                  },
+                  {
+                    "question": "<p>Was sind Ionen?</p>\n",
+                    "answers": [
+                      "<p>Elektrisch geladene Atome oder Atomgruppen.</p>\n",
+                      "<p>Ungeladene Atome.</p>\n",
+                      "<p>Einzelne Elektronen.</p>\n"
+                    ],
+                    "subContentId": "4a84704f-7371-4cb3-9af7-0647cf966405"
+                  },
+                  {
+                    "question": "<p>Welche Partner bilden bei Kochsalz typischerweise die Ionen?</p>\n",
+                    "answers": [
+                      "<p>Ein Metall (Natrium) und ein Nichtmetall (Chlor).</p>\n",
+                      "<p>Zwei Edelgase.</p>\n",
+                      "<p>Zwei Metalle.</p>\n"
+                    ],
+                    "subContentId": "037180be-694e-4805-9043-a33716b69589"
+                  },
+                  {
+                    "question": "Nenne ein Beispiel für eine Elekronenpaarbindung!",
+                    "answers": [
+                      "Wasser",
+                      "Salz",
+                      "Gold"
+                    ],
+                    "subContentId": "48fcbde5-ca18-45b8-82a0-b26cc45dca38"
+                  },
+                  {
+                    "question": "Nenne ein Beispiel für eine Ionenbindung!",
+                    "answers": [
+                      "Salz",
+                      "Wasser",
+                      "Gold"
+                    ],
+                    "subContentId": "9cdcbba3-c37d-4dbd-9032-aa1511b04f8c"
+                  },
+                  {
+                    "question": "Nenne ein Beispiel für eine Metallbindung!",
+                    "answers": [
+                      "Gold",
+                      "Salz",
+                      "Wasser"
+                    ],
+                    "subContentId": "42f72419-dc8f-4dd4-91fa-2ab6185dab06"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "396e897c-aaef-41f5-ab9a-8aacb1dd007f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.8695677233429393,
+            "y": 5.71014245014245,
+            "width": 93.65994236311239,
+            "height": 14.245014245014247,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size: 19.5px;\">Beantworte die folgenden Fragen zum Video!</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "4d625dde-906e-4bca-995d-bdda6042e46c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 20.97902097902098,
+            "width": 95.40636042402826,
+            "height": 69.93006993006993,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Wörter in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "In einem Wassermolekül ist ein *Sauerstoffatom* mit zwei *Wasserstoffatomen* verbunden. Zwischen dem Sauerstoffatom und jedem Wasserstoffatom liegt ein gemeinsames *Elektronenpaar*. So entstehen zwei Elektronenpaarbindungen. Nach dem vereinfachten Schalenmodell ist dadurch die äußere *Schale* der beteiligten Atome voll besetzt.",
+                "submitAnswer": "Submit",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "subContentId": "2784fd2c-c9a3-41b2-a814-11541bf7ca09",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Elektronenpaarbindung"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 93.65994236311239,
+            "height": 14.245014245014247,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size: 19.5px;\">Elektronenpaarbindung</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "322055f4-c8a4-4cbc-b45c-8cbf9da6f1dd"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 17.543706293706293,
+            "width": 95.40636042402826,
+            "height": 80.41958041958043,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Wörter in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "In Kochsalz bilden positiv geladene *Natriumionen* und negativ geladene *Chloridionen* ein Gitter. Ein Natriumatom gibt ein Elektron ab und wird dadurch *positiv* geladen. Ein Chloratom nimmt ein Elektron auf und wird dadurch *negativ* geladen. Die Ionen ziehen sich an und bilden einen *Salzkristall*.",
+                "submitAnswer": "Submit",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "subContentId": "2784fd2c-c9a3-41b2-a814-11541bf7ca09",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Ionenbindung"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 93.65994236311239,
+            "height": 14.245014245014247,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size: 19.5px;\">Ionenbindung</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "322055f4-c8a4-4cbc-b45c-8cbf9da6f1dd"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 17.543706293706293,
+            "width": 95.40636042402826,
+            "height": 80.41958041958043,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Wörter in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Im Metall bilden die *positiven* Atomrümpfe ein regelmäßiges *Gitter*. Zwischen ihnen können sich einige äußere *Elektronen* bewegen. Die Anziehung zwischen den negativ geladenen Elektronen und den positiven Atomrümpfen hält das Metall zusammen.",
+                "submitAnswer": "Submit",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "subContentId": "2784fd2c-c9a3-41b2-a814-11541bf7ca09",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Metallische Bindung"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 93.65994236311239,
+            "height": 14.245014245014247,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size: 19.5px;\">Metallische Bindung</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "322055f4-c8a4-4cbc-b45c-8cbf9da6f1dd"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "confirmDialogHeader": "Submit your answers",
+    "confirmDialogText": "This will submit your results, do you want to continue?",
+    "confirmDialogConfirmText": "Submit and see results",
+    "accessibilityProgressBarLabel": "Choose slide to display",
+    "slideshowNavigationLabel": "Slideshow navigation"
+  }
+}

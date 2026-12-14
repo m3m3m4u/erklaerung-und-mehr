@@ -1,0 +1,1199 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 10.75268817204301,
+            "width": 91.83006535947713,
+            "height": 81.72043010752688,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>Prozentsatz berechnen</strong></span></p>\n\n<p><span style=\"font-size:1.5em;\">In dieser Einheit lernst du, was ein Prozentsatz ist und wie du den Satz berechnen kannst.</span></p>\n\n<p><span style=\"font-size:1.5em;\">Wir beginnen mit einem Video. Danach kommen einige Übungen. Alle Informationen, die du dafür brauchst, kommen schon im Video vor. Gehe zum Video zurück, wenn du etwas nicht verstehst!</span></p>\n\n<p><span style=\"font-size:1.5em;\">In dieser Einheit berechnen wir den Prozentsatz mit Hilfe von Brüchen. Du kannst solche Aufgaben aber auch auf verschiedene Arten (direktes Verhältnis, Schlussrechnung, Formel, usw. lösen).</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d5776d74-531a-4417-8402-f5881a74f59a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 5.757550432276657,
+            "y": 0,
+            "width": 90.77809798270893,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/9W4qqhF4aSI",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Erklärvideo: Prozentwert berechnen"
+              },
+              "subContentId": "e5fc7662-38c0-4c65-b685-39009fdafa30"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 5.726844380403459,
+            "y": 11.444586894586891,
+            "width": 92.07492795389048,
+            "height": 14.245014245014247,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:2.25em;\">Welcher Wert entspricht dem Prozentsatz?</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "933fb991-f60d-40ec-a0d9-a5edce8cd1bb"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 5.763688760806916,
+            "y": 28.490028490028493,
+            "width": 90.77809798270893,
+            "height": 51.282051282051285,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Ein Bauer baut auf 40 % seiner Ackerflächen Kartoffeln an, das sind 120 ha. Wie groß ist seine gesamte Ackerfläche?",
+                    "answers": [
+                      "Teil der Ackerfläche (40 %)",
+                      "Ackerfläche für Kartoffeln in ha (120 ha)",
+                      "Größe der gesamten Ackerfläche"
+                    ],
+                    "subContentId": "52ce7511-591d-4bbe-afbd-ba06e8bed5e8"
+                  },
+                  {
+                    "question": "Eine Jeans kostete 70 €. Im Schlussverkauf kostet sie 49 €. Wie viel Prozent des ursprünglichen Preises kostet die Jeans jetzt?",
+                    "answers": [
+                      "neuer Preis in Prozent",
+                      "neuer Preis in Euro (49 €)",
+                      "ursprünglicher Preis (70 €)"
+                    ],
+                    "subContentId": "34131371-c1a8-4518-8387-387d81fabde6"
+                  },
+                  {
+                    "question": "Frau Wagner erhält eine Lohnerhöhung von 180 €. Um Wie viel Prozent verdient sie nun mehr, wenn sie vorher 1200 € verdiente?",
+                    "answers": [
+                      "Lohnerhöhung in Prozent",
+                      "Lohnerhöhung in Euro (180 €)",
+                      "ursprünglicher Lohn (1200 €)"
+                    ],
+                    "subContentId": "807e6495-6e73-4288-b0f9-183a92026edb"
+                  },
+                  {
+                    "question": "Berechne den Preis mit Mehrwertsteuer, wenn der Preis ohne MwSt. 60 € beträgt und die Mehrwertsteuer 20 % hoch ist.",
+                    "answers": [
+                      "Mehrwertsteuer (20 %)",
+                      "Mehrwertsteuer in Euro",
+                      "Preis ohne Mehrwertsteuer (60 €)"
+                    ],
+                    "subContentId": "34d9eba3-2555-4d99-b7c7-c2fcf0749a4a"
+                  },
+                  {
+                    "question": "Auf eine Schule gehen 240 Schüler. 180 davon sind Mädchen. Wie viel Prozent sind das?",
+                    "answers": [
+                      "Anzahl Mädchen in Prozent",
+                      "Anzahl der Mädchen (180)",
+                      "Gesamtzahl der Schüler (240)"
+                    ],
+                    "subContentId": "7d83ca2f-76b0-4fdd-89a3-57b7e5f7f34c"
+                  },
+                  {
+                    "question": "Für einen Ball, der ursprünglich 25 € kostete, erhältst du einen Rabatt von 15 %. Berechne den neuen Preis!",
+                    "answers": [
+                      "Rabatt in Prozent (15 %)",
+                      "neuer Preis des Balles in Euro",
+                      "ursprünglicher Preis (25 €)"
+                    ],
+                    "subContentId": "5d27be97-38af-4eff-9969-6344ff7c10b6"
+                  },
+                  {
+                    "question": "Der Preis einer Tasche (35 €) wird um 6 % erhöht. Berechne den neuen Preis!",
+                    "answers": [
+                      "Preiserhöhung in Prozent (6 %)",
+                      "Preiserhöhung in Euro",
+                      "ursprünglicher Preis (35 €)"
+                    ],
+                    "subContentId": "b7ec8970-4a32-4b82-98e4-58e643d3b61b"
+                  },
+                  {
+                    "question": "Bei der Klassensprecherwahl erhält Jonas 12 von 20 möglichen Stimmen. Wie viel Prozent der Stimmen erhält Jonas?",
+                    "answers": [
+                      "Anzahl der Stimmen in Prozent",
+                      "Anzahl der Stimmen für Jonas (12)",
+                      "Gesamtzahl der Stimmen (20)"
+                    ],
+                    "subContentId": "841169ec-9b03-46a4-9a6e-23164e08dbce"
+                  },
+                  {
+                    "question": "<p>Ein Paket wiegt 12 kg, davon entfallen 3 kg auf die Verpackung. Was ist in dieser Aufgabe der Prozentsatz?</p>\n",
+                    "answers": [
+                      "<p>Anteil der Verpackung in Prozent</p>\n",
+                      "<p>Gewicht des ganzen Pakets (12 kg)</p>\n",
+                      "<p>Gewicht der Verpackung (3 kg)</p>\n"
+                    ],
+                    "subContentId": "01013599-bdca-4fea-9318-1c04e66772c1"
+                  },
+                  {
+                    "question": "Ein Auto kostet nach 4 Jahren nur noch 75 % des Neupreises, nämlich 12000 €. Wie hoch war der Neupreis?",
+                    "answers": [
+                      "neuer Preis in Prozent (75 %)",
+                      "neuer Preis des Autos in Euro (12 000 €)",
+                      "ursprünglicher Preis"
+                    ],
+                    "subContentId": "62bec571-4533-462b-b741-b75e2a42708b"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Welcher Wert entspricht dem Prozentwert?"
+              },
+              "subContentId": "4d61eeb4-62d4-4771-be58-3512b7dd2221"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 4.357298474945534,
+            "y": 8.588709677419356,
+            "width": 89.32461873638344,
+            "height": 86.02150537634408,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "15 von 20 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{15}{20}=\\frac{75}{100}=75 \\%$$",
+                      "$$\\frac{20}{15}=\\frac{20}{100}=20 \\%$$",
+                      "$$\\frac{15}{75}=\\frac{15}{100}=20 \\%$$"
+                    ],
+                    "subContentId": "e39c0260-bbd4-4a9e-8c4e-b4b8325d3f8e"
+                  },
+                  {
+                    "question": "3 von 20 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{3}{20}=\\frac{15}{100}=15 \\%$$",
+                      "$$\\frac{20}{3}=\\frac{20}{100}=20 \\%$$",
+                      "$$\\frac{3}{15}=\\frac{3}{100}=20 \\%$$"
+                    ],
+                    "subContentId": "610f8e70-76d2-4ee7-94f6-06e48bd16a4c"
+                  },
+                  {
+                    "question": "4 von 50 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{4}{50}=\\frac{8}{100}=8 \\%$$",
+                      "$$\\frac{50}{4}=\\frac{50}{100}=50 \\%$$",
+                      "$$\\frac{4}{8}=\\frac{4}{100}=50 \\%$$"
+                    ],
+                    "subContentId": "4e030a58-749c-46bf-a77f-cc0001a7e0db"
+                  },
+                  {
+                    "question": "3 von 10 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{3}{10}=\\frac{30}{100}=30 \\%$$",
+                      "$$\\frac{10}{3}=\\frac{10}{100}=10 \\%$$",
+                      "$$\\frac{3}{10}=\\frac{30}{10}=30 \\%$$"
+                    ],
+                    "subContentId": "a5ef0806-3855-49ff-be82-5e3393e884f1"
+                  },
+                  {
+                    "question": "2 von 25 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{2}{25}=\\frac{8}{100}=8 \\%$$",
+                      "$$\\frac{25}{2}=\\frac{25}{100}=25 \\%$$",
+                      "$$\\frac{2}{25}=\\frac{8}{25}=8 \\%$$"
+                    ],
+                    "subContentId": "92d183f7-42b5-4d08-a3e5-7b9740718dbf"
+                  },
+                  {
+                    "question": "300 von 1000 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{300}{1000}=\\frac{30}{100}=30 \\%$$",
+                      "$$\\frac{1000}{300}=\\frac{1000}{100}=1000 \\%$$",
+                      "$$\\frac{300}{1000}=\\frac{30}{1000}=30 \\%$$"
+                    ],
+                    "subContentId": "a4869f9d-c0ac-4d38-9bd5-cbc30e1c305b"
+                  },
+                  {
+                    "question": "3 von 20 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{3}{20}=\\frac{15}{100}=15 \\%$$",
+                      "$$\\frac{20}{3}=\\frac{20}{100}=20 \\%$$",
+                      "$$\\frac{3}{15}=\\frac{3}{100}=20 \\%$$"
+                    ],
+                    "subContentId": "972c991a-8108-4430-bc08-849b1414cf00"
+                  },
+                  {
+                    "question": "8 von 200 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{8}{200}=\\frac{4}{100}=4 \\%$$",
+                      "$$\\frac{8}{4}=\\frac{8}{100}=200 \\%$$",
+                      "$$\\frac{8}{200}=\\frac{4}{200}=4 \\%$$"
+                    ],
+                    "subContentId": "e2cf9498-104c-4e9f-8fdd-df9562e18ab4"
+                  },
+                  {
+                    "question": "7 von 25 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{7}{25}=\\frac{28}{100}=28 \\%$$",
+                      "$$\\frac{25}{7}=\\frac{25}{100}=25 \\%$$",
+                      "$$\\frac{7}{25}=\\frac{28}{25}=28 \\%$$"
+                    ],
+                    "subContentId": "22f9b2c3-a661-400b-bb30-99966376246c"
+                  },
+                  {
+                    "question": "2 von 5 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{2}{5}=\\frac{40}{100}=40 \\%$$",
+                      "$$\\frac{2}{40}=\\frac{2}{100}=5 \\%$$",
+                      "$$\\frac{2}{5}=\\frac{40}{5}=40 \\%$$"
+                    ],
+                    "subContentId": "5c9f2ab7-476e-4d4e-a1cc-bd655210dd5a"
+                  },
+                  {
+                    "question": "3 von 4 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{3}{4}=\\frac{75}{100}=75 \\%$$",
+                      "$$\\frac{4}{3}=\\frac{4}{100}=4 \\%$$",
+                      "$$\\frac{3}{4}=\\frac{75}{4}=75 \\%$$"
+                    ],
+                    "subContentId": "058a80ce-bd26-48a4-8d71-0df007896d67"
+                  },
+                  {
+                    "question": "12 von 50 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{12}{50}=\\frac{24}{100}=24 \\%$$",
+                      "$$\\frac{50}{12}=\\frac{50}{100}=50 \\%$$",
+                      "$$\\frac{12}{50}=\\frac{24}{50}=24 \\%$$"
+                    ],
+                    "subContentId": "4f9b30ae-630c-4636-b3eb-78062e1b933d"
+                  },
+                  {
+                    "question": "3 von 5 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{3}{5}=\\frac{60}{100}=60 \\%$$",
+                      "$$\\frac{5}{3}=\\frac{5}{100}=5 \\%$$",
+                      "$$\\frac{3}{60}=\\frac{3}{100}=5 \\%$$"
+                    ],
+                    "subContentId": "d96ebfe7-a223-4dec-914b-7791383d3570"
+                  },
+                  {
+                    "question": "9 von 10 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{9}{10}=\\frac{90}{100}=90 \\%$$",
+                      "$$\\frac{10}{9}=\\frac{10}{100}=10 \\%$$",
+                      "$$\\frac{9}{90}=\\frac{9}{100}=10 \\%$$"
+                    ],
+                    "subContentId": "60de28e9-7b9d-405f-a594-bc6423b9ec93"
+                  },
+                  {
+                    "question": "80 von 500 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{80}{500}=\\frac{16}{100}=16 \\%$$",
+                      "$$\\frac{80}{16}=\\frac{80}{100}=500 \\%$$",
+                      "$$\\frac{80}{500}=\\frac{16}{500}=16 \\%$$"
+                    ],
+                    "subContentId": "ac285340-3ae6-4dd5-8fa7-930881ce3a7d"
+                  },
+                  {
+                    "question": "9 von 20 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{9}{20}=\\frac{45}{100}=45 \\%$$",
+                      "$$\\frac{20}{9}=\\frac{20}{100}=20 \\%$$",
+                      "$$\\frac{9}{20}=\\frac{45}{20}=45 \\%$$"
+                    ],
+                    "subContentId": "bd828d1e-6603-4555-96a9-a5b2289a2b22"
+                  },
+                  {
+                    "question": "15 von 150 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{15}{150}=\\frac{10}{100}=10 \\%$$",
+                      "$$\\frac{150}{15}=\\frac{150}{100}=150 \\%$$",
+                      "$$\\frac{15}{10}=\\frac{15}{100}=150 \\%$$"
+                    ],
+                    "subContentId": "707d855d-c3d3-43c5-abc8-b2151ee6d57f"
+                  },
+                  {
+                    "question": "12 von 25 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{12}{25}=\\frac{48}{100}=48 \\%$$",
+                      "$$\\frac{25}{12}=\\frac{25}{100}=25 \\%$$",
+                      "$$\\frac{12}{25}=\\frac{48}{25}=48 \\%$$"
+                    ],
+                    "subContentId": "a3b52613-f7ed-4c07-8bab-44643ae0f079"
+                  },
+                  {
+                    "question": "18 von 50 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{18}{50}=\\frac{36}{100}=36 \\%$$",
+                      "$$\\frac{18}{36}=\\frac{18}{100}=50 \\%$$",
+                      "$$\\frac{18}{50}=\\frac{36}{50}=36 \\%$$"
+                    ],
+                    "subContentId": "0989fd83-0112-422f-8c3c-fac67d9e002b"
+                  },
+                  {
+                    "question": "19 von 25 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{19}{25}=\\frac{76}{100}=76 \\%$$",
+                      "$$\\frac{25}{19}=\\frac{25}{100}=25 \\%$$",
+                      "$$\\frac{19}{25}=\\frac{76}{25}=76 \\%$$"
+                    ],
+                    "subContentId": "d6dd17bb-5cfd-4f54-bb61-e8a1a6754e70"
+                  },
+                  {
+                    "question": "14 von 40 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{14}{40}=\\frac{35}{100}=35 \\%$$",
+                      "$$\\frac{40}{14}=\\frac{40}{100}=40 \\%$$",
+                      "$$\\frac{14}{35}=\\frac{14}{100}=40 \\%$$"
+                    ],
+                    "subContentId": "e819493d-2075-40ea-82d3-5067848a1e64"
+                  },
+                  {
+                    "question": "12 von 30 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{12}{30}=\\frac{40}{100}=40 \\%$$",
+                      "$$\\frac{12}{40}=\\frac{12}{100}=30 \\%$$",
+                      "$$\\frac{12}{30}=\\frac{40}{30}=40 \\%$$"
+                    ],
+                    "subContentId": "a8e1eaec-0a86-4996-97a1-ce02ea6f44f0"
+                  },
+                  {
+                    "question": "12 von 48 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{12}{48}=\\frac{25}{100}=25 \\%$$",
+                      "$$\\frac{48}{12}=\\frac{48}{100}=48 \\%$$",
+                      "$$\\frac{12}{48}=\\frac{25}{48}=25 \\%$$"
+                    ],
+                    "subContentId": "a6e86d0f-b505-4058-9c1b-6316caff0465"
+                  },
+                  {
+                    "question": "12 von 200 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{12}{200}=\\frac{6}{100}=6 \\%$$",
+                      "$$\\frac{200}{12}=\\frac{200}{100}=200 \\%$$",
+                      "$$\\frac{12}{6}=\\frac{12}{100}=200 \\%$$"
+                    ],
+                    "subContentId": "ee7b6036-a6ac-4b85-b722-aeacfb75ccad"
+                  },
+                  {
+                    "question": "15 von 75 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{15}{75}=\\frac{20}{100}=20 \\%$$",
+                      "$$\\frac{75}{15}=\\frac{75}{100}=75 \\%$$",
+                      "$$\\frac{15}{75}=\\frac{20}{75}=20 \\%$$"
+                    ],
+                    "subContentId": "049da21e-ff06-45f1-9cf7-38b580921ac1"
+                  },
+                  {
+                    "question": "12 von 25 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{12}{25}=\\frac{48}{100}=48 \\%$$",
+                      "$$\\frac{25}{12}=\\frac{25}{100}=25 \\%$$",
+                      "$$\\frac{12}{48}=\\frac{12}{100}=25 \\%$$"
+                    ],
+                    "subContentId": "7e8eaf4e-c9a8-4072-b7a2-aa3c2342a71e"
+                  },
+                  {
+                    "question": "18 von 40 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{18}{40}=\\frac{45}{100}=45 \\%$$",
+                      "$$\\frac{18}{45}=\\frac{18}{100}=40 \\%$$",
+                      "$$\\frac{18}{40}=\\frac{45}{40}=45 \\%$$"
+                    ],
+                    "subContentId": "67511513-3f88-4037-85ed-ced467c08400"
+                  },
+                  {
+                    "question": "16 von 80 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{16}{80}=\\frac{20}{100}=20 \\%$$",
+                      "$$\\frac{80}{16}=\\frac{80}{100}=80 \\%$$",
+                      "$$\\frac{16}{20}=\\frac{16}{100}=80 \\%$$"
+                    ],
+                    "subContentId": "d9922d92-5de0-4723-9629-2691bf44174f"
+                  },
+                  {
+                    "question": "4 von 5 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{4}{5}=\\frac{80}{100}=80 \\%$$",
+                      "$$\\frac{5}{4}=\\frac{5}{100}=5 \\%$$",
+                      "$$\\frac{4}{5}=\\frac{80}{5}=80 \\%$$"
+                    ],
+                    "subContentId": "b26a0808-1dc9-47c8-b48d-bdf6b64e3167"
+                  },
+                  {
+                    "question": "95 von 500 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{95}{500}=\\frac{19}{100}=19 \\%$$",
+                      "$$\\frac{95}{19}=\\frac{95}{100}=500 \\%$$",
+                      "$$\\frac{95}{500}=\\frac{19}{500}=19 \\%$$"
+                    ],
+                    "subContentId": "f0e72db4-7f29-478a-b878-1fce95af530a"
+                  },
+                  {
+                    "question": "450 von 600 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{450}{600}=\\frac{75}{100}=75 \\%$$",
+                      "$$\\frac{600}{450}=\\frac{600}{100}=600 \\%$$",
+                      "$$\\frac{450}{600}=\\frac{75}{600}=75 \\%$$"
+                    ],
+                    "subContentId": "5257d40d-280b-44fe-a65e-b6ced0629b97"
+                  },
+                  {
+                    "question": "230 von 1000 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{230}{1000}=\\frac{23}{100}=23 \\%$$",
+                      "$$\\frac{1000}{230}=\\frac{1000}{100}=1000 \\%$$",
+                      "$$\\frac{230}{1000}=\\frac{23}{1000}=23 \\%$$"
+                    ],
+                    "subContentId": "aa19230d-9bd4-49d0-8e94-927e9b542393"
+                  },
+                  {
+                    "question": "3 von 20 Autos sind schwarz. Wie viel Prozent sind das? Achte auch auf den richtigen Rechenweg!",
+                    "answers": [
+                      "$$\\frac{3}{20}=\\frac{12}{25}=12 \\%$$",
+                      "$$\\frac{20}{3}=\\frac{20}{25}=20 \\%$$",
+                      "$$\\frac{3}{20}=\\frac{12}{20}=12 \\%$$"
+                    ],
+                    "subContentId": "714d2d9d-1335-41b1-9765-5f1c12c02a73"
+                  }
+                ]
+              },
+              "metadata": {
+                "title": "Textaufgaben - Berechne den Prozentsatz mit Hilfe eines Bruches!",
+                "license": "U",
+                "defaultLanguage": "de",
+                "contentType": "Single Choice Set"
+              },
+              "subContentId": "decb7257-aae2-4e37-97fd-f23e547d1bfe"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.440922190201729,
+            "y": 3.133903133903134,
+            "width": 43.22766570605187,
+            "height": 96.86609686609687,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Rechne im Kopf (einfach)</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "40 € von 50 € sind *80 % *.\n20 € von 200 € sind *10 % *.\n3 € von 60 € sind *5 % *.\n1 € von 5 € sind *20 % *.\n6 € von 24 € sind *25 % *.\n9 € von 10 € sind *90 % *.\n12 € von 50 € sind *24 % *.\n1,50 € von 3 € sind *50 % *.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Kopfrechnen"
+              },
+              "subContentId": "cfa75004-eec8-452a-8f82-6d8defc7b308"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 50.43227665706051,
+            "y": 2.8490028490028494,
+            "width": 41.78674351585014,
+            "height": 96.86609686609687,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Rechne im Kopf (einfach)</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "12 € von 16 € sind *75 % *.\n30 € von 40 € sind *75 % *.\n8 € von 160 € sind *5 % *.\n6 € von 10 € sind *60 % *.\n100 € von 1000 € sind *10 % *.\n50 € von 200 € sind *25 % *.\n180 € von 60 € sind *300 % *.\n6 € von 12 € sind *50 % *.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Kopfrechnen"
+              },
+              "subContentId": "9b7b41cf-fbd1-4d38-8122-1b917757590d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 4.902908001257452,
+            "y": 1.424222672777036,
+            "width": 43.22766570605187,
+            "height": 96.86609686609687,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Rechne im Kopf (schwierig)</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "15 € von 60 € sind *25 % *.\n48 € von 50 € sind *96 % *.\n20 € von 400 € sind *5 % *.\n60 € von 80 € sind *75 % *.\n1,60 € von 8 € sind *20 % *.\n120 € von 150 € sind *80 % *.\n360 € von 400 € sind *90 % *.\n1 € von 40 € sind *2,5 % *.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Kopfrechnen"
+              },
+              "subContentId": "92dc9083-3024-4b25-9b0b-76d43b6a84df"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 50.43227665706051,
+            "y": 2.8490028490028494,
+            "width": 41.78674351585014,
+            "height": 96.86609686609687,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Rechne im Kopf (schwierig)</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "1,50 € von 15 € sind *10 % *.\n0,50 € von 2,50 € sind *20 % *.\n18 € von 36 € sind *50 % *.\n22,50 € von 90 € sind *25 % *.\n0,60 € von 0,80 € sind *75 % *.\n40 € von 800 € sind *5 % *.\n6 € von 150 € sind *4 % *.\n2 € von 1000 € sind *0,2 % *.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Kopfrechnen"
+              },
+              "subContentId": "675f1f68-5792-401c-9b4b-f785408ff79b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.881844380403458,
+            "y": 11.396011396011398,
+            "width": 92.07492795389048,
+            "height": 14.245014245014247,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:2.25em;\">Berechne wenn möglich im Kopf!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "b4901cfc-81aa-40f5-a18f-7720ddf8271f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 27.956989247311824,
+            "width": 94.95677233429394,
+            "height": 62.67806267806268,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Ein Vater hat 3 Töchter und 1 Sohn. Wie viel Prozent seiner Kinder sind Töchter?",
+                    "answers": [
+                      "75",
+                      "77",
+                      "38",
+                      "40"
+                    ],
+                    "subContentId": "ba25e720-022a-4d8c-b9ae-3215cb9e9cc6"
+                  },
+                  {
+                    "question": "Von 20 Schularbeiten gibt es 15 Nicht genügend. Wie viel Prozent sind dann negativ?",
+                    "answers": [
+                      "75",
+                      "77",
+                      "38",
+                      "40"
+                    ],
+                    "subContentId": "a5b17324-c7b8-418f-b1da-784454ccfa91"
+                  },
+                  {
+                    "question": "5 Personen kommen mit dem Fahrrad und 15 Personen mit dem Auto. Wie viel Prozent kommen mit dem Fahrrad?",
+                    "answers": [
+                      "25",
+                      "27",
+                      "13",
+                      "15"
+                    ],
+                    "subContentId": "c8917a8e-bb54-47b8-88ed-fe4d77d24490"
+                  },
+                  {
+                    "question": "Ein Vater hat 4 Töchter und 1 Sohn. Wie viel Prozent seiner Kinder sind Töchter?",
+                    "answers": [
+                      "80",
+                      "82",
+                      "40",
+                      "42"
+                    ],
+                    "subContentId": "575c81a3-3221-49c6-b35f-b1cc00d08e2c"
+                  },
+                  {
+                    "question": "Von 24 Schularbeiten gibt es 6 Nicht genügend. Wie viel Prozent sind dann negativ?",
+                    "answers": [
+                      "25",
+                      "27",
+                      "13",
+                      "15"
+                    ],
+                    "subContentId": "e0879ed8-82ec-48eb-86a5-e760550663f2"
+                  },
+                  {
+                    "question": "7 Personen kommen mit dem Fahrrad und 28 Personen mit dem Auto. Wie viel Prozent kommen mit dem Fahrrad?",
+                    "answers": [
+                      "20",
+                      "22",
+                      "10",
+                      "12"
+                    ],
+                    "subContentId": "7c8f69af-9798-49ec-85d8-7776c7ab6543"
+                  },
+                  {
+                    "question": "Ein Vater hat 1 Tochter und 1 Sohn. Wie viel Prozent seiner Kinder sind Töchter?",
+                    "answers": [
+                      "50",
+                      "52",
+                      "25",
+                      "27"
+                    ],
+                    "subContentId": "7903015f-20de-49bc-8c5f-3d77b6eefffe"
+                  },
+                  {
+                    "question": "Von 25 Schularbeiten gibt es 5 Nicht genügend. Wie viel Prozent sind dann negativ?",
+                    "answers": [
+                      "20",
+                      "22",
+                      "10",
+                      "12"
+                    ],
+                    "subContentId": "124539eb-b7cc-4755-ae36-037ea92f869e"
+                  },
+                  {
+                    "question": "30 Personen kommen mit dem Fahrrad und 20 Personen mit dem Auto. Wie viel Prozent kommen mit dem Fahrrad?",
+                    "answers": [
+                      "60",
+                      "62",
+                      "30",
+                      "32"
+                    ],
+                    "subContentId": "b565405b-0a12-4d7a-a320-ea86335438a6"
+                  },
+                  {
+                    "question": "Von 20 Schularbeiten gibt es 2 Nicht genügend. Wie viel Prozent sind dann negativ?",
+                    "answers": [
+                      "10",
+                      "12",
+                      "5",
+                      "7"
+                    ],
+                    "subContentId": "d8f908e0-d2b1-476b-9a2e-7fcfdc693ec9"
+                  },
+                  {
+                    "question": "14 Personen kommen mit dem Fahrrad und 21 Personen mit dem Auto. Wie viel Prozent kommen mit dem Fahrrad?",
+                    "answers": [
+                      "40",
+                      "42",
+                      "20",
+                      "22"
+                    ],
+                    "subContentId": "a82e18ff-718f-4558-8b73-a994ab94ba80"
+                  },
+                  {
+                    "question": "Von 25 Schularbeiten gibt es 10 Nicht genügend. Wie viel Prozent sind dann negativ?",
+                    "answers": [
+                      "40",
+                      "42",
+                      "20",
+                      "22"
+                    ],
+                    "subContentId": "49182ffd-f18a-4834-9ab6-cf0a8dced257"
+                  },
+                  {
+                    "question": "3 Personen kommen mit dem Fahrrad und 17 Personen mit dem Auto. Wie viel Prozent kommen mit dem Fahrrad?",
+                    "answers": [
+                      "15",
+                      "17",
+                      "8",
+                      "10"
+                    ],
+                    "subContentId": "200a9ec0-f720-458b-812c-6223c4272aad"
+                  },
+                  {
+                    "question": "Von 16 Schularbeiten gibt es 4 Nicht genügend. Wie viel Prozent sind dann negativ?",
+                    "answers": [
+                      "25",
+                      "27",
+                      "13",
+                      "15"
+                    ],
+                    "subContentId": "c211868f-d2d8-42a2-a290-3dc9f63dd0e9"
+                  }
+                ]
+              },
+              "metadata": {
+                "title": "Textaufgaben: Prozentwert im Kopf berechnen",
+                "license": "U",
+                "defaultLanguage": "de",
+                "contentType": "Single Choice Set"
+              },
+              "subContentId": "4f0cb846-4b0f-4f72-8033-90507792011a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

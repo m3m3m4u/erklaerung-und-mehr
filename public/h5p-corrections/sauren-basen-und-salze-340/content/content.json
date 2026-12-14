@@ -1,0 +1,1232 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.5335689045936394,
+            "y": 6.993006993006993,
+            "width": 93.63957597173145,
+            "height": 91.60839160839161,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:2.25em;\">Säuren - Basen - Salze</span></strong></p>\n\n<p><span style=\"font-size: 29.25px;\">Eigenschaften</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Beispiele</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "c533d9b5-4287-4215-9eaf-276beb6e5b3f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 81.84818481848185,
+            "y": 91.50326797385621,
+            "width": 18.151815181518153,
+            "height": 7.8431372549019605,
+            "action": {
+              "library": "H5P.Link 1.3",
+              "params": {
+                "linkWidget": {
+                  "protocol": "https://",
+                  "url": "erklaerung-und-mehr.org"
+                },
+                "title": "weitere Übungen"
+              },
+              "metadata": {
+                "contentType": "Link",
+                "license": "U"
+              },
+              "subContentId": "126f8e4a-7b7c-4886-857b-ba6183978846"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": "<p>weitere Übungen</p>\n"
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99999999999999,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/Jvb24jM9640",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "66cef54f-237c-480b-b397-7a00624760e5",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Beantworte folgende Fragen zum Video!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0a948d95-d9d8-45d3-b078-081ead50e176"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 20.97902097902098,
+            "width": 93.63957597173145,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Stoffe, die Säuren anzeigen, nennt man …",
+                    "answers": [
+                      "Indikatoren",
+                      "Anzeiger",
+                      "Säurezeiger"
+                    ],
+                    "subContentId": "41ad679b-d917-451a-87d7-e6f13a6b37bb"
+                  },
+                  {
+                    "question": "Ein pflanzlicher Indikator ist …",
+                    "answers": [
+                      "Lackmus",
+                      "Lackmas",
+                      "Lackmes"
+                    ],
+                    "subContentId": "b5a0404d-ce97-4642-9ee4-260d275e6a2f"
+                  },
+                  {
+                    "question": "<p>Welche Farbe nimmt blaues Lackmuspapier in einer sauren Lösung an?</p>\n",
+                    "answers": [
+                      "<p>Rot</p>\n",
+                      "<p>Blau</p>\n",
+                      "<p>Grün</p>\n"
+                    ],
+                    "subContentId": "8aace0dc-77be-4fba-aa8f-c0f156ce43f1"
+                  },
+                  {
+                    "question": "Ein Indikator aus einem Gemenge verschiedener Farbestoffe wird … genannt.",
+                    "answers": [
+                      "Universalindikator",
+                      "Allesindikator",
+                      "Testindikator"
+                    ],
+                    "subContentId": "add3c935-501c-4328-9990-9726a79fc972"
+                  },
+                  {
+                    "question": "<p>Welchen pH-Wert hat reines Wasser bei 25 °C ungefähr?</p>\n",
+                    "answers": [
+                      "<p>7</p>\n",
+                      "<p>2</p>\n",
+                      "<p>12</p>\n"
+                    ],
+                    "subContentId": "9030aac0-8c63-461d-8e09-ffad25b1d820"
+                  },
+                  {
+                    "question": "<p>Warum leiten wässrige Säurelösungen elektrischen Strom?</p>\n",
+                    "answers": [
+                      "<p>Sie enthalten bewegliche Ionen.</p>\n",
+                      "<p>Sie enthalten immer Metallspäne.</p>\n",
+                      "<p>Sie sind immer heiß.</p>\n"
+                    ],
+                    "subContentId": "3e6be24f-e427-436d-a3b3-ffbb79007821"
+                  },
+                  {
+                    "question": "<p>Welches Gas entsteht, wenn eine Säure mit Kalk reagiert?</p>\n",
+                    "answers": [
+                      "Kohlendioxid",
+                      "Sauerstoff",
+                      "Wasserstoff"
+                    ],
+                    "subContentId": "2cfc6f55-f03b-4c1b-abf6-f0951f5d1838"
+                  },
+                  {
+                    "question": "<p>Welche Säure entsteht teilweise, wenn Kohlendioxid in Wasser gelöst ist?</p>\n",
+                    "answers": [
+                      "Kohlensäure",
+                      "Salzsäure",
+                      "Schwefelsäure"
+                    ],
+                    "subContentId": "d13fe1cb-8544-4d52-92d9-26c16a333d5f"
+                  },
+                  {
+                    "question": "Die Herstellung von Schwefelsäure läuft in 3 Schritten. Aus Schwefel und Sauerstoff wird zunächst …",
+                    "answers": [
+                      "Schwefeldioxid",
+                      "Schwefeltrioxid",
+                      "Schwefeloxid"
+                    ],
+                    "subContentId": "f45378d5-aa19-4c84-b6e2-b444d495560e"
+                  },
+                  {
+                    "question": "Im zweiten Schritt bei der Herstellung von Schwefelsäure wird aus Schwefeldioxid und Sauerstoff …",
+                    "answers": [
+                      "Schwefeltrioxid",
+                      "Schwefeldioxid",
+                      "Schwefeloxid"
+                    ],
+                    "subContentId": "517f7cb0-1bc3-4b94-a934-0a5cdbf02070"
+                  },
+                  {
+                    "question": "<p>Welches Elementsymbol steht in der Formel H₂SO₄ für Schwefel?</p>\n",
+                    "answers": [
+                      "<p>S</p>\n",
+                      "<p>H</p>\n",
+                      "<p>O</p>\n"
+                    ],
+                    "subContentId": "814c4c6e-3776-4945-91be-b7cf0ecb9e3c"
+                  },
+                  {
+                    "question": "<p>Woran erkennt man auf der Verpackung, dass ein Stoff ätzend ist?</p>\n",
+                    "answers": [
+                      "<p>Am Gefahrensymbol für Ätzwirkung.</p>\n",
+                      "<p>An der Farbe des Deckels.</p>\n",
+                      "<p>Am Preis.</p>\n"
+                    ],
+                    "subContentId": "6dbb76c2-a626-4edf-a06e-cca8075bc0fc"
+                  },
+                  {
+                    "question": "Für die Herstellung von Salzsäure wurde ursprünglich … verwendet.",
+                    "answers": [
+                      "Kochsalz",
+                      "Natriumkarbonat",
+                      "Kohlenstoff"
+                    ],
+                    "subContentId": "96f2603e-7ec6-49b9-87e6-2f3f0df659dd"
+                  },
+                  {
+                    "question": "Kochsalz besteht aus Natrium und …",
+                    "answers": [
+                      "Chlor",
+                      "Calcium",
+                      "Magnesium"
+                    ],
+                    "subContentId": "5774e84a-1551-4b7b-93c7-cbeac535e7a0"
+                  },
+                  {
+                    "question": "In Salpetersäure ist das Element … enthalten.",
+                    "answers": [
+                      "Stickstoff",
+                      "Kohlenstoff",
+                      "Schwefel"
+                    ],
+                    "subContentId": "de483d50-ecbb-4ba8-8cdd-30e644a1c54f"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video (Säuren)"
+              },
+              "subContentId": "dd50ac04-0dcd-46f0-acda-8046e4fb2942"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99999999999999,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/a7oA2rW8hw8",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "66675509-1c43-47da-952f-413cea9b35b9",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Beantworte folgende Fragen zum Video!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0a948d95-d9d8-45d3-b078-081ead50e176"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 20.97902097902098,
+            "width": 93.63957597173145,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Basen können durch einen … angezeigt werden.",
+                    "answers": [
+                      "Indikator",
+                      "Anzeiger",
+                      "Basenzeiger"
+                    ],
+                    "subContentId": "c176ef40-41af-47dd-bd35-f9ac4105627d"
+                  },
+                  {
+                    "question": "<p>Welche Farbe kann Universalindikator in einer deutlich basischen Lösung annehmen?</p>\n",
+                    "answers": [
+                      "<p>Blau bis violett</p>\n",
+                      "<p>Rot</p>\n",
+                      "<p>Orange</p>\n"
+                    ],
+                    "subContentId": "5025025a-f543-476a-9a01-c5fe264c6655"
+                  },
+                  {
+                    "question": "<p>Warum soll man unbekannte Lösungen nicht mit der Haut prüfen?</p>\n",
+                    "answers": [
+                      "<p>Weil sie ätzend oder auf andere Weise schädlich sein können.</p>\n",
+                      "<p>Weil alle Lösungen elektrisch isolieren.</p>\n",
+                      "<p>Weil man dann den pH-Wert genau ablesen kann.</p>\n"
+                    ],
+                    "subContentId": "c9169511-c09f-4ef4-bc1c-35d2dd0523d8"
+                  },
+                  {
+                    "question": "Stärkere Basen wirken …",
+                    "answers": [
+                      "ätzend",
+                      "wärmend",
+                      "abkühlend"
+                    ],
+                    "subContentId": "182723a9-c40b-458a-b4d4-6d6760f22800"
+                  },
+                  {
+                    "question": "<p>Welche Teilchen machen eine wässrige Lösung basisch?</p>\n",
+                    "answers": [
+                      "<p>Hydroxidionen</p>\n",
+                      "<p>Edelgasatome</p>\n",
+                      "<p>freie Protonen ohne Wasser</p>\n"
+                    ],
+                    "subContentId": "06f11f4e-7c20-45d8-ad2d-f4f895d5a7b0"
+                  },
+                  {
+                    "question": "<p>Welche Formel hat der in Natronlauge gelöste Stoff?</p>\n",
+                    "answers": [
+                      "<p>NaOH</p>\n",
+                      "<p>NaCl</p>\n",
+                      "<p>HCl</p>\n"
+                    ],
+                    "subContentId": "3116f018-0c24-4e71-bc61-805bd21b9ae1"
+                  },
+                  {
+                    "question": "<p>Was ist Natronlauge?</p>\n",
+                    "answers": [
+                      "<p>Eine wässrige Lösung von Natriumhydroxid.</p>\n",
+                      "<p>Festes Kochsalz.</p>\n",
+                      "<p>Reines Natrium.</p>\n"
+                    ],
+                    "subContentId": "9802a619-751b-496e-b9f0-798fd69e5407"
+                  },
+                  {
+                    "question": "<p>Welcher Stoff wird beim Löschen von Branntkalk mit Wasser gebildet?</p>\n",
+                    "answers": [
+                      "<p>Calciumhydroxid</p>\n",
+                      "<p>Natriumchlorid</p>\n",
+                      "<p>Kohlenstoffdioxid</p>\n"
+                    ],
+                    "subContentId": "7b5b44c8-9267-425f-bb2b-0b3972acaa56"
+                  },
+                  {
+                    "question": "Löschkalk ist ein anderer Begriff für …",
+                    "answers": [
+                      "Calciumhydroxid",
+                      "Calciumoxid",
+                      "Calciumchlorid"
+                    ],
+                    "subContentId": "567fec4e-b94a-43b1-ba91-3c72e6a2c67c"
+                  },
+                  {
+                    "question": "Löschkalk vermischt mit Wasser und Sand ergibt …",
+                    "answers": [
+                      "Kalkmörtel",
+                      "Gips",
+                      "Düngemittel"
+                    ],
+                    "subContentId": "ba40cb74-1fed-4efd-9b60-7aac0e54a02b"
+                  },
+                  {
+                    "question": "<p>Wie heißt das Ion OH⁻?</p>\n",
+                    "answers": [
+                      "<p>Hydroxidion</p>\n",
+                      "<p>Chloridion</p>\n",
+                      "<p>Carbonation</p>\n"
+                    ],
+                    "subContentId": "2e8319c1-11ca-40c9-a08c-dc059b423fda"
+                  },
+                  {
+                    "question": "Ammoniak ist ein … Gas.",
+                    "answers": [
+                      "farbloses",
+                      "gelbliches",
+                      "grünliches"
+                    ],
+                    "subContentId": "3f78da5e-238d-4689-825f-6f6ceaf280ce"
+                  },
+                  {
+                    "question": "Ammoniak hat einen … Geruch.",
+                    "answers": [
+                      "stechenden",
+                      "süßlichen",
+                      "neutralen"
+                    ],
+                    "subContentId": "4e82ddbb-8d40-4e82-9fb4-f4a8513ce404"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video (Basen)"
+              },
+              "subContentId": "dd50ac04-0dcd-46f0-acda-8046e4fb2942"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99999999999999,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/zdMJes6QMe4",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "1b1e9dab-a976-4b7d-a795-2c8730be0321",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Beantworte folgende Fragen zum Video!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0a948d95-d9d8-45d3-b078-081ead50e176"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 20.97902097902098,
+            "width": 93.63957597173145,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "<p>Was entsteht bei der Neutralisation von Salzsäure mit Natronlauge außer Wasser?</p>\n",
+                    "answers": [
+                      "<p>Ein Salz (Natriumchlorid)</p>\n",
+                      "<p>Reines Natrium</p>\n",
+                      "<p>Kohlenstoffdioxid</p>\n"
+                    ],
+                    "subContentId": "ac72c2ca-2498-4563-b7b4-da0906a6f507"
+                  },
+                  {
+                    "question": "Wenn eine Lösung einen pH-Wert von 7 hat, dann ist sie …",
+                    "answers": [
+                      "neutral",
+                      "basisch",
+                      "salzig"
+                    ],
+                    "subContentId": "92a24ec1-ce7b-4db4-90d8-735af90aade8"
+                  },
+                  {
+                    "question": "Natronlauge und Salzsäure reagieren zu Kochsalz und …",
+                    "answers": [
+                      "Wasser",
+                      "Sauerstoff",
+                      "Wasserstoff"
+                    ],
+                    "subContentId": "3e35dd72-444d-423f-847c-df018f03191f"
+                  },
+                  {
+                    "question": "Die Reaktion von einer Säure mit einer Base nennt man …",
+                    "answers": [
+                      "Neutralisation",
+                      "Explosion",
+                      "Reduktion"
+                    ],
+                    "subContentId": "080635cd-2e2a-439a-a459-27298cb0eb82"
+                  },
+                  {
+                    "question": "Bei einer Reaktion einer Base und einer Säure entsteht …",
+                    "answers": [
+                      "Wärme",
+                      "Kälte",
+                      "Sauerstoff"
+                    ],
+                    "subContentId": "b1db9c0a-e47b-4802-adc6-0841c83a8323"
+                  },
+                  {
+                    "question": "Zink und Salzsäure reagieren zu … und Wasserstoff.",
+                    "answers": [
+                      "Zinkchlorid",
+                      "Zinkoxid",
+                      "Zinkdioxid"
+                    ],
+                    "subContentId": "2094facd-5981-46f7-8228-4fd2aaca6d66"
+                  },
+                  {
+                    "question": "Der Name eines Salzes besteht aus dem Namen des Metalles und des …",
+                    "answers": [
+                      "Säurerests",
+                      "Basenrests",
+                      "Laugenrests"
+                    ],
+                    "subContentId": "12f329f7-ac22-4239-b46c-8034a6fcba98"
+                  },
+                  {
+                    "question": "Säuren reagieren mit … Metallen zu Salzen und Wasserstoff.",
+                    "answers": [
+                      "unedlen",
+                      "unelektrischen",
+                      "unadeligen"
+                    ],
+                    "subContentId": "89c3db0e-015a-4779-be77-4f65bb087004"
+                  },
+                  {
+                    "question": "Der chemische Name für Soda ist …",
+                    "answers": [
+                      "Natriumcarbonat",
+                      "Natriumsulfat",
+                      "Natriumphosphat"
+                    ],
+                    "subContentId": "21c55d16-fd19-45a0-81e1-cb67317897fa"
+                  },
+                  {
+                    "question": "Mit welchem Element hat ein Karbonat auf jeden Fall zu tun?",
+                    "answers": [
+                      "Kohlenstoff",
+                      "Kalium",
+                      "Calcium"
+                    ],
+                    "subContentId": "bd7fa417-573e-40bf-9620-a383412913bc"
+                  },
+                  {
+                    "question": "Mit welchem Element hat ein Sulfat auf jeden Fall zu tun?",
+                    "answers": [
+                      "Schwefel",
+                      "Phosphor",
+                      "Sauerstoff"
+                    ],
+                    "subContentId": "266890f2-5e8d-4687-8607-f3be901569ca"
+                  },
+                  {
+                    "question": "Mit welchem Element hat ein Phosphat auf jeden Fall zu tun?",
+                    "answers": [
+                      "Phosphor",
+                      "Eisen",
+                      "Sauerstoff"
+                    ],
+                    "subContentId": "81e9d23c-1187-4d02-bd36-a27e5bb869aa"
+                  },
+                  {
+                    "question": "Mit welchem Element hat ein Nitrat auf jeden Fall zu tun?",
+                    "answers": [
+                      "Stickstoff",
+                      "Natrium",
+                      "Neon"
+                    ],
+                    "subContentId": "753fee47-0acc-41cc-b15e-8cf84132b67b"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video (Salze)"
+              },
+              "subContentId": "dd50ac04-0dcd-46f0-acda-8046e4fb2942"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.428217821782178,
+            "y": 13.137254901960786,
+            "width": 66.00660066006601,
+            "height": 86.9281045751634,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die chemischen Abkürzungen in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "*N*\tStickstoff\n*H*\tWasserstoff\n*C*\tKohlenstoff\n*S*\tSchwefel\n*Na*\tNatrium\n*Cl*\tChlor\n*O*\tSauerstoff\n*Ca*\tCalcium",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "b2779d7d-a36a-4096-b3e9-be531a0edead",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Chemische Elemente im Zusammenhang mit Säuren und Basen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.1353135313531357,
+            "y": 2.6143790849673203,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Chemische Elemente</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "fb7f453e-f96b-4067-9f7b-a7e999b2686a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.3003300330033007,
+            "y": 13.071895424836601,
+            "width": 61.05610561056106,
+            "height": 86.9281045751634,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die chemischen Formeln in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "*CO₂*\tKohlendioxid\n*H₂O*\tWasser\n*H₂CO₃*\tKohlensäure\n*SO₂*\tSchwefeldioxid\n*SO₃*\tSchwefeltrioxid\n*H₂SO₄*\tSchwefelsäure\n*HCl*\tSalzsäure\n*HNO₃*\tSalpetersäure",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "b2779d7d-a36a-4096-b3e9-be531a0edead",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Chemische Formeln für Säuren und Bestandteile von Säuren"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.4582281142233096,
+            "y": 3.2679738562091503,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Chemische Formeln für Säuren und Bestandteile von Säuren</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "fb7f453e-f96b-4067-9f7b-a7e999b2686a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.3003300330033007,
+            "y": 13.071895424836601,
+            "width": 61.05610561056106,
+            "height": 86.9281045751634,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die chemischen Formeln in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "*NaOH*\tNatronlauge (Natriumhydroxid)\n*Ca(OH)₂*\tLöschkalk (Calciumhydroxid)\n*NH₃*\tAmmoniak\n*NaCl*\tKochsalz\n*ZnCl₂*\tZinkchlorid\n*Na₂CO₃*\tNatriumkarbonat\n*CaSO₄*\tCalciumsulfat",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "b2779d7d-a36a-4096-b3e9-be531a0edead",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Chemische Formeln für Basen und Salze"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.4582281142233096,
+            "y": 3.2679738562091503,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Chemische Formeln für Basen und Salze</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "5b648cfe-c083-4cb9-be90-b2963c2c0165"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

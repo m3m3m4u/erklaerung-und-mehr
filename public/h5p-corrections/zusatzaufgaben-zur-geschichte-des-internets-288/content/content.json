@@ -1,0 +1,273 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.5203180212014136,
+            "y": 7.019230769230769,
+            "width": 84.80565371024734,
+            "height": 87.41258741258741,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>Zusatzaufgabe für Internet-Profis</strong></span></p>\n\n<p><span style=\"font-size:1.5em;\">Recherchiere im Internet, damit du die folgenden Fragen beantworten kannst!</span></p>\n"
+              },
+              "subContentId": "3e087ccd-8921-41fb-aea7-fac0dd06d1ce",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 21.057692307692307,
+            "width": 97.17314487632508,
+            "height": 66.43356643356644,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "<p>Welches Zeichen setzte Ray Tomlinson in frühen E-Mail-Adressen zwischen Benutzername und Rechnername?</p>\n",
+                    "answers": [
+                      "<p>@</p>\n",
+                      "<p>#</p>\n",
+                      "<p>%</p>\n"
+                    ],
+                    "subContentId": "aa86047f-8b62-4e06-9a3c-ebe90ef124aa"
+                  },
+                  {
+                    "question": "<p>Wer gründete Amazon?</p>\n",
+                    "answers": [
+                      "<p>Jeff Bezos</p>\n",
+                      "<p>Steve Jobs</p>\n",
+                      "<p>Bill Gates</p>\n"
+                    ],
+                    "subContentId": "3946c762-d5f7-40d1-a655-a870f0050955"
+                  },
+                  {
+                    "question": "<p>Wer gehörte zu den Gründern von Facebook?</p>\n",
+                    "answers": [
+                      "<p>Mark Zuckerberg</p>\n",
+                      "<p>Tim Berners-Lee</p>\n",
+                      "<p>Ray Tomlinson</p>\n"
+                    ],
+                    "subContentId": "c1629bf8-5c3c-4daa-8a49-422d4525a2f2"
+                  },
+                  {
+                    "question": "<p>Wer gründete Yahoo?</p>\n",
+                    "answers": [
+                      "<p>David Filo und Jerry Yang</p>\n",
+                      "<p>Steve Jobs und Steve Wozniak</p>\n",
+                      "<p>Larry Page und Sergey Brin</p>\n"
+                    ],
+                    "subContentId": "b84bc741-9a75-4bf6-87c2-d762c9b1f039"
+                  },
+                  {
+                    "question": "<p>Wer gehörte zu den Gründern von Snapchat?</p>\n",
+                    "answers": [
+                      "<p>Bobby Murphy und Evan Spiegel</p>\n",
+                      "<p>David Filo und Jerry Yang</p>\n",
+                      "<p>Larry Page und Sergey Brin</p>\n"
+                    ],
+                    "subContentId": "507e9e7d-7a1d-43c2-8d6b-a4beded70546"
+                  },
+                  {
+                    "question": "In welchem Land wurde Spotify gegründet?",
+                    "answers": [
+                      "Schweden",
+                      "USA",
+                      "Schweiz",
+                      "Deutschland"
+                    ],
+                    "subContentId": "22fbb48d-76b1-4648-8b59-c1c26d14062f"
+                  },
+                  {
+                    "question": "<p>Wer entwickelte das World Wide Web am CERN?</p>\n",
+                    "answers": [
+                      "<p>Tim Berners-Lee</p>\n",
+                      "<p>Steve Wozniak</p>\n",
+                      "<p>Linus Torvalds</p>\n"
+                    ],
+                    "subContentId": "c16b72ea-a625-4e08-9965-5c50b8be5fb9"
+                  },
+                  {
+                    "question": "<p>Was war Napster ursprünglich?</p>\n",
+                    "answers": [
+                      "<p>Eine Plattform zum Tauschen von Musikdateien</p>\n",
+                      "<p>Eine Software zur Textverarbeitung</p>\n",
+                      "<p>Ein Browser von Microsoft</p>\n"
+                    ],
+                    "subContentId": "e84d14e6-f3dc-46d8-9cb7-8f41df185492"
+                  }
+                ]
+              },
+              "subContentId": "7b5e4b93-0758-40a3-9f3a-af290109ee2b",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Zusatzaufgaben zum Recherchieren"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 98.23321554770318,
+            "height": 8.391608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Recherchiere im Internet, damit du diese Fragen beantworten kannst!</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "3bb6f16a-eb0e-4e45-9bf8-f07c37d1f1f8"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

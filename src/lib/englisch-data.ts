@@ -162,6 +162,11 @@ export const englischTopics: Record<string, EnglischTopic> = {
     ],
     "exercises": [
       {
+        "id": "371",
+        "title": "A oder an: Der unbestimmte Artikel (Übung)",
+        "folder": "a-or-an-der-unbestimmte-artikel-2-371"
+      },
+      {
         "id": "402",
         "title": "Some - any - a lot of - much - many",
         "folder": "some-any-a-lot-of-much-many-402"

@@ -1,0 +1,2302 @@
+{
+  "introPage": {
+    "showIntroPage": false,
+    "startButtonText": "Starte Quiz",
+    "introduction": ""
+  },
+  "progressType": "dots",
+  "passPercentage": 50,
+  "disableBackwardsNavigation": false,
+  "randomQuestions": false,
+  "endGame": {
+    "showResultPage": true,
+    "showSolutionButton": true,
+    "noResultMessage": "Beendet",
+    "message": "Dein Ergebnis:",
+    "overallFeedback": [
+      {
+        "from": 0,
+        "to": 100
+      }
+    ],
+    "solutionButtonText": "Lösung zeigen",
+    "retryButtonText": "Wiederholen",
+    "finishButtonText": "Beenden",
+    "showAnimations": false,
+    "skippable": false,
+    "skipButtonText": "Video überspringen",
+    "showRetryButton": true,
+    "scoreBarLabel": "You got @finals out of @totals points",
+    "submitButtonText": "Submit"
+  },
+  "override": {
+    "checkButton": true
+  },
+  "texts": {
+    "prevButton": "Zurück",
+    "nextButton": "Weiter",
+    "finishButton": "Beenden",
+    "textualProgress": "Aktuelle Frage: @current von @total Fragen",
+    "jumpToQuestion": "Frage %d von %total",
+    "questionLabel": "Frage",
+    "readSpeakerProgress": "Frage @current von @total",
+    "unansweredText": "Unbeantwortet",
+    "answeredText": "Beantwortet",
+    "currentQuestionText": "Aktuelle Frage",
+    "submitButton": "Submit",
+    "navigationLabel": "Questions"
+  },
+  "questions": [
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(+3) ∙ (-5) =",
+        "answers": [
+          {
+            "text": "-15",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-13",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-3",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "16,4",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-18",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "7ab02631-230c-4b2e-8442-e688650ab13e",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(+14) : (-7) =",
+        "answers": [
+          {
+            "text": "-2",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "23",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-12",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "6,4",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-7,2",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "4b9cba47-31ec-4255-ae27-4254ffb30fd4",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(+9) ∙ (-7) =",
+        "answers": [
+          {
+            "text": "-63",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "12",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "49",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "13,2",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-3,2",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "1ba422ec-2e03-4c9a-a3b6-6c3878dc1197",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(-36) : (+12) =",
+        "answers": [
+          {
+            "text": "-3",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-7",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-10",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-2,8",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-1,2",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "5ae79cff-1c79-4e61-bac4-0df9f1ddf4f7",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(+2) ∙ (-15) =",
+        "answers": [
+          {
+            "text": "-30",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-9",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "30",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "8",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-2,4",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "91404051-b92e-4520-8d02-5f39860816ce",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(-35) : (+7) =",
+        "answers": [
+          {
+            "text": "-5",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "38",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "27",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-4,8",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-13,6",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "bc735f2b-eeec-4795-8189-e5860709db13",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(+3) ∙ (-50) =",
+        "answers": [
+          {
+            "text": "-150",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-12",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "15",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-0,4",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "5,2",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "b38f0f2d-c40a-4e70-897b-1561888df446",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(+120) : (-20) =",
+        "answers": [
+          {
+            "text": "-6",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "14",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-14",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "18,8",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "6",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "b1dc23fe-ec7a-49ca-879f-aa2d3bf9200a",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(-2) ∙ (-1,8) =",
+        "answers": [
+          {
+            "text": "3,6",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "20",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "21",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "13,2",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-4,4",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "f620d3db-508f-4535-ab7b-fc1930645daa",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(+1,6) : (-4) =",
+        "answers": [
+          {
+            "text": "-0,4",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "20",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-6",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "8",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-20",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "8bf33988-a43c-44a4-a656-aa2179981e01",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(-3) ∙ (+2,5) =",
+        "answers": [
+          {
+            "text": "-7,5",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-2",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "2",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-6,8",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "0,4",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "4ce0bf66-3146-430d-83bf-9dfdf79d2401",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(+7,5) : (-3) =",
+        "answers": [
+          {
+            "text": "-2,5",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "22",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-11",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "7,6",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-4,4",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "37eab87f-f8e4-4ae4-8469-76f40473401d",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(+1,5) ∙ (-4) =",
+        "answers": [
+          {
+            "text": "-6",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-9",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-4,8",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-6,4",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "f48a7410-cd0a-4c4d-848c-e3eb63ab2ab0",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(+30) : (-5) =",
+        "answers": [
+          {
+            "text": "-6",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "25",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "39",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "18,4",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "4",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "6158e6fe-a969-4f5a-bf07-04a7f8208070",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(+1,2) ∙ (-4) =",
+        "answers": [
+          {
+            "text": "-4,8",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-11",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "4",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-4,4",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-19,2",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "5e053dca-f9ee-493d-bf23-d23f156e094b",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(+4,5) : (+1,5) =",
+        "answers": [
+          {
+            "text": "3",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "48",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "10",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-5,6",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-0,8",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "24716976-9866-4380-ad17-0c3737c5bedd",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(+0,3) ∙ (-10) =",
+        "answers": [
+          {
+            "text": "-3",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "6",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "33",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "14,4",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-4",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "947f2ea8-c919-4ab7-92af-3b8df1b2b1a9",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(+2,4) : (-3) =",
+        "answers": [
+          {
+            "text": "-0,8",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "15",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-4",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "13,2",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-18,4",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "3a7f9058-451d-497d-9c3c-84c23fecccc0",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(+1,4) ∙ (-52) =",
+        "answers": [
+          {
+            "text": "-72,8",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "40",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-4",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-3,6",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "8",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "82f15c6f-47ef-4345-b019-54d2bc9e28d5",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "(-2500) : (-500) =",
+        "answers": [
+          {
+            "text": "5",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "22",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-12",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "-2,4",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "3,2",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Submit",
+          "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+          "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+          "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "123198c3-60fa-45dd-83e2-3f36c85c597b",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    }
+  ]
+}

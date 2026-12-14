@@ -1,0 +1,1005 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.264983470948312,
+            "y": 8.60922306066489,
+            "width": 86.07746099819346,
+            "height": 55.95994989432178,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:3em;\"><strong>Österreich</strong></span></p>\n\n<p><span style=\"font-size:1.5em;\">Allgemeines, Bundesländer, Nachbarn und Großlandschaften</span></p>\n\n<p><span style=\"font-size:1.5em;\">Erklärvideo und Übungen</span></p>\n<p><a href=\"https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/bevoelkerungsstand/bevoelkerung-zu-jahres-/-quartalsanfang.html\">Statistik Austria: Bevölkerungsstand</a></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "87574f71-58ff-4758-b3e7-8493f8afc923"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99634108019922,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/l53sTY-khVg",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "91c9c88c-49fc-4a5e-9efc-16a070dcce8d",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1791762278023663,
+            "y": 12.913834590997334,
+            "width": 73.60581752885774,
+            "height": 81.78761907631646,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60dc90f84d6dc.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 1280,
+                  "height": 720
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Österreich",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "1d594d33-21a6-46b4-840c-dc9c3820bcc4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1753953570471287,
+            "y": 4.304611530332445,
+            "width": 40.31476021434377,
+            "height": 10.761528825831112,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Bundesländer</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d53065d7-cfec-4c6d-8eda-8dbd2c47f55c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 77.35509022879171,
+            "y": 12.913834590997336,
+            "width": 21.78990997823003,
+            "height": 79.63531331115023,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 1?",
+                    "answers": [
+                      "Vorarlberg",
+                      "Steiermark",
+                      "Wien",
+                      "Salzburg"
+                    ],
+                    "subContentId": "4bc35a16-0368-43b5-9967-33ee77673c89"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 2?",
+                    "answers": [
+                      "Tirol",
+                      "Kärnten",
+                      "Burgenland",
+                      "Oberösterreich"
+                    ],
+                    "subContentId": "c7abf032-3881-4a3d-b3fa-4c310e343916"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 3?",
+                    "answers": [
+                      "Salzburg",
+                      "Vorarlberg",
+                      "Steiermark",
+                      "Niederösterreich"
+                    ],
+                    "subContentId": "38f34e41-3c4f-4d41-979c-c0ffc6438d00"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 4?",
+                    "answers": [
+                      "Oberösterreich",
+                      "Tirol",
+                      "Kärnten",
+                      "Wien"
+                    ],
+                    "subContentId": "73c747d3-fd0d-4a7a-acac-e652249a31f2"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 5?",
+                    "answers": [
+                      "Niederösterreich",
+                      "Salzburg",
+                      "Vorarlberg",
+                      "Burgenland"
+                    ],
+                    "subContentId": "db65c75a-0127-4bc1-a8a1-1c022d007ddf"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 6?",
+                    "answers": [
+                      "Wien",
+                      "Oberösterreich",
+                      "Tirol",
+                      "Steiermark"
+                    ],
+                    "subContentId": "f47ecf75-02a9-4855-8242-d78c54dee635"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 7?",
+                    "answers": [
+                      "Burgenland",
+                      "Niederösterreich",
+                      "Salzburg",
+                      "Kärnten"
+                    ],
+                    "subContentId": "520172bc-8f7e-475f-8cef-9a99e955730d"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 8?",
+                    "answers": [
+                      "Steiermark",
+                      "Wien",
+                      "Oberösterreich",
+                      "Vorarlberg"
+                    ],
+                    "subContentId": "18832736-ab20-4f79-8d96-98cfc704b652"
+                  },
+                  {
+                    "question": "Wie heißt das Bundesland mit der Nr. 9?",
+                    "answers": [
+                      "Kärnten",
+                      "Burgenland",
+                      "Niederösterreich",
+                      "Tirol"
+                    ],
+                    "subContentId": "9bf2067c-734f-4260-880b-17b3679e36cf"
+                  }
+                ]
+              },
+              "subContentId": "d6520def-a6f7-4087-ab19-d425122e70f8",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Bundesländer"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1753953570471287,
+            "y": 12.913834590997336,
+            "width": 73.60917920884386,
+            "height": 81.78761907631646,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60dc92868e00b.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 1280,
+                  "height": 720
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Österreich",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "1d594d33-21a6-46b4-840c-dc9c3820bcc4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1753953570471287,
+            "y": 4.304611530332445,
+            "width": 40.31476021434377,
+            "height": 10.761528825831112,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Nachbarländer</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d53065d7-cfec-4c6d-8eda-8dbd2c47f55c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 77.360756086984,
+            "y": 12.913834590997334,
+            "width": 21.78990997823003,
+            "height": 79.63531331115023,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt das Nachbarland A?",
+                    "answers": [
+                      "Deutschland",
+                      "Schweiz",
+                      "Slowenien"
+                    ],
+                    "subContentId": "2106be3d-d516-43eb-bfc2-3bf6364a169c"
+                  },
+                  {
+                    "question": "Wie heißt das Nachbarland B?",
+                    "answers": [
+                      "Tschechien",
+                      "Liechtenstein",
+                      "Italien",
+                      "Ungarn"
+                    ],
+                    "subContentId": "896c8016-60e5-4a4f-ac8f-5c5a36ffe50c"
+                  },
+                  {
+                    "question": "Wie heißt das Nachbarland C?",
+                    "answers": [
+                      "Slowakei",
+                      "Deutschland",
+                      "Schweiz",
+                      "Slowenien"
+                    ],
+                    "subContentId": "90ee89d0-e833-4dcb-ab88-7f529d8d9fa1"
+                  },
+                  {
+                    "question": "Wie heißt das Nachbarland D?",
+                    "answers": [
+                      "Ungarn",
+                      "Tschechien",
+                      "Liechtenstein",
+                      "Italien"
+                    ],
+                    "subContentId": "19a68873-6862-40e8-9ec4-18c2d688b633"
+                  },
+                  {
+                    "question": "Wie heißt das Nachbarland E?",
+                    "answers": [
+                      "Slowenien",
+                      "Slowakei",
+                      "Deutschland",
+                      "Schweiz"
+                    ],
+                    "subContentId": "ad28e18e-80cc-4e24-89dc-bc88c5ea2a6a"
+                  },
+                  {
+                    "question": "Wie heißt das Nachbarland F?",
+                    "answers": [
+                      "Italien",
+                      "Ungarn",
+                      "Tschechien",
+                      "Liechtenstein"
+                    ],
+                    "subContentId": "6c478d92-7d30-4b29-8dd8-a036041a0a20"
+                  },
+                  {
+                    "question": "Wie heißt das Nachbarland G?",
+                    "answers": [
+                      "Schweiz",
+                      "Slowenien",
+                      "Slowakei",
+                      "Deutschland"
+                    ],
+                    "subContentId": "bdec9b9b-7a88-47df-a54c-7c6229c52fbf"
+                  },
+                  {
+                    "question": "Wie heißt das Nachbarland H?",
+                    "answers": [
+                      "Liechtenstein",
+                      "Italien",
+                      "Ungarn",
+                      "Tschechien"
+                    ],
+                    "subContentId": "9a2fdd67-164b-4f32-99b4-d9b28b1bbe5d"
+                  }
+                ]
+              },
+              "subContentId": "d6520def-a6f7-4087-ab19-d425122e70f8",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Nachbarländer"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1753953570471287,
+            "y": 12.913834590997336,
+            "width": 71.91281551747808,
+            "height": 79.89681846161793,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60dc970d4758b.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 1280,
+                  "height": 720
+                },
+                "decorative": false
+              },
+              "subContentId": "42ff6bbc-b72b-4e49-9d00-e3e9df399d95",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Großlandschaften",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.173499473728941,
+            "y": 4.304611530332445,
+            "width": 30.508467189233127,
+            "height": 8.60922306066489,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Großlandschaften</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "54c78f65-791e-42eb-9aaa-c6132d164de9"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 75.17972755938798,
+            "y": 15.066140356163556,
+            "width": 22.87753683352619,
+            "height": 77.48300754598401,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Großlandschaft 1?",
+                    "answers": [
+                      "Alpen",
+                      "Alpenvorland im Süden und Südosten",
+                      "Wiener Becken",
+                      "Alpen- und Karpatenvorland"
+                    ],
+                    "subContentId": "a4217d8a-85a3-4432-8887-54cac787e9e1"
+                  },
+                  {
+                    "question": "Wie heißt die Großlandschaft 2?",
+                    "answers": [
+                      "Granit- und Gneishochland",
+                      "Alpen",
+                      "Alpenvorland im Süden und Südosten",
+                      "Wiener Becken"
+                    ],
+                    "subContentId": "003a85fb-413d-4c48-ab92-2bb71d2e0b3c"
+                  },
+                  {
+                    "question": "Wie heißt die Großlandschaft 3?",
+                    "answers": [
+                      "Alpen- und Karpatenvorland",
+                      "Granit- und Gneishochland",
+                      "Alpen",
+                      "Alpenvorland im Süden und Südosten"
+                    ],
+                    "subContentId": "f2a9164e-228f-460d-bae9-6f4f74f87a3f"
+                  },
+                  {
+                    "question": "Wie heißt die Großlandschaft 4?",
+                    "answers": [
+                      "Wiener Becken",
+                      "Alpen- und Karpatenvorland",
+                      "Granit- und Gneishochland",
+                      "Alpen"
+                    ],
+                    "subContentId": "0f864a85-c103-42e3-b2b9-753f372f081a"
+                  },
+                  {
+                    "question": "Wie heißt die Großlandschaft 5?",
+                    "answers": [
+                      "Alpenvorland im Süden und Südosten",
+                      "Wiener Becken",
+                      "Alpen- und Karpatenvorland",
+                      "Granit- und Gneishochland"
+                    ],
+                    "subContentId": "272c57d6-2a28-4b66-aa9f-b9b52889553b"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Großlandschaften"
+              },
+              "subContentId": "a31a28ff-0ecb-49a7-8e19-8001432732bb"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.263087587630124,
+            "y": 6.456917295498668,
+            "width": 46.852288897750874,
+            "height": 8.60922306066489,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Allgmeine Fragen zum Video</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "ea9166b9-7ad7-419b-b131-ad5b8ef4c5a7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.268764341703549,
+            "y": 19.370751886496002,
+            "width": 89.346225339897,
+            "height": 53.80764412915556,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "<p>Wie viele Menschen lebten am 1. Jänner 2026 ungefähr in Österreich?</p>\n",
+                    "answers": [
+                      "<p>9,2 Millionen</p>\n",
+                      "<p>8,2 Millionen</p>\n",
+                      "<p>10,2 Millionen</p>\n"
+                    ],
+                    "subContentId": "8379aa3b-b5e7-4d67-a4d2-e08beae9fbfc"
+                  },
+                  {
+                    "question": "Österreich hat eine Fläche von ... km².",
+                    "answers": [
+                      "84 000",
+                      "14 000",
+                      "840 000"
+                    ],
+                    "subContentId": "afd09485-0777-4334-b17a-630c4151bfee"
+                  },
+                  {
+                    "question": "Österreich ist seit ... Mitglied der EU.",
+                    "answers": [
+                      "1995",
+                      "1985",
+                      "1975"
+                    ],
+                    "subContentId": "9ab7092b-9e64-4bd1-b590-09d4198a8f6f"
+                  },
+                  {
+                    "question": "Das Staatsoberhaupt Österreichs ist der ...",
+                    "answers": [
+                      "Bundespräsident",
+                      "Bundeskanzler",
+                      "Nationalratspräsident"
+                    ],
+                    "subContentId": "ec9df888-10e0-4356-8e6e-07cd0a5e9da0"
+                  },
+                  {
+                    "question": "Der Regierungschef Österreichs ist der ...",
+                    "answers": [
+                      "Bundeskanzler",
+                      "Bundespräsident",
+                      "Nationalratspräsident"
+                    ],
+                    "subContentId": "0bafc00e-642c-4ca3-bd26-c500422394de"
+                  },
+                  {
+                    "question": "Die Nachbarländer Österreichs im Norden sind Deutschland und ...",
+                    "answers": [
+                      "Tschechien",
+                      "Ungarn",
+                      "Italien"
+                    ],
+                    "subContentId": "9606f86e-0c43-4e0a-8039-5bf6522db4ce"
+                  },
+                  {
+                    "question": "Die Nachbarländer Österreichs im Osten sind die Slowakei und ...",
+                    "answers": [
+                      "Ungarn",
+                      "Tschechien",
+                      "Slowenien"
+                    ],
+                    "subContentId": "26791a57-60a4-4ef4-bc3f-518bbebd9fcc"
+                  },
+                  {
+                    "question": "Die Nachbarländer Österreichs im Süden sind Italien und ...",
+                    "answers": [
+                      "Slowenien",
+                      "Tschechien",
+                      "Frankreich"
+                    ],
+                    "subContentId": "15fda460-5e53-4c32-b672-9265867db77b"
+                  },
+                  {
+                    "question": "Das westlichste Bundesland Österreichs ist ...",
+                    "answers": [
+                      "Vorarlberg",
+                      "Tirol",
+                      "das Burgenland"
+                    ],
+                    "subContentId": "762bb387-9457-43fd-b4da-f03b030afd20"
+                  },
+                  {
+                    "question": "Das östlichste Bundesland Österreichs ist ...",
+                    "answers": [
+                      "das Burgenland",
+                      "Oberösterreich",
+                      "Salzburg"
+                    ],
+                    "subContentId": "7d78a83e-94a9-425f-9eb1-cd7bb0e235b7"
+                  },
+                  {
+                    "question": "Das südlichste Bundesland Österreich ist ...",
+                    "answers": [
+                      "Kärnten",
+                      "die Steiermark",
+                      "Niederösterreich"
+                    ],
+                    "subContentId": "666288ee-e621-4fc0-a2f1-b7ad89fa4bec"
+                  },
+                  {
+                    "question": "Ein großer Teil Österreichs besteht aus ...",
+                    "answers": [
+                      "den Alpen",
+                      "dem Alpenvorland",
+                      "dem Wiener Becken"
+                    ],
+                    "subContentId": "b22a1d0d-2885-4f9f-ba53-c81200cb792b"
+                  },
+                  {
+                    "question": "Österreich hat ... Bundesländer.",
+                    "answers": [
+                      "9",
+                      "12",
+                      "16"
+                    ],
+                    "subContentId": "b173ae12-8e15-44a3-bb87-3bf5a108ecc7"
+                  },
+                  {
+                    "question": "<p>Österreich hat rund 9,2 Millionen Einwohnerinnen und Einwohner auf etwa 84 000 km². Wie hoch ist die durchschnittliche Bevölkerungsdichte ungefähr?</p>\n",
+                    "answers": [
+                      "<p>110 Personen pro km²</p>\n",
+                      "<p>11 Personen pro km²</p>\n",
+                      "<p>1 100 Personen pro km²</p>\n"
+                    ],
+                    "subContentId": "224c5205-1a7e-4880-8b99-4cd48e346415"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "allgemeine Fragen zum Video"
+              },
+              "subContentId": "1423551f-1cc2-4123-9db4-d9eeecfc611a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

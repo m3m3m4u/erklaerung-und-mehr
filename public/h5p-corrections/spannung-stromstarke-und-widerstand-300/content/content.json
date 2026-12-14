@@ -1,0 +1,1417 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.5203180212014136,
+            "y": 7.019230769230769,
+            "width": 93.63957597173145,
+            "height": 91.60839160839161,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:2.25em;\">Spannung, Stromstärke und Widerstand</span></strong></p>\n\n<p><span style=\"font-size: 29.25px;\">Einheiten und Abkürzungen</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Messung von Spannung, Stromstärke und Widerstand</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "18dfcce6-afc3-4185-a3d1-a1d658a38d75"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/tng6zQ5851A",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "534207ed-e6fb-4bad-8bc9-dc1809e97456",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 2.873659942363112,
+            "y": 5.706096866096868,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\">Beantworte die folgenden Fragen!</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "2949efcc-c9b7-4baf-91f8-4733c09e99d7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.5335689045936394,
+            "y": 20.97902097902098,
+            "width": 92.21902017291066,
+            "height": 56.980056980056986,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Was misst die Spannung?",
+                    "answers": [
+                      "Ladungsunterschied zwischen zwei Orten",
+                      "Anzahl der fließenden Elektronen",
+                      "auf die Metallatome stoßenden Elektronen"
+                    ],
+                    "subContentId": "e88ad86b-ea44-4555-9f30-7d0b352c65ce"
+                  },
+                  {
+                    "question": "Wie wird die Spannung abgekürzt?",
+                    "answers": [
+                      "U",
+                      "I",
+                      "R"
+                    ],
+                    "subContentId": "ed098aa0-3a90-4b65-9566-359684f092f9"
+                  },
+                  {
+                    "question": "Wie lautet die Maßeinheit für die Spannung?",
+                    "answers": [
+                      "Volt",
+                      "Ampere",
+                      "Ohm"
+                    ],
+                    "subContentId": "796c11e0-1497-43d8-a74a-18ac8a3f7859"
+                  },
+                  {
+                    "question": "Wie wird Volt abgekürzt?",
+                    "answers": [
+                      "V",
+                      "Vo",
+                      "U"
+                    ],
+                    "subContentId": "d04b1156-cfe3-4e45-adb5-80958d76ff03"
+                  },
+                  {
+                    "question": "Was misst die Stromstärke?",
+                    "answers": [
+                      "Anzahl der fließenden Elektronen",
+                      "Ladungsunterschied zwischen zwei Orten",
+                      "auf die Metallatome stoßenden Elektronen"
+                    ],
+                    "subContentId": "3004aca8-6e5c-4b0d-be08-d3f2a444b8ee"
+                  },
+                  {
+                    "question": "Wie wird die Stromstärke abgekürzt?",
+                    "answers": [
+                      "I",
+                      "U",
+                      "R"
+                    ],
+                    "subContentId": "50594e78-a207-4127-bb78-b5dd56a53442"
+                  },
+                  {
+                    "question": "Wie lautet die Maßeinheit für die Stromstärke?",
+                    "answers": [
+                      "Ampere",
+                      "Volt",
+                      "Ohm"
+                    ],
+                    "subContentId": "54f58077-1e33-4743-9fcb-5ba2641041da"
+                  },
+                  {
+                    "question": "Wie lautet die Abkürzung für Ampere?",
+                    "answers": [
+                      "A",
+                      "Am",
+                      "I"
+                    ],
+                    "subContentId": "ace6b717-ff5f-4206-aff5-ba02214463d3"
+                  },
+                  {
+                    "question": "<p>Was beschreibt der elektrische Widerstand?</p>\n",
+                    "answers": [
+                      "<p>Wie stark ein Bauteil den Stromfluss hemmt.</p>\n",
+                      "<p>Wie viele Elektronen insgesamt im Leiter vorhanden sind.</p>\n",
+                      "<p>Wie viel elektrische Energie eine Batterie speichert.</p>\n"
+                    ],
+                    "subContentId": "c804463f-682d-472d-bf6f-5576a5e3f79f"
+                  },
+                  {
+                    "question": "Wie wird der Widerstand abgekürzt?",
+                    "answers": [
+                      "R",
+                      "U",
+                      "I"
+                    ],
+                    "subContentId": "f29d74cd-f5c7-45e0-8ed6-d69c3a916420"
+                  },
+                  {
+                    "question": "Wie lautet die Maßeinheit für den Widerstand?",
+                    "answers": [
+                      "Ohm",
+                      "Volt",
+                      "Ampere"
+                    ],
+                    "subContentId": "55d9863a-5de8-4c07-b1b7-1a43c759762d"
+                  },
+                  {
+                    "question": "Wie wird Ohm abgekürzt?",
+                    "answers": [
+                      "Ω",
+                      "O",
+                      "Oh"
+                    ],
+                    "subContentId": "ab980f76-8ad8-4fb7-a908-526391f4aaf3"
+                  },
+                  {
+                    "question": "Welche Metalle haben einen geringen elektrischen Widerstand?",
+                    "answers": [
+                      "Silber, Kupfer, Gold",
+                      "Eisen, Nickel, Kobalt",
+                      "Platin, Aluminium, Blei"
+                    ],
+                    "subContentId": "6ed5e584-fe73-4822-858b-10300f47fa61"
+                  },
+                  {
+                    "question": "Konstantan ist eine Legierung aus ...",
+                    "answers": [
+                      "Nickel und Kupfer",
+                      "Kobalt und Kupfer",
+                      "Eisen und Kupfer"
+                    ],
+                    "subContentId": "5795eba0-6842-4bdf-8423-559513ee5c47"
+                  },
+                  {
+                    "question": "Je dicker ein Leiter ist ...",
+                    "answers": [
+                      "desto geringer der Widerstand",
+                      "desto höher der Widerstand",
+                      "auf den Widerstand hat das keine Auswirkung"
+                    ],
+                    "subContentId": "b7c5c68b-dcd8-4daa-94f8-eed429d34400"
+                  },
+                  {
+                    "question": "Je länger ein Leiter ist...",
+                    "answers": [
+                      "desto höher der Widerstand",
+                      "desto geringer der Widerstand",
+                      "auf den Widerstand hat das keine Auswirkung"
+                    ],
+                    "subContentId": "27d5f0e0-825c-4e87-80ac-81a6c0e46b62"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "4c5e99ae-f43f-44de-bd65-f0a5c322d74f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 97.17314487632508,
+            "height": 95.1048951048951,
+            "action": {
+              "library": "H5P.DragQuestion 1.14",
+              "params": {
+                "scoreShow": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "scoreExplanation": "Richtige Antworten geben +1 Punkte. Bei falschen Antworten gibt es -1 Punkt. Die kleinstmögliche Punktzahl ist 0.",
+                "question": {
+                  "settings": {
+                    "size": {
+                      "width": 750,
+                      "height": 250
+                    }
+                  },
+                  "task": {
+                    "elements": [
+                      {
+                        "x": 66.79166870117187,
+                        "y": 5.73499755859375,
+                        "width": 6.075,
+                        "height": 1.325,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong>Abkürzung I</strong></p>\n"
+                          },
+                          "subContentId": "d7e2a740-b9eb-439d-9f28-af5a4aae214f",
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          }
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 84.00000203450521,
+                        "y": 22.9800048828125,
+                        "width": 6.075,
+                        "height": 1.325,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong><span style=\"font-size:1em;\">Volt (V)</span></strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "21f86595-8393-4b2e-a000-3390db3f56f1"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 66.79166870117187,
+                        "y": 22.979998779296874,
+                        "width": 6.075,
+                        "height": 1.325,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong><span style=\"font-size:1em;\">Abkürzung R</span></strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "fe3ab211-7892-45ae-9e5f-fe0573953910"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 66.79166870117187,
+                        "y": 40.225,
+                        "width": 6.075,
+                        "height": 1.325,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong><span style=\"font-size:1em;\">Ampere (A)</span></strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "526e5643-dd8d-43da-89fb-a8261598950b"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 66.8,
+                        "y": 58.4,
+                        "width": 6.075,
+                        "height": 1.325,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong><span style=\"font-size:1em;\">Voltmeter</span></strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "eaee80a3-cada-4cb5-b7d1-f4a5c65c35dc"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 83.83983063770725,
+                        "y": 5.750749402830561,
+                        "width": 6.370751673040153,
+                        "height": 1.3516312141491396,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong><span style=\"font-size:1em;\">Abkürzung U</span></strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "5045198d-70a2-46e9-95bf-cd4c061e4868"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 84.00000203450521,
+                        "y": 40,
+                        "width": 6.075,
+                        "height": 1.325,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong><span style=\"font-size:1em;\">Ohm (</span><span><span><span>Ω)</span></span></span></strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "ad8bb796-a1f9-4b03-9b1e-36078502897d"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 66.66500040690104,
+                        "y": 75.99999694824218,
+                        "width": 7.95,
+                        "height": 1.325,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong><span style=\"font-size:1em;\">Amperemeter</span></strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "c6520e51-a2ca-416c-b3a3-3c50a3ec0768"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 84,
+                        "y": 56.8,
+                        "width": 6.075,
+                        "height": 1.7,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong><span style=\"font-size:1em;\">Ohmmeter</span></strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "04f4084a-8519-4dac-a1dd-f9eb96b47131"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      }
+                    ],
+                    "dropZones": [
+                      {
+                        "x": 1.9017585556076935,
+                        "y": 11.501498805661122,
+                        "width": 9.858986615678775,
+                        "height": 13.444072657743785,
+                        "correctElements": [
+                          "1",
+                          "5",
+                          "4"
+                        ],
+                        "showLabel": true,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": false,
+                        "autoAlign": true,
+                        "label": "<div><strong>Spannung</strong></div>\n"
+                      },
+                      {
+                        "x": 45.038167938931295,
+                        "y": 11.494252873563218,
+                        "width": 9.858986615678775,
+                        "height": 13.444072657743785,
+                        "correctElements": [
+                          "2",
+                          "6",
+                          "8"
+                        ],
+                        "showLabel": true,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": false,
+                        "autoAlign": true,
+                        "label": "<div><strong>Widerstand</strong></div>\n"
+                      },
+                      {
+                        "x": 23.47328244274809,
+                        "y": 11.494252873563218,
+                        "width": 9.858986615678775,
+                        "height": 13.444072657743785,
+                        "correctElements": [
+                          "0",
+                          "7",
+                          "3"
+                        ],
+                        "showLabel": true,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": false,
+                        "autoAlign": true,
+                        "label": "<div><strong>Stromstärke</strong></div>\n"
+                      }
+                    ]
+                  }
+                },
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableCheckButton": true,
+                  "singlePoint": false,
+                  "applyPenalties": true,
+                  "enableScoreExplanation": true,
+                  "dropZoneHighlighting": "dragging",
+                  "autoAlignSpacing": 2,
+                  "enableFullScreen": false,
+                  "showScorePoints": true,
+                  "showTitle": true
+                },
+                "grabbablePrefix": "Ziehbares Element {num} von {total}.",
+                "grabbableSuffix": "Abgelegt in Ablagezone {num}.",
+                "dropzonePrefix": "Ablagezone {num} von {total}.",
+                "noDropzone": "Keine Ablagezone.",
+                "tipLabel": "Hinweis zeigen",
+                "tipAvailable": "Hinweis verfügbar",
+                "correctAnswer": "Richtige Antwort",
+                "wrongAnswer": "Falsche Antwort",
+                "feedbackHeader": "Rückmeldung",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "scoreExplanationButtonLabel": "Zeige Erklärung der Punktevergabe",
+                "localize": {
+                  "fullscreen": "Vollbild",
+                  "exitFullscreen": "Vollbild beenden"
+                },
+                "submit": "Übermitteln",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "metadata": {
+                "contentType": "Drag and Drop",
+                "license": "U",
+                "title": "Zuordnungsübung"
+              },
+              "subContentId": "39701b87-a96d-4224-bec8-bf9ab27059de"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 50.53003533568904,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f37d6929199c.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 756,
+                  "height": 756
+                },
+                "decorative": false
+              },
+              "subContentId": "f6f7aa94-5ddc-4605-8b2b-31707a8dbf2e",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.018197879858654,
+            "y": 35.03076923076923,
+            "width": 45.936395759717314,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Antwort:",
+                    "answers": [
+                      "3 V",
+                      "6 V",
+                      "0,3 V",
+                      "1,5 V"
+                    ],
+                    "subContentId": "2f19f6d6-6795-4574-8c79-0c29f9856577"
+                  }
+                ]
+              },
+              "subContentId": "c66ec9e7-eee8-4ab8-a0fc-420deda795cf",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Messung 1"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 50.625221485344,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f37d72781ff4.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 756,
+                  "height": 756
+                },
+                "decorative": false
+              },
+              "subContentId": "f6f7aa94-5ddc-4605-8b2b-31707a8dbf2e",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.018197879858654,
+            "y": 35.03076923076923,
+            "width": 45.936395759717314,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Antwort:",
+                    "answers": [
+                      "1,5 V",
+                      "3 V",
+                      "6 V",
+                      "0,3 V"
+                    ],
+                    "subContentId": "edee5e2b-8b67-4629-b3e2-7e625934d949"
+                  }
+                ]
+              },
+              "subContentId": "c66ec9e7-eee8-4ab8-a0fc-420deda795cf",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Messung 2"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 50.625221485344,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f37d76e7324e.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 756,
+                  "height": 756
+                },
+                "decorative": false
+              },
+              "subContentId": "f6f7aa94-5ddc-4605-8b2b-31707a8dbf2e",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.236749116607776,
+            "y": 34.96503496503497,
+            "width": 45.936395759717314,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Antwort:",
+                    "answers": [
+                      "0,1 A",
+                      "0,2 A",
+                      "0,4 A",
+                      "2 A"
+                    ],
+                    "subContentId": "9ee4aeb9-5cfc-4ade-a5ef-6388221d08d0"
+                  }
+                ]
+              },
+              "subContentId": "c66ec9e7-eee8-4ab8-a0fc-420deda795cf",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Messung 3"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 50.625221485344,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f37d7977e0d4.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 756,
+                  "height": 756
+                },
+                "decorative": false
+              },
+              "subContentId": "f6f7aa94-5ddc-4605-8b2b-31707a8dbf2e",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.018197879858654,
+            "y": 35.03076923076923,
+            "width": 45.936395759717314,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Antwort:",
+                    "answers": [
+                      "3 V",
+                      "1,5 V",
+                      "6 V",
+                      "0,3 V"
+                    ],
+                    "subContentId": "d7966a9c-d471-47f8-b7fa-ef2fd4bc53c1"
+                  }
+                ]
+              },
+              "subContentId": "c66ec9e7-eee8-4ab8-a0fc-420deda795cf",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Messung 4"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 50.625221485344,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f37d7f772ede.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 756,
+                  "height": 756
+                },
+                "decorative": false
+              },
+              "subContentId": "f6f7aa94-5ddc-4605-8b2b-31707a8dbf2e",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.236749116607776,
+            "y": 34.96503496503497,
+            "width": 45.936395759717314,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Antwort:",
+                    "answers": [
+                      "0,2 A",
+                      "0,1 A",
+                      "2 A",
+                      "0,4 A"
+                    ],
+                    "subContentId": "fc9f075f-d09a-4282-a13b-e829c6bd95a2"
+                  }
+                ]
+              },
+              "subContentId": "c66ec9e7-eee8-4ab8-a0fc-420deda795cf",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Messung 5"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 50.625221485344,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f37d815b3a6f.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 756,
+                  "height": 756
+                },
+                "decorative": false
+              },
+              "subContentId": "f6f7aa94-5ddc-4605-8b2b-31707a8dbf2e",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.236749116607776,
+            "y": 34.96503496503497,
+            "width": 45.936395759717314,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Antwort:",
+                    "answers": [
+                      "2 leuchtet hell, 1 und 3 weniger hell",
+                      "3 leuchtet hell, 1 und 2 weniger hell",
+                      "1 leuchtet hell, 2 und 3 weniger hell",
+                      "alle leuchten gleich hell"
+                    ],
+                    "subContentId": "436af029-5f71-49ab-809a-0e87b87591c0"
+                  }
+                ]
+              },
+              "subContentId": "c66ec9e7-eee8-4ab8-a0fc-420deda795cf",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Messung 6"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

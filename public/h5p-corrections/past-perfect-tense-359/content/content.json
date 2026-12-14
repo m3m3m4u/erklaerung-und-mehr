@@ -1,0 +1,1328 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 2.7247956403269757,
+            "y": 5.376344086021504,
+            "width": 69.3069306930693,
+            "height": 55.55555555555556,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>Past Perfect </strong></span><br>\n&nbsp;</p>\n\n<p>&nbsp;</p>\n\n<p><span style=\"font-size:1.5em;\">Erklärvideo und Übungen</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "afd20c25-166e-4a5c-bd17-e5748282906d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 111.110625,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/I8DMeCxS1DI",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "29bc288a-56cf-4add-8cda-531eaebafa3e",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.7247956403269757,
+            "y": 5.376344086021504,
+            "width": 44.554455445544555,
+            "height": 26.143790849673202,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Aussagsätze</strong></span></p>\n\n<p><strong>had + 3rd form (-ed)</strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "6a4c19b2-f73c-4452-a07c-ff1d9a2ee18a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.7247956403269757,
+            "y": 34.94623655913977,
+            "width": 44.554455445544555,
+            "height": 55.55555555555556,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Tom ___ tennis. (play)",
+                    "answers": [
+                      "Tom had played tennis.",
+                      "<p>Tom has played tennis.</p>\n",
+                      "Tom had play tennis."
+                    ],
+                    "subContentId": "389b7d2f-c035-498f-ab3a-30c60074aa5c"
+                  },
+                  {
+                    "question": "You ___ dinner. (cook)",
+                    "answers": [
+                      "You had cooked dinner.",
+                      "<p>You has cooked dinner.</p>\n",
+                      "You had cook dinner."
+                    ],
+                    "subContentId": "051729f7-8df5-4abc-8082-09fc233ed539"
+                  },
+                  {
+                    "question": "<p>I ___ to school. (hurry)</p>\n",
+                    "answers": [
+                      "<p>I had hurried to school.</p>\n",
+                      "<p>I have hurried to school.</p>\n",
+                      "<p>I had hurry to school.</p>\n"
+                    ],
+                    "subContentId": "7cbce053-b9c6-4982-a0de-3780b832c032"
+                  },
+                  {
+                    "question": "He ___ to London. (travel)",
+                    "answers": [
+                      "He had travelled to London.",
+                      "<p>He has travelled to London.</p>\n",
+                      "He had travel to London."
+                    ],
+                    "subContentId": "36f0b7c0-6673-435e-bbc3-9cd87dc4bd08"
+                  },
+                  {
+                    "question": "She ___ a book. (read)",
+                    "answers": [
+                      "She had read a book.",
+                      "<p>She has read a book.</p>\n",
+                      "She had readen the book."
+                    ],
+                    "subContentId": "7db2c75e-fe4b-4140-9e31-c5af990930b8"
+                  },
+                  {
+                    "question": "We ___ a film. (watch)",
+                    "answers": [
+                      "We had watched a film.",
+                      "<p>We had watching a film.</p>\n",
+                      "We had watch a film."
+                    ],
+                    "subContentId": "51fb196b-a5d0-4e4c-859d-5b0996bf012d"
+                  },
+                  {
+                    "question": "They ___ in a classroom. (sit)",
+                    "answers": [
+                      "They had sat in a classroom.",
+                      "<p>They had sitted in a classroom.</p>\n",
+                      "They had sit in a classroom."
+                    ],
+                    "subContentId": "78cdc987-50ed-421f-a968-935e587fa490"
+                  },
+                  {
+                    "question": "I ___ a letter. (write)",
+                    "answers": [
+                      "I had written a letter.",
+                      "<p>I have written a letter.</p>\n",
+                      "I had write a letter."
+                    ],
+                    "subContentId": "0dc438a3-a541-4bac-a646-241d225c1d08"
+                  },
+                  {
+                    "question": "They ___ a house. (build)",
+                    "answers": [
+                      "They had built a house.",
+                      "<p>They had builed a house.</p>\n",
+                      "They had build a house."
+                    ],
+                    "subContentId": "f7183d25-45ab-47e2-b48b-a75927b3301b"
+                  },
+                  {
+                    "question": "He ___ to her. (talk)",
+                    "answers": [
+                      "He had talked to her.",
+                      "<p>He had talking to her.</p>\n",
+                      "He had talk to her."
+                    ],
+                    "subContentId": "a2e655fd-7fb8-4a2d-b5da-073d761e3836"
+                  },
+                  {
+                    "question": "She ___ the room. (clean)",
+                    "answers": [
+                      "She had cleaned the room.",
+                      "<p>She has cleaned the room.</p>\n",
+                      "She had clean the room."
+                    ],
+                    "subContentId": "e03af937-c605-4e8c-8525-d40ddd3f9a4f"
+                  },
+                  {
+                    "question": "I ___ my homework. (do)",
+                    "answers": [
+                      "I had done my homework.",
+                      "<p>I had did my homework.</p>\n",
+                      "I had do my homework."
+                    ],
+                    "subContentId": "1d1c22dc-c730-4dcd-b933-99fee7c695bb"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              },
+              "subContentId": "4187c2bb-50f4-4b9f-922a-adc8063f24e2"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 50.40871934604905,
+            "y": 6.535843216583389,
+            "width": 47.85478547854786,
+            "height": 93.4640522875817,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p>Trage die past perfect ein!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>Tom *had played* tennis. (play)</p>\n\n<p>You *had cooked* dinner. (cook)</p>\n\n<p>I *had hurried* to school. (hurry)</p>\n\n<p>He *had travelled* to London. (travel)</p>\n\n<p>She *had read* a book. (read)</p>\n\n<p>We *had watched* a film. (watch)</p>\n"
+                ],
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Unbenannt: Fill in the Blanks"
+              },
+              "subContentId": "e3f3f56d-9ab6-485b-9b6e-4ed2cdf7381d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.7247956403269757,
+            "y": 5.376344086021505,
+            "width": 44.554455445544555,
+            "height": 26.143790849673202,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Negation (Verneinung)</strong></span></p>\n\n<p><strong>had not + 3rd form (-ed)</strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "957ffb11-9d21-4fee-9971-9e4d8970b275"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.7247956403269757,
+            "y": 34.946236559139784,
+            "width": 44.554455445544555,
+            "height": 55.55555555555556,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Negation - bilde die Verneinung: Tom ___ tennis. (play)",
+                    "answers": [
+                      "Tom had not played tennis.",
+                      "Tom had played not  tennis."
+                    ],
+                    "subContentId": "68995c53-a340-42ec-bd19-fb16b59cf616"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: You ___ dinner. (cook)",
+                    "answers": [
+                      "You had not cooked dinner.",
+                      "You had cooked not  dinner."
+                    ],
+                    "subContentId": "75b1e1f5-3cc6-4493-a7af-88aef66e330f"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: I ___ to school. (hurry)",
+                    "answers": [
+                      "I had not hurried to school.",
+                      "I had hurried not  school."
+                    ],
+                    "subContentId": "6d056f9a-1391-4657-b792-577e88675a18"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: He ___ to London. (travel)",
+                    "answers": [
+                      "He had not travelled to London.",
+                      "He had travelled not  to London."
+                    ],
+                    "subContentId": "19c04202-a96c-4ee8-a45c-21bf69acdc15"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: She ___ a book. (read)",
+                    "answers": [
+                      "She had not read a book.",
+                      "She had read not  a book."
+                    ],
+                    "subContentId": "91b7b4c8-4c2f-436c-bdce-a6a0fe421796"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: We ___ a film. (watch)",
+                    "answers": [
+                      "We had not watched a film.",
+                      "We had watched not  a film."
+                    ],
+                    "subContentId": "0df25a86-a01d-42b1-85e1-ddbc248845dc"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: They ___ in a classroom. (sit)",
+                    "answers": [
+                      "They had not sat in a classroom.",
+                      "They had sat not  in a classroom."
+                    ],
+                    "subContentId": "b4ba8745-1e47-4fdf-916a-fce606f24678"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: I ___ a letter. (write)",
+                    "answers": [
+                      "I had not written a letter.",
+                      "I had written not  a letter."
+                    ],
+                    "subContentId": "484ed51f-57bf-44db-a30c-ca6d33f66d8d"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: They ___ a house. (build)",
+                    "answers": [
+                      "They had not built a house.",
+                      "They had built not  a house."
+                    ],
+                    "subContentId": "32ab66ca-a7b5-4630-aea3-3fe3316201ca"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: He ___ to her. (talk)",
+                    "answers": [
+                      "He had not talked to her.",
+                      "He had talked not  to her."
+                    ],
+                    "subContentId": "0aa83227-17ae-4052-9451-aceb12fb4c50"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: She ___ the room. (clean)",
+                    "answers": [
+                      "She had not cleaned the room.",
+                      "She had cleaned not  the room."
+                    ],
+                    "subContentId": "f91591c8-8ef0-4b21-bb7c-6ad62199a102"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: I ___ my homework. (do)",
+                    "answers": [
+                      "I had not done my homework.",
+                      "I had done not  my homework."
+                    ],
+                    "subContentId": "312e6211-dfc8-450f-aa4f-5903849436c7"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              },
+              "subContentId": "fab87f53-1c82-4c50-8b80-4ffa88e52b7b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.08696369636964,
+            "y": 6.536069505613214,
+            "width": 47.85478547854786,
+            "height": 93.4640522875817,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Negation:</strong>&nbsp;Trage die past perfect ein!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>They *had not sat* in a classroom. (sit)</p>\n\n<p>I *had not written* a letter. (write)</p>\n\n<p>They *had not built* a house. (build)</p>\n\n<p>He *had not talked* to her. (talk)</p>\n\n<p>She *had not cleaned* the room. (clean)</p>\n\n<p>I *had not done* my homework. (do)</p>\n"
+                ],
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Unbenannt: Fill in the Blanks"
+              },
+              "subContentId": "cc824252-1323-40af-9f8f-3406c37d8e00"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2685967302452315,
+            "y": 29.63467741935483,
+            "width": 38.14713896457766,
+            "height": 65.86021505376344,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): Tom ___ tennis. (play)",
+                    "answers": [
+                      "Had Tom played tennis?",
+                      "Tom had played tennis?",
+                      "Had Tom play tennis?"
+                    ],
+                    "subContentId": "12da885c-04f3-4566-a09a-d31ac813b0bd"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): You ___ dinner. (cook)",
+                    "answers": [
+                      "Had you cooked dinner?",
+                      "You had cooked dinner?",
+                      "Had you cook dinner?"
+                    ],
+                    "subContentId": "4a39306f-d279-423a-9fe3-cae1033c28b9"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): I ___ to school. (hurry)",
+                    "answers": [
+                      "Had I hurried to school?",
+                      "I had hurried to school?",
+                      "Had I hurry school?"
+                    ],
+                    "subContentId": "5c2ec5ea-42c2-483d-a490-ec06ffe347de"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): He ___ to London. (travel)",
+                    "answers": [
+                      "Had he travelled to London?",
+                      "He had travelled to London?",
+                      "Had he travel to London?"
+                    ],
+                    "subContentId": "cbefe5f1-b805-49a4-b52e-033904aab584"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): She ___ a book. (read)",
+                    "answers": [
+                      "Had she read a book?",
+                      "She had read a book?",
+                      "Had she reading a book?"
+                    ],
+                    "subContentId": "46129bc6-51da-4e6f-ae0d-0f78eb4c29e3"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): We ___ a film. (watch)",
+                    "answers": [
+                      "Had we watched a film?",
+                      "We had watched a film?",
+                      "Had we watch a film?"
+                    ],
+                    "subContentId": "d3f1d262-848f-44e0-83c6-10884b8beaaf"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): They ___ in a classroom. (sit)",
+                    "answers": [
+                      "Had they sat in a classroom?",
+                      "They had sat in a classroom?",
+                      "Had they sit in a classroom?"
+                    ],
+                    "subContentId": "b7106cfa-3abe-42da-83c1-6b36b6cb7a3f"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): I ___ a letter. (write)",
+                    "answers": [
+                      "Had I written a letter?",
+                      "I had written a letter?",
+                      "Had I write a letter?"
+                    ],
+                    "subContentId": "8b260d3a-8d74-4101-adb7-fcb101939d96"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): They ___ a house. (build)",
+                    "answers": [
+                      "Had they built a house?",
+                      "They had built a house?",
+                      "Had they build a house?"
+                    ],
+                    "subContentId": "39d41914-70bd-4938-8049-29f1014f2997"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): He ___ to her. (talk)",
+                    "answers": [
+                      "Had he talked to her?",
+                      "He had talked to her?",
+                      "Had he talk to her?"
+                    ],
+                    "subContentId": "5d833073-140d-435c-8834-cb644eef664c"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): She ___ the room. (clean)",
+                    "answers": [
+                      "Had she cleaned the room?",
+                      "She had cleaned the room?",
+                      "Had she clean the room?"
+                    ],
+                    "subContentId": "93a0c0ed-62fe-4458-be66-88de6e5f114c"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): I ___ my homework. (do)",
+                    "answers": [
+                      "Had I done my homework?",
+                      "I had done my homework?",
+                      "Had I do my homework?"
+                    ],
+                    "subContentId": "27f8d29e-5f25-420a-b66c-4970807e9ce7"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              },
+              "subContentId": "05ce27b1-e766-426d-afcb-771c9bf6581e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.771117166212534,
+            "y": 5.376344086021504,
+            "width": 47.85478547854786,
+            "height": 93.4640522875817,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Question:</strong>&nbsp;Trage die past perfect ein!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>*Had* Tom *played* tennis? (play)</p>\n\n<p>*Had* you *cooked* dinner? (cook)</p>\n\n<p>*Had* I *hurried* school? (hurry)</p>\n\n<p>*Had* he *travelled* to London? (travel)</p>\n\n<p>*Had* she *read* a book? (read)</p>\n\n<p>*Had* we *watched* a film? (watch)</p>\n"
+                ],
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Unbenannt: Fill in the Blanks"
+              },
+              "subContentId": "f074cd6c-561f-4688-9c32-173f1b3eb08c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.287953795379538,
+            "y": 6.568627450980395,
+            "width": 44.554455445544555,
+            "height": 26.143790849673202,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Questions (yes / no)</strong></span></p>\n\n<p><strong>Had + ... + 3rd form (-ed)</strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "8d87afe1-b167-46d1-bab9-5892f3386eb6"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.269389438943894,
+            "y": 6.61764705882353,
+            "width": 37.458745874587464,
+            "height": 26.143790849673202,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Questions (where, who, why, how long)</strong></span></p>\n\n<p><strong>Where + ... + had + 3rd form (-ed)</strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d9b97589-797d-4f31-8a74-12c220b8ae1b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.287953795379538,
+            "y": 32.84313725490197,
+            "width": 37.95379537953796,
+            "height": 62.091503267973856,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "<p>Bilde eine Frage im Past Perfect mit „where“: Tom ___ tennis. (play)</p>\n",
+                    "answers": [
+                      "<p>Where had Tom played tennis?</p>\n",
+                      "<p>Where did Tom play tennis?</p>\n",
+                      "<p>Where Tom had played tennis?</p>\n"
+                    ],
+                    "subContentId": "40269f7f-91a3-4a8d-bfd5-ce193cae052b"
+                  },
+                  {
+                    "question": "<p>Bilde eine Frage im Past Perfect mit „when“: You ___ dinner. (cook)</p>\n",
+                    "answers": [
+                      "<p>When had you cooked dinner?</p>\n",
+                      "<p>When did you cook dinner?</p>\n",
+                      "<p>When you had cooked dinner?</p>\n"
+                    ],
+                    "subContentId": "b0151b77-0594-4487-8de4-759d391e804c"
+                  },
+                  {
+                    "question": "<p>Bilde eine Frage im Past Perfect mit „why“: I ___ to school. (hurry)</p>\n",
+                    "answers": [
+                      "<p>Why had I hurried to school?</p>\n",
+                      "<p>Why did I hurry to school?</p>\n",
+                      "<p>Why I had hurried to school?</p>\n"
+                    ],
+                    "subContentId": "b7427124-f329-4b31-ada6-980d48a1a20b"
+                  },
+                  {
+                    "question": "<p>Bilde eine Frage im Past Perfect mit „when“: He ___ to London. (travel)</p>\n",
+                    "answers": [
+                      "<p>When had he travelled to London?</p>\n",
+                      "<p>When did he travel to London?</p>\n",
+                      "<p>When he had travelled to London?</p>\n"
+                    ],
+                    "subContentId": "bdae4562-9fcf-4f3e-8790-53f7127cfeb9"
+                  },
+                  {
+                    "question": "<p>Bilde eine Frage im Past Perfect mit „how“: She ___ a book. (read)</p>\n",
+                    "answers": [
+                      "<p>How long had she read a book?</p>\n",
+                      "<p>How long did she read a book?</p>\n",
+                      "<p>How long she had read a book?</p>\n"
+                    ],
+                    "subContentId": "196e3a59-6fc7-4fa7-9c8f-c61a469395a0"
+                  },
+                  {
+                    "question": "<p>Bilde eine Frage im Past Perfect mit „where“: We ___ a film. (watch)</p>\n",
+                    "answers": [
+                      "<p>Where had we watched a film?</p>\n",
+                      "<p>Where did we watch a film?</p>\n",
+                      "<p>Where we had watched a film?</p>\n"
+                    ],
+                    "subContentId": "6a3f3a6c-f2ae-4f93-ab04-220baf97cdb3"
+                  },
+                  {
+                    "question": "<p>Bilde eine Frage im Past Perfect mit „how“: They ___ in a classroom. (sit)</p>\n",
+                    "answers": [
+                      "<p>How long had they sat in a classroom?</p>\n",
+                      "<p>How long did they sit in a classroom?</p>\n",
+                      "<p>How long they had sat in a classroom?</p>\n"
+                    ],
+                    "subContentId": "21d59224-74a4-4731-967d-a27fdb46f32f"
+                  },
+                  {
+                    "question": "<p>Bilde eine Frage im Past Perfect mit „when“: I ___ a letter. (write)</p>\n",
+                    "answers": [
+                      "<p>When had I written a letter?</p>\n",
+                      "<p>When did I write a letter?</p>\n",
+                      "<p>When I had written a letter?</p>\n"
+                    ],
+                    "subContentId": "e57e2c84-a0d6-4cfd-8e6f-8a7fc2c8058c"
+                  },
+                  {
+                    "question": "<p>Bilde eine Frage im Past Perfect mit „where“: They ___ a house. (build)</p>\n",
+                    "answers": [
+                      "<p>Where had they built a house?</p>\n",
+                      "<p>Where did they build a house?</p>\n",
+                      "<p>Where they had built a house?</p>\n"
+                    ],
+                    "subContentId": "9eede6bf-25a7-4a60-9fc7-270515e5085d"
+                  },
+                  {
+                    "question": "<p>Bilde eine Frage im Past Perfect mit „what“: He ___ to her. (talk)</p>\n",
+                    "answers": [
+                      "<p>What had he talked to her?</p>\n",
+                      "<p>What did he talk to her?</p>\n",
+                      "<p>What he had talked to her?</p>\n"
+                    ],
+                    "subContentId": "ce4450d3-4fd1-4ee3-9464-7be3e64c1105"
+                  },
+                  {
+                    "question": "<p>Bilde eine Frage im Past Perfect mit „why“: She ___ the room. (clean)</p>\n",
+                    "answers": [
+                      "<p>Why had she cleaned the room?</p>\n",
+                      "<p>Why did she clean the room?</p>\n",
+                      "<p>Why she had cleaned the room?</p>\n"
+                    ],
+                    "subContentId": "3fb421b0-94f0-4a3f-971f-ad14b8d2dd26"
+                  },
+                  {
+                    "question": "<p>Bilde eine Frage im Past Perfect mit „when“: I ___ my homework. (do)</p>\n",
+                    "answers": [
+                      "<p>When had I done my homework?</p>\n",
+                      "<p>When did I do my homework?</p>\n",
+                      "<p>When I had done my homework?</p>\n"
+                    ],
+                    "subContentId": "6ff88272-b338-4117-a7a8-3699715e587d"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              },
+              "subContentId": "6d8b28b4-4dde-42b1-baf3-b7cb35dad6f9"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 42.203405994550415,
+            "y": 5.315241935483871,
+            "width": 56.94822888283379,
+            "height": 92.74193548387096,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Question:</strong>&nbsp;Trage die past perfect ein!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>*How long had* they *sat* in a classroom? (sit, how long)</p>\n\n<p>*When had* I *written* a letter? (write, when)</p>\n\n<p>*Where had* they *built* a house? (build, where)</p>\n\n<p>*What had* he *talked* to her? (talk, what)</p>\n\n<p>*Why had* she *cleaned* the room? (clean, why)</p>\n\n<p>*When had* I *done* my homework? (do, when)</p>\n"
+                ],
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Unbenannt: Fill in the Blanks"
+              },
+              "subContentId": "ea1a4e6c-478a-41db-aa12-6e30279f0f70"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 2.7247956403269757,
+            "y": 5.376344086021505,
+            "width": 80.38147138964578,
+            "height": 94.6236559139785,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Gemischte Übung: Ziehe die Wörter in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Tom *had* *played* tennis.\nYou *had* not *cooked* dinner.\nI *had* not *hurried* school.\n*Had* he *travelled* to London?\n*How long* *had* she *read* a book?\nWhere *had* we *watched* a film?",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Gemischte Übung"
+              },
+              "subContentId": "db765569-b839-4833-822c-c805daceae0f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

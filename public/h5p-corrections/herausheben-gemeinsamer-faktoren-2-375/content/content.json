@@ -1,0 +1,1165 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.5335689045936394,
+            "y": 6.993006993006993,
+            "width": 93.63957597173145,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2><span style=\"font-size:1.5em;\"><strong>Herausheben gemeinsamer Faktoren</strong></span></h2>\n\n<p><span style=\"font-size:2.25em;\">In diesem Kurs lernst du das Herausheben gemeinsamer Faktoren. Schau dir zuerst das Erklärvidoe an. Danach kommen dazu passende Übungen. Arbeite die Aufgaben der Reihe nach durch, da sie aufeinander aufbauen!</span></p>\n\n<p>&nbsp;</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "40d5a3f4-9fba-4c6f-9e70-43233b339888"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/twtYD85srt4",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "53e87f16-a180-4c1f-b68f-510aef8c1e38",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.3003300330033007,
+            "y": 19.607843137254903,
+            "width": 92.24422442244224,
+            "height": 78.43137254901961,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 6x - 9y =",
+                    "answers": [
+                      "3",
+                      "6"
+                    ],
+                    "subContentId": "ec586997-e742-45fd-9733-df777b4a66de"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 6x - 9y = 3 ·",
+                    "answers": [
+                      "(2x - 3y)",
+                      "(3x + y)",
+                      "(6 - 3y)"
+                    ],
+                    "subContentId": "1df83ccf-2af5-4dc9-b051-bc505ee583e8"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 4x - 6y =",
+                    "answers": [
+                      "2",
+                      "2x",
+                      "3"
+                    ],
+                    "subContentId": "3efee7bd-9e0c-4579-a4df-e9920d1c3e44"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 4x - 6y =  2 ·",
+                    "answers": [
+                      "(2x - 3y)",
+                      "(2x  +  3y)",
+                      "(3x + y)"
+                    ],
+                    "subContentId": "4f046ec6-e534-41cb-a420-f19dd87fb19b"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 4a - 2ab =",
+                    "answers": [
+                      "2a",
+                      "2",
+                      "4b"
+                    ],
+                    "subContentId": "140cefcc-06f0-4cba-a879-78500a3c3caf"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 4a - 2ab =  2a ·",
+                    "answers": [
+                      "(2 - b)",
+                      "(a + b)",
+                      "(2a + b)"
+                    ],
+                    "subContentId": "4735d56d-d847-41b3-9ee8-92812408a03c"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 20ab - 15b =",
+                    "answers": [
+                      "5b",
+                      "5a",
+                      "5ab"
+                    ],
+                    "subContentId": "e8617a34-59d9-4b36-86f3-601ef66cae14"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 20ab - 15b =  5b ·",
+                    "answers": [
+                      "(4a - 3)",
+                      "(4a - 3b)",
+                      "(4ab - 3)"
+                    ],
+                    "subContentId": "bf8400bf-856d-41b8-8d76-9bccab182a76"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 10ab + 5bc =",
+                    "answers": [
+                      "5b",
+                      "5",
+                      "5ab"
+                    ],
+                    "subContentId": "42c80236-e47f-4298-b981-e8e1c36ed7ed"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 10ab + 5bc =  5b ·",
+                    "answers": [
+                      "(2a + c)",
+                      "(2a + 1)",
+                      "(2a + 2b)"
+                    ],
+                    "subContentId": "ca513bbd-2742-46ef-a2a1-06868ec2c9a4"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 12e + 15v =",
+                    "answers": [
+                      "3",
+                      "5",
+                      "4"
+                    ],
+                    "subContentId": "3087ee70-b44e-44da-87bf-b6dcf8865154"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 12e + 15v =  3 ·",
+                    "answers": [
+                      "(4e + 5v)",
+                      "(8e + 5v)",
+                      "(e + v)"
+                    ],
+                    "subContentId": "fba55b02-fbda-4f2d-b2f3-d960442d3f70"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 5a - 15ax =",
+                    "answers": [
+                      "5a",
+                      "5",
+                      "15a"
+                    ],
+                    "subContentId": "75e0ff9f-9b5c-4ba2-aa79-bc1140697bf1"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 5a - 15ax =  5a ·",
+                    "answers": [
+                      "(1 - 3x)",
+                      "(3x - 1)",
+                      "(5 - 3x)"
+                    ],
+                    "subContentId": "0e3de866-2c26-4684-954e-2c195a6e2a1f"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 4a + 8b =",
+                    "answers": [
+                      "4",
+                      "8a",
+                      "4b"
+                    ],
+                    "subContentId": "0e7efa1d-6fa0-4794-bcfe-7405644d0511"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 4a + 8b =  4 ·",
+                    "answers": [
+                      "(a + 2b)",
+                      "(2b - 4)",
+                      "(4a + 20)"
+                    ],
+                    "subContentId": "ac4c553e-56c2-4f50-bb58-0e543d2d3b36"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 3x + 6 =",
+                    "answers": [
+                      "3",
+                      "6",
+                      "3x"
+                    ],
+                    "subContentId": "c665be80-4dd7-4a04-9675-136902d39bcd"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 3x + 6 = 3 ·",
+                    "answers": [
+                      "(x + 2)",
+                      "(x + 4)",
+                      "(3 + x)"
+                    ],
+                    "subContentId": "da7d9995-da2e-43dd-8b15-5a1d28efd68e"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 12ab - 3b =",
+                    "answers": [
+                      "3b",
+                      "3",
+                      "3ab"
+                    ],
+                    "subContentId": "54e269f0-73b1-4811-8a34-c634445c22fe"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 12ab - 3b = 3b ·",
+                    "answers": [
+                      "(4a - 1)",
+                      "(4a + 1)",
+                      "(4a)"
+                    ],
+                    "subContentId": "82cb96ce-8d31-4a60-9a18-4b8b2496fdea"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 9y + 12z =",
+                    "answers": [
+                      "3",
+                      "3y",
+                      "3yz"
+                    ],
+                    "subContentId": "f93abaaf-3fdb-415f-8984-011557935590"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 9y + 12z =  3 ·",
+                    "answers": [
+                      "(3y + 4z)",
+                      "(3y + 4)",
+                      "(9y + 4z)"
+                    ],
+                    "subContentId": "14f41aa4-1e84-49da-bbb1-c4cc6869747e"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 2e + 2 =",
+                    "answers": [
+                      "2",
+                      "2e",
+                      "1"
+                    ],
+                    "subContentId": "e424a6b3-c6ad-415d-8e24-ec6be4e59cb7"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 2e + 2 =  2 ·",
+                    "answers": [
+                      "(e + 1)",
+                      "(e + 0)",
+                      "(e + 2)"
+                    ],
+                    "subContentId": "6a23cc22-1e8f-4af2-9078-04e244f758f9"
+                  }
+                ]
+              },
+              "subContentId": "d85809eb-6987-4d2f-bee7-b0f0e5c82d62",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Einfache Übungen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.3003300330033007,
+            "y": 4.248366013071895,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Übung 1</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "57cb56c8-c8bb-4a40-87b1-6462c83253ef"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.3003300330033007,
+            "y": 19.607843137254903,
+            "width": 92.24422442244224,
+            "height": 78.43137254901961,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 2a - 4b + 6 =",
+                    "answers": [
+                      "2",
+                      "4",
+                      "6"
+                    ],
+                    "subContentId": "ded81863-5e3d-454d-9535-a98f5db097f9"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 2a - 4b + 6 =  2 ·",
+                    "answers": [
+                      "(a - 2b + 3)",
+                      "(a - 2 + 3)",
+                      "(a - 2b - 3)"
+                    ],
+                    "subContentId": "5c50b3f9-7bad-4d59-8723-f1ad4ee4e947"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 12a - 15b + 9 =",
+                    "answers": [
+                      "3",
+                      "3a",
+                      "3b"
+                    ],
+                    "subContentId": "0c91f11b-984d-4251-856b-678a6cfec527"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 12a - 15b + 9 = 3 ·",
+                    "answers": [
+                      "(4a - 5b + 3)",
+                      "(4a - 5b - 3)",
+                      "(4a - 5 + 3)"
+                    ],
+                    "subContentId": "e7e49278-e869-4349-8ba9-6ea326c596a7"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 15a - 20b + 10 =",
+                    "answers": [
+                      "5",
+                      "10",
+                      "20b"
+                    ],
+                    "subContentId": "2b01178e-aea7-4beb-ae00-1e1681f747ce"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 15a - 20b + 10 =  5 ·",
+                    "answers": [
+                      "(3a - 4b + 2)",
+                      "(3a - 4 + 2)",
+                      "(3a - 4b + 3)"
+                    ],
+                    "subContentId": "fa9c697b-f7ae-45c2-92dd-00cec221fde9"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 8ab - 12ac + 16a =",
+                    "answers": [
+                      "4a",
+                      "8a",
+                      "2a"
+                    ],
+                    "subContentId": "779478bd-c244-4793-a01f-4cc0e76cf63f"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 8ab - 12ac + 16a =  4a ·",
+                    "answers": [
+                      "(2b - 3c + 4)",
+                      "(b - 3c + 4)",
+                      "(2b + 3c + 4)"
+                    ],
+                    "subContentId": "a15f5fe1-7ca4-42c6-b1a3-a200642605e7"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 4a²x + 6ay =",
+                    "answers": [
+                      "2a",
+                      "4a",
+                      "2a²"
+                    ],
+                    "subContentId": "8c0b51fb-e78c-48d0-be8f-3db0635f47cb"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 4a²x + 6ay =  2a ·",
+                    "answers": [
+                      "(2ax + 3y)",
+                      "(2x + 3y)",
+                      "(2ax + y)"
+                    ],
+                    "subContentId": "b8bd2161-4f6d-4e26-9f56-d0968acf1f5b"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 12ab²x + 15ab =",
+                    "answers": [
+                      "3ab",
+                      "3ab²",
+                      "3"
+                    ],
+                    "subContentId": "6cdd6715-f1d1-4bdd-98a4-64ef459e225b"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 12ab²x + 15ab =  3ab ·",
+                    "answers": [
+                      "(4bx + 5)",
+                      "(4b + 5)"
+                    ],
+                    "subContentId": "7000e022-80bd-4feb-b241-52683af4e1ab"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 9a³b² + 6a³b³ =",
+                    "answers": [
+                      "3a³b²",
+                      "3a³b",
+                      "3ab"
+                    ],
+                    "subContentId": "b661c26b-1648-4d60-b625-e81e05196c43"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 9a³b² + 6a³b³ =  3a³b² ·",
+                    "answers": [
+                      "(3 + 2b)",
+                      "(3 + b²)",
+                      "(a + b)"
+                    ],
+                    "subContentId": "3d092132-b2cb-4590-b90b-0696af7ade28"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 15a³b² - 12a²b³ =",
+                    "answers": [
+                      "3a²b²",
+                      "3ab",
+                      "5ab²"
+                    ],
+                    "subContentId": "52578126-d1bf-40ea-827d-cca0b57af5de"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 15a³b² - 12a²b³ =  3a²b² ·",
+                    "answers": [
+                      "(5a - 4b)",
+                      "(5a² - 4b²)",
+                      "(5b - 4a)"
+                    ],
+                    "subContentId": "544bd672-de1a-48cf-a5df-8ea857b49f97"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 12a - 9b + 15 =",
+                    "answers": [
+                      "3",
+                      "3a",
+                      "3ab"
+                    ],
+                    "subContentId": "041ec136-92c3-4aa4-8768-95ab2811ed96"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 12a - 9b + 15 =  3 ·",
+                    "answers": [
+                      "(4a - 3b + 5)",
+                      "(4a - b + 5)",
+                      "(4 - 3b + 5)"
+                    ],
+                    "subContentId": "43e795fb-77b3-476f-b75a-2656e7f553e2"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 9a + 12b - 18 =",
+                    "answers": [
+                      "3",
+                      "3a",
+                      "6"
+                    ],
+                    "subContentId": "025695de-39e4-4ce8-a140-ea5001ac1d8d"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 9a + 12b - 18 =  3 ·",
+                    "answers": [
+                      "(3a + 4b - 6)",
+                      "(3a + 2b - 6)",
+                      "(3 + 4b + 6)"
+                    ],
+                    "subContentId": "b24ccd5c-7f0f-466f-8e17-f5003b917cec"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 24xy - 16ay + 12y =",
+                    "answers": [
+                      "4y",
+                      "4",
+                      "2y"
+                    ],
+                    "subContentId": "42653f96-804e-4f8e-bc21-d2f7f6549e9d"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 24xy - 16ay + 12y =  4y ·",
+                    "answers": [
+                      "(6x - 4a + 3)",
+                      "(6x - a + 3)",
+                      "(3x - 4a + 3)"
+                    ],
+                    "subContentId": "8787d69b-1261-4411-8c17-c4128525ebf1"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 9a²x² - 3ax =",
+                    "answers": [
+                      "3ax",
+                      "3a",
+                      "3"
+                    ],
+                    "subContentId": "c26cf462-bd83-4a9d-aca9-fa036e09b59a"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 9a²x² - 3ax =  3ax ·",
+                    "answers": [
+                      "(3ax - 1)",
+                      "(ax - 1)",
+                      "(ax - 0)"
+                    ],
+                    "subContentId": "b9a0225b-513c-4fcc-91b3-fe783f7afedf"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 16a³b + 12ab² =",
+                    "answers": [
+                      "4ab",
+                      "4a",
+                      "4b"
+                    ],
+                    "subContentId": "8f21569f-4e8c-4fc0-a67b-e95c4305995f"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 16a³b + 12ab² =  4ab ·",
+                    "answers": [
+                      "(4a² + 3b)",
+                      "(4a + 3b)",
+                      "(4 + 3b)"
+                    ],
+                    "subContentId": "a27b3d4a-ea1e-479d-bfa0-6da85ce32f22"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? 12a²x² - 9ax³ =",
+                    "answers": [
+                      "3ax²",
+                      "3ax",
+                      "3x²"
+                    ],
+                    "subContentId": "5ac699e6-8dac-4b5e-95cc-ddb5e91dd630"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? 12a²x² - 9ax³ =  3ax²  ·",
+                    "answers": [
+                      "(4a - 3x)",
+                      "(4 - 3x)",
+                      "(4a - x)"
+                    ],
+                    "subContentId": "c9b5d049-783a-4b9c-b0a6-9910ac18c1a6"
+                  }
+                ]
+              },
+              "subContentId": "d85809eb-6987-4d2f-bee7-b0f0e5c82d62",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Mittelschwere Aufgaben"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.3003300330033007,
+            "y": 4.248366013071895,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Übung 2</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "57cb56c8-c8bb-4a40-87b1-6462c83253ef"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.3003300330033007,
+            "y": 19.607843137254903,
+            "width": 92.24422442244224,
+            "height": 78.43137254901961,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? (x + 1) · 4x + (x + 1) · 5y =",
+                    "answers": [
+                      "(x + 1)",
+                      "x",
+                      "4"
+                    ],
+                    "subContentId": "098ab1bc-a15d-4093-88d7-b839deea1d65"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? (x + 1) · 4x + (x + 1) · 5y = (x + 1)  ·",
+                    "answers": [
+                      "(4x + 5y)",
+                      "(4 + 5y)",
+                      "(4y + 5x)"
+                    ],
+                    "subContentId": "91f77284-6ca6-4ab4-a82e-f5f4989ba3fe"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? (x - 3) · 3 + (x - 3) · 4x =",
+                    "answers": [
+                      "(x - 3)",
+                      "(x + 4)",
+                      "(3x)"
+                    ],
+                    "subContentId": "fa9b751f-0f63-460a-8aaf-c3d9e175f86b"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? (x - 3) · 3 + (x - 3) · 4x = (x - 3)  ·",
+                    "answers": [
+                      "(3 + 4x)",
+                      "(x + 4)",
+                      "(3x + 4)"
+                    ],
+                    "subContentId": "45e04d1e-a81c-41cf-8a72-a65f5029fdc5"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? (2x + 3) · 3x + (2x + 3) · 4y =",
+                    "answers": [
+                      "(2x + 3)",
+                      "(2x + 3y)",
+                      "(2x + 4y)"
+                    ],
+                    "subContentId": "2f402834-e0cf-43dc-8a89-6e3a5b13f6e1"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? (2x + 3) · 3x + (2x + 3) · 4y = (2x + 3)  ·",
+                    "answers": [
+                      "(3x + 4y)",
+                      "(3 + 4)",
+                      "(3x + 4)"
+                    ],
+                    "subContentId": "52ce22ba-bb71-4a91-b0af-b5e577d82894"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? (x + 3) · 3 + (x + 3) · 4y =",
+                    "answers": [
+                      "(x + 3)",
+                      "(x + 4y)",
+                      "(x + y)"
+                    ],
+                    "subContentId": "daf77b9c-c6f6-4901-979c-28adda30d4b3"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? (x + 3) · 3 + (x + 3) · 4y = (x + 3)  ·",
+                    "answers": [
+                      "(3 + 4y)",
+                      "(3y + 4)",
+                      "(3 + y)"
+                    ],
+                    "subContentId": "4fb6c32e-95f8-4f7e-8e21-547c6805395b"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? (x + 5) · 4x + (x + 5) · 4 =",
+                    "answers": [
+                      "(x + 5) · 4",
+                      "(x + 5)",
+                      "(x + 4) · 5"
+                    ],
+                    "subContentId": "c4fff5e3-8f9c-4c4b-a9b8-f9bc9ce8c895"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? (x + 5) · 4x + (x + 5) · 4 = (x + 5) · 4 ·",
+                    "answers": [
+                      "(x + 1)",
+                      "(x + 4)",
+                      "(x + 5)"
+                    ],
+                    "subContentId": "8c42cc1b-e51f-427d-936f-248c249b288a"
+                  },
+                  {
+                    "question": "Welchen gemeinsamen Faktor kannst du herausheben? (x + 2) · 4x + (x + 2) · 8 =",
+                    "answers": [
+                      "(x + 2) · 4",
+                      "(x + 2)",
+                      "(x + 2) · 8"
+                    ],
+                    "subContentId": "9c0baaa7-2c87-430b-bf41-f01640abc0f4"
+                  },
+                  {
+                    "question": "Wie lautet das Ergebnis? (x + 2) · 4x + (x + 2) · 8 = (x + 2) · 4 ·",
+                    "answers": [
+                      "(x + 2)",
+                      "(x + 4)",
+                      "(x + 1)"
+                    ],
+                    "subContentId": "c25b55b2-15b1-4f51-b3a2-20b7a6e56c19"
+                  }
+                ]
+              },
+              "subContentId": "d85809eb-6987-4d2f-bee7-b0f0e5c82d62",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Schwere Aufgaben"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.3003300330033007,
+            "y": 4.248366013071895,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Übung 3</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "57cb56c8-c8bb-4a40-87b1-6462c83253ef"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2817656765676566,
+            "y": 13.169934640522877,
+            "width": 42.90429042904291,
+            "height": 86.9281045751634,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Terme in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "x² + 3x = x · *(x + 3)*\n3 + 3x = 3 · *(1 + x)*\n3x - 3 = 3 · *(x - 1)*\n3x² + 3 = 3 · *(x² + 1)*\nx² - x = x · *(x - 1)*\n3x³ - x² = x² · *(3x - 1)*\nx³ - 3x = x · *(x² - 3)*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "664988fb-8b67-40e6-b690-1a822877d772",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Drag Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 52.80528052805281,
+            "y": 13.071895424836601,
+            "width": 39.603960396039604,
+            "height": 86.9281045751634,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Terme in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "2x² + 4x = 2x · *(x + 2)*\n4 + 2x = 2 · *(2 + x)*\n4x - 2 = 2 · *(2x - 1)*\n4x² + 4 = 4 · *(x² + 1)*\n2x² - x = x · *(2x - 1)*\n4x³ - 4x² = 4x² · *(x - 1)*\n2x³ - 4x = 2x · *(x² - 2)*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Drag Text"
+              },
+              "subContentId": "54a65d33-6d57-4bc2-9a4f-1326fc8b94f4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.9702970297029703,
+            "y": 4.57516339869281,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Übung 4</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "028b1a16-46e5-48c5-9312-2e533719df0f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "behaviour": {
+    "autoContinue": true,
+    "timeoutCorrect": 2000,
+    "timeoutWrong": 3000,
+    "soundEffectsEnabled": true,
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "passPercentage": 100
+  },
+  "l10n": {
+    "nextButtonLabel": "Weiter",
+    "showSolutionButtonLabel": "Lösung anzeigen",
+    "retryButtonLabel": "Wiederholen",
+    "solutionViewTitle": "Lösung",
+    "correctText": "Richtig!",
+    "incorrectText": "Falsch!",
+    "muteButtonLabel": "Stumm schalten",
+    "closeButtonLabel": "Schließen",
+    "slideOfTotal": "Seite :num von :total",
+    "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+    "solutionListQuestionNumber": "Frage :num",
+    "shouldSelect": "Should have been selected",
+    "shouldNotSelect": "Should not have been selected",
+    "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+    "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+  },
+  "choices": [
+    {
+      "question": "(+4a) ∙ (+3b) =",
+      "answers": [
+        "(+12ab)",
+        "(+12a)",
+        "(-16a)",
+        "(-12ab)"
+      ],
+      "subContentId": "336a8516-c680-4ae3-a504-3cfebd965cba"
+    },
+    {
+      "question": "(-4a) ∙ (-3b) =",
+      "answers": [
+        "(+12ab)",
+        "(-12ab)",
+        "(+12a)",
+        "(-16a)"
+      ],
+      "subContentId": "39e59ec5-d968-4c03-874f-3800af68f118"
+    },
+    {
+      "question": "(+3) ∙ (+3b) =",
+      "answers": [
+        "(+9b)",
+        "(-12ab)",
+        "(+12ab)",
+        "(+12a)"
+      ],
+      "subContentId": "6c34ceb3-190e-44ff-b788-cdb257ef3731"
+    },
+    {
+      "question": "(-3) ∙ (-3b) =",
+      "answers": [
+        "(+9b)",
+        "(-9b)",
+        "(-12ab)",
+        "(+12ab)"
+      ],
+      "subContentId": "8dd77a51-9dba-431e-9c9e-eb7d18eba309"
+    },
+    {
+      "question": "(+3b) ∙ (+4a) =",
+      "answers": [
+        "(+12ab)",
+        "(-9b)",
+        "(+9b)",
+        "(-12ab)"
+      ],
+      "subContentId": "0033f7be-3db3-4270-9b87-9f3388e0553b"
+    },
+    {
+      "question": "(-3b) ∙ (-4a) =",
+      "answers": [
+        "(+12ab)",
+        "(-12ab)",
+        "(+9b)",
+        "(-9b)"
+      ],
+      "subContentId": "bf909861-48cb-4569-bc38-ed5d414aa1a1"
+    },
+    {
+      "question": "(+4) ∙ (+4a) =",
+      "answers": [
+        "(+16a)",
+        "(+12ab)",
+        "(+9ab)",
+        "(+9b)"
+      ],
+      "subContentId": "2c6b2e30-02f9-4338-ac27-33042967c4d8"
+    },
+    {
+      "question": "(+3) ∙ (+4a) =",
+      "answers": [
+        "(+12a)",
+        "(+16a)",
+        "(+12ab)",
+        "(+9ab)"
+      ],
+      "subContentId": "98afd337-31aa-494c-a36b-6d8e6655de1d"
+    },
+    {
+      "question": "(+4a) ∙ (-3b) =",
+      "answers": [
+        "(-12ab)",
+        "(+12a)",
+        "(+16a)",
+        "(+12ab)"
+      ],
+      "subContentId": "4c27e2fb-7e1f-4492-8586-447e0744e73e"
+    },
+    {
+      "question": "(-4a) ∙ (+3b) =",
+      "answers": [
+        "(-12ab)",
+        "(+12ab)",
+        "(+12a)",
+        "(+16a)"
+      ],
+      "subContentId": "ea245aa2-cb15-4df9-81c4-cf21338e7a84"
+    },
+    {
+      "question": "(+3) ∙ (-3b) =",
+      "answers": [
+        "(-9b)",
+        "(+9ab)",
+        "(-12ab)",
+        "(+12a)"
+      ],
+      "subContentId": "5b814850-1648-4f1a-aa50-ec011fb163cb"
+    },
+    {
+      "question": "(-3) ∙ (+3b) =",
+      "answers": [
+        "(-9b)",
+        "(+9b)",
+        "(+12ab)",
+        "(-12ab)"
+      ],
+      "subContentId": "c1e9e4ec-e68a-45eb-96e7-1347e3915a6f"
+    },
+    {
+      "question": "(+3b) ∙ (-4a) =",
+      "answers": [
+        "(-12ab)",
+        "(-9b)",
+        "(+9b)",
+        "(+12ab)"
+      ],
+      "subContentId": "eb799dcf-d584-4059-8f94-4b2215304c5d"
+    },
+    {
+      "question": "(-3b) ∙ (+4a) =",
+      "answers": [
+        "(-12ab)",
+        "(-12a)",
+        "(-9b)"
+      ],
+      "subContentId": "b7a5a3df-2f56-487d-a399-6a5289ac741a"
+    },
+    {
+      "question": "(+4) ∙ (-4a) =",
+      "answers": [
+        "(-16a)",
+        "(-12ab)",
+        "(+12ab)",
+        "(-9b)"
+      ],
+      "subContentId": "36245bb1-341a-4886-9ed2-1bee61132eae"
+    },
+    {
+      "question": "(+3) ∙ (+4a) =",
+      "answers": [
+        "(+12a)",
+        "(-16a)",
+        "(-12ab)"
+      ],
+      "subContentId": "05fb1896-7c4d-4353-b2b3-c695fe8464bb"
+    },
+    {
+      "question": "(+12ab) : (+3b) =",
+      "answers": [
+        "(+4a)",
+        "(+4)",
+        "(+3b)",
+        "(+3)"
+      ],
+      "subContentId": "209fd0b5-3b70-4572-b223-31b69741fd7c"
+    },
+    {
+      "question": "(-12ab) : (-3b) =",
+      "answers": [
+        "(-4a)",
+        "(+3)",
+        "(-3b)",
+        "(-3)"
+      ],
+      "subContentId": "a1e846b0-55e8-48a0-8362-90d285b2b94e"
+    },
+    {
+      "question": "(+9b) : (+3b) =",
+      "answers": [
+        "(+3)",
+        "(+4a)",
+        "(+4)",
+        "(+3b)"
+      ],
+      "subContentId": "f5338543-d41c-4256-941a-c21f7ef04d2a"
+    },
+    {
+      "question": "(+9b) : (-3b) =",
+      "answers": [
+        "(-3)",
+        "(-4a)",
+        "(+3)",
+        "(-3b)"
+      ],
+      "subContentId": "6cae15fe-0857-4298-b3cb-b898045a8315"
+    },
+    {
+      "question": "(+12ab) : (+4a) =",
+      "answers": [
+        "(+3b)",
+        "(+3)",
+        "(+4a)",
+        "(+4)"
+      ],
+      "subContentId": "931473d3-11d6-4240-9a28-a7231bc08137"
+    },
+    {
+      "question": "(+12ab) : (-4a) =",
+      "answers": [
+        "(-3b)",
+        "(-3)",
+        "(-4a)",
+        "(+3)"
+      ],
+      "subContentId": "bba934df-5b71-46ab-9b63-2c8d065a612f"
+    },
+    {
+      "question": "(+16a) : (+4a) =",
+      "answers": [
+        "(+4)",
+        "(+3b)",
+        "(+3)",
+        "(+4a)"
+      ],
+      "subContentId": "ef09f1ab-560f-48d9-9fff-5f7249715bdb"
+    },
+    {
+      "question": "(+12a) : (+4a) =",
+      "answers": [
+        "(+3)",
+        "(-3b)",
+        "(-3)",
+        "(-4a)"
+      ],
+      "subContentId": "5445b736-5bc6-422e-a696-f232aad852d3"
+    },
+    {
+      "question": "(-12ab) : (-3b) =",
+      "answers": [
+        "(+4a)",
+        "(+4)",
+        "(+3b)",
+        "(+3)"
+      ],
+      "subContentId": "6ba06b2f-87fd-4c34-9d5b-3249a4bcb270"
+    },
+    {
+      "question": "(-12ab) : (+3b) =",
+      "answers": [
+        "(-4a)",
+        "(+3)",
+        "(-3b)",
+        "(-3)"
+      ],
+      "subContentId": "49a2bd7c-fd73-43f1-b03c-8b27dda46f23"
+    },
+    {
+      "question": "(-9b) : (-3b) =",
+      "answers": [
+        "(+3)",
+        "(+4a)",
+        "(+4)",
+        "(+3b)"
+      ],
+      "subContentId": "f3903ac4-6057-41cb-9427-eb5a0a83afa2"
+    },
+    {
+      "question": "(-9b) : (+3b) =",
+      "answers": [
+        "(-3)",
+        "(-4a)",
+        "(+3)",
+        "(-3b)"
+      ],
+      "subContentId": "557e9950-76df-4b03-b839-df85eafba8d6"
+    },
+    {
+      "question": "(-12ab) : (-4a) =",
+      "answers": [
+        "(+3b)",
+        "(+3)",
+        "(+4a)",
+        "(+4)"
+      ],
+      "subContentId": "9a57d0a8-c5e3-4d4e-81c9-cf0bac4feab1"
+    },
+    {
+      "question": "(-12ab) : (+4a) =",
+      "answers": [
+        "(-3b)",
+        "(-3)",
+        "(-4a)",
+        "(+3)"
+      ],
+      "subContentId": "945020f0-3615-4c26-9bfa-2cae8797b5f8"
+    },
+    {
+      "question": "(-16a) : (-4a) =",
+      "answers": [
+        "(+4)",
+        "(+3b)",
+        "(+3)",
+        "(+4a)"
+      ],
+      "subContentId": "eeaebe6f-c9da-4680-8a2e-9b3669843a83"
+    },
+    {
+      "question": "(+12a) : (+4a) =",
+      "answers": [
+        "(+3)",
+        "(-3b)",
+        "(-3)",
+        "(-4a)"
+      ],
+      "subContentId": "7b31f566-9b03-4d78-8ef9-cccdb39b7588"
+    }
+  ]
+}

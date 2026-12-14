@@ -1,0 +1,186 @@
+{
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "behaviour": {
+    "autoContinue": true,
+    "timeoutCorrect": 2000,
+    "timeoutWrong": 3000,
+    "soundEffectsEnabled": true,
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "passPercentage": 100
+  },
+  "l10n": {
+    "nextButtonLabel": "Weiter",
+    "showSolutionButtonLabel": "Lösung anzeigen",
+    "retryButtonLabel": "Wiederholen",
+    "solutionViewTitle": "Lösung",
+    "correctText": "Richtig!",
+    "incorrectText": "Falsch!",
+    "muteButtonLabel": "Stumm schalten",
+    "closeButtonLabel": "Schließen",
+    "slideOfTotal": "Seite :num von :total",
+    "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+    "solutionListQuestionNumber": "Frage :num",
+    "shouldSelect": "Should have been selected",
+    "shouldNotSelect": "Should not have been selected",
+    "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+    "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+  },
+  "choices": [
+    {
+      "question": "35 % einer Klasse sind Mädchen, das sind 7 Kinder. Wie viele Schüler hat die Klasse?",
+      "answers": [
+        "20",
+        "22",
+        "10",
+        "16"
+      ],
+      "subContentId": "1c86a63d-e9c0-427c-a24e-7858ec362739"
+    },
+    {
+      "question": "3 % der Äpfel sind faul, das sind 9 Äpfel. Wie viele Äpfel sind es insgesamt?",
+      "answers": [
+        "300",
+        "302",
+        "150",
+        "296"
+      ],
+      "subContentId": "e341d571-63d9-4894-b954-4adea7d926a3"
+    },
+    {
+      "question": "Markus erhält 25 % Rabatt. Er muss dadurch 40 € weniger zahlen. Wie teuer war das Produkt ursprünglich?",
+      "answers": [
+        "160",
+        "162",
+        "80",
+        "156"
+      ],
+      "subContentId": "a0252783-a36a-4f5e-8f00-78c752bf84fe"
+    },
+    {
+      "question": "60 % einer Klasse sind Mädchen, das sind 12 Kinder. Wie viele Schüler hat die Klasse?",
+      "answers": [
+        "20",
+        "22",
+        "10",
+        "16"
+      ],
+      "subContentId": "8287d06d-69cc-4052-a9c2-f933aef12f0c"
+    },
+    {
+      "question": "5 % der Äpfel sind faul, das sind 30 Äpfel. Wie viele Äpfel sind es insgesamt?",
+      "answers": [
+        "600",
+        "602",
+        "300",
+        "596"
+      ],
+      "subContentId": "4b076186-677f-4f6b-9afc-6e733165d74a"
+    },
+    {
+      "question": "Markus erhält 30 % Rabatt. Er muss dadurch 15 € weniger zahlen. Wie teuer war das Produkt ursprünglich?",
+      "answers": [
+        "50",
+        "52",
+        "25",
+        "46"
+      ],
+      "subContentId": "7090726b-568a-4378-9905-d2382c491ce7"
+    },
+    {
+      "question": "50 % einer Klasse sind Mädchen, das sind 12 Kinder. Wie viele Schüler hat die Klasse?",
+      "answers": [
+        "24",
+        "26",
+        "12",
+        "20"
+      ],
+      "subContentId": "8658f825-2b38-4d94-acab-e8a81e9eaf10"
+    },
+    {
+      "question": "3 % der Äpfel sind faul, das sind 12 Äpfel. Wie viele Äpfel sind es insgesamt?",
+      "answers": [
+        "400",
+        "402",
+        "200",
+        "396"
+      ],
+      "subContentId": "baacce76-cd36-45b4-a7bf-bad6cf54a12a"
+    },
+    {
+      "question": "Markus erhält 40 % Rabatt. Er muss dadurch 20 € weniger zahlen. Wie teuer war das Produkt ursprünglich?",
+      "answers": [
+        "50",
+        "52",
+        "25",
+        "46"
+      ],
+      "subContentId": "e430410c-b9cb-4ee5-96e2-7dc440df4e1d"
+    },
+    {
+      "question": "30 % einer Klasse sind Mädchen, das sind 6 Kinder. Wie viele Schüler hat die Klasse?",
+      "answers": [
+        "20",
+        "22",
+        "10",
+        "16"
+      ],
+      "subContentId": "b27bbd22-7e34-42b6-a0bc-edb96342ea60"
+    },
+    {
+      "question": "7 % der Äpfel sind faul, das sind 21 Äpfel. Wie viele Äpfel sind es insgesamt?",
+      "answers": [
+        "300",
+        "302",
+        "150",
+        "296"
+      ],
+      "subContentId": "c18fb563-ddf2-4a4d-922e-891c7abe1db7"
+    },
+    {
+      "question": "Markus erhält 40 % Rabatt. Er muss dadurch 8 € weniger zahlen. Wie teuer war das Produkt ursprünglich?",
+      "answers": [
+        "20",
+        "22",
+        "10",
+        "16"
+      ],
+      "subContentId": "e30f231b-7a2b-4dc1-80ce-e4b5c04817ec"
+    },
+    {
+      "question": "20 % einer Klasse sind Mädchen, das sind 4 Kinder. Wie viele Schüler hat die Klasse?",
+      "answers": [
+        "20",
+        "22",
+        "10",
+        "16"
+      ],
+      "subContentId": "00754dd3-1c9b-42b9-8464-b52f7864b506"
+    },
+    {
+      "question": "15 % der Äpfel sind faul, das sind 30 Äpfel. Wie viele Äpfel sind es insgesamt?",
+      "answers": [
+        "200",
+        "202",
+        "100",
+        "196"
+      ],
+      "subContentId": "78a2a8e5-24c1-4f12-9ac6-90474d092a6f"
+    },
+    {
+      "question": "Markus erhält 30 % Rabatt. Er muss dadurch 12 € weniger zahlen. Wie teuer war das Produkt ursprünglich?",
+      "answers": [
+        "40",
+        "42",
+        "20",
+        "36"
+      ],
+      "subContentId": "44753c69-0dac-4f8b-a19d-ea66ae478d34"
+    }
+  ]
+}

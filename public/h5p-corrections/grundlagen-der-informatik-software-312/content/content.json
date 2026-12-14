@@ -1,0 +1,1053 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.5335689045936394,
+            "y": 6.993006993006993,
+            "width": 93.46289752650176,
+            "height": 73.42657342657343,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:2.25em;\">Software</span></strong></p>\n\n<p><span style=\"font-size: 29.25px;\">Was ist Software</span><span style=\"font-size: 29.25px;\">?</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Betriebssysteme und</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Anwendersoftware</span></p>\n\n<p>&nbsp;</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "8ea069be-5d2f-4db5-83e4-c1f13c8077c0"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/MXPmUe3IGTE",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "cdc4e3ee-db96-4bea-8575-82a6c715c542",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 24.562937062937063,
+            "width": 93.63957597173145,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Bei Software unterscheidet man Anwenderprogramme und ...",
+                    "answers": [
+                      "Betriebssysteme",
+                      "Prozessoren",
+                      "Virenschutzprogramme"
+                    ],
+                    "subContentId": "76f9932c-c62f-42e4-a124-12a5754b4abc"
+                  },
+                  {
+                    "question": "Betriebssysteme verwalten den Zugang zu ...",
+                    "answers": [
+                      "Hardware",
+                      "E-Mail",
+                      "Internetseiten"
+                    ],
+                    "subContentId": "01a97f75-780b-4525-8586-8b16f04cf51f"
+                  },
+                  {
+                    "question": "Wie heißt das Betriebssystem von Microsoft?",
+                    "answers": [
+                      "Windows",
+                      "Android",
+                      "OS"
+                    ],
+                    "subContentId": "b238920b-57bc-4ee1-a4fd-165c22c23da8"
+                  },
+                  {
+                    "question": "Wie heißt das Betriebssystem von Google?",
+                    "answers": [
+                      "Android",
+                      "Windows",
+                      "Linux"
+                    ],
+                    "subContentId": "6e136657-be56-4763-a395-b872af2f5b4d"
+                  },
+                  {
+                    "question": "<p>Was trifft auf den Linux-Kernel zu?</p>\n",
+                    "answers": [
+                      "<p>Sein Quellcode ist öffentlich verfügbar.</p>\n",
+                      "<p>Er gehört ausschließlich zu Windows.</p>\n",
+                      "<p>Er ist ein Tabellenkalkulationsprogramm.</p>\n"
+                    ],
+                    "subContentId": "f477c9ce-2935-4071-8b95-1ad9eb41e7e3"
+                  },
+                  {
+                    "question": "Das Textverarbeitungsprogramm von Microsoft heißt ...",
+                    "answers": [
+                      "Word",
+                      "Writer",
+                      "Excel"
+                    ],
+                    "subContentId": "c6d6eb3e-c4ae-4280-921a-c4176c7546f0"
+                  },
+                  {
+                    "question": "Das Textverarbeitungsprogramm von LibreOffice heißt ...",
+                    "answers": [
+                      "Writer",
+                      "Word",
+                      "Text"
+                    ],
+                    "subContentId": "f7db9522-6b27-4f5b-8212-61c012051e05"
+                  },
+                  {
+                    "question": "Das Tabellenkalkulationsprogramm von Microsoft heißt ...",
+                    "answers": [
+                      "Excel",
+                      "Impress",
+                      "Calc"
+                    ],
+                    "subContentId": "a3eeab8d-e9ae-4b39-a300-7b9db135101c"
+                  },
+                  {
+                    "question": "Das Tabellenkalkulationsprogramm von LibreOffice heißt ...",
+                    "answers": [
+                      "Calc",
+                      "Impress",
+                      "Excel"
+                    ],
+                    "subContentId": "783eacaa-8ac9-4b15-a39b-73d0088c3781"
+                  },
+                  {
+                    "question": "Die Präsentationssoftware von Microsoft heißt ...",
+                    "answers": [
+                      "PowerPoint",
+                      "Impress",
+                      "Access"
+                    ],
+                    "subContentId": "de1a2b91-78b3-4a42-ab0f-2d0ffaab707e"
+                  },
+                  {
+                    "question": "Die Präsentationssoftware von LibreOffice heißt ...",
+                    "answers": [
+                      "Impress",
+                      "PowerPoint",
+                      "Access"
+                    ],
+                    "subContentId": "fc542e9e-86e5-476e-8ba5-e1770d87b427"
+                  },
+                  {
+                    "question": "Wie heißt das Programm, das man für das Surfen im Internet benötigt?",
+                    "answers": [
+                      "Browser",
+                      "Access",
+                      "Outlook"
+                    ],
+                    "subContentId": "471372c4-d7d5-4ec1-891d-233dfbe579bf"
+                  },
+                  {
+                    "question": "Wie heißt ein bekanntes Open Source Bildbearbeitungsprogramm?",
+                    "answers": [
+                      "GIMP",
+                      "Photoshop",
+                      "Safari"
+                    ],
+                    "subContentId": "20e41c1b-9772-42d3-97b6-c9ae230d3b84"
+                  },
+                  {
+                    "question": "<p>Wie nennt man Software mit einer entgeltlichen Lizenz?</p>\n",
+                    "answers": [
+                      "<p>kostenpflichtig</p>\n",
+                      "<p>immer Open Source</p>\n",
+                      "<p>Freeware</p>\n"
+                    ],
+                    "subContentId": "5798d6e9-8a67-4a7e-83c8-1cf4fd381999"
+                  },
+                  {
+                    "question": "Wie nennt man Software, die kostenlos ist?",
+                    "answers": [
+                      "Freeware",
+                      "Moneyware",
+                      "Newware"
+                    ],
+                    "subContentId": "902ec89d-fe64-4e8d-90a5-7ef65973ed6b"
+                  },
+                  {
+                    "question": "Wie nennt man Software, die man kostenlos testen kann?",
+                    "answers": [
+                      "Shareware",
+                      "Freeware",
+                      "Testware"
+                    ],
+                    "subContentId": "ad34ebfe-5d61-406a-a163-083216ebff92"
+                  },
+                  {
+                    "question": "<p>Was beschränkt eine proprietäre Softwarelizenz typischerweise?</p>\n",
+                    "answers": [
+                      "<p>Die Weitergabe oder Änderung der Software.</p>\n",
+                      "<p>Die Anzeige der Uhrzeit auf dem Computer.</p>\n",
+                      "<p>Ob Dateien einen Namen haben dürfen.</p>\n"
+                    ],
+                    "subContentId": "95e73f9f-e01c-4f13-ad49-6998306f41d4"
+                  },
+                  {
+                    "question": "<p>Wie heißt Software, deren Lizenz die Nutzung, Änderung und Weitergabe des Quellcodes erlaubt?</p>\n",
+                    "answers": [
+                      "<p>Open-Source-Software</p>\n",
+                      "<p>Shareware</p>\n",
+                      "<p>proprietäre Software</p>\n"
+                    ],
+                    "subContentId": "a3f6c101-c74d-41a2-9cd4-78ab747e8614"
+                  }
+                ]
+              },
+              "subContentId": "2c0c112e-75ec-4ed2-a67f-c92a04faaf28",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 90.10600706713781,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.25em;\"><strong>Beantworte die Fragen zum Video!</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0e090f2e-77b1-4cdd-af15-fb512ed48f60"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7535335689045937,
+            "y": 7.0323426573426575,
+            "width": 93.63957597173145,
+            "height": 48.95104895104895,
+            "action": {
+              "library": "H5P.MarkTheWords 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswerButton": "Überprüfen",
+                "tryAgainButton": "Wiederholen",
+                "showSolutionButton": "Lösung anzeigen",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "showScorePoints": true
+                },
+                "correctAnswer": "Richtig!",
+                "incorrectAnswer": "Falsch!",
+                "missedAnswer": "Nicht gefunden!",
+                "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yFullTextLabel": "Gesamter lesbarer Text",
+                "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+                "a11ySolutionModeHeader": "Lösungsmodus",
+                "a11yCheckingHeader": "Antworten überprüfen-Modus",
+                "taskDescription": "<p>Markiere alle Betriebssysteme!</p>\n",
+                "textField": "<p>Microsoft Word / *Linux* / *Android* / Mozilla Firefox / Microsoft Excel / LibreOffice Writer / *Windows* / GIMP / Edge / Google Chrome / Outlook / *iOS* / Photoshop / Access</p>\n",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswerButton": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "48d1049c-2f8b-4d6b-8cd0-59f3be4d3879",
+              "metadata": {
+                "contentType": "Mark the Words",
+                "license": "U",
+                "title": "Betriebssyssteme"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 56.048951048951054,
+            "width": 93.63957597173145,
+            "height": 44.05594405594406,
+            "action": {
+              "library": "H5P.MarkTheWords 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswerButton": "Überprüfen",
+                "tryAgainButton": "Wiederholen",
+                "showSolutionButton": "Lösung anzeigen",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "showScorePoints": true
+                },
+                "correctAnswer": "Richtig!",
+                "incorrectAnswer": "Falsch!",
+                "missedAnswer": "Nicht gefunden!",
+                "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yFullTextLabel": "Gesamter lesbarer Text",
+                "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+                "a11ySolutionModeHeader": "Lösungsmodus",
+                "a11yCheckingHeader": "Antworten überprüfen-Modus",
+                "taskDescription": "<p>Markiere alle Webbrowser!</p>\n",
+                "textField": "<p>Microsoft Word / Linux / *Safari*&nbsp;/ Android / *MozillaFirefox* / Microsoft Excel / LibreOffice Writer / Windows / GIMP / *Edge* / *GoogleChrome* / Outlook / iOS / Photoshop / Access / *Opera*</p>\n",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswerButton": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "metadata": {
+                "contentType": "Mark the Words",
+                "license": "U",
+                "title": "Betriebssyssteme"
+              },
+              "subContentId": "0be82c17-cbeb-4950-874a-145a780c250b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 97.17314487632508,
+            "height": 95.80419580419581,
+            "action": {
+              "library": "H5P.DragQuestion 1.14",
+              "params": {
+                "scoreShow": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "scoreExplanation": "Richtige Antworten geben +1 Punkte. Bei falschen Antworten gibt es -1 Punkt. Die kleinstmögliche Punktzahl ist 0.",
+                "question": {
+                  "settings": {
+                    "size": {
+                      "width": 620,
+                      "height": 230
+                    },
+                    "background": {
+                      "path": "images/background-5f46b7c07acd7.jpg",
+                      "mime": "image/jpeg",
+                      "copyright": {
+                        "license": "U"
+                      },
+                      "width": 620,
+                      "height": 230
+                    }
+                  },
+                  "task": {
+                    "elements": [
+                      {
+                        "x": 84.6774193548387,
+                        "y": 1.7391304347826089,
+                        "width": 2.429166666666667,
+                        "height": 2.325,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.Image 1.1",
+                          "params": {
+                            "contentName": "Bild",
+                            "file": {
+                              "path": "images/file-5f4428b6a548d.png",
+                              "mime": "image/png",
+                              "copyright": {
+                                "license": "U"
+                              },
+                              "width": 805,
+                              "height": 768
+                            },
+                            "alt": "firefox"
+                          },
+                          "subContentId": "0a79be42-dc99-45b5-97b7-349c954425bb",
+                          "metadata": {
+                            "contentType": "Image",
+                            "license": "U",
+                            "title": "Unbenannt: Image"
+                          }
+                        },
+                        "backgroundOpacity": 0,
+                        "multiple": false
+                      },
+                      {
+                        "x": 91.77419354838709,
+                        "y": 0,
+                        "width": 2.3586021505376342,
+                        "height": 2.325,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.Image 1.1",
+                          "params": {
+                            "contentName": "Bild",
+                            "file": {
+                              "path": "images/file-5f442a41d7829.jpg",
+                              "mime": "image/jpeg",
+                              "copyright": {
+                                "license": "U"
+                              },
+                              "width": 265,
+                              "height": 262,
+                              "originalImage": {
+                                "path": "images/file-5f442a39770bd.jpg",
+                                "mime": "image/jpeg",
+                                "height": 330,
+                                "width": 660
+                              }
+                            },
+                            "alt": "windows"
+                          },
+                          "subContentId": "56f8bd10-8e59-4333-a21c-ae5f08f9636c",
+                          "metadata": {
+                            "contentType": "Image",
+                            "license": "U",
+                            "title": "Unbenannt: Image"
+                          }
+                        },
+                        "backgroundOpacity": 0,
+                        "multiple": false
+                      },
+                      {
+                        "x": 77.74193548387096,
+                        "y": 0,
+                        "width": 2.325,
+                        "height": 2.787962962962963,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.Image 1.1",
+                          "params": {
+                            "contentName": "Bild",
+                            "file": {
+                              "path": "images/file-5f4430e519e09.png",
+                              "mime": "image/png",
+                              "copyright": {
+                                "license": "U"
+                              },
+                              "width": 2000,
+                              "height": 2347
+                            },
+                            "alt": "android"
+                          },
+                          "subContentId": "c40b688d-fcbc-42c5-9c0f-a56df0c58cc8",
+                          "metadata": {
+                            "contentType": "Image",
+                            "license": "U",
+                            "title": "Unbenannt: Image"
+                          }
+                        },
+                        "backgroundOpacity": 0,
+                        "multiple": false
+                      },
+                      {
+                        "x": 91.93548387096774,
+                        "y": 21.73913043478261,
+                        "width": 2.325,
+                        "height": 2.325,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.Image 1.1",
+                          "params": {
+                            "contentName": "Bild",
+                            "file": {
+                              "path": "images/file-5f443188b08e8.png",
+                              "mime": "image/png",
+                              "copyright": {
+                                "license": "U"
+                              },
+                              "width": 800,
+                              "height": 800
+                            },
+                            "alt": "chrome"
+                          },
+                          "subContentId": "c00d34db-dac4-40b9-93ec-080041dff627",
+                          "metadata": {
+                            "contentType": "Image",
+                            "license": "U",
+                            "title": "Unbenannt: Image"
+                          }
+                        },
+                        "backgroundOpacity": 0,
+                        "multiple": false
+                      },
+                      {
+                        "x": 83.87096774193549,
+                        "y": 21.73913043478261,
+                        "width": 2.5266129032258062,
+                        "height": 2.325,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.Image 1.1",
+                          "params": {
+                            "contentName": "Bild",
+                            "file": {
+                              "path": "images/file-5f4433168ae62.png",
+                              "mime": "image/png",
+                              "copyright": {
+                                "license": "U"
+                              },
+                              "width": 800,
+                              "height": 744
+                            },
+                            "alt": "excel"
+                          },
+                          "subContentId": "015a6d26-5ad9-43cb-94ac-2c74d80e3257",
+                          "metadata": {
+                            "contentType": "Image",
+                            "license": "U",
+                            "title": "Unbenannt: Image"
+                          }
+                        },
+                        "backgroundOpacity": 0,
+                        "multiple": false
+                      },
+                      {
+                        "x": 77.41935483870968,
+                        "y": 21.73913043478261,
+                        "width": 2.325,
+                        "height": 2.325,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.Image 1.1",
+                          "params": {
+                            "contentName": "Bild",
+                            "file": {
+                              "path": "images/file-5f4435d9f151e.png",
+                              "mime": "image/png",
+                              "copyright": {
+                                "license": "U"
+                              },
+                              "width": 2000,
+                              "height": 2000
+                            },
+                            "alt": "ios"
+                          },
+                          "subContentId": "dd7b2125-0666-4aeb-a0c7-9fb5b8757344",
+                          "metadata": {
+                            "contentType": "Image",
+                            "license": "U",
+                            "title": "Unbenannt: Image"
+                          }
+                        },
+                        "backgroundOpacity": 0,
+                        "multiple": false
+                      },
+                      {
+                        "x": 83.87096774193549,
+                        "y": 39.130434782608695,
+                        "width": 3.010483870967742,
+                        "height": 3.575,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.Image 1.1",
+                          "params": {
+                            "contentName": "Bild",
+                            "file": {
+                              "path": "images/file-5f443611a754b.png",
+                              "mime": "image/png",
+                              "copyright": {
+                                "license": "U"
+                              },
+                              "width": 800,
+                              "height": 947
+                            },
+                            "alt": "linux"
+                          },
+                          "subContentId": "1e05e54e-b0e2-400a-9402-232d69698c45",
+                          "metadata": {
+                            "contentType": "Image",
+                            "license": "U",
+                            "title": "Unbenannt: Image"
+                          }
+                        },
+                        "backgroundOpacity": 0,
+                        "multiple": false
+                      },
+                      {
+                        "x": 91.45161290322581,
+                        "y": 43.47826086956522,
+                        "width": 2.493010752688172,
+                        "height": 2.325,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.Image 1.1",
+                          "params": {
+                            "contentName": "Bild",
+                            "file": {
+                              "path": "images/file-5f443795c154b.png",
+                              "mime": "image/png",
+                              "copyright": {
+                                "license": "U"
+                              },
+                              "width": 800,
+                              "height": 744
+                            },
+                            "alt": "powerpoint"
+                          },
+                          "subContentId": "118c77ff-2494-4d1f-b5eb-decd99b5e492",
+                          "metadata": {
+                            "contentType": "Image",
+                            "license": "U",
+                            "title": "Unbenannt: Image"
+                          }
+                        },
+                        "backgroundOpacity": 0,
+                        "multiple": false
+                      },
+                      {
+                        "x": 77.41935483870968,
+                        "y": 43.47826086956522,
+                        "width": 2.2357142857142858,
+                        "height": 2.325,
+                        "dropZones": [
+                          "2",
+                          "0",
+                          "1"
+                        ],
+                        "type": {
+                          "library": "H5P.Image 1.1",
+                          "params": {
+                            "contentName": "Bild",
+                            "file": {
+                              "path": "images/file-5f4437cd67e4f.png",
+                              "mime": "image/png",
+                              "copyright": {
+                                "license": "U"
+                              },
+                              "width": 86,
+                              "height": 89,
+                              "originalImage": {
+                                "path": "images/file-5f4437b281fe9.png",
+                                "mime": "image/png",
+                                "height": 110,
+                                "width": 110
+                              }
+                            },
+                            "alt": "safari"
+                          },
+                          "subContentId": "872157a9-2e2a-44b4-a946-1ce305322573",
+                          "metadata": {
+                            "contentType": "Image",
+                            "license": "U",
+                            "title": "Unbenannt: Image"
+                          }
+                        },
+                        "backgroundOpacity": 0,
+                        "multiple": false
+                      },
+                      {
+                        "x": 77.41935483870968,
+                        "y": 65.21739130434783,
+                        "width": 3.1516129032258062,
+                        "height": 2.95,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.Image 1.1",
+                          "params": {
+                            "contentName": "Bild",
+                            "file": {
+                              "path": "images/file-5f44385caf638.png",
+                              "mime": "image/png",
+                              "copyright": {
+                                "license": "U"
+                              },
+                              "width": 800,
+                              "height": 744
+                            },
+                            "alt": "word"
+                          },
+                          "subContentId": "58fc6a68-149d-44b8-956f-cb43f666c6f5",
+                          "metadata": {
+                            "contentType": "Image",
+                            "license": "U",
+                            "title": "Unbenannt: Image"
+                          }
+                        },
+                        "backgroundOpacity": 0,
+                        "multiple": false
+                      }
+                    ],
+                    "dropZones": [
+                      {
+                        "x": 1.9083969465648853,
+                        "y": 10.309278350515465,
+                        "width": 9.631931166347993,
+                        "height": 12.595602294455068,
+                        "correctElements": [
+                          "2",
+                          "1",
+                          "5",
+                          "6"
+                        ],
+                        "showLabel": true,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": false,
+                        "autoAlign": true,
+                        "label": "<div>Betriebssystem</div>\n"
+                      },
+                      {
+                        "x": 27.671755725190838,
+                        "y": 10.309278350515465,
+                        "width": 9.631931166347993,
+                        "height": 12.595602294455068,
+                        "correctElements": [
+                          "0",
+                          "3",
+                          "8"
+                        ],
+                        "showLabel": true,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": false,
+                        "autoAlign": true,
+                        "label": "<div>Browser</div>\n"
+                      },
+                      {
+                        "x": 53.43511450381679,
+                        "y": 10.309278350515465,
+                        "width": 9.631931166347993,
+                        "height": 12.595602294455068,
+                        "correctElements": [
+                          "4",
+                          "7",
+                          "9"
+                        ],
+                        "showLabel": true,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": false,
+                        "autoAlign": true,
+                        "label": "<div>Officeprogramm</div>\n"
+                      }
+                    ]
+                  }
+                },
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableCheckButton": true,
+                  "singlePoint": false,
+                  "applyPenalties": true,
+                  "enableScoreExplanation": true,
+                  "dropZoneHighlighting": "dragging",
+                  "autoAlignSpacing": 2,
+                  "enableFullScreen": false,
+                  "showScorePoints": true,
+                  "showTitle": true
+                },
+                "grabbablePrefix": "Ziehbares Element {num} von {total}.",
+                "grabbableSuffix": "Abgelegt in Ablagezone {num}.",
+                "dropzonePrefix": "Ablagezone {num} von {total}.",
+                "noDropzone": "Keine Ablagezone.",
+                "tipLabel": "Hinweis zeigen",
+                "tipAvailable": "Hinweis verfügbar",
+                "correctAnswer": "Richtige Antwort",
+                "wrongAnswer": "Falsche Antwort",
+                "feedbackHeader": "Rückmeldung",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "scoreExplanationButtonLabel": "Zeige Erklärung der Punktevergabe",
+                "localize": {
+                  "fullscreen": "Vollbild",
+                  "exitFullscreen": "Vollbild beenden"
+                },
+                "submit": "Übermitteln",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "a80d22f2-7b58-48ac-a01e-176f35f89228",
+              "metadata": {
+                "contentType": "Drag and Drop",
+                "license": "U",
+                "title": "Ordne die Logos richtig zu (&quot;drag and drop&quot;)!"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

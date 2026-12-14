@@ -1,0 +1,807 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 4.761904761904762,
+            "y": 7.058823529411765,
+            "width": 79.41176470588236,
+            "height": 75.86206896551725,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:3em;\">5. Sinfonie</span></strong></p>\n\n<p><span style=\"font-size:1.5em;\">von Ludwig van Beethoven</span></p>\n\n<p>&nbsp;</p>\n\n<p><span style=\"font-size:2.25em;\">Video mit Musik und Informationen</span></p>\n\n<p><span style=\"font-size:2.25em;\">Aufgaben und Fragen zum Werk</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "cccf72b4-3477-4002-b3ba-d27521256cc8"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.571428571428571,
+            "y": 9.4228,
+            "width": 55.95238095238095,
+            "height": 9.411764705882353,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\"><strong>Allgemeine Fragen zum Video</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "f459e789-85d1-4843-a635-938c8c5fe1e5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 21.50537634408602,
+            "width": 91.66666666666666,
+            "height": 49.411764705882355,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie viele Sätze hat die 5. Sinfonie von Beethoven?",
+                    "answers": [
+                      "4",
+                      "3",
+                      "6"
+                    ],
+                    "subContentId": "160e8568-a36e-47cb-8b99-50b35970f010"
+                  },
+                  {
+                    "question": "Wie lange die gesamte 5. Sinfonie von Beethoven ungefähr?",
+                    "answers": [
+                      "30 bis 40 min.",
+                      "8 bis 10 min.",
+                      "15 bis 20 min."
+                    ],
+                    "subContentId": "442b0a75-effe-409f-9d78-4c86026b5d03"
+                  },
+                  {
+                    "question": "Unter welchem Titel ist die 5. Sinfonie von Beethoven auch bekannt?",
+                    "answers": [
+                      "Schicksalssinfonie",
+                      "Teufelssinfonie",
+                      "Heldensinfonie"
+                    ],
+                    "subContentId": "1c374a5e-fab3-41e7-8bc9-cffe2b709ecd"
+                  },
+                  {
+                    "question": "Wann wurde die 5. Sinfonie von Beethoven erstmals aufgeführt?",
+                    "answers": [
+                      "1808",
+                      "1708",
+                      "1608"
+                    ],
+                    "subContentId": "f67dc847-f0ef-458f-9f0c-08c6d0e90158"
+                  },
+                  {
+                    "question": "In welcher Tonart hat Beethoven seine 5. Sinfonie geschrieben?",
+                    "answers": [
+                      "c-Moll",
+                      "F-Dur",
+                      "F-Moll"
+                    ],
+                    "subContentId": "e01a8f8a-04b3-491a-8c70-83951ff996fb"
+                  },
+                  {
+                    "question": "Welches dieser Instrumente spielt bei der 5. Sinfonie von Beethoven (normalerweise) nicht mit?",
+                    "answers": [
+                      "Klavier",
+                      "Geige",
+                      "Klarinette"
+                    ],
+                    "subContentId": "1427fafc-0bef-46af-86e8-614fc8471955"
+                  },
+                  {
+                    "question": "Welche Form hat der erste Satz der 5. Sinfonie von Beethoven?",
+                    "answers": [
+                      "Sonatenhauptsatzform",
+                      "Menuettform",
+                      "Liedform"
+                    ],
+                    "subContentId": "5bc396fe-56dc-4537-919b-69e750d1ea2f"
+                  },
+                  {
+                    "question": "Aus wie vielen Tönen besteht das bekannte Hauptmotiv der 5. Sinfonie Beethovens?",
+                    "answers": [
+                      "4",
+                      "3",
+                      "2"
+                    ],
+                    "subContentId": "7b2b9cf0-7120-4bbb-a64b-636b6872bcd9"
+                  },
+                  {
+                    "question": "Aus wie vielen verschiedenen Tönen besteht das bekannte Hauptmotiv der 5. Sinfonie Beethovens?",
+                    "answers": [
+                      "2",
+                      "3",
+                      "4"
+                    ],
+                    "subContentId": "a52fe5a3-f7d8-439c-b21d-1d89c02e8e5b"
+                  },
+                  {
+                    "question": "Wie wird das Hauptmotiv der 5. Sinfonie Beethovens auch noch genannt?",
+                    "answers": [
+                      "Schicksalsmotiv",
+                      "Heldenmotiv",
+                      "Teufelsmotiv"
+                    ],
+                    "subContentId": "50a6eaec-e2ba-445a-b3d2-c3acce9b86c3"
+                  },
+                  {
+                    "question": "Wo wurde Beethoven geboren?",
+                    "answers": [
+                      "Bonn",
+                      "Salzburg",
+                      "Wien"
+                    ],
+                    "subContentId": "860c367f-8d7d-42b6-8bc7-1384aaaefb93"
+                  },
+                  {
+                    "question": "Wovon lebte Beethoven?",
+                    "answers": [
+                      "von Unterstützern und vom Verkauf seiner Werke",
+                      "von seinem Gehalt als Kapellmeister",
+                      "vom Eintrittspreis bei den Konzerten"
+                    ],
+                    "subContentId": "a0001e5f-ade9-4737-a2ce-0e1dc7fcb9da"
+                  },
+                  {
+                    "question": "In welche Stadt zog Beethoven mit 22?",
+                    "answers": [
+                      "Wien",
+                      "Salzburg",
+                      "Köln"
+                    ],
+                    "subContentId": "44aa131b-5e96-4fb8-8e42-34b193263495"
+                  },
+                  {
+                    "question": "Welche gesundheitlichen Probleme hatte Beethoven?",
+                    "answers": [
+                      "wurde taub",
+                      "wurde blind",
+                      "konnte nicht gehen"
+                    ],
+                    "subContentId": "9603f88b-17a6-4fef-b329-6cf16bb6f9bb"
+                  },
+                  {
+                    "question": "Wie viele Sinfonien schrieb Beethoven insgesamt?",
+                    "answers": [
+                      "9",
+                      "15",
+                      "40"
+                    ],
+                    "subContentId": "bc14b4e7-4a23-4a91-822f-b34cf4489582"
+                  },
+                  {
+                    "question": "Wie viele Opern schrieb Beethoven?",
+                    "answers": [
+                      "1",
+                      "9"
+                    ],
+                    "subContentId": "9c5a37f1-937d-42c9-b844-f4aacca4a69f"
+                  },
+                  {
+                    "question": "Zu welcher Epoche wird Beethoven zugeordnet?",
+                    "answers": [
+                      "Wiener Klassik",
+                      "Weimarer Klassik",
+                      "Kölner Klassik"
+                    ],
+                    "subContentId": "bef7b3b5-84e2-4525-8792-a8f9336b01b0"
+                  },
+                  {
+                    "question": "Von welcher Epoche gilt Beethoven als Wegbereiter?",
+                    "answers": [
+                      "Romantik",
+                      "Barock",
+                      "Moderne"
+                    ],
+                    "subContentId": "63315c2a-d30c-4a85-aba4-f64597b11c77"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "b59c7ff2-77ab-42ca-b174-738002a6fcd0"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.571428571428571,
+            "y": 9.4228,
+            "width": 55.95238095238095,
+            "height": 9.411764705882353,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size: 22.75px;\">Das Schicksalsmotiv</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text",
+                "defaultLanguage": "en"
+              },
+              "subContentId": "d03ba50b-fc73-47f4-8c6a-0824d2f425aa"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.571428571428571,
+            "y": 18.812463256907698,
+            "width": 78.57142857142857,
+            "height": 44.67960023515579,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p>Wie oft kommt das Schicksalssmotiv in den ersten 8 Takten vor?</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Show solution",
+                "tryAgain": "Retry",
+                "checkAnswer": "Check",
+                "notFilledOut": "Please fill in all blanks to view solution",
+                "answerIsCorrect": "&#039;:ans&#039; is correct",
+                "answerIsWrong": "&#039;:ans&#039; is wrong",
+                "answeredCorrectly": "Answered correctly",
+                "answeredIncorrectly": "Answered incorrectly",
+                "solutionLabel": "Correct answer:",
+                "inputLabel": "Blank input @num of @total",
+                "inputHasTipLabel": "Tip available",
+                "tipLabel": "Tip",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "You got :num out of :total points",
+                "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+                "a11yCheckingModeHeader": "Checking mode",
+                "confirmCheck": {
+                  "header": "Finish ?",
+                  "body": "Are you sure you wish to finish ?",
+                  "cancelLabel": "Cancel",
+                  "confirmLabel": "Finish"
+                },
+                "confirmRetry": {
+                  "header": "Retry ?",
+                  "body": "Are you sure you wish to retry ?",
+                  "cancelLabel": "Cancel",
+                  "confirmLabel": "Confirm"
+                },
+                "questions": [
+                  "<p>Answer: *8/eight/Eight*</p>\n"
+                ],
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "fate motif",
+                "defaultLanguage": "en"
+              },
+              "subContentId": "362323e5-6caa-44ae-bedb-6ac37530212a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 22.619047619047617,
+            "y": 35.294117647058826,
+            "width": 76.19047619047619,
+            "height": 57.1764705882353,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Image",
+                "file": {
+                  "path": "images/file-607924641cc41.PNG",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 1382,
+                  "height": 526
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "5. Sinfonie (Beethoven) - Erstes Thema.png",
+                "authors": [
+                  {
+                    "name": "Jobu0101",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "3.0",
+                "yearFrom": 2010,
+                "yearTo": 2010,
+                "source": "https://upload.wikimedia.org/wikipedia/commons/d/df/5._Sinfonie_%28Beethoven%29_-_Erstes_Thema.png",
+                "defaultLanguage": "en"
+              },
+              "subContentId": "2f48cabb-1a73-40ed-ad37-0d64ad7856d7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.571428571428571,
+            "y": 7.058823529411765,
+            "width": 55.95238095238095,
+            "height": 9.411764705882353,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\"><strong>Ludwig van Beethoven</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text",
+                "defaultLanguage": "en"
+              },
+              "subContentId": "9391c7c2-399c-4225-a3fa-423282a0cbbe"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 17.204301075268816,
+            "width": 78.57142857142857,
+            "height": 78.58823529411765,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "answers": [
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Oper Fidelio</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>\n<div>Mondscheinsonate</div>\n</div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Rondo alla Turka</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>\n<div>Für Elise</div>\n</div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>\n<div>Oper Zauberflöte</div>\n</div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "auto",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "UI": {
+                  "checkAnswerButton": "Check",
+                  "showSolutionButton": "Show solution",
+                  "tryAgainButton": "Retry",
+                  "tipsLabel": "Show tip",
+                  "scoreBarLabel": "You got :num out of :total points",
+                  "tipAvailable": "Tip available",
+                  "feedbackAvailable": "Feedback available",
+                  "readFeedback": "Read feedback",
+                  "wrongAnswer": "Wrong answer",
+                  "correctAnswer": "Correct answer",
+                  "shouldCheck": "Should have been checked",
+                  "shouldNotCheck": "Should not have been checked",
+                  "noInput": "Please answer before viewing the solution",
+                  "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                  "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                  "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+                  "submitAnswerButton": "Absenden"
+                },
+                "confirmCheck": {
+                  "header": "Finish ?",
+                  "body": "Are you sure you wish to finish ?",
+                  "cancelLabel": "Cancel",
+                  "confirmLabel": "Finish"
+                },
+                "confirmRetry": {
+                  "header": "Retry ?",
+                  "body": "Are you sure you wish to retry ?",
+                  "cancelLabel": "Cancel",
+                  "confirmLabel": "Confirm"
+                },
+                "question": "<p>Welche dieser Werke komponierte Beethoven?</p>\n"
+              },
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "U",
+                "title": "Werke von Beethoven",
+                "defaultLanguage": "en"
+              },
+              "subContentId": "2576c35e-82e5-4733-8bb9-6ff428991c06"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.571428571428571,
+            "y": 16.470588235294116,
+            "width": 92.85714285714285,
+            "height": 83.52941176470588,
+            "action": {
+              "library": "H5P.Summary 1.10",
+              "params": {
+                "intro": "<p>Wähle jeweils den richtigen Satz!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "solvedLabel": "Progress:",
+                "scoreLabel": "Wrong answers:",
+                "resultLabel": "Your result",
+                "labelCorrect": "Correct.",
+                "labelIncorrect": "Incorrect! Please try again.",
+                "alternativeIncorrectLabel": "Incorrect",
+                "labelCorrectAnswers": "Correct answers.",
+                "tipButtonLabel": "Show tip",
+                "scoreBarLabel": "You got :num out of :total points",
+                "progressText": "Progress :num of :total",
+                "summaries": [
+                  {
+                    "summary": [
+                      "Beethoven wurde 1770 in Bonn geboren.",
+                      "Beethoven wurde 1670 in Bonn geboren."
+                    ],
+                    "subContentId": "0ceebcbd-241e-4541-8b8d-4fdd1fa36752",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Mit 22 Jahren ging er nach Wien.",
+                      "Mit 52 Jahren ging er nach Wien."
+                    ],
+                    "subContentId": "788e2f56-1600-425b-b9cb-5855a9515d53",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Beethoven war ein Rebell und ziemlich unfreundlich.",
+                      "Beethoven war immer gut gelaunt und immer sehr höflich."
+                    ],
+                    "subContentId": "e5b01ab7-1b89-4484-bc6f-26e1369e2b56",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Beethoven war der erste freiberufliche Komponist.",
+                      "Beethoven verdiente seinen Lebensunterhalt am kaiserlichen Hof."
+                    ],
+                    "subContentId": "071983a4-4329-4256-ac28-675041d30b2c",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Beethoven komponierte weiter, als er schwerhörig und fast taub war.",
+                      "Beethoven hörte wegen seiner Hörprobleme auf zu arbeiten."
+                    ],
+                    "subContentId": "7f64628b-b533-46ba-b9da-69f64c6ff6da",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Beethoven gehört zur Wiener Klassik und gilt als Pionier der Romantik.",
+                      "Beethoven gehört zur Romantik und gilt als Pionier der Wiener Klassik."
+                    ],
+                    "subContentId": "0f4640c7-154b-47e6-a9b3-6c13aed40940",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Beethoven starb 1827 in Wien.",
+                      "Beethoven starb 1827 in Bonn."
+                    ],
+                    "subContentId": "1b87fd09-825b-40b6-9df5-7a25b267b4dd",
+                    "tip": ""
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Summary",
+                "license": "U",
+                "title": "Beethoven",
+                "defaultLanguage": "en"
+              },
+              "subContentId": "19421dc4-c1ab-42c9-8662-fad753f3e73e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.5714285714285716,
+            "y": 7.058823529411765,
+            "width": 55.95238095238095,
+            "height": 9.411764705882353,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\"><strong>Ludwig van Beethoven</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text",
+                "defaultLanguage": "en"
+              },
+              "subContentId": "074edd64-4617-4325-945b-7d9b20640fd0"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

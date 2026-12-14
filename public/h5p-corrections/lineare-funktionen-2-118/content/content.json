@@ -1,0 +1,146 @@
+{
+  "cards": [
+    {
+      "image": {
+        "path": "images/image-5eb703fb3c0b8.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "answer": "y=2x+3",
+      "tip": "",
+      "text": "A(0 | 3) und B(1 | 5) liegen auf der Geraden."
+    },
+    {
+      "image": {
+        "path": "images/image-5eb70476df87b.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "answer": "y=3x+1",
+      "tip": "",
+      "text": "A(0 | 1) und B(1 | 4) liegen auf der Geraden."
+    },
+    {
+      "image": {
+        "path": "images/image-5eb7049b64db6.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "answer": "y=-2x+1",
+      "tip": "",
+      "text": "A(0 | 1) und B(1 | -1) liegen auf der Geraden."
+    },
+    {
+      "image": {
+        "path": "images/image-5eb704a78f400.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "answer": "y=x",
+      "tip": "",
+      "text": "A(0 | 0) und B(2 | 2) liegen auf der Geraden."
+    },
+    {
+      "image": {
+        "path": "images/image-5eb704b63faa5.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "answer": "y=2",
+      "tip": "",
+      "text": "A(0 | 2) und B(2 | 2) liegen auf der Geraden."
+    },
+    {
+      "image": {
+        "path": "images/image-5eb704c199142.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "answer": "y=0,5x+1",
+      "tip": "",
+      "text": "A(0 | 1) und B(2 | 2) liegen auf der Geraden."
+    },
+    {
+      "image": {
+        "path": "images/image-5eb704f05bc71.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "answer": "y=-0,25x+3",
+      "tip": "",
+      "text": "A(0 | 3) und B(4 | 2) liegen auf der Geraden."
+    },
+    {
+      "image": {
+        "path": "images/image-5eb704fa92978.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "answer": "y=0",
+      "tip": "",
+      "text": "A(0 | 0) und B(2 | 0) liegen auf der Geraden."
+    },
+    {
+      "answer": "y=1,5x+0,5",
+      "tip": "",
+      "image": {
+        "path": "images/image-5eb7056ab787a.JPG",
+        "mime": "image/jpeg",
+        "copyright": {
+          "license": "U"
+        },
+        "width": 378,
+        "height": 378
+      },
+      "text": "A(0 | 0,5) und B(1 | 2) liegen auf der Geraden."
+    }
+  ],
+  "progressText": "Karte @card von @total",
+  "next": "Weiter",
+  "previous": "Zurück",
+  "checkAnswerText": "Überprüfen",
+  "showSolutionsRequiresInput": true,
+  "defaultAnswerText": "Deine Lösung",
+  "correctAnswerText": "Richtig",
+  "incorrectAnswerText": "Nicht richtig",
+  "showSolutionText": "Lösung anzeigen",
+  "results": "Ergebnis",
+  "ofCorrect": "@score von @total richtig",
+  "showResults": "Ergebnis anzeigen",
+  "answerShortText": "A:",
+  "retry": "Erneut versuchen",
+  "caseSensitive": false,
+  "description": "Lies Steigung und y-Achsenabschnitt ab. Gib die Funktionsgleichung in der Form y=kx+d ein, ohne Leerzeichen und mit Dezimalkomma (z. B. y=1,5x+2)."
+}

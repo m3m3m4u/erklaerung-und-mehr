@@ -1,0 +1,1336 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 2.7247956403269757,
+            "y": 8.06451612903226,
+            "width": 69.3069306930693,
+            "height": 55.55555555555556,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>Past Progressive</strong></span><br>\n&nbsp;</p>\n\n<p>&nbsp;</p>\n\n<p><span style=\"font-size:1.5em;\">Erklärvideo und Übungen</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "b75c7321-7f16-4a85-afde-61be69f78b4a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99999999999999,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/b3rj11X3y4I",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "d8631ffe-ac54-4dcb-b879-c8fd1e1cbd75",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.287953795379538,
+            "y": 6.568627450980395,
+            "width": 44.554455445544555,
+            "height": 26.143790849673202,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Aussagesätze</strong></span></p>\n\n<p><strong>was/were  &nbsp; +&nbsp; &nbsp;ing-Form</strong><br>\n&nbsp;</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "98ce8e3d-dccb-4a09-8d1a-89532622422b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2608583106267024,
+            "y": 45.59193548387098,
+            "width": 38.14713896457766,
+            "height": 48.387096774193544,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Tom ___ tennis. (play)",
+                    "answers": [
+                      "Tom was playing tennis.",
+                      "Tom was play tennis.",
+                      "Tom playing tennis."
+                    ],
+                    "subContentId": "6a60686c-4b54-4f6d-b778-d69f6d0ade23"
+                  },
+                  {
+                    "question": "You ___ dinner. (cook)",
+                    "answers": [
+                      "You were cooking dinner.",
+                      "You were cook dinner.",
+                      "You cooking dinner."
+                    ],
+                    "subContentId": "c2618132-8c14-4c0d-902c-d6c2a572d8fa"
+                  },
+                  {
+                    "question": "I ___ to school. (hurry)",
+                    "answers": [
+                      "I was hurrying to school.",
+                      "I was hurry school.",
+                      "I hurrying to school."
+                    ],
+                    "subContentId": "13e6b626-089a-453f-9492-b7ed75be89da"
+                  },
+                  {
+                    "question": "He ___ to London. (travel)",
+                    "answers": [
+                      "He was travelling to London.",
+                      "He was travel to London.",
+                      "He traveling to London."
+                    ],
+                    "subContentId": "80a6d419-80d5-4ece-b710-f8d22e2c2f22"
+                  },
+                  {
+                    "question": "She ___ a book. (read)",
+                    "answers": [
+                      "She was reading a book.",
+                      "She was read a book.",
+                      "She reading a book."
+                    ],
+                    "subContentId": "cbce3178-196a-4f57-9fc0-48c117075942"
+                  },
+                  {
+                    "question": "We ___ a film. (watch)",
+                    "answers": [
+                      "We were watching a film.",
+                      "We were watch a film.",
+                      "We watching a film."
+                    ],
+                    "subContentId": "31baa30a-dc79-4946-9446-b25ba263639a"
+                  },
+                  {
+                    "question": "They ___ in a classroom. (sit)",
+                    "answers": [
+                      "They were sitting in a classroom.",
+                      "They were sit in a classroom.",
+                      "They siting in a classroom."
+                    ],
+                    "subContentId": "daa3185c-d607-4e29-b8ea-d4ea52ae3e3c"
+                  },
+                  {
+                    "question": "I ___ a letter. (write)",
+                    "answers": [
+                      "I was writing a letter.",
+                      "I was write a letter.",
+                      "I writeing a letter."
+                    ],
+                    "subContentId": "6b4c2edb-caa4-4285-b20a-edc20acb4d29"
+                  },
+                  {
+                    "question": "They ___ a house. (build)",
+                    "answers": [
+                      "They were building a house.",
+                      "They were build a house.",
+                      "They building a house."
+                    ],
+                    "subContentId": "f46bcbdf-4bef-4044-b06a-cb38e3dfdafe"
+                  },
+                  {
+                    "question": "He ___ to her. (talk)",
+                    "answers": [
+                      "He was talking to her.",
+                      "He was talk to her.",
+                      "He talking to her."
+                    ],
+                    "subContentId": "4281a3f2-2322-42d7-bf1f-cfd73b5440e7"
+                  },
+                  {
+                    "question": "She ___ the room. (clean)",
+                    "answers": [
+                      "She was cleaning the room.",
+                      "She was clean the room.",
+                      "She cleaning the room."
+                    ],
+                    "subContentId": "4b172bdd-a94a-4c96-9fff-34c1ea510465"
+                  },
+                  {
+                    "question": "I ___ my homework. (do)",
+                    "answers": [
+                      "I was doing my homework.",
+                      "I was do my homework.",
+                      "I doing my homework."
+                    ],
+                    "subContentId": "f9e79cf3-7956-4e97-94c1-1c7259fdf4e7"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              },
+              "subContentId": "c87bb948-4a9d-4906-a730-edc63fc39fc0"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 50.40871934604905,
+            "y": 5.376344086021504,
+            "width": 47.85478547854786,
+            "height": 93.4640522875817,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p>Trage das past progressive ein!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>They *were sitting* in a classroom. (sit)</p>\n\n<p>I *was writing* a letter. (write)</p>\n\n<p>They *were building* a house. (build)</p>\n\n<p>He *was talking* to her. (talk)</p>\n\n<p>She *was cleaning* the room. (clean)</p>\n\n<p>I *was doing* my homework. (do)</p>\n"
+                ],
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv"
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Unbenannt: Fill in the Blanks"
+              },
+              "subContentId": "9d00af0e-37b4-4a4a-bfa2-544335347297"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.287953795379538,
+            "y": 6.568627450980395,
+            "width": 44.554455445544555,
+            "height": 26.143790849673202,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Negation (Verneinung)</strong></span></p>\n\n<p><strong>was/were + not + ing-Form</strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "ae7d3af1-b8a4-48ab-8e30-6626b8956e30"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2802043596730246,
+            "y": 36.04220430107527,
+            "width": 35.42234332425068,
+            "height": 55.376344086021504,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Negation - bilde die Verneinung: Tom ___ tennis. (play)",
+                    "answers": [
+                      "Tom was not playing tennis.",
+                      "Tom not was playing tennis.",
+                      "Tom was playing not tennis."
+                    ],
+                    "subContentId": "07e9fee8-ad69-49d2-8229-5d939406959c"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: You ___ dinner. (cook)",
+                    "answers": [
+                      "You were not cooking dinner.",
+                      "You not were cooking dinner.",
+                      "You were cooking not dinner."
+                    ],
+                    "subContentId": "b8b6c3f9-8b7b-4d5d-9d68-61640da53103"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: I ___ to school. (hurry)",
+                    "answers": [
+                      "I was not hurrying to school.",
+                      "I not was hurrying to school.",
+                      "I was hurrying not school."
+                    ],
+                    "subContentId": "3c00812f-1b7f-4cf4-a8b3-bf93a78f7ebc"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: He ___ to London. (travel)",
+                    "answers": [
+                      "He was not travelling to London.",
+                      "He not was travelling to London.",
+                      "He was travelling not to London."
+                    ],
+                    "subContentId": "3d0fda4e-9b5f-441e-aacf-63d2dd999917"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: She ___ a book. (read)",
+                    "answers": [
+                      "She was not reading a book.",
+                      "She not was reading a book.",
+                      "She was reading not a book."
+                    ],
+                    "subContentId": "d9c24fe2-f79a-4e8e-828c-65bc072977f5"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: We ___ a film. (watch)",
+                    "answers": [
+                      "We were not watching a film.",
+                      "We not were watching a film.",
+                      "We were watching not a film."
+                    ],
+                    "subContentId": "9aec8710-f86b-4728-9a0a-47082bddd5c7"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: They ___ in a classroom. (sit)",
+                    "answers": [
+                      "They were not sitting in a classroom.",
+                      "They not were sitting in a classroom.",
+                      "They were sitting not in a classroom."
+                    ],
+                    "subContentId": "f2b46f04-0dde-4553-955f-0230ea196dca"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: I ___ a letter. (write)",
+                    "answers": [
+                      "I was not writing a letter.",
+                      "I not was writing a letter.",
+                      "I was writing not a letter."
+                    ],
+                    "subContentId": "0e1048ff-bc65-44bd-9a00-e3d14b46ce10"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: They ___ a house. (build)",
+                    "answers": [
+                      "They were not building a house.",
+                      "They not were building a house.",
+                      "They were building not a house."
+                    ],
+                    "subContentId": "80ade794-fdf3-41c6-ac14-c1be79ad1ec7"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: He ___ to her. (talk)",
+                    "answers": [
+                      "He was not talking to her.",
+                      "He not was talking to her.",
+                      "He was talking not to her."
+                    ],
+                    "subContentId": "822d28b4-daa4-4422-9afc-dee93cd28228"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: She ___ the room. (clean)",
+                    "answers": [
+                      "She was not cleaning the room.",
+                      "She not was cleaning the room.",
+                      "She was cleaning not the room."
+                    ],
+                    "subContentId": "160f8905-e53d-4440-b507-eff788071fd7"
+                  },
+                  {
+                    "question": "Negation - bilde die Verneinung: I ___ my homework. (do)",
+                    "answers": [
+                      "I was not doing my homework.",
+                      "I not was doing my homework.",
+                      "I was doing not my homework."
+                    ],
+                    "subContentId": "d148e6e9-2554-4197-a1b8-4e95eb11d618"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              },
+              "subContentId": "b414ad19-e92c-4ff3-ab69-badefa513a6e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 50.40871934604905,
+            "y": 5.376344086021504,
+            "width": 47.85478547854786,
+            "height": 93.4640522875817,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p>Negation: Trage das past progressive ein!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>Tom *was not playing* tennis. (play)</p>\n\n<p>You *were not cooking* dinner. (cook)</p>\n\n<p>I *was not hurrying* school. (hurry)</p>\n\n<p>He *was not travelling* to London. (travel)</p>\n\n<p>She *was not reading* a book. (read)</p>\n\n<p>We *were not watching* a film. (watch)</p>\n"
+                ],
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv"
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Unbenannt: Fill in the Blanks"
+              },
+              "subContentId": "9927dd38-8f62-428e-b9ea-373a6b21bfa3"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.7170572207084467,
+            "y": 29.501075268817203,
+            "width": 39.509536784741144,
+            "height": 69.89247311827957,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): Tom ___ tennis. (play)",
+                    "answers": [
+                      "Was Tom playing tennis?",
+                      "Tom was playing tennis?",
+                      "Was Tom play tennis?"
+                    ],
+                    "subContentId": "3e2a04aa-8cdf-4c78-8d80-777af4b1a343"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): You ___ dinner. (cook)",
+                    "answers": [
+                      "Were you cooking dinner?",
+                      "You were cooking dinner?",
+                      "Were you cook dinner?"
+                    ],
+                    "subContentId": "35ea586e-f631-4026-99ad-e1ea3ed19724"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): I ___ to school. (hurry)",
+                    "answers": [
+                      "Was I hurrying to school?",
+                      "I was hurrying to school?",
+                      "Was I hurry school?"
+                    ],
+                    "subContentId": "f81aed82-811d-4aad-bbf1-d58ae159ef51"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): He ___ to London. (travel)",
+                    "answers": [
+                      "Was he travelling to London?",
+                      "He was travelling to London?",
+                      "Was he travel to London?"
+                    ],
+                    "subContentId": "016ee270-82be-42ac-8dab-a0c7c91f654f"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): She ___ a book. (read)",
+                    "answers": [
+                      "Was she reading a book?",
+                      "She was reading a book?",
+                      "Was she read a book?"
+                    ],
+                    "subContentId": "fa06e2c5-044e-48a1-9d79-bd03dcca5c01"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): We ___ a film. (watch)",
+                    "answers": [
+                      "Were we watching a film?",
+                      "We were watching a film?",
+                      "Were we watch a film?"
+                    ],
+                    "subContentId": "5d59de3c-a87f-4d35-9fc6-9921626a4df0"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): They ___ in a classroom. (sit)",
+                    "answers": [
+                      "Were they sitting in a classroom?",
+                      "They were sitting in a classroom?",
+                      "Were they sit in a classroom?"
+                    ],
+                    "subContentId": "82d9ac21-8b5e-4c56-bed8-0e51cea1cbec"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): I ___ a letter. (write)",
+                    "answers": [
+                      "Was I writing a letter?",
+                      "I was writing a letter?",
+                      "Was I write a letter?"
+                    ],
+                    "subContentId": "712acd9d-2c54-47ae-80a6-d1a9594b2f45"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): They ___ a house. (build)",
+                    "answers": [
+                      "Were they building a house?",
+                      "They were building a house?",
+                      "Were they build a house?"
+                    ],
+                    "subContentId": "60e2ac31-7d51-4feb-b514-d78f66863475"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): He ___ to her. (talk)",
+                    "answers": [
+                      "Was he talking to her?",
+                      "He was talking to her?",
+                      "Was he talk to her?"
+                    ],
+                    "subContentId": "e8160533-67df-4d05-a3aa-6bf51946930c"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): She ___ the room. (clean)",
+                    "answers": [
+                      "Was she cleaning the room?",
+                      "She was cleaning the room?",
+                      "Was she clean the room?"
+                    ],
+                    "subContentId": "cbbeb5d8-75ba-4e78-abf9-6eb9cbf72737"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (ja/nein): I ___ my homework. (do)",
+                    "answers": [
+                      "Was I doing my homework?",
+                      "I was doing my homework?",
+                      "Was I do my homework?"
+                    ],
+                    "subContentId": "485c7ab4-1c97-434c-be23-b5ad90834634"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              },
+              "subContentId": "c1abed04-d9dd-48b8-8c8a-6e17c9b92751"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.287953795379538,
+            "y": 6.568627450980395,
+            "width": 44.554455445544555,
+            "height": 26.143790849673202,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Questions (yes / no)</strong></span></p>\n\n<p><strong>was/were + ... + ing-Form</strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "2e6914c9-293e-423d-abed-defe9e986d52"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 50.40871934604905,
+            "y": 5.376344086021504,
+            "width": 47.85478547854786,
+            "height": 93.4640522875817,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p>Question: Trage das past progressive ein!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>*Was* Tom *playing* tennis? (play)</p>\n\n<p>*Were* you *cooking* dinner? (cook)</p>\n\n<p>*Was* I *hurrying* school? (hurry)</p>\n\n<p>*Was* he *travelling* to London? (travel)</p>\n\n<p>*Was* she *reading* a book? (read)</p>\n\n<p>*Were* we *watching* a film? (watch)</p>\n"
+                ],
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv"
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Unbenannt: Fill in the Blanks"
+              },
+              "subContentId": "a6abe1d0-e11f-43d1-9886-db2c009d5b95"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.705449591280654,
+            "y": 34.90430107526882,
+            "width": 42.23433242506812,
+            "height": 63.97849462365591,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Question - bilde die Frage (Fragewort: where): Tom ___ tennis. (play)",
+                    "answers": [
+                      "Where was Tom playing tennis?",
+                      "Was where Tom playing tennis?",
+                      "Where were Tom playing tennis?"
+                    ],
+                    "subContentId": "78b5f488-cd56-4f4a-b17e-0088c2c83155"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (Fragewort: when): You ___ dinner. (cook)",
+                    "answers": [
+                      "When were you cooking dinner?",
+                      "Were when you cooking dinner?",
+                      "When was you cooking dinner?"
+                    ],
+                    "subContentId": "117fd1dd-eb4e-4081-ac19-65c8011bbe64"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (Fragewort: why): I ___ to school. (hurry)",
+                    "answers": [
+                      "Why was I hurrying to school?",
+                      "Was why I hurrying to school?"
+                    ],
+                    "subContentId": "59b07f3c-9cf5-4adb-aebc-e5b5a8127788"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (Fragewort: when): He ___ to London. (travel)",
+                    "answers": [
+                      "When was he travelling to London?",
+                      "Was when he travelling to London?"
+                    ],
+                    "subContentId": "be516cc5-903c-4dab-87b7-63ebc8de8d51"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (Fragewort: how long): She ___ a book. (read)",
+                    "answers": [
+                      "How long was she reading a book?",
+                      "Was how long she reading a book?",
+                      "How long were she reading a book?"
+                    ],
+                    "subContentId": "52b8644a-0893-460d-84b0-4efc30b5e6f8"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (Fragewort: where): We ___ a film. (watch)",
+                    "answers": [
+                      "Where were we watching a film?",
+                      "Were where we watching a film?",
+                      "Where was we watching a film?"
+                    ],
+                    "subContentId": "82594433-7f81-44bb-9df0-7b6a924324e2"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (Fragewort: how long): They ___ in a classroom. (sit)",
+                    "answers": [
+                      "How long were they sitting in a classroom?",
+                      "Were how long they sitting in a classroom?",
+                      "How long was they sitting in a classroom?"
+                    ],
+                    "subContentId": "d72f6530-18ca-4a02-a49f-99d1ac7b9f90"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (Fragewort: when): I ___ a letter. (write)",
+                    "answers": [
+                      "When was I writing a letter?",
+                      "Was when I writing a letter?",
+                      "When were I writing a letter?"
+                    ],
+                    "subContentId": "e73f0c55-c995-446a-8782-1d6ed302e52c"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (Fragewort: where): They ___ a house. (build)",
+                    "answers": [
+                      "Where were they building a house?",
+                      "Were where they building a house?",
+                      "Where was they building a house?"
+                    ],
+                    "subContentId": "b4b54412-efcc-42a1-8433-808f5573195b"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (Fragewort: what): He ___ to her. (talk)",
+                    "answers": [
+                      "What was he talking to her?",
+                      "Was what he talking to her?",
+                      "What were he talking to her?"
+                    ],
+                    "subContentId": "4ed89dc7-80bc-4c8f-af0c-31c49318462a"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (Fragewort: why): She ___ the room. (clean)",
+                    "answers": [
+                      "Why was she cleaning the room?",
+                      "Was why she cleaning the room?"
+                    ],
+                    "subContentId": "5f05e46d-0a32-4661-a895-3fdabf77b0f5"
+                  },
+                  {
+                    "question": "Question - bilde die Frage (Fragewort: when): I ___ my homework. (do)",
+                    "answers": [
+                      "When was I doing my homework?",
+                      "Was when I doing my homework?"
+                    ],
+                    "subContentId": "2a6ed3bb-9a0d-4b96-a1d0-49018525198f"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              },
+              "subContentId": "c1abed04-d9dd-48b8-8c8a-6e17c9b92751"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 46.82275204359673,
+            "y": 5.338172043010752,
+            "width": 53.13351498637602,
+            "height": 92.74193548387096,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p>Question: Trage das past progressive ein!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>*How long were* they *sitting* in a classroom? (how long, sit)</p>\n\n<p>*When was* I *writing* a letter? (when, write)</p>\n\n<p>*Where were* they *building* a house? (where, build)</p>\n\n<p>*What was* he *talking* to her? (what, talk)</p>\n\n<p>*Why was* she *cleaning* the room? (why, clean)</p>\n\n<p>*When was* I *doing* my homework? (when, do)</p>\n"
+                ],
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv"
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Unbenannt: Fill in the Blanks"
+              },
+              "subContentId": "a6abe1d0-e11f-43d1-9886-db2c009d5b95"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.7247956403269757,
+            "y": 5.376344086021505,
+            "width": 37.458745874587464,
+            "height": 26.143790849673202,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Questions (where, who, why, how long)</strong></span></p>\n\n<p><strong>Where + was/were + ... + ing-Form</strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "71534ae4-d0ce-45a9-9fee-f51c519d0166"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.7247956403269757,
+            "y": 5.376344086021504,
+            "width": 73.56948228882834,
+            "height": 94.08602150537634,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "Ziehe die Wörter in die richtigen Felder!",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "*When** was* I *doing* my homework?\n*Was* he *talking* to her?\n*Was* she *cleaning* the room?\nI *was* not *writing* a letter.\nThey *were* not *building* a house.\nThey *were* *sitting* in a classroom.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Wörter zuordnen"
+              },
+              "subContentId": "02e4e940-5a96-477d-8cd1-37656b4dbf30"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

@@ -1,0 +1,757 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.5203180212014136,
+            "y": 7.019230769230769,
+            "width": 93.63957597173145,
+            "height": 91.60839160839161,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:2.25em;\">Richtiger Umgang mit elektrischem Strom</span></strong></p>\n\n<p><span style=\"font-size: 29.25px;\">Stromkreis im Haushalt</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Gefahren des elektrischen Stroms</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Elektrischer Strom und die Umwelt</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "5be2afb9-5f4b-4fb3-a86d-9ca8546e37b3"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/P0HfT5BxniY",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "40344046-9165-4916-8ba0-4c73ed949163",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Beantworte folgende Fragen zum Video!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "f4534c04-8783-4d00-a6fb-87c6d4a3c7f8"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.6501650165016504,
+            "y": 19.607843137254903,
+            "width": 93.63957597173145,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Ein übliches Stromkabel im Haushalt ist ..",
+                    "answers": [
+                      "dreipolig",
+                      "zweipolig",
+                      "vierpolig"
+                    ],
+                    "subContentId": "62be932c-0021-4c21-a648-0fb72bd887e9"
+                  },
+                  {
+                    "question": "Den braunen oder schwarzen Draht nennt man …",
+                    "answers": [
+                      "Phase",
+                      "Nullleiter",
+                      "Erdung"
+                    ],
+                    "subContentId": "7aa1172f-6668-4582-91e1-ac121cab1062"
+                  },
+                  {
+                    "question": "<p>Wie heißt der blaue Leiter in einer typischen heutigen Hausinstallation?</p>\n",
+                    "answers": [
+                      "<p>Neutralleiter</p>\n",
+                      "<p>Schutzleiter</p>\n",
+                      "<p>Außenleiter</p>\n"
+                    ],
+                    "subContentId": "74501942-67e5-4c86-9894-9c337ffa55d2"
+                  },
+                  {
+                    "question": "<p>Wie heißt der grün-gelbe Leiter?</p>\n",
+                    "answers": [
+                      "<p>Schutzleiter</p>\n",
+                      "<p>Neutralleiter</p>\n",
+                      "<p>Außenleiter</p>\n"
+                    ],
+                    "subContentId": "0438e4df-0d60-4154-8da1-8513ededfc26"
+                  },
+                  {
+                    "question": "<p>Wozu dient der Schutzleiter bei einem Isolationsfehler?</p>\n",
+                    "answers": [
+                      "<p>Er bietet dem Fehlerstrom einen Ableitweg und ermöglicht das Abschalten durch eine Schutzeinrichtung.</p>\n",
+                      "<p>Er erhöht die Spannung am Gehäuse.</p>\n",
+                      "<p>Er speichert den Strom.</p>\n"
+                    ],
+                    "subContentId": "823c3d74-e3ac-4789-a3b4-ff9a13185804"
+                  },
+                  {
+                    "question": "FI-Schalter ist eine Abkürzung für …",
+                    "answers": [
+                      "Fehlerstromschutzschalter",
+                      "Fehlerschalter",
+                      "Stromschutzschalter"
+                    ],
+                    "subContentId": "f1eebb22-92e5-4be4-9381-5e18bbda9448"
+                  },
+                  {
+                    "question": "<p>Was erkennt ein Fehlerstromschutzschalter (FI/RCD)?</p>\n",
+                    "answers": [
+                      "<p>Dass nicht der gesamte hinfließende Strom auf den vorgesehenen Leitern zurückfließt.</p>\n",
+                      "<p>Dass sich ein Gerät beim normalen Betrieb erwärmt.</p>\n",
+                      "<p>Dass der Energieverbrauch des Haushalts steigt.</p>\n"
+                    ],
+                    "subContentId": "eeb39648-8dbb-4908-8200-51151896ff43"
+                  },
+                  {
+                    "question": "Sicherungen mit einem dünnen Schmelzdraht nennt man …",
+                    "answers": [
+                      "Schmelzsicherungen",
+                      "Sicherungsautomaten",
+                      "FI-Sicherungen"
+                    ],
+                    "subContentId": "1c741c11-163a-44c7-9254-3fa9c6e925b0"
+                  },
+                  {
+                    "question": "In einem Sicherungsautomaten befindet sich ein …streifen.",
+                    "answers": [
+                      "Bimetall",
+                      "Trimetall",
+                      "Duometall"
+                    ],
+                    "subContentId": "bf1f5ad5-959b-44bc-8f34-2286b97d05be"
+                  },
+                  {
+                    "question": "<p>Bei welcher Störung sollen Leitungsschutzschalter und Schmelzsicherung abschalten?</p>\n",
+                    "answers": [
+                      "<p>Bei Überstrom, etwa durch Überlast oder Kurzschluss.</p>\n",
+                      "<p>Bei einem normalerweise eingeschalteten Licht.</p>\n",
+                      "<p>Sobald der Stromzähler eine volle Kilowattstunde anzeigt.</p>\n"
+                    ],
+                    "subContentId": "3537fb7c-dde9-4ecf-b9a9-353df4ef8331"
+                  },
+                  {
+                    "question": "Welches dieser Geräte hat meistens einen eigenen Stromkreis?",
+                    "answers": [
+                      "Elektroherd",
+                      "Fernseher",
+                      "Radio"
+                    ],
+                    "subContentId": "5be01308-c6a6-4615-817a-3700f7de3b40"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video (Stromkreis im Haushalt)"
+              },
+              "subContentId": "e2436221-2c15-4572-893a-facd6053a454"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/UqdZVgTkD3s",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "454a036a-d4b1-4a47-9cc4-c01c0ee25e42",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 20.979020979020984,
+            "width": 93.63957597173145,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "<p>Warum ist es gefährlich, Elektrogeräte mit nassen Händen zu bedienen?</p>\n",
+                    "answers": [
+                      "<p>Feuchtigkeit kann den elektrischen Widerstand der Haut verringern.</p>\n",
+                      "<p>Wasser vergrößert jede Steckdose.</p>\n",
+                      "<p>Feuchtigkeit schaltet den Stromfluss immer ab.</p>\n"
+                    ],
+                    "subContentId": "97bf0de1-713f-4f4b-a80e-7f5bf87f3255"
+                  },
+                  {
+                    "question": "Wie hoch ist die Haushaltsspannung?",
+                    "answers": [
+                      "230 Volt",
+                      "50 Volt",
+                      "110 Volt"
+                    ],
+                    "subContentId": "10e66a35-cc41-47d2-baad-4fa0fbe51f81"
+                  },
+                  {
+                    "question": "Wo sollte man ein Kabel beim Herausziehen aus der Steckdose halten?",
+                    "answers": [
+                      "Stecker",
+                      "Kabel",
+                      "am Gerät"
+                    ],
+                    "subContentId": "8a3a5af5-d46a-4b73-8a08-3996c9b13597"
+                  },
+                  {
+                    "question": "Bei welcher Tätigkeit solltest du dich vorher erkundigen, wo im Haus die Leitungen liegen?",
+                    "answers": [
+                      "Bohren",
+                      "Schleifen",
+                      "Staubsaugen"
+                    ],
+                    "subContentId": "602958ae-eda7-41f7-ade3-202c56e0f1c6"
+                  },
+                  {
+                    "question": "Bei welchen Leitungen kannst du in den Stromkreis geraten, ohne ein Kabel zu berühren?",
+                    "answers": [
+                      "Oberleitungen",
+                      "Erdleitungen",
+                      "Ladekabel"
+                    ],
+                    "subContentId": "4eb5a0a2-2e80-4cbc-aeaa-f362b5b6df0e"
+                  },
+                  {
+                    "question": "<p>Was kommt bei einem Stromunfall im Haushalt vor dem Berühren der betroffenen Person?</p>\n",
+                    "answers": [
+                      "<p>Eigenschutz: Stromzufuhr sicher unterbrechen und Hilfe rufen.</p>\n",
+                      "<p>Die Person sofort mit bloßen Händen berühren.</p>\n",
+                      "<p>Wasser auf das Elektrogerät schütten.</p>\n"
+                    ],
+                    "subContentId": "76d0692b-ae1e-4d71-95a3-be506721fd2d"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video (Gefahren des elektrischen Stroms)"
+              },
+              "subContentId": "1e2a41f3-a6c5-4890-a911-305e96da92e3"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Beantworte folgende Fragen zum Video!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "bbba9aa5-cecc-46a2-ae71-0df8e7e7f255"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/RTYPLpP5tGw",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "23d93369-6cde-476b-8c76-d93fb7238a82",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Beantworte folgende Fragen zum Video!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "09ec4275-aa26-425b-a42e-fff26b04b962"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.6501650165016504,
+            "y": 19.607843137254903,
+            "width": 93.63957597173145,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "<p>In welcher Einheit steht der Energieverbrauch auf dem Energielabel?</p>\n",
+                    "answers": [
+                      "<p>Kilowattstunden (kWh)</p>\n",
+                      "<p>Volt (V)</p>\n",
+                      "<p>Ampere (A)</p>\n"
+                    ],
+                    "subContentId": "d767da34-500f-4bd4-a681-0a252bc94aac"
+                  },
+                  {
+                    "question": "Wie sollte man lüften, damit nicht zu viel Wärme verloren geht?",
+                    "answers": [
+                      "Stoßlüften",
+                      "Fenster kippen",
+                      "Tür auflassen"
+                    ],
+                    "subContentId": "a2684dc7-62a1-4e0f-ac16-e7b672ea1414"
+                  },
+                  {
+                    "question": "Welcher Kochtopf braucht weniger Energie?",
+                    "answers": [
+                      "Druckkochtopf",
+                      "Energiekochtopf",
+                      "Temperaturkochtopf"
+                    ],
+                    "subContentId": "05176315-52ab-44d6-8789-8eca62b16c30"
+                  },
+                  {
+                    "question": "Welche Lichtquelle braucht wenig Energie?",
+                    "answers": [
+                      "LED",
+                      "Glühlampe",
+                      "Leuchtstoffröhre"
+                    ],
+                    "subContentId": "3f1f054b-69cd-4bbb-8853-ee38900ad0fc"
+                  },
+                  {
+                    "question": "Welcher Stoff läuft bei weggeworfenen Batterien aus und verunreinigt das Grundwasser?",
+                    "answers": [
+                      "Elektrolyt",
+                      "Elektronengas",
+                      "Wasserstoff"
+                    ],
+                    "subContentId": "48c36448-0e47-4506-8308-e611f2ce1b71"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video (Strom und Umwelt)"
+              },
+              "subContentId": "2983b069-f9b7-4f92-8edb-f1b6c2dc667e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

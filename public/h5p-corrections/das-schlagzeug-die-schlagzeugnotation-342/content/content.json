@@ -1,0 +1,1284 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.520318021201414,
+            "y": 14.038461538461537,
+            "width": 91.87279151943463,
+            "height": 73.42657342657343,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Das Schlagzeug / die Schlagzeugnotation</strong></span></p>\n\n<p><span style=\"font-size:1.5em;\">In dieser Übung lernst du, aus welchen Teilen in Schlagzeug besteht und wie Schlagzeugnoten notiert werden.</span></p>\n\n<p><span style=\"font-size:1.5em;\">Wir beginnen mit einem Video.&nbsp;Danach kommen einige Übungen. Alle Informationen, die du dafür brauchst, kommen schon im Video vor.</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "f04a678f-1dcd-40f5-a5e6-2fb18ceb7016"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.46236559139784,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/3AWQocG0FkQ",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "49f11f7a-9596-4fe9-abcd-72b16da96e50",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.3623978201634879,
+            "y": 5.376344086021505,
+            "width": 94.05940594059406,
+            "height": 7.8431372549019605,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.25em;\">Fragen zum Video</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "b8096a16-fecc-4740-b82e-6f41df650a47"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.3623978201634879,
+            "y": 16.12903225806452,
+            "width": 95.70957095709572,
+            "height": 58.8235294117647,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Das Schlagzeug wird auch als Drumset oder als ... bezeichnet.",
+                    "answers": [
+                      "Drumkit",
+                      "Drumgerät",
+                      "Drumkey"
+                    ],
+                    "subContentId": "0362c202-f655-470f-8fae-540299b9ca6b"
+                  },
+                  {
+                    "question": "Die Anzahl der ... und der Toms kann bei verschiedenen Drumsets unterschiedlich sein.",
+                    "answers": [
+                      "Becken",
+                      "Bass-Drums",
+                      "Snare-Drums"
+                    ],
+                    "subContentId": "0a16c739-0e7a-428e-ae41-6289d59f211d"
+                  },
+                  {
+                    "question": "Welcher dieser Teile des Schlagzeugs hat KEIN Fußpedal?",
+                    "answers": [
+                      "Snare-Drum",
+                      "Bass-Drum",
+                      "Hi-Hat"
+                    ],
+                    "subContentId": "ba3cb505-3b11-43ac-9ed0-123d0aa47411"
+                  },
+                  {
+                    "question": "Die große Trommel des Orchesters entspricht ...",
+                    "answers": [
+                      "der Snare-Drum",
+                      "der Bass-Drum",
+                      "dem Hi-Hat"
+                    ],
+                    "subContentId": "f424abc8-e865-4ff9-a47e-9e34dbd304d7"
+                  },
+                  {
+                    "question": "Die große Trommel des Orchesters entspricht ...",
+                    "answers": [
+                      "der Bass-Drum",
+                      "der Snare-Drum",
+                      "dem Hi-Hat"
+                    ],
+                    "subContentId": "d20583be-588d-4d12-825d-2c490310de20"
+                  },
+                  {
+                    "question": "Wie werden die Becken eines Schlagzeugs bezeichnet?",
+                    "answers": [
+                      "Crash-Becken und Ride-Becken",
+                      "Crash-Becken und Snare-Becken",
+                      "Crash-Becken und Bass-Becken"
+                    ],
+                    "subContentId": "97c63d6f-6857-42d5-9a20-3ec369ec415d"
+                  },
+                  {
+                    "question": "Das ... besteht aus zwei Becken und kann mit einem Fußpedal geschlossen und geöffnet werden.",
+                    "answers": [
+                      "Hi-Hat",
+                      "Crash-Becken",
+                      "Ride-Becken"
+                    ],
+                    "subContentId": "1e57fef4-99ce-4013-b6af-87ea3f70c90f"
+                  },
+                  {
+                    "question": "Die Toms haben verschiedene Größen und daher verschiedene ...",
+                    "answers": [
+                      "Tonhöhen",
+                      "Lautstärken",
+                      "Farben"
+                    ],
+                    "subContentId": "c9eb06f7-6826-469d-87b8-422c11b09fd9"
+                  },
+                  {
+                    "question": "Der Notenkopf der Becken wird mit einem ... gekennzeichnet.",
+                    "answers": [
+                      "Kreuz",
+                      "Balken",
+                      "Kreis"
+                    ],
+                    "subContentId": "fd17e8ee-ba5a-4e00-b7e0-6d00d6f17ccf"
+                  },
+                  {
+                    "question": "Der Notenkopf einer Trommel hat eine ... Form.",
+                    "answers": [
+                      "ovale",
+                      "eckige",
+                      "unregelmäßige"
+                    ],
+                    "subContentId": "030a0903-cd38-411e-b799-4e5cbf0a78a0"
+                  },
+                  {
+                    "question": "Ein Drumset-Notenschlüssel besteht aus zwei ...",
+                    "answers": [
+                      "senkrechten Balken",
+                      "Kreisen",
+                      "Dreiecken"
+                    ],
+                    "subContentId": "42cc8527-b16a-4314-acda-2cf207938ed4"
+                  },
+                  {
+                    "question": "Wo befindet sich der Notenkopf eines Beckens?",
+                    "answers": [
+                      "im oberen Bereich der Notenzeile",
+                      "im mittleren Bereich der Notenzeile",
+                      "im unteren Bereich der Notenzeile"
+                    ],
+                    "subContentId": "c496750f-ef55-4787-a918-1755fdac3f24"
+                  },
+                  {
+                    "question": "Wo befindet sich der Notenkopf der Toms?",
+                    "answers": [
+                      "im mittleren Bereich der Notenzeile",
+                      "im oberen Bereich der Notenzeile",
+                      "im unteren Bereich der Notenzeile"
+                    ],
+                    "subContentId": "a829f84b-105c-4752-b816-787c8fe922a9"
+                  },
+                  {
+                    "question": "Wo befindet sich der Notenkopf der Bass-Drum?",
+                    "answers": [
+                      "im unteren Bereich der Notenzeile",
+                      "im mittleren Bereich der Notenzeile",
+                      "im oberen Bereich der Notenzeile"
+                    ],
+                    "subContentId": "3acc0ae5-9ffd-43e7-bdfa-75f5f026adbd"
+                  },
+                  {
+                    "question": "Ein offenes Hi-Hat wird mit einem ... über der Note gekennzeichnet.",
+                    "answers": [
+                      "Kreis",
+                      "Kreuz",
+                      "Rechteck"
+                    ],
+                    "subContentId": "78607712-db81-44b6-ac31-67b6a4d8ac76"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "53b7a1cb-3ba0-464d-b8c4-07706155ddb7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.3623978201634879,
+            "y": 5.376344086021504,
+            "width": 94.05940594059406,
+            "height": 7.8431372549019605,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.25em;\">Schlagzeugnoten zuordnen</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "ca4021d3-a87b-4952-a31f-0a35b85e68d1"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 37.03703703703704,
+            "y": 2.150537634408602,
+            "width": 61.27428438126853,
+            "height": 94.6236559139785,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5fd78df284e45.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 582,
+                  "height": 455,
+                  "originalImage": {
+                    "path": "images/file-5fd78d38d9dec.jpg",
+                    "mime": "image/jpeg",
+                    "height": 720,
+                    "width": 960
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "c57aaf0c-dda5-4d67-9d44-26865f259b13",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Schlagzeugrhythmen",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020,
+                "yearTo": 2020,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 8.174386920980927,
+            "y": 13.440860215053762,
+            "width": 5.446623093681917,
+            "height": 10.75268817204301,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/files-5fd78d6e9921f.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "bb99f1d5-cfd5-44a6-badf-1239145942fe",
+              "metadata": {
+                "contentType": "Audio",
+                "license": "CC BY-SA",
+                "title": "Schlagzeugrhythmus",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020,
+                "yearTo": 2020,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.3623978201634879,
+            "y": 13.440860215053762,
+            "width": 5.446623093681917,
+            "height": 10.75268817204301,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/files-5fd78d98103cd.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "CC BY-SA",
+                "title": "Schlagzeugrhythmus",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020,
+                "yearTo": 2020,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "12447eb1-b00b-4291-a782-760951628aee"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 28.610354223433244,
+            "y": 13.440860215053762,
+            "width": 5.446623093681917,
+            "height": 10.75268817204301,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/files-5fd78da666c3f.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "CC BY-SA",
+                "title": "Schlagzeugrhythmus",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020,
+                "yearTo": 2020,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "88c7cb4b-7578-4f30-89c2-a1ad5df47e60"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 21.798365122615806,
+            "y": 13.440860215053762,
+            "width": 5.446623093681917,
+            "height": 10.75268817204301,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/files-5fd78db4aa965.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "CC BY-SA",
+                "title": "Schlagzeugrhythmus",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020,
+                "yearTo": 2020,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "c69199e3-125b-4171-bde6-90e1f6ffe631"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 14.986376021798366,
+            "y": 13.440860215053762,
+            "width": 5.446623093681917,
+            "height": 10.75268817204301,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/files-5fd78dbfdc088.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "CC BY-SA",
+                "title": "Schlagzeugrhythmus",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020,
+                "yearTo": 2020,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "83f74e7d-80c1-4870-9a7a-68ed2bbd3c23"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.3623978201634879,
+            "y": 26.881720430107524,
+            "width": 32.6797385620915,
+            "height": 68.81720430107526,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Welchen Schlagzeugnoten entspricht der Rhythmus der ersten Lautsprechers?",
+                    "answers": [
+                      "2",
+                      "3",
+                      "1",
+                      "4"
+                    ],
+                    "subContentId": "6db7f87c-1ef1-4f29-a1e4-fc353969ea8b"
+                  },
+                  {
+                    "question": "Welchen Schlagzeugnoten entspricht der Rhythmus der zweiten Lautsprechers?",
+                    "answers": [
+                      "1",
+                      "3",
+                      "5",
+                      "4"
+                    ],
+                    "subContentId": "53190324-d1cd-485e-a82a-74b8ce4a9d1d"
+                  },
+                  {
+                    "question": "Welchen Schlagzeugnoten entspricht der Rhythmus der dritten Lautsprechers?",
+                    "answers": [
+                      "5",
+                      "1",
+                      "3",
+                      "4"
+                    ],
+                    "subContentId": "f6f1339a-92dd-4444-80ac-27d6f19024f0"
+                  },
+                  {
+                    "question": "Welchen Schlagzeugnoten entspricht der Rhythmus der vierten Lautsprechers?",
+                    "answers": [
+                      "4",
+                      "1",
+                      "3",
+                      "5"
+                    ],
+                    "subContentId": "4be49ad8-f9db-46ee-ab52-b23449b6f4bc"
+                  },
+                  {
+                    "question": "Welchen Schlagzeugnoten entspricht der Rhythmus der fünften Lautsprechers?",
+                    "answers": [
+                      "3",
+                      "2",
+                      "4",
+                      "5"
+                    ],
+                    "subContentId": "1fbdb6c8-779a-46ed-9b93-92467397ccb8"
+                  }
+                ]
+              },
+              "subContentId": "c5d00640-8803-4f63-926d-2625423d5cc5",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Schlagzeugrhythmen zuordnen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.3623978201634879,
+            "y": 5.376344086021504,
+            "width": 94.05940594059406,
+            "height": 7.8431372549019605,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.25em;\">Schlagzeugnoten zuordnen</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "ca4021d3-a87b-4952-a31f-0a35b85e68d1"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 36.78474114441417,
+            "y": 2.6881720430107525,
+            "width": 62.4867548265037,
+            "height": 94.6236559139785,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5fd79801d3125.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 677,
+                  "height": 519,
+                  "originalImage": {
+                    "path": "images/file-5fd797f81df4b.jpg",
+                    "mime": "image/jpeg",
+                    "height": 720,
+                    "width": 960
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "c57aaf0c-dda5-4d67-9d44-26865f259b13",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Schlagzeugrhythmen",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020,
+                "yearTo": 2020,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 14.986376021798366,
+            "y": 13.440860215053762,
+            "width": 5.446623093681917,
+            "height": 10.75268817204301,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/files-5fd79ef197623.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "bb99f1d5-cfd5-44a6-badf-1239145942fe",
+              "metadata": {
+                "contentType": "Audio",
+                "license": "CC BY-SA",
+                "title": "Schlagzeugrhythmus",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020,
+                "yearTo": 2020,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 28.610354223433244,
+            "y": 13.440860215053762,
+            "width": 5.446623093681917,
+            "height": 10.75268817204301,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/files-5fd79eeabb162.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "CC BY-SA",
+                "title": "Schlagzeugrhythmus",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020,
+                "yearTo": 2020,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "12447eb1-b00b-4291-a782-760951628aee"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.3623978201634879,
+            "y": 13.440860215053762,
+            "width": 5.446623093681917,
+            "height": 10.75268817204301,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/files-5fd79f04f13d5.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "CC BY-SA",
+                "title": "Schlagzeugrhythmus",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020,
+                "yearTo": 2020,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "88c7cb4b-7578-4f30-89c2-a1ad5df47e60"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 21.798365122615806,
+            "y": 13.440860215053762,
+            "width": 5.446623093681917,
+            "height": 10.75268817204301,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/files-5fd79efed4a15.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "CC BY-SA",
+                "title": "Schlagzeugrhythmus",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020,
+                "yearTo": 2020,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "c69199e3-125b-4171-bde6-90e1f6ffe631"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 8.174386920980927,
+            "y": 13.440860215053762,
+            "width": 5.446623093681917,
+            "height": 10.75268817204301,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/files-5fd79ef8792b4.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "CC BY-SA",
+                "title": "Schlagzeugrhythmus",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020,
+                "yearTo": 2020,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "83f74e7d-80c1-4870-9a7a-68ed2bbd3c23"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.3623978201634879,
+            "y": 26.881720430107524,
+            "width": 32.6797385620915,
+            "height": 68.81720430107526,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Welchen Schlagzeugnoten entspricht der Rhythmus der ersten Lautsprechers?",
+                    "answers": [
+                      "5",
+                      "3",
+                      "1",
+                      "4"
+                    ],
+                    "subContentId": "96b8e412-6f6b-41ec-ab36-4c827da49964"
+                  },
+                  {
+                    "question": "Welchen Schlagzeugnoten entspricht der Rhythmus der zweiten Lautsprechers?",
+                    "answers": [
+                      "3",
+                      "2",
+                      "5",
+                      "4"
+                    ],
+                    "subContentId": "d3b591d4-2d15-426e-a3d9-644872516dee"
+                  },
+                  {
+                    "question": "Welchen Schlagzeugnoten entspricht der Rhythmus der dritten Lautsprechers?",
+                    "answers": [
+                      "2",
+                      "1",
+                      "3",
+                      "4"
+                    ],
+                    "subContentId": "2bd80076-3d9a-4314-bf9c-0a22c2d50950"
+                  },
+                  {
+                    "question": "Welchen Schlagzeugnoten entspricht der Rhythmus der vierten Lautsprechers?",
+                    "answers": [
+                      "4",
+                      "1",
+                      "3",
+                      "5"
+                    ],
+                    "subContentId": "58280b25-2c87-4d45-ba2b-bece79bb7cd7"
+                  },
+                  {
+                    "question": "Welchen Schlagzeugnoten entspricht der Rhythmus der fünften Lautsprechers?",
+                    "answers": [
+                      "1",
+                      "2",
+                      "4",
+                      "5"
+                    ],
+                    "subContentId": "af17e955-9699-4e88-9bd6-5fe889dabc99"
+                  }
+                ]
+              },
+              "subContentId": "c5d00640-8803-4f63-926d-2625423d5cc5",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Schlagzeugrhythmen zuordnen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

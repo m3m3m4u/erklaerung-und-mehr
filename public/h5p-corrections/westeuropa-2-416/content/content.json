@@ -1,0 +1,1163 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 6.4655172413793105,
+            "width": 40,
+            "height": 40,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:3em;\">Westeuropa</span></strong></p>\n\n<p><span style=\"font-size:1.5em;\">Erklärvideo und Übungen</span></p>\n"
+              },
+              "subContentId": "cd3f6077-c150-4b7f-8b9e-84df0ee6c1bb",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/gXXOZWg1Ig8",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "29d93f86-b69d-481a-8380-ec2dd38d137e",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 32.6797385620915,
+            "y": 4.310344827586207,
+            "width": 39.21568627450981,
+            "height": 8.620689655172415,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Länder Westeuropas</strong></span></p>\n"
+              },
+              "subContentId": "5ccd9c1e-3d1d-4345-baa2-87d8a76897bf",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 2.1551724137931036,
+            "width": 27.233115468409586,
+            "height": 93.31896551724138,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-6019ba050d774.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 416,
+                  "height": 720
+                },
+                "decorative": false
+              },
+              "subContentId": "62f8e034-2e5c-4280-a0ca-6ef18b3a4c77",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Europe laea location map.svg",
+                "authors": [
+                  {
+                    "name": "Alexrk2",
+                    "role": "Author"
+                  }
+                ],
+                "changes": [
+                  {
+                    "date": "03-02-21 12:48:05",
+                    "author": "erklaerung-und-mehr.org",
+                    "log": "Zahlen ergänzt\nBild zugeschnitten"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2010,
+                "yearTo": 2010,
+                "source": "https://commons.wikimedia.org/wiki/File:Europe_laea_location_map.svg"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 32.675925925925924,
+            "y": 15.088868612242907,
+            "width": 47.930283224400874,
+            "height": 84.91379310344828,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ordne die Länder richtig zu!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Land Nr. 1: *Irland*\nLand Nr. 2: *Großbritannien*\nLand Nr. 3: *Frankreich*\nLand Nr. 4: *Belgien*\nLand Nr. 5: *Niederlande*\nLand Nr. 6: *Luxemburg*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "964076ea-e14e-4c16-b264-4e2e7814dc50",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Länder"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 32.6797385620915,
+            "y": 4.310344827586207,
+            "width": 39.21568627450981,
+            "height": 8.620689655172415,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Städte Westeuropas</strong></span></p>\n"
+              },
+              "subContentId": "5ccd9c1e-3d1d-4345-baa2-87d8a76897bf",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 2.1551724137931036,
+            "width": 27.29591683342925,
+            "height": 93.31896551724138,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-601a8e1803d49.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 416,
+                  "height": 720
+                },
+                "decorative": false
+              },
+              "subContentId": "62f8e034-2e5c-4280-a0ca-6ef18b3a4c77",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Europe laea location map.svg",
+                "authors": [
+                  {
+                    "name": "Alexrk2",
+                    "role": "Author"
+                  }
+                ],
+                "changes": [
+                  {
+                    "date": "03-02-21 12:48:05",
+                    "author": "erklaerung-und-mehr.org",
+                    "log": "Zahlen ergänzt\nBild zugeschnitten"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2010,
+                "yearTo": 2010,
+                "source": "https://commons.wikimedia.org/wiki/File:Europe_laea_location_map.svg"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 32.65708061002178,
+            "y": 15.176012931034483,
+            "width": 49.01960784313726,
+            "height": 53.87931034482759,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 1?",
+                    "answers": [
+                      "Dublin",
+                      "Toulouse",
+                      "Luxemburg",
+                      "Amsterdam"
+                    ],
+                    "subContentId": "c8d6b89f-48ce-4f37-b175-04f67b381e45"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 2?",
+                    "answers": [
+                      "Glasgow",
+                      "Lyon",
+                      "Lille",
+                      "Den Haag"
+                    ],
+                    "subContentId": "62b24d28-6c06-4208-b42b-f0e98a095057"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 3?",
+                    "answers": [
+                      "Liverpool",
+                      "Marseille",
+                      "Paris",
+                      "Rotterdam"
+                    ],
+                    "subContentId": "39f6187d-8186-4744-92c7-f8d5500e09f4"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 4?",
+                    "answers": [
+                      "Birmingham",
+                      "Dublin",
+                      "Bordeaux",
+                      "Brüssel"
+                    ],
+                    "subContentId": "33698921-c303-4ce1-93e8-fe49facb5845"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 5?",
+                    "answers": [
+                      "London",
+                      "Glasgow",
+                      "Toulouse",
+                      "Luxemburg"
+                    ],
+                    "subContentId": "db068d1f-ea62-43b9-8c96-2ae599fce896"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 6?",
+                    "answers": [
+                      "Amsterdam",
+                      "Liverpool",
+                      "Lyon",
+                      "Lille"
+                    ],
+                    "subContentId": "217cfc70-5196-48db-a46c-7426a4d719cb"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 7?",
+                    "answers": [
+                      "Den Haag",
+                      "Birmingham",
+                      "Marseille",
+                      "Paris"
+                    ],
+                    "subContentId": "d8095999-c04f-4974-be5b-5aaf962e504f"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 8?",
+                    "answers": [
+                      "Rotterdam",
+                      "London",
+                      "Dublin",
+                      "Bordeaux"
+                    ],
+                    "subContentId": "0103ca8c-4e7a-4702-a86f-9fd198683937"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 9?",
+                    "answers": [
+                      "Brüssel",
+                      "Amsterdam",
+                      "Glasgow",
+                      "Toulouse"
+                    ],
+                    "subContentId": "22caaab5-9beb-4ca8-ac9a-c14ab9c10fe7"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 10?",
+                    "answers": [
+                      "Luxemburg",
+                      "Den Haag",
+                      "Liverpool",
+                      "Lyon"
+                    ],
+                    "subContentId": "3442b117-bba8-4b86-8164-3b375a1cd061"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 11?",
+                    "answers": [
+                      "Lille",
+                      "Rotterdam",
+                      "Birmingham",
+                      "Marseille"
+                    ],
+                    "subContentId": "09470228-1fc8-4560-b8c6-7bd00c258f2b"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 12?",
+                    "answers": [
+                      "Paris",
+                      "Brüssel",
+                      "London",
+                      "Dublin"
+                    ],
+                    "subContentId": "b53fceed-d8de-4b43-ab26-a7da677074c1"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 13?",
+                    "answers": [
+                      "Bordeaux",
+                      "Luxemburg",
+                      "Amsterdam",
+                      "Glasgow"
+                    ],
+                    "subContentId": "3d088084-1c50-4700-8721-88a6ab7771cb"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 14?",
+                    "answers": [
+                      "Toulouse",
+                      "Lille",
+                      "Den Haag",
+                      "Liverpool"
+                    ],
+                    "subContentId": "7a8bb0cc-0754-4878-9189-1a1c8c09483b"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 15?",
+                    "answers": [
+                      "Lyon",
+                      "Paris",
+                      "Rotterdam",
+                      "Birmingham"
+                    ],
+                    "subContentId": "73c1ff87-8f5e-46ab-a4c0-4a152bb4956b"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nummer 16?",
+                    "answers": [
+                      "Marseille",
+                      "Bordeaux",
+                      "Brüssel",
+                      "London"
+                    ],
+                    "subContentId": "9f6dd52d-0cc1-4388-97d9-c360e48debeb"
+                  }
+                ]
+              },
+              "subContentId": "b840cc39-b62b-4128-8f90-42b169d830c2",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Städte"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 32.6797385620915,
+            "y": 4.310344827586207,
+            "width": 39.21568627450981,
+            "height": 8.620689655172415,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Gewässer Westeuropas</strong></span></p>\n"
+              },
+              "subContentId": "5ccd9c1e-3d1d-4345-baa2-87d8a76897bf",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 2.1551724137931036,
+            "width": 27.29591683342925,
+            "height": 93.31896551724138,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-601a8daf0516b.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 416,
+                  "height": 720
+                },
+                "decorative": false
+              },
+              "subContentId": "62f8e034-2e5c-4280-a0ca-6ef18b3a4c77",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Europe laea location map.svg",
+                "authors": [
+                  {
+                    "name": "Alexrk2",
+                    "role": "Author"
+                  }
+                ],
+                "changes": [
+                  {
+                    "date": "03-02-21 12:48:05",
+                    "author": "erklaerung-und-mehr.org",
+                    "log": "Zahlen ergänzt\nBild zugeschnitten"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2010,
+                "yearTo": 2010,
+                "source": "https://commons.wikimedia.org/wiki/File:Europe_laea_location_map.svg"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 32.65708061002178,
+            "y": 15.176012931034483,
+            "width": 49.01960784313726,
+            "height": 53.87931034482759,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nummer 1?",
+                    "answers": [
+                      "Nordsee",
+                      "Rhein",
+                      "Seine",
+                      "Atlantik"
+                    ],
+                    "subContentId": "a6cf45dd-11e4-40db-b156-fde33dfa6a4f"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nummer 2?",
+                    "answers": [
+                      "Themse",
+                      "Mittelmeer",
+                      "Rhone",
+                      "Loire"
+                    ],
+                    "subContentId": "e666102a-b64b-4a94-92f0-5c7c31c542a0"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nummer 3?",
+                    "answers": [
+                      "Ärmelkanal",
+                      "Nordsee",
+                      "Rhein",
+                      "Seine"
+                    ],
+                    "subContentId": "fe4d334d-3dda-4bdb-88ec-63d21abb5ea4"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nummer 4?",
+                    "answers": [
+                      "Atlantik",
+                      "Themse",
+                      "Mittelmeer",
+                      "Rhone"
+                    ],
+                    "subContentId": "2baf2c5d-02c3-4723-aa0b-9297d477d240"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nummer 5?",
+                    "answers": [
+                      "Loire",
+                      "Ärmelkanal",
+                      "Nordsee",
+                      "Rhein"
+                    ],
+                    "subContentId": "245a392c-3d19-41b8-afd2-522290fdc40b"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nummer 6?",
+                    "answers": [
+                      "Seine",
+                      "Atlantik",
+                      "Themse",
+                      "Mittelmeer"
+                    ],
+                    "subContentId": "3d6e7339-3f05-4e79-8f91-c8c5020119fe"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nummer 7?",
+                    "answers": [
+                      "Rhone",
+                      "Loire",
+                      "Ärmelkanal",
+                      "Nordsee"
+                    ],
+                    "subContentId": "a9be29cb-0eaa-4eee-a0d1-4eb9473fd307"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nummer 8?",
+                    "answers": [
+                      "Rhein",
+                      "Seine",
+                      "Atlantik",
+                      "Themse"
+                    ],
+                    "subContentId": "8c6e34ed-33f9-4515-9c8f-7ec942077d62"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nummer 9?",
+                    "answers": [
+                      "Mittelmeer",
+                      "Rhone",
+                      "Loire",
+                      "Ärmelkanal"
+                    ],
+                    "subContentId": "71d34684-cc87-4ecd-9667-5a3ea8e93905"
+                  }
+                ]
+              },
+              "subContentId": "b840cc39-b62b-4128-8f90-42b169d830c2",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Gewässer"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 25.05446623093682,
+            "y": 5.387931034482759,
+            "width": 39.21568627450981,
+            "height": 8.620689655172415,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Flaggen Westeuropas</strong></span></p>\n"
+              },
+              "subContentId": "5ccd9c1e-3d1d-4345-baa2-87d8a76897bf",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 4.310344827586207,
+            "width": 19.607843137254903,
+            "height": 92.88793103448276,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-601a8e464a71d.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 243,
+                  "height": 583,
+                  "originalImage": {
+                    "path": "images/file-601a8e3c895b4.JPG",
+                    "mime": "image/jpeg",
+                    "height": 720,
+                    "width": 416
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "62f8e034-2e5c-4280-a0ca-6ef18b3a4c77",
+              "metadata": {
+                "contentType": "Image",
+                "license": "PD",
+                "title": "Flaggen",
+                "authors": [
+                  {
+                    "name": "http://erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 25.05446623093682,
+            "y": 14.224137931034484,
+            "width": 49.01960784313726,
+            "height": 85.5603448275862,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ordne die Länder richtig zu!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Land Nr. 1: *Niederlande*\nLand Nr. 2: *Irland*\nLand Nr. 3: *Großbritannien*\nLand Nr. 4: *Luxemburg*\nLand Nr. 5: *Frankreich*\nLand Nr. 6: *Belgien*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "964076ea-e14e-4c16-b264-4e2e7814dc50",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Flaggen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 6.4655172413793105,
+            "width": 39.21568627450981,
+            "height": 8.620689655172415,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Hauptstädte Westeuropas</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "b3ef7b62-1355-4444-9ec2-408dea75ed56"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 15.086206896551726,
+            "width": 51.19825708061002,
+            "height": 84.05172413793105,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ordne die richtigen Hauptstädte zu!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Hauptstadt von Niederlande? *Amsterdam*\nHauptstadt von Irland? *Dublin*\nHauptstadt von Großbritannien? *London*\nHauptstadt von Luxemburg? *Luxemburg*\nHauptstadt von Frankreich? *Paris*\nHauptstadt von Belgien? *Brüssel*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "83b6e9a4-7e2e-4af9-861a-ebc93d5ac60b",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Hauptstädte"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 55.55555555555556,
+            "y": 6.4655172413793105,
+            "width": 39.21568627450981,
+            "height": 8.620689655172415,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>EU-Mitglieder Westeuropas</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "e5a29908-b8a6-4ef6-be75-880de764fb9b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 55.55555555555556,
+            "y": 15.086206896551726,
+            "width": 41.394335511982575,
+            "height": 45.258620689655174,
+            "action": {
+              "library": "H5P.MarkTheWords 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswerButton": "Überprüfen",
+                "tryAgainButton": "Wiederholen",
+                "showSolutionButton": "Lösung anzeigen",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "showScorePoints": true
+                },
+                "correctAnswer": "Richtig!",
+                "incorrectAnswer": "Falsch!",
+                "missedAnswer": "Nicht gefunden!",
+                "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yFullTextLabel": "Gesamter lesbarer Text",
+                "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+                "a11ySolutionModeHeader": "Lösungsmodus",
+                "a11yCheckingHeader": "Antworten überprüfen-Modus",
+                "taskDescription": "<p>Markiere alle EU-Mitglieder!</p>\n",
+                "textField": "<p>*Irland* / Vereinigtes Königreich / *Frankreich* / *Luxemburg* / *Belgien* / *Niederlande*</p>\n",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswerButton": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "71d01521-aa72-45b1-aa0e-a19e7595157f",
+              "metadata": {
+                "contentType": "Mark the Words",
+                "license": "U",
+                "title": "EU-Mitglieder"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

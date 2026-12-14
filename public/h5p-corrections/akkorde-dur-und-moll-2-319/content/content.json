@@ -1,0 +1,4166 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.5203180212014136,
+            "y": 14.038461538461538,
+            "width": 91.87279151943463,
+            "height": 73.42657342657343,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Akkorde (Dur und Moll)</strong></span></p>\n\n<p><span style=\"font-size:1.5em;\">In dieser Einheit lernst du Dur- und Mollakkorde.</span></p>\n\n<p><span style=\"font-size:1.5em;\">Wir beginnen mit einem Video. Im Video werden auch schon erste Fragen gestellt. Danach kommen einige Übungen. Alle Informationen, die du dafür brauchst, kommen schon im Video vor.</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d9348c38-9ae2-4cc3-83c7-aa715f0a4006"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.InteractiveVideo 1.27",
+              "params": {
+                "interactiveVideo": {
+                  "video": {
+                    "startScreenOptions": {
+                      "title": "Interactive Video",
+                      "hideStartTitle": false
+                    },
+                    "textTracks": {
+                      "videoTrack": [
+                        {
+                          "label": "Subtitles",
+                          "kind": "subtitles",
+                          "srcLang": "en"
+                        }
+                      ]
+                    },
+                    "files": [
+                      {
+                        "path": "https://youtu.be/pUBxeSCNYCQ",
+                        "mime": "video/YouTube",
+                        "copyright": {
+                          "license": "U"
+                        }
+                      }
+                    ]
+                  },
+                  "assets": {
+                    "interactions": [
+                      {
+                        "x": 0,
+                        "y": 0,
+                        "width": 40,
+                        "height": 22.489082969432,
+                        "duration": {
+                          "from": 133.616,
+                          "to": 133.616
+                        },
+                        "libraryTitle": "Drag Text",
+                        "action": {
+                          "library": "H5P.DragText 1.10",
+                          "params": {
+                            "taskDescription": "<p>Fülle die Lücken!</p>\n",
+                            "overallFeedback": [
+                              {
+                                "from": 0,
+                                "to": 100
+                              }
+                            ],
+                            "checkAnswer": "Überprüfen",
+                            "tryAgain": "Wiederholen",
+                            "showSolution": "Lösung anzeigen",
+                            "dropZoneIndex": "Ablagefeld @index.",
+                            "empty": "Ablagefeld @index ist leer.",
+                            "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                            "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                            "tipLabel": "Tipp anzeigen",
+                            "correctText": "Richtig!",
+                            "incorrectText": "Falsch!",
+                            "resetDropTitle": "Ablagefelder zurücksetzen",
+                            "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                            "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                            "cancelledDragging": "Ziehen abgebrochen.",
+                            "correctAnswer": "Korrekte Antwort:",
+                            "feedbackHeader": "Rückmeldung",
+                            "behaviour": {
+                              "enableRetry": true,
+                              "enableSolutionsButton": true,
+                              "enableCheckButton": true,
+                              "instantFeedback": false
+                            },
+                            "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                            "textField": "Ein Intervall ist der Abstand zwischen *zwei* Tönen. Bei einer Terz zählt man *drei* Stammtöne, einschließlich des ersten und letzten Tons. Eine kleine Terz hat *drei* Halbtonschritte, eine große Terz *vier*.",
+                            "media": {
+                              "disableImageZooming": false
+                            },
+                            "submitAnswer": "Absenden",
+                            "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                            "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                            "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                          },
+                          "subContentId": "f959e61c-5e42-4c64-95dc-77383ed3caa1",
+                          "metadata": {
+                            "contentType": "Drag the Words",
+                            "license": "U",
+                            "title": "Aufgabe"
+                          }
+                        },
+                        "pause": true,
+                        "displayType": "poster",
+                        "buttonOnMobile": false,
+                        "adaptivity": {
+                          "correct": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "wrong": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "requireCompletion": false
+                        },
+                        "label": ""
+                      },
+                      {
+                        "x": 0,
+                        "y": 0,
+                        "width": 40,
+                        "height": 22.489082969432,
+                        "duration": {
+                          "from": 274.612,
+                          "to": 274.612
+                        },
+                        "libraryTitle": "Drag Text",
+                        "action": {
+                          "library": "H5P.DragText 1.10",
+                          "params": {
+                            "taskDescription": "<p>Fülle die Lücken!</p>\n",
+                            "overallFeedback": [
+                              {
+                                "from": 0,
+                                "to": 100
+                              }
+                            ],
+                            "checkAnswer": "Überprüfen",
+                            "tryAgain": "Wiederholen",
+                            "showSolution": "Lösung anzeigen",
+                            "dropZoneIndex": "Ablagefeld @index.",
+                            "empty": "Ablagefeld @index ist leer.",
+                            "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                            "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                            "tipLabel": "Tipp anzeigen",
+                            "correctText": "Richtig!",
+                            "incorrectText": "Falsch!",
+                            "resetDropTitle": "Ablagefelder zurücksetzen",
+                            "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                            "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                            "cancelledDragging": "Ziehen abgebrochen.",
+                            "correctAnswer": "Korrekte Antwort:",
+                            "feedbackHeader": "Rückmeldung",
+                            "behaviour": {
+                              "enableRetry": true,
+                              "enableSolutionsButton": true,
+                              "enableCheckButton": true,
+                              "instantFeedback": false
+                            },
+                            "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                            "textField": "Beim Dur-Dreiklang liegt über dem Grundton eine *große* Terz; darüber folgt eine *kleine* Terz. Beim Moll-Dreiklang liegt über dem Grundton eine *kleine* Terz; darüber folgt eine *große* Terz.",
+                            "media": {
+                              "disableImageZooming": false
+                            },
+                            "submitAnswer": "Absenden",
+                            "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                            "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                            "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                          },
+                          "subContentId": "cb66aadc-917a-402e-8889-6c820a40aead",
+                          "metadata": {
+                            "contentType": "Drag the Words",
+                            "license": "U",
+                            "title": "Aufgabe"
+                          }
+                        },
+                        "pause": true,
+                        "displayType": "poster",
+                        "buttonOnMobile": false,
+                        "adaptivity": {
+                          "correct": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "wrong": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "requireCompletion": false
+                        },
+                        "label": ""
+                      },
+                      {
+                        "x": 0,
+                        "y": 0,
+                        "width": 40,
+                        "height": 22.489082969432,
+                        "duration": {
+                          "from": 312.488,
+                          "to": 312.488
+                        },
+                        "libraryTitle": "Multiple Choice",
+                        "action": {
+                          "library": "H5P.MultiChoice 1.16",
+                          "params": {
+                            "media": {
+                              "disableImageZooming": false
+                            },
+                            "answers": [
+                              {
+                                "correct": true,
+                                "tipsAndFeedback": {
+                                  "tip": "",
+                                  "chosenFeedback": "",
+                                  "notChosenFeedback": ""
+                                },
+                                "text": "<div>Bei Umkehrungen von Akkorden sind es die gleichen Töne, nur in einer anderen Reihenfolge.&nbsp;</div>\n"
+                              },
+                              {
+                                "correct": false,
+                                "tipsAndFeedback": {
+                                  "tip": "",
+                                  "chosenFeedback": "",
+                                  "notChosenFeedback": ""
+                                },
+                                "text": "<div>Bei der Umkehrung eines Akkordes wird aus Dur Moll.</div>\n"
+                              },
+                              {
+                                "correct": true,
+                                "tipsAndFeedback": {
+                                  "tip": "",
+                                  "chosenFeedback": "",
+                                  "notChosenFeedback": ""
+                                },
+                                "text": "<div>Bei Dur- und Mollakkorden gibt es die Grundstellung und zwei Umkehrungen.</div>\n"
+                              }
+                            ],
+                            "overallFeedback": [
+                              {
+                                "from": 0,
+                                "to": 100
+                              }
+                            ],
+                            "behaviour": {
+                              "enableRetry": true,
+                              "enableSolutionsButton": true,
+                              "enableCheckButton": true,
+                              "type": "auto",
+                              "singlePoint": false,
+                              "randomAnswers": true,
+                              "showSolutionsRequiresInput": true,
+                              "confirmCheckDialog": false,
+                              "confirmRetryDialog": false,
+                              "autoCheck": false,
+                              "passPercentage": 100,
+                              "showScorePoints": true
+                            },
+                            "UI": {
+                              "checkAnswerButton": "Überprüfen",
+                              "showSolutionButton": "Lösung anzeigen",
+                              "tryAgainButton": "Wiederholen",
+                              "tipsLabel": "Hinweis anzeigen",
+                              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                              "tipAvailable": "Hinweis verfügbar",
+                              "feedbackAvailable": "Rückmeldung verfügbar",
+                              "readFeedback": "Rückmeldung vorlesen",
+                              "wrongAnswer": "Falsche Antwort",
+                              "correctAnswer": "Richtige Antwort",
+                              "shouldCheck": "Hätte gewählt werden müssen",
+                              "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                              "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                              "submitAnswerButton": "Absenden",
+                              "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                              "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                              "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                            },
+                            "confirmCheck": {
+                              "header": "Beenden?",
+                              "body": "Ganz sicher beenden?",
+                              "cancelLabel": "Abbrechen",
+                              "confirmLabel": "Beenden"
+                            },
+                            "confirmRetry": {
+                              "header": "Wiederholen?",
+                              "body": "Ganz sicher wiederholen?",
+                              "cancelLabel": "Abbrechen",
+                              "confirmLabel": "Bestätigen"
+                            },
+                            "question": "<p>Welche Aussagen sind richtig?</p>\n"
+                          },
+                          "subContentId": "20b32fa2-79fa-4daa-96b0-99356e46d6bd",
+                          "metadata": {
+                            "contentType": "Multiple Choice",
+                            "license": "U",
+                            "title": "Aufgabe"
+                          }
+                        },
+                        "pause": true,
+                        "displayType": "poster",
+                        "buttonOnMobile": false,
+                        "adaptivity": {
+                          "correct": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "wrong": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "requireCompletion": false
+                        },
+                        "label": ""
+                      },
+                      {
+                        "x": 57.860262008734,
+                        "y": 13.592233009709,
+                        "width": 12.227074235808,
+                        "height": 13.53711790393,
+                        "duration": {
+                          "from": 321.589,
+                          "to": 322.589
+                        },
+                        "libraryTitle": "Single Choice Set",
+                        "action": {
+                          "library": "H5P.SingleChoiceSet 1.11",
+                          "params": {
+                            "overallFeedback": [
+                              {
+                                "from": 0,
+                                "to": 100
+                              }
+                            ],
+                            "behaviour": {
+                              "autoContinue": true,
+                              "timeoutCorrect": 2000,
+                              "timeoutWrong": 3000,
+                              "soundEffectsEnabled": true,
+                              "enableRetry": true,
+                              "enableSolutionsButton": true,
+                              "passPercentage": 100
+                            },
+                            "l10n": {
+                              "nextButtonLabel": "Weiter",
+                              "showSolutionButtonLabel": "Lösung anzeigen",
+                              "retryButtonLabel": "Wiederholen",
+                              "solutionViewTitle": "Lösung",
+                              "correctText": "Richtig!",
+                              "incorrectText": "Falsch!",
+                              "muteButtonLabel": "Stumm schalten",
+                              "closeButtonLabel": "Schließen",
+                              "slideOfTotal": "Seite :num von :total",
+                              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                              "solutionListQuestionNumber": "Frage :num",
+                              "shouldSelect": "Should have been selected",
+                              "shouldNotSelect": "Should not have been selected",
+                              "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                              "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                            },
+                            "choices": [
+                              {
+                                "question": "Antwort:",
+                                "answers": [
+                                  "<p>F-Dur</p>\n",
+                                  "<p>F-Moll</p>\n",
+                                  "G-Dur",
+                                  "G-Moll"
+                                ],
+                                "subContentId": "949a83e4-614f-454b-b651-8c4f179362ef"
+                              }
+                            ]
+                          },
+                          "metadata": {
+                            "contentType": "Single Choice Set",
+                            "license": "U",
+                            "title": "Aufgabe"
+                          },
+                          "subContentId": "7c49998c-3e49-4b2d-b5e6-3b0c439a13eb"
+                        },
+                        "pause": true,
+                        "displayType": "poster",
+                        "buttonOnMobile": false,
+                        "adaptivity": {
+                          "correct": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "wrong": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "requireCompletion": false
+                        },
+                        "label": ""
+                      },
+                      {
+                        "x": 57.860262008734,
+                        "y": 13.592233009709,
+                        "width": 12.227074235808,
+                        "height": 13.53711790393,
+                        "duration": {
+                          "from": 332.759,
+                          "to": 333.759
+                        },
+                        "libraryTitle": "Single Choice Set",
+                        "action": {
+                          "library": "H5P.SingleChoiceSet 1.11",
+                          "params": {
+                            "overallFeedback": [
+                              {
+                                "from": 0,
+                                "to": 100
+                              }
+                            ],
+                            "behaviour": {
+                              "autoContinue": true,
+                              "timeoutCorrect": 2000,
+                              "timeoutWrong": 3000,
+                              "soundEffectsEnabled": true,
+                              "enableRetry": true,
+                              "enableSolutionsButton": true,
+                              "passPercentage": 100
+                            },
+                            "l10n": {
+                              "nextButtonLabel": "Weiter",
+                              "showSolutionButtonLabel": "Lösung anzeigen",
+                              "retryButtonLabel": "Wiederholen",
+                              "solutionViewTitle": "Lösung",
+                              "correctText": "Richtig!",
+                              "incorrectText": "Falsch!",
+                              "muteButtonLabel": "Stumm schalten",
+                              "closeButtonLabel": "Schließen",
+                              "slideOfTotal": "Seite :num von :total",
+                              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                              "solutionListQuestionNumber": "Frage :num",
+                              "shouldSelect": "Should have been selected",
+                              "shouldNotSelect": "Should not have been selected",
+                              "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                              "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                            },
+                            "choices": [
+                              {
+                                "question": "Antwort:",
+                                "answers": [
+                                  "<p>A-Moll</p>\n",
+                                  "<p>A-Dur</p>\n",
+                                  "<p>G-Dur</p>\n",
+                                  "G-Moll"
+                                ],
+                                "subContentId": "f53633dc-6a33-4194-86ab-bf4eaac708f0"
+                              }
+                            ]
+                          },
+                          "metadata": {
+                            "contentType": "Single Choice Set",
+                            "license": "U",
+                            "title": "Aufgabe"
+                          },
+                          "subContentId": "fcd5db12-4c77-494f-8e66-b3037d18bfba"
+                        },
+                        "pause": true,
+                        "displayType": "poster",
+                        "buttonOnMobile": false,
+                        "adaptivity": {
+                          "correct": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "wrong": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "requireCompletion": false
+                        },
+                        "label": ""
+                      },
+                      {
+                        "x": 57.860262008734,
+                        "y": 13.592233009709,
+                        "width": 12.227074235808,
+                        "height": 13.53711790393,
+                        "duration": {
+                          "from": 344.29,
+                          "to": 345.29
+                        },
+                        "libraryTitle": "Single Choice Set",
+                        "action": {
+                          "library": "H5P.SingleChoiceSet 1.11",
+                          "params": {
+                            "overallFeedback": [
+                              {
+                                "from": 0,
+                                "to": 100
+                              }
+                            ],
+                            "behaviour": {
+                              "autoContinue": true,
+                              "timeoutCorrect": 2000,
+                              "timeoutWrong": 3000,
+                              "soundEffectsEnabled": true,
+                              "enableRetry": true,
+                              "enableSolutionsButton": true,
+                              "passPercentage": 100
+                            },
+                            "l10n": {
+                              "nextButtonLabel": "Weiter",
+                              "showSolutionButtonLabel": "Lösung anzeigen",
+                              "retryButtonLabel": "Wiederholen",
+                              "solutionViewTitle": "Lösung",
+                              "correctText": "Richtig!",
+                              "incorrectText": "Falsch!",
+                              "muteButtonLabel": "Stumm schalten",
+                              "closeButtonLabel": "Schließen",
+                              "slideOfTotal": "Seite :num von :total",
+                              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                              "solutionListQuestionNumber": "Frage :num",
+                              "shouldSelect": "Should have been selected",
+                              "shouldNotSelect": "Should not have been selected",
+                              "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                              "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                            },
+                            "choices": [
+                              {
+                                "question": "Antwort:",
+                                "answers": [
+                                  "F-Moll",
+                                  "F-Dur",
+                                  "G-Dur",
+                                  "G-Moll"
+                                ],
+                                "subContentId": "556c1267-265f-4de3-b490-cd98a7468c26"
+                              }
+                            ]
+                          },
+                          "metadata": {
+                            "contentType": "Single Choice Set",
+                            "license": "U",
+                            "title": "Aufgabe"
+                          },
+                          "subContentId": "1dee83bb-ef0d-4d1d-87c7-4aa2332a1dbf"
+                        },
+                        "pause": true,
+                        "displayType": "poster",
+                        "buttonOnMobile": false,
+                        "adaptivity": {
+                          "correct": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "wrong": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "requireCompletion": false
+                        },
+                        "label": ""
+                      },
+                      {
+                        "x": 57.860262008734,
+                        "y": 13.592233009709,
+                        "width": 12.227074235808,
+                        "height": 13.53711790393,
+                        "duration": {
+                          "from": 355.49,
+                          "to": 356.49
+                        },
+                        "libraryTitle": "Single Choice Set",
+                        "action": {
+                          "library": "H5P.SingleChoiceSet 1.11",
+                          "params": {
+                            "overallFeedback": [
+                              {
+                                "from": 0,
+                                "to": 100
+                              }
+                            ],
+                            "behaviour": {
+                              "autoContinue": true,
+                              "timeoutCorrect": 2000,
+                              "timeoutWrong": 3000,
+                              "soundEffectsEnabled": true,
+                              "enableRetry": true,
+                              "enableSolutionsButton": true,
+                              "passPercentage": 100
+                            },
+                            "l10n": {
+                              "nextButtonLabel": "Weiter",
+                              "showSolutionButtonLabel": "Lösung anzeigen",
+                              "retryButtonLabel": "Wiederholen",
+                              "solutionViewTitle": "Lösung",
+                              "correctText": "Richtig!",
+                              "incorrectText": "Falsch!",
+                              "muteButtonLabel": "Stumm schalten",
+                              "closeButtonLabel": "Schließen",
+                              "slideOfTotal": "Seite :num von :total",
+                              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                              "solutionListQuestionNumber": "Frage :num",
+                              "shouldSelect": "Should have been selected",
+                              "shouldNotSelect": "Should not have been selected",
+                              "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                              "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                            },
+                            "choices": [
+                              {
+                                "question": "Antwort:",
+                                "answers": [
+                                  "A-Dur",
+                                  "A-Moll",
+                                  "G-Dur",
+                                  "G-Moll"
+                                ],
+                                "subContentId": "949a83e4-614f-454b-b651-8c4f179362ef"
+                              }
+                            ]
+                          },
+                          "metadata": {
+                            "contentType": "Single Choice Set",
+                            "license": "U",
+                            "title": "Aufgabe"
+                          },
+                          "subContentId": "45957ecc-2e24-4241-b2d8-e58c238400e2"
+                        },
+                        "pause": true,
+                        "displayType": "poster",
+                        "buttonOnMobile": false,
+                        "adaptivity": {
+                          "correct": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "wrong": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "requireCompletion": false
+                        },
+                        "label": ""
+                      },
+                      {
+                        "x": 57.860262008734,
+                        "y": 13.592233009709,
+                        "width": 12.227074235808,
+                        "height": 13.53711790393,
+                        "duration": {
+                          "from": 366.221,
+                          "to": 367.221
+                        },
+                        "libraryTitle": "Single Choice Set",
+                        "action": {
+                          "library": "H5P.SingleChoiceSet 1.11",
+                          "params": {
+                            "overallFeedback": [
+                              {
+                                "from": 0,
+                                "to": 100
+                              }
+                            ],
+                            "behaviour": {
+                              "autoContinue": true,
+                              "timeoutCorrect": 2000,
+                              "timeoutWrong": 3000,
+                              "soundEffectsEnabled": true,
+                              "enableRetry": true,
+                              "enableSolutionsButton": true,
+                              "passPercentage": 100
+                            },
+                            "l10n": {
+                              "nextButtonLabel": "Weiter",
+                              "showSolutionButtonLabel": "Lösung anzeigen",
+                              "retryButtonLabel": "Wiederholen",
+                              "solutionViewTitle": "Lösung",
+                              "correctText": "Richtig!",
+                              "incorrectText": "Falsch!",
+                              "muteButtonLabel": "Stumm schalten",
+                              "closeButtonLabel": "Schließen",
+                              "slideOfTotal": "Seite :num von :total",
+                              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                              "solutionListQuestionNumber": "Frage :num",
+                              "shouldSelect": "Should have been selected",
+                              "shouldNotSelect": "Should not have been selected",
+                              "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                              "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                            },
+                            "choices": [
+                              {
+                                "question": "Antwort:",
+                                "answers": [
+                                  "E-Dur",
+                                  "E-Moll",
+                                  "G-Dur",
+                                  "G-Moll"
+                                ],
+                                "subContentId": "5416d358-eea1-48ed-9d25-b930ea879a76"
+                              }
+                            ]
+                          },
+                          "metadata": {
+                            "contentType": "Single Choice Set",
+                            "license": "U",
+                            "title": "Aufgabe"
+                          },
+                          "subContentId": "5a321506-da66-4efd-afb1-c542d991707c"
+                        },
+                        "pause": true,
+                        "displayType": "poster",
+                        "buttonOnMobile": false,
+                        "adaptivity": {
+                          "correct": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "wrong": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "requireCompletion": false
+                        },
+                        "label": ""
+                      },
+                      {
+                        "x": 57.860262008734,
+                        "y": 13.592233009709,
+                        "width": 12.227074235808,
+                        "height": 13.53711790393,
+                        "duration": {
+                          "from": 377.293,
+                          "to": 378.293
+                        },
+                        "libraryTitle": "Single Choice Set",
+                        "action": {
+                          "library": "H5P.SingleChoiceSet 1.11",
+                          "params": {
+                            "overallFeedback": [
+                              {
+                                "from": 0,
+                                "to": 100
+                              }
+                            ],
+                            "behaviour": {
+                              "autoContinue": true,
+                              "timeoutCorrect": 2000,
+                              "timeoutWrong": 3000,
+                              "soundEffectsEnabled": true,
+                              "enableRetry": true,
+                              "enableSolutionsButton": true,
+                              "passPercentage": 100
+                            },
+                            "l10n": {
+                              "nextButtonLabel": "Weiter",
+                              "showSolutionButtonLabel": "Lösung anzeigen",
+                              "retryButtonLabel": "Wiederholen",
+                              "solutionViewTitle": "Lösung",
+                              "correctText": "Richtig!",
+                              "incorrectText": "Falsch!",
+                              "muteButtonLabel": "Stumm schalten",
+                              "closeButtonLabel": "Schließen",
+                              "slideOfTotal": "Seite :num von :total",
+                              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                              "solutionListQuestionNumber": "Frage :num",
+                              "shouldSelect": "Should have been selected",
+                              "shouldNotSelect": "Should not have been selected",
+                              "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                              "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                            },
+                            "choices": [
+                              {
+                                "question": "Antwort:",
+                                "answers": [
+                                  "G-Dur",
+                                  "G-Moll",
+                                  "A-Dur",
+                                  "A-Moll"
+                                ],
+                                "subContentId": "3f8f6b36-4094-405f-aa05-de097cba9cc8"
+                              }
+                            ]
+                          },
+                          "metadata": {
+                            "contentType": "Single Choice Set",
+                            "license": "U",
+                            "title": "Aufgabe"
+                          },
+                          "subContentId": "40a8764a-a032-4212-9ddf-0d149bb986af"
+                        },
+                        "pause": true,
+                        "displayType": "poster",
+                        "buttonOnMobile": false,
+                        "adaptivity": {
+                          "correct": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "wrong": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "requireCompletion": false
+                        },
+                        "label": ""
+                      },
+                      {
+                        "x": 57.860262008734,
+                        "y": 13.592233009709,
+                        "width": 12.227074235808,
+                        "height": 13.53711790393,
+                        "duration": {
+                          "from": 388.593,
+                          "to": 389.593
+                        },
+                        "libraryTitle": "Single Choice Set",
+                        "action": {
+                          "library": "H5P.SingleChoiceSet 1.11",
+                          "params": {
+                            "overallFeedback": [
+                              {
+                                "from": 0,
+                                "to": 100
+                              }
+                            ],
+                            "behaviour": {
+                              "autoContinue": true,
+                              "timeoutCorrect": 2000,
+                              "timeoutWrong": 3000,
+                              "soundEffectsEnabled": true,
+                              "enableRetry": true,
+                              "enableSolutionsButton": true,
+                              "passPercentage": 100
+                            },
+                            "l10n": {
+                              "nextButtonLabel": "Weiter",
+                              "showSolutionButtonLabel": "Lösung anzeigen",
+                              "retryButtonLabel": "Wiederholen",
+                              "solutionViewTitle": "Lösung",
+                              "correctText": "Richtig!",
+                              "incorrectText": "Falsch!",
+                              "muteButtonLabel": "Stumm schalten",
+                              "closeButtonLabel": "Schließen",
+                              "slideOfTotal": "Seite :num von :total",
+                              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                              "solutionListQuestionNumber": "Frage :num",
+                              "shouldSelect": "Should have been selected",
+                              "shouldNotSelect": "Should not have been selected",
+                              "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                              "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                            },
+                            "choices": [
+                              {
+                                "question": "Antwort:",
+                                "answers": [
+                                  "G-Moll",
+                                  "A-Dur",
+                                  "A-Moll",
+                                  "G-Dur"
+                                ],
+                                "subContentId": "5902480b-84e9-4284-a3c3-d847c3c8479b"
+                              }
+                            ]
+                          },
+                          "metadata": {
+                            "contentType": "Single Choice Set",
+                            "license": "U",
+                            "title": "Aufgabe"
+                          },
+                          "subContentId": "b3077a5a-71b4-4e77-b290-59f7dac0e0be"
+                        },
+                        "pause": true,
+                        "displayType": "poster",
+                        "buttonOnMobile": false,
+                        "adaptivity": {
+                          "correct": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "wrong": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "requireCompletion": false
+                        },
+                        "label": ""
+                      },
+                      {
+                        "x": 57.860262008734,
+                        "y": 13.592233009709,
+                        "width": 12.227074235808,
+                        "height": 13.53711790393,
+                        "duration": {
+                          "from": 399.49,
+                          "to": 400.49
+                        },
+                        "libraryTitle": "Single Choice Set",
+                        "action": {
+                          "library": "H5P.SingleChoiceSet 1.11",
+                          "params": {
+                            "overallFeedback": [
+                              {
+                                "from": 0,
+                                "to": 100
+                              }
+                            ],
+                            "behaviour": {
+                              "autoContinue": true,
+                              "timeoutCorrect": 2000,
+                              "timeoutWrong": 3000,
+                              "soundEffectsEnabled": true,
+                              "enableRetry": true,
+                              "enableSolutionsButton": true,
+                              "passPercentage": 100
+                            },
+                            "l10n": {
+                              "nextButtonLabel": "Weiter",
+                              "showSolutionButtonLabel": "Lösung anzeigen",
+                              "retryButtonLabel": "Wiederholen",
+                              "solutionViewTitle": "Lösung",
+                              "correctText": "Richtig!",
+                              "incorrectText": "Falsch!",
+                              "muteButtonLabel": "Stumm schalten",
+                              "closeButtonLabel": "Schließen",
+                              "slideOfTotal": "Seite :num von :total",
+                              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                              "solutionListQuestionNumber": "Frage :num",
+                              "shouldSelect": "Should have been selected",
+                              "shouldNotSelect": "Should not have been selected",
+                              "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                              "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                            },
+                            "choices": [
+                              {
+                                "question": "Antwort:",
+                                "answers": [
+                                  "G-Dur",
+                                  "G-Moll",
+                                  "A-Dur",
+                                  "A-Moll"
+                                ],
+                                "subContentId": "ba413d36-0def-4399-9919-95c20ad51a3c"
+                              }
+                            ]
+                          },
+                          "metadata": {
+                            "contentType": "Single Choice Set",
+                            "license": "U",
+                            "title": "Aufgabe"
+                          },
+                          "subContentId": "6b752bb9-7993-4d9c-bcc6-b387d1cb9dea"
+                        },
+                        "pause": true,
+                        "displayType": "poster",
+                        "buttonOnMobile": false,
+                        "adaptivity": {
+                          "correct": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "wrong": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "requireCompletion": false
+                        },
+                        "label": ""
+                      },
+                      {
+                        "x": 57.860262008734,
+                        "y": 13.592233009709,
+                        "width": 12.227074235808,
+                        "height": 13.53711790393,
+                        "duration": {
+                          "from": 410.47,
+                          "to": 411.47
+                        },
+                        "libraryTitle": "Single Choice Set",
+                        "action": {
+                          "library": "H5P.SingleChoiceSet 1.11",
+                          "params": {
+                            "overallFeedback": [
+                              {
+                                "from": 0,
+                                "to": 100
+                              }
+                            ],
+                            "behaviour": {
+                              "autoContinue": true,
+                              "timeoutCorrect": 2000,
+                              "timeoutWrong": 3000,
+                              "soundEffectsEnabled": true,
+                              "enableRetry": true,
+                              "enableSolutionsButton": true,
+                              "passPercentage": 100
+                            },
+                            "l10n": {
+                              "nextButtonLabel": "Weiter",
+                              "showSolutionButtonLabel": "Lösung anzeigen",
+                              "retryButtonLabel": "Wiederholen",
+                              "solutionViewTitle": "Lösung",
+                              "correctText": "Richtig!",
+                              "incorrectText": "Falsch!",
+                              "muteButtonLabel": "Stumm schalten",
+                              "closeButtonLabel": "Schließen",
+                              "slideOfTotal": "Seite :num von :total",
+                              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                              "solutionListQuestionNumber": "Frage :num",
+                              "shouldSelect": "Should have been selected",
+                              "shouldNotSelect": "Should not have been selected",
+                              "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                              "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                            },
+                            "choices": [
+                              {
+                                "question": "Antwort:",
+                                "answers": [
+                                  "G-Moll",
+                                  "A-Dur",
+                                  "A-Moll",
+                                  "G-Dur"
+                                ],
+                                "subContentId": "9c47cbeb-5149-49ec-a098-1d2ce67bf29e"
+                              }
+                            ]
+                          },
+                          "metadata": {
+                            "contentType": "Single Choice Set",
+                            "license": "U",
+                            "title": "Aufgabe"
+                          },
+                          "subContentId": "5cb69317-4189-4b59-8f51-9919438491d4"
+                        },
+                        "pause": true,
+                        "displayType": "poster",
+                        "buttonOnMobile": false,
+                        "adaptivity": {
+                          "correct": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "wrong": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "requireCompletion": false
+                        },
+                        "label": ""
+                      },
+                      {
+                        "x": 57.860262008734,
+                        "y": 13.592233009709,
+                        "width": 12.227074235808,
+                        "height": 13.53711790393,
+                        "duration": {
+                          "from": 421.519,
+                          "to": 422.519
+                        },
+                        "libraryTitle": "Single Choice Set",
+                        "action": {
+                          "library": "H5P.SingleChoiceSet 1.11",
+                          "params": {
+                            "overallFeedback": [
+                              {
+                                "from": 0,
+                                "to": 100
+                              }
+                            ],
+                            "behaviour": {
+                              "autoContinue": true,
+                              "timeoutCorrect": 2000,
+                              "timeoutWrong": 3000,
+                              "soundEffectsEnabled": true,
+                              "enableRetry": true,
+                              "enableSolutionsButton": true,
+                              "passPercentage": 100
+                            },
+                            "l10n": {
+                              "nextButtonLabel": "Weiter",
+                              "showSolutionButtonLabel": "Lösung anzeigen",
+                              "retryButtonLabel": "Wiederholen",
+                              "solutionViewTitle": "Lösung",
+                              "correctText": "Richtig!",
+                              "incorrectText": "Falsch!",
+                              "muteButtonLabel": "Stumm schalten",
+                              "closeButtonLabel": "Schließen",
+                              "slideOfTotal": "Seite :num von :total",
+                              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                              "solutionListQuestionNumber": "Frage :num",
+                              "shouldSelect": "Should have been selected",
+                              "shouldNotSelect": "Should not have been selected",
+                              "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                              "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                            },
+                            "choices": [
+                              {
+                                "question": "Antwort:",
+                                "answers": [
+                                  "A-Moll",
+                                  "G-Dur",
+                                  "G-Moll",
+                                  "A-Dur"
+                                ],
+                                "subContentId": "8b15590a-28d3-477a-8e40-5acc88cdf24c"
+                              }
+                            ]
+                          },
+                          "metadata": {
+                            "contentType": "Single Choice Set",
+                            "license": "U",
+                            "title": "Aufgabe"
+                          },
+                          "subContentId": "e57a0201-69cb-40f4-9131-b498ea63d35c"
+                        },
+                        "pause": true,
+                        "displayType": "poster",
+                        "buttonOnMobile": false,
+                        "adaptivity": {
+                          "correct": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "wrong": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "requireCompletion": false
+                        },
+                        "label": ""
+                      },
+                      {
+                        "x": 57.860262008734,
+                        "y": 13.592233009709,
+                        "width": 12.227074235808,
+                        "height": 13.53711790393,
+                        "duration": {
+                          "from": 432.675,
+                          "to": 433
+                        },
+                        "libraryTitle": "Single Choice Set",
+                        "action": {
+                          "library": "H5P.SingleChoiceSet 1.11",
+                          "params": {
+                            "overallFeedback": [
+                              {
+                                "from": 0,
+                                "to": 100
+                              }
+                            ],
+                            "behaviour": {
+                              "autoContinue": true,
+                              "timeoutCorrect": 2000,
+                              "timeoutWrong": 3000,
+                              "soundEffectsEnabled": true,
+                              "enableRetry": true,
+                              "enableSolutionsButton": true,
+                              "passPercentage": 100
+                            },
+                            "l10n": {
+                              "nextButtonLabel": "Weiter",
+                              "showSolutionButtonLabel": "Lösung anzeigen",
+                              "retryButtonLabel": "Wiederholen",
+                              "solutionViewTitle": "Lösung",
+                              "correctText": "Richtig!",
+                              "incorrectText": "Falsch!",
+                              "muteButtonLabel": "Stumm schalten",
+                              "closeButtonLabel": "Schließen",
+                              "slideOfTotal": "Seite :num von :total",
+                              "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                              "solutionListQuestionNumber": "Frage :num",
+                              "shouldSelect": "Should have been selected",
+                              "shouldNotSelect": "Should not have been selected",
+                              "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                              "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                            },
+                            "choices": [
+                              {
+                                "question": "Antwort:",
+                                "answers": [
+                                  "A-Dur",
+                                  "A-Moll",
+                                  "G-Dur",
+                                  "G-Moll"
+                                ],
+                                "subContentId": "949a83e4-614f-454b-b651-8c4f179362ef"
+                              }
+                            ]
+                          },
+                          "metadata": {
+                            "contentType": "Single Choice Set",
+                            "license": "U",
+                            "title": "Aufgabe"
+                          },
+                          "subContentId": "936dff73-27f6-4aa4-8dd5-e2edf78d0941"
+                        },
+                        "pause": true,
+                        "displayType": "poster",
+                        "buttonOnMobile": false,
+                        "adaptivity": {
+                          "correct": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "wrong": {
+                            "allowOptOut": false,
+                            "message": ""
+                          },
+                          "requireCompletion": false
+                        },
+                        "label": ""
+                      }
+                    ],
+                    "endscreens": [
+                      {
+                        "time": 467,
+                        "label": "7:47 Submit screen"
+                      }
+                    ]
+                  },
+                  "summary": {
+                    "task": {
+                      "library": "H5P.Summary 1.10",
+                      "params": {
+                        "intro": "Choose the correct statement.",
+                        "summaries": [
+                          {
+                            "subContentId": "52cafeaa-61ac-428f-beeb-9f81e3897050",
+                            "tip": ""
+                          }
+                        ],
+                        "overallFeedback": [
+                          {
+                            "from": 0,
+                            "to": 100
+                          }
+                        ],
+                        "solvedLabel": "Fortschritt:",
+                        "scoreLabel": "Falsche Antworten:",
+                        "resultLabel": "Dein Ergebnis",
+                        "labelCorrect": "Richtig.",
+                        "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+                        "alternativeIncorrectLabel": "Falsch",
+                        "labelCorrectAnswers": "Richtige Antwort(en).",
+                        "tipButtonLabel": "Tipp anzeigen",
+                        "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                        "progressText": "Fortschritt :num von :total"
+                      },
+                      "subContentId": "001076f5-7e76-4f42-9192-13ec1c2e3b7e",
+                      "metadata": {
+                        "contentType": "Summary",
+                        "license": "U",
+                        "title": "Untitled Summary",
+                        "defaultLanguage": "de"
+                      }
+                    },
+                    "displayAt": 3
+                  }
+                },
+                "override": {
+                  "autoplay": false,
+                  "loop": false,
+                  "showBookmarksmenuOnLoad": false,
+                  "showRewind10": true,
+                  "deactivateSound": false,
+                  "preventSkippingMode": "both"
+                },
+                "l10n": {
+                  "interaction": "Interaktion",
+                  "play": "Abspielen",
+                  "pause": "Pause",
+                  "mute": "Stummschalten",
+                  "unmute": "Lautschalten",
+                  "quality": "Videoqualität",
+                  "captions": "Untertitel",
+                  "close": "Schließen",
+                  "fullscreen": "Vollbild",
+                  "exitFullscreen": "Vollbild beenden",
+                  "summary": "Zusammenfassung",
+                  "bookmarks": "Lesezeichen",
+                  "endscreen": "Einsendebildschirm",
+                  "defaultAdaptivitySeekLabel": "Fortfahren",
+                  "continueWithVideo": "Video fortsetzen",
+                  "playbackRate": "Abspielgeschwindigkeit",
+                  "rewind10": "10 Sekunden zurückspulen",
+                  "navDisabled": "Vor- und Zurückspulen ist deaktiviert",
+                  "sndDisabled": "Ton ist deaktiviert",
+                  "requiresCompletionWarning": "Es müssen alle Fragen richtig beantwortet werden, um weitermachen zu können.",
+                  "back": "Zurück",
+                  "hours": "Stunden",
+                  "minutes": "Minuten",
+                  "seconds": "Sekunden",
+                  "currentTime": "Aktuelle Zeit:",
+                  "totalTime": "Gesamtzeit:",
+                  "singleInteractionAnnouncement": "Interaktion ist erschienen:",
+                  "multipleInteractionsAnnouncement": "Mehrere Interaktionen sind erscheinen.",
+                  "videoPausedAnnouncement": "Video ist angehalten",
+                  "content": "Inhalt",
+                  "answered": "@answered beantwortet",
+                  "endcardTitle": "@answered Frage(n) beantwortet",
+                  "endcardInformation": "Du hast @answered Fragen beantwortet. Klicke unten, um deine Ergebnisse abzusenden.",
+                  "endcardInformationNoAnswers": "Du hast noch keine Fragen beantwortet.",
+                  "endcardInformationMustHaveAnswer": "Du musst mindestens eine Frage beantworten, um deine Antworten absenden zu können.",
+                  "endcardSubmitButton": "Antworten absenden",
+                  "endcardSubmitMessage": "Deine Antworten wurden abgeschickt!",
+                  "endcardTableRowAnswered": "Beantwortete Fragen",
+                  "endcardTableRowScore": "Punkte",
+                  "endcardAnsweredScore": "beantwortet",
+                  "endCardTableRowSummaryWithScore": "Du hast @score von @total Punkten für die @question erhalten, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+                  "endCardTableRowSummaryWithoutScore": "Du hast die @question beantwortet, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+                  "more": "Mehr Abspieloptionen",
+                  "navForwardDisabled": "Navigation vorwärts ist deaktiviert",
+                  "endcardInformationOnSubmitButtonDisabled": "Du hast @answered Fragen beantwortet. Klicke unten, um deine Ergebnisse abzusenden.",
+                  "videoProgressBar": "Video-Fortschritt"
+                }
+              },
+              "metadata": {
+                "title": "(10) Video mit Fragen: Akkorde - Dur und Moll",
+                "license": "U",
+                "defaultLanguage": "de",
+                "contentType": "Interactive Video"
+              },
+              "subContentId": "77616b51-cbf6-45d7-9cb8-eb40e963d046"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Beantworte folgende Fragen zum Video!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "124fa8c8-4d8b-42f2-8bb7-5a0cb08f6205"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 20.979020979020984,
+            "width": 93.63957597173145,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Woraus besteht ein Akkord?",
+                    "answers": [
+                      "aus  3 oder mehr Tönen",
+                      "aus 2 Tönen",
+                      "aus immer genau 3 Tönen"
+                    ],
+                    "subContentId": "f2ab9bc1-08ca-45fd-b13f-7cc5231d3beb"
+                  },
+                  {
+                    "question": "Was ist ein Intervall?",
+                    "answers": [
+                      "Abstand zwischen 2 Tönen",
+                      "eine Tonleiter",
+                      "ein Dreiklang"
+                    ],
+                    "subContentId": "14cca4d0-a897-4c84-9ac5-f5a42c194ad4"
+                  },
+                  {
+                    "question": "Die Terz ist ein Intervall mit dem Abstand von ... Tönen.",
+                    "answers": [
+                      "3",
+                      "4",
+                      "5"
+                    ],
+                    "subContentId": "cb12b1c9-8656-4c89-9db4-a79f5dce48ca"
+                  },
+                  {
+                    "question": "Wie viele Halbtonschritte hat eine kleine Terz?",
+                    "answers": [
+                      "3",
+                      "4",
+                      "5"
+                    ],
+                    "subContentId": "de97bc6a-14dd-4f3b-bcb2-64b9d4673ff8"
+                  },
+                  {
+                    "question": "Wie viele Halbtonschritte hat eine große Terz?",
+                    "answers": [
+                      "4",
+                      "3",
+                      "5"
+                    ],
+                    "subContentId": "84b4b57d-00a6-447a-bb51-43aaa8b2f97f"
+                  },
+                  {
+                    "question": "Wie ist ein Dur-Dreiklang in Grundstellung aufgebaut?",
+                    "answers": [
+                      "Grundton, große Terz, kleine Terz",
+                      "Grundton, kleine Terz, große Terz"
+                    ],
+                    "subContentId": "39a82877-7e85-4778-9b9c-86632a7607a0"
+                  },
+                  {
+                    "question": "Wie ist ein Moll-Dreiklang in Grundstellung aufgebaut?",
+                    "answers": [
+                      "Grundton, kleine Terz, große Terz",
+                      "Grundton, große Terz, große Terz",
+                      "Grundton, große Terz, kleine Terz"
+                    ],
+                    "subContentId": "682c71b4-6c48-4cab-949e-a0740b84ecc3"
+                  },
+                  {
+                    "question": "Welcher Ton ist bei Dur und Moll unterschiedlich?",
+                    "answers": [
+                      "Terz",
+                      "Grundton",
+                      "Quint"
+                    ],
+                    "subContentId": "ace59198-af42-4214-80d5-91b65c6eb97d"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "6bb1fb8c-7318-46f8-89e4-7bee87ddd76b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 29.9469964664311,
+            "y": 3.5008741258741254,
+            "width": 61.83745583038869,
+            "height": 45.45454545454545,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Aus welchen Tönen besteht der F-Dur-Akkord?",
+                    "answers": [
+                      "f - a - c",
+                      "f - as - c",
+                      "c - e - g"
+                    ],
+                    "subContentId": "91b424b5-4070-432c-b84c-7108ddbbc9d9"
+                  },
+                  {
+                    "question": "Aus welchen Tönen besteht der C-Dur-Akkord?",
+                    "answers": [
+                      "c - e - g",
+                      "c - es - g",
+                      "g - b - d"
+                    ],
+                    "subContentId": "3b3363ce-e10e-414c-8acd-3069f28a3ed1"
+                  },
+                  {
+                    "question": "Aus welchen Tönen besteht der D-Dur-Akkord?",
+                    "answers": [
+                      "d - fis - a",
+                      "d - f - a",
+                      "a - c - e"
+                    ],
+                    "subContentId": "a54e6c4e-8c20-4388-8add-35bbdac6f809"
+                  },
+                  {
+                    "question": "Aus welchen Tönen besteht der D-Moll-Akkord?",
+                    "answers": [
+                      "d - f - a",
+                      "d - fis - a",
+                      "a - cis - e"
+                    ],
+                    "subContentId": "fc946c76-7e6e-45f5-ac62-de002f8e0c96"
+                  },
+                  {
+                    "question": "Aus welchen Tönen besteht der A-Moll-Akkord?",
+                    "answers": [
+                      "a - c - e",
+                      "a - cis - e",
+                      "e - g - h"
+                    ],
+                    "subContentId": "baa826a9-3d23-4d4d-832e-fa4f398f2991"
+                  },
+                  {
+                    "question": "Aus welchen Tönen besteht der C-Moll-Akkord?",
+                    "answers": [
+                      "c - es - g",
+                      "c - e - g",
+                      "g - h - d"
+                    ],
+                    "subContentId": "aba4166d-3be8-4c8f-933c-8100faec15ef"
+                  },
+                  {
+                    "question": "Aus welchen Tönen besteht der H-Moll-Akkord?",
+                    "answers": [
+                      "h - d - fis",
+                      "h - dis - fis",
+                      "f - as - c"
+                    ],
+                    "subContentId": "26dfccb1-41c6-41ab-8db7-bcb4d02b57e5"
+                  },
+                  {
+                    "question": "Aus welchen Tönen besteht der G-Moll-Akkord?",
+                    "answers": [
+                      "g - b - d",
+                      "g - h - d",
+                      "d - f - a"
+                    ],
+                    "subContentId": "133d8f5a-2b9f-4860-b272-0c82d02c15d2"
+                  },
+                  {
+                    "question": "Aus welchen Tönen besteht der A-Dur-Akkord?",
+                    "answers": [
+                      "a - cis - e",
+                      "a - c - e",
+                      "e - gis - h"
+                    ],
+                    "subContentId": "0b44e87d-2afe-42fa-b39a-e6f98eacf7f6"
+                  },
+                  {
+                    "question": "Aus welchen Tönen besteht der F-Moll-Akkord?",
+                    "answers": [
+                      "f - as - c",
+                      "f - a - c",
+                      "c - es - g"
+                    ],
+                    "subContentId": "45339979-f742-4ee4-9f7f-d047217009b1"
+                  },
+                  {
+                    "question": "Aus welchen Tönen besteht der E-Moll-Akkord?",
+                    "answers": [
+                      "e - g - h",
+                      "e - gis - h",
+                      "h - dis - fis"
+                    ],
+                    "subContentId": "716989d7-fa72-4744-a8d2-ec582187fa87"
+                  },
+                  {
+                    "question": "Aus welchen Tönen besteht der E-Dur-Akkord?",
+                    "answers": [
+                      "e - gis - h",
+                      "e - g - h",
+                      "h - d - fis"
+                    ],
+                    "subContentId": "9357cac3-1eaf-4d38-a32d-9a36bf1ee348"
+                  },
+                  {
+                    "question": "Aus welchen Tönen besteht der G-Dur-Akkord?",
+                    "answers": [
+                      "g - h - d",
+                      "g - b - d",
+                      "d - fis - a"
+                    ],
+                    "subContentId": "4c094301-bacb-44c0-8b23-357ce4735646"
+                  },
+                  {
+                    "question": "Aus welchen Tönen besteht der H-Dur-Akkord?",
+                    "answers": [
+                      "h - dis - fis",
+                      "h - d - fis",
+                      "f - a - c"
+                    ],
+                    "subContentId": "190f4e8e-ef15-449b-b195-16ece9c371b9"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Aus welchen Tönen bestehen die Akkorde?"
+              },
+              "subContentId": "6bb1fb8c-7318-46f8-89e4-7bee87ddd76b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.5335689045936394,
+            "y": 6.993006993006993,
+            "width": 22.968197879858657,
+            "height": 38.46153846153846,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Aus welchen Tönen<br>\nbestehen die angegebenen Akkorde?</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "5eff6378-dd06-4f80-a4be-e61191626893"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.5335689045936394,
+            "y": 52.44755244755245,
+            "width": 88.33922261484099,
+            "height": 45.45454545454545,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f92e6f9abc9f.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 644,
+                  "height": 169
+                },
+                "decorative": false
+              },
+              "subContentId": "848fade3-47e2-482c-9a39-f4ce6d103207",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 3.4965034965034967,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f92e7f737d76.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "subContentId": "8886c607-7b2a-4741-91a6-b1c91f8586ed",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 21.201413427561835,
+            "y": 3.4965034965034967,
+            "width": 28.268551236749115,
+            "height": 41.95804195804196,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "D-Moll",
+                      "F-Dur",
+                      "D-Dur"
+                    ],
+                    "subContentId": "e1944a08-ae07-4f82-90c9-0ccfbafb6734"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "38d2c450-f5f5-4415-9e5c-d7381b5a6d1c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.236749116607776,
+            "y": 3.4965034965034967,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f930fbf5701f.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              },
+              "subContentId": "0d5822a3-e791-41ae-9a09-0c9993e4db23"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 72.33445229681979,
+            "y": 3.5052447552447554,
+            "width": 27.208480565371023,
+            "height": 41.95804195804196,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "G-Dur",
+                      "F-Dur",
+                      "D-Dur"
+                    ],
+                    "subContentId": "1f3e0a7b-33e2-4edc-8c60-377793f91765"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "ff24ef56-b81c-468e-9d8e-c1defdedeb47"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 52.44755244755245,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f930fd538896.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              },
+              "subContentId": "02c9b5a3-72ac-48f8-8a41-a0f3d07b5650"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.236749116607776,
+            "y": 52.44755244755245,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f930fecc9217.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              },
+              "subContentId": "883e16c8-a518-435a-b59d-7b556e3e036e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 21.201413427561835,
+            "y": 52.44755244755245,
+            "width": 28.268551236749115,
+            "height": 41.95804195804196,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "E-Moll",
+                      "F-Dur",
+                      "E-Dur"
+                    ],
+                    "subContentId": "fde61ec2-b0fc-4759-8748-58aedb65b958"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "64fa70e3-a477-4b8a-bd94-20bd2d396714"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 72.33445229681979,
+            "y": 52.63986013986014,
+            "width": 27.208480565371023,
+            "height": 41.95804195804196,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "H-Moll",
+                      "F-Dur",
+                      "H-Dur"
+                    ],
+                    "subContentId": "9c8b6683-4110-4950-a4e0-c2e23c38b73f"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "2e9da0b4-91e5-49d0-b0c4-1f3ff87260b5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 3.4965034965034967,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f93120fc75ba.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "subContentId": "8886c607-7b2a-4741-91a6-b1c91f8586ed",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 21.201413427561835,
+            "y": 3.4965034965034967,
+            "width": 28.268551236749115,
+            "height": 41.95804195804196,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "C-Moll",
+                      "F-Dur",
+                      "C-Dur"
+                    ],
+                    "subContentId": "3ad2b027-7405-4254-8ce2-1ef90fc4c356"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "38d2c450-f5f5-4415-9e5c-d7381b5a6d1c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.236749116607776,
+            "y": 3.4965034965034967,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f9312211e385.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              },
+              "subContentId": "0d5822a3-e791-41ae-9a09-0c9993e4db23"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 72.33445229681979,
+            "y": 3.5052447552447554,
+            "width": 27.208480565371023,
+            "height": 41.95804195804196,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "F-Dur",
+                      "F-Moll",
+                      "C-Dur"
+                    ],
+                    "subContentId": "e4c37044-8cc2-4832-959d-2182c9c7099a"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "ff24ef56-b81c-468e-9d8e-c1defdedeb47"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 52.44755244755245,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f931236782a6.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              },
+              "subContentId": "02c9b5a3-72ac-48f8-8a41-a0f3d07b5650"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.236749116607776,
+            "y": 52.44755244755245,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f931247393b3.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              },
+              "subContentId": "883e16c8-a518-435a-b59d-7b556e3e036e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 21.201413427561835,
+            "y": 52.44755244755245,
+            "width": 28.268551236749115,
+            "height": 41.95804195804196,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "G-Moll",
+                      "F-Dur",
+                      "G-Dur"
+                    ],
+                    "subContentId": "d7d225ee-274d-4cc5-b884-bc859775e44c"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "64fa70e3-a477-4b8a-bd94-20bd2d396714"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 72.33445229681979,
+            "y": 52.63986013986014,
+            "width": 27.208480565371023,
+            "height": 41.95804195804196,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "E-Dur",
+                      "F-Dur",
+                      "H-Dur"
+                    ],
+                    "subContentId": "f9af6182-8625-46af-abbb-a471e5f33358"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "2e9da0b4-91e5-49d0-b0c4-1f3ff87260b5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 3.4965034965034967,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f93127c64282.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "subContentId": "8886c607-7b2a-4741-91a6-b1c91f8586ed",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 21.201413427561835,
+            "y": 3.4965034965034967,
+            "width": 28.268551236749115,
+            "height": 41.95804195804196,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "A-Moll",
+                      "A-Dur",
+                      "C-Dur"
+                    ],
+                    "subContentId": "ba5ccdaa-aab4-4e58-a21c-b65ab261cb1f"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "38d2c450-f5f5-4415-9e5c-d7381b5a6d1c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.236749116607776,
+            "y": 3.4965034965034967,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f93128aac9d7.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              },
+              "subContentId": "0d5822a3-e791-41ae-9a09-0c9993e4db23"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 72.33445229681979,
+            "y": 3.5052447552447554,
+            "width": 27.208480565371023,
+            "height": 41.95804195804196,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "E-Dur",
+                      "F-Moll",
+                      "C-Dur"
+                    ],
+                    "subContentId": "f1d0d7d1-3185-49d1-857f-18f07c0758cd"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "ff24ef56-b81c-468e-9d8e-c1defdedeb47"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 52.44755244755245,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f93129675a80.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              },
+              "subContentId": "02c9b5a3-72ac-48f8-8a41-a0f3d07b5650"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.236749116607776,
+            "y": 52.44755244755245,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f9312b4a313e.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              },
+              "subContentId": "883e16c8-a518-435a-b59d-7b556e3e036e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 21.201413427561835,
+            "y": 52.44755244755245,
+            "width": 28.268551236749115,
+            "height": 41.95804195804196,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "F-Moll",
+                      "C-Dur",
+                      "G-Dur"
+                    ],
+                    "subContentId": "05c96577-2897-4414-b5ca-8c67da66aebc"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "64fa70e3-a477-4b8a-bd94-20bd2d396714"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 72.33445229681979,
+            "y": 52.63986013986014,
+            "width": 27.208480565371023,
+            "height": 41.95804195804196,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "H-Moll",
+                      "F-Dur",
+                      "H-Dur"
+                    ],
+                    "subContentId": "36201b44-6d30-4bcf-b56c-3c472484a768"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "2e9da0b4-91e5-49d0-b0c4-1f3ff87260b5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 3.4965034965034967,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f9312ef1ca05.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "subContentId": "8886c607-7b2a-4741-91a6-b1c91f8586ed",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 21.201413427561835,
+            "y": 3.4965034965034967,
+            "width": 28.268551236749115,
+            "height": 41.95804195804196,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "F-Dur",
+                      "A-Dur",
+                      "C-Dur"
+                    ],
+                    "subContentId": "54f2fe65-24f6-4d2e-b994-2c3af63ba0f6"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "38d2c450-f5f5-4415-9e5c-d7381b5a6d1c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.236749116607776,
+            "y": 3.4965034965034967,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f9312fd6cb9f.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              },
+              "subContentId": "0d5822a3-e791-41ae-9a09-0c9993e4db23"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 72.33445229681979,
+            "y": 3.5052447552447554,
+            "width": 27.208480565371023,
+            "height": 41.95804195804196,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "C-Dur",
+                      "C-Moll",
+                      "E-Dur"
+                    ],
+                    "subContentId": "2e1c6568-5eba-42d8-a315-f565c6a68d89"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "ff24ef56-b81c-468e-9d8e-c1defdedeb47"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 52.44755244755245,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f9313189da3e.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              },
+              "subContentId": "02c9b5a3-72ac-48f8-8a41-a0f3d07b5650"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.236749116607776,
+            "y": 52.44755244755245,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f93132797006.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              },
+              "subContentId": "883e16c8-a518-435a-b59d-7b556e3e036e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 21.201413427561835,
+            "y": 52.44755244755245,
+            "width": 28.268551236749115,
+            "height": 41.95804195804196,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "E-Dur",
+                      "C-Dur",
+                      "G-Dur"
+                    ],
+                    "subContentId": "4e1d04c6-d048-4856-b172-117f34d06224"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "64fa70e3-a477-4b8a-bd94-20bd2d396714"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 72.33445229681979,
+            "y": 52.63986013986014,
+            "width": 27.208480565371023,
+            "height": 41.95804195804196,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "D-Dur",
+                      "F-Dur",
+                      "G-Dur"
+                    ],
+                    "subContentId": "eeb05d5c-8d8f-47ca-94b3-53d8a69f305a"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "2e9da0b4-91e5-49d0-b0c4-1f3ff87260b5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 20.97902097902098,
+            "width": 28.79858657243816,
+            "height": 24.475524475524477,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f9313b60d4bb.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 265,
+                  "height": 113
+                },
+                "decorative": false
+              },
+              "subContentId": "f126c11a-fe40-4c52-b1aa-e5313edc6825",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 35.3356890459364,
+            "y": 20.97902097902098,
+            "width": 29.058043769822735,
+            "height": 24.475524475524477,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f9314137192b.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 265,
+                  "height": 113
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              },
+              "subContentId": "9324e243-49e0-4741-af46-ee95ba3771fa"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 68.90459363957596,
+            "y": 20.97902097902098,
+            "width": 29.058043769822735,
+            "height": 24.475524475524477,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f931434777c3.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 265,
+                  "height": 113
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              },
+              "subContentId": "12af71e2-5bd3-4bd3-b416-8374b813b233"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Wie heißen diese Akkorde?</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "b4703e23-3832-4c81-bb6b-ccab9f375334"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7535335689045937,
+            "y": 49.22657342657343,
+            "width": 28.268551236749115,
+            "height": 42.30769230769231,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "F-Dur",
+                      "C-Dur",
+                      "G-Dur"
+                    ],
+                    "subContentId": "c86740a4-89b4-49b9-a9b9-7f2f985816c0"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "5a396a02-8576-48f2-a6c1-841ccca7d2c4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 68.90459363957596,
+            "y": 48.95104895104895,
+            "width": 28.268551236749115,
+            "height": 42.30769230769231,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "D-Dur",
+                      "C-Dur",
+                      "G-Dur"
+                    ],
+                    "subContentId": "bffcb093-5e5a-4acb-b079-460771657fbb"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "9b4f1d38-e27d-4182-99b9-f533a8b01bff"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 35.3356890459364,
+            "y": 48.95104895104895,
+            "width": 28.268551236749115,
+            "height": 42.30769230769231,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "C-Moll",
+                      "C-Dur",
+                      "G-Dur"
+                    ],
+                    "subContentId": "fab30e61-e71a-482a-921f-00f793d8708c"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "b48dc987-d251-48f2-bdb6-9f9b0b723e75"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 20.97902097902098,
+            "width": 29.058043769822735,
+            "height": 24.475524475524477,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f931efc3d7fe.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 265,
+                  "height": 113
+                },
+                "decorative": false
+              },
+              "subContentId": "f126c11a-fe40-4c52-b1aa-e5313edc6825",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 35.3356890459364,
+            "y": 20.97902097902098,
+            "width": 29.058043769822735,
+            "height": 24.475524475524477,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f931f13a6524.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 265,
+                  "height": 113
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              },
+              "subContentId": "9324e243-49e0-4741-af46-ee95ba3771fa"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 68.90459363957596,
+            "y": 20.97902097902098,
+            "width": 29.058043769822735,
+            "height": 24.475524475524477,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f931f298ee87.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 265,
+                  "height": 113
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              },
+              "subContentId": "12af71e2-5bd3-4bd3-b416-8374b813b233"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Wie heißen diese Akkorde?</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "b4703e23-3832-4c81-bb6b-ccab9f375334"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7535335689045937,
+            "y": 49.22657342657343,
+            "width": 28.268551236749115,
+            "height": 42.30769230769231,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "D-Moll",
+                      "C-Dur",
+                      "D-Dur"
+                    ],
+                    "subContentId": "adf7011a-80d3-4111-8a44-8475188785e7"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "5a396a02-8576-48f2-a6c1-841ccca7d2c4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 68.90459363957596,
+            "y": 48.95104895104895,
+            "width": 28.268551236749115,
+            "height": 42.30769230769231,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "G-Dur",
+                      "C-Dur",
+                      "G-Moll"
+                    ],
+                    "subContentId": "b7018ca8-51d9-4a78-8f94-5e2a2d5223e9"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "9b4f1d38-e27d-4182-99b9-f533a8b01bff"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 35.3356890459364,
+            "y": 48.95104895104895,
+            "width": 28.268551236749115,
+            "height": 42.30769230769231,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Dieser Akkord heißt ...",
+                    "answers": [
+                      "H-Dur",
+                      "C-Dur",
+                      "G-Dur"
+                    ],
+                    "subContentId": "81cefbf3-139e-43ff-b35a-6bcf87348fea"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "b48dc987-d251-48f2-bdb6-9f9b0b723e75"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

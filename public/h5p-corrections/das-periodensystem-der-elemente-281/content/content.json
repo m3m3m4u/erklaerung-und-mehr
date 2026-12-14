@@ -1,0 +1,792 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 6.455305615685532,
+            "width": 95.40636042402826,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2><strong>Das Periodensystem der Elemente</strong></h2><p>Was sind Elemente?</p><p>Wie sind die Elemente im Periodensystem angeordnet?</p><p>Lerne wichtige Elemente kennen!</p>"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "1d8751a2-d1b2-4f8d-94a4-d6a3265970bd"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {
+          "fillSlideBackground": ""
+        }
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/cncUpWVibiA",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "f4043353-947c-4b27-8935-d043a8e41554",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.5335689045936394,
+            "y": 6.993006993006993,
+            "width": 93.65994236311239,
+            "height": 14.245014245014247,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\">Beantworte die folgenden Fragen zum Video!</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "b93cc36a-9ee7-444d-b5c4-d86a832cfe43"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.5203180212014136,
+            "y": 24.562937062937063,
+            "width": 91.87279151943463,
+            "height": 62.93706293706294,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Eine Atomsorte wird auch ... genannt.",
+                    "answers": [
+                      "Element",
+                      "Molekül",
+                      "Ion"
+                    ],
+                    "subContentId": "36874984-6835-4eec-bddf-2f40f320bbd7"
+                  },
+                  {
+                    "question": "Die Protonen sind ...",
+                    "answers": [
+                      "im Kern",
+                      "in der Hülle",
+                      "in der Hülle und im Kern"
+                    ],
+                    "subContentId": "8f199930-c410-4523-99d5-67f6ed339f56"
+                  },
+                  {
+                    "question": "Die Elektronen sind ...",
+                    "answers": [
+                      "in der Hülle",
+                      "im Kern",
+                      "in der Hülle und im Kern"
+                    ],
+                    "subContentId": "ff0aa0e0-3c0a-44c2-b05c-a8aca5ed615f"
+                  },
+                  {
+                    "question": "In die 1. Schale passen ... Elektronen.",
+                    "answers": [
+                      "2",
+                      "8",
+                      "18"
+                    ],
+                    "subContentId": "5d990369-90e0-4f7e-bbca-8fb16eb2769f"
+                  },
+                  {
+                    "question": "In die 2. Schale passen ... Elektronen.",
+                    "answers": [
+                      "8",
+                      "2",
+                      "18"
+                    ],
+                    "subContentId": "b09bfe3d-6aa9-48ed-9913-3780d4e7d456"
+                  },
+                  {
+                    "question": "In die 3. Schale passen ... Elektronen.",
+                    "answers": [
+                      "18",
+                      "8",
+                      "2"
+                    ],
+                    "subContentId": "9f7646db-31b8-48ab-abfc-0a7b9be8196a"
+                  },
+                  {
+                    "question": "<p>Wie viele Elemente umfasst das offiziell anerkannte Periodensystem?</p>\n",
+                    "answers": [
+                      "<p>118</p>\n",
+                      "<p>92</p>\n",
+                      "<p>120</p>\n"
+                    ],
+                    "subContentId": "23994c25-b797-4b81-bc3e-706c423375d2"
+                  },
+                  {
+                    "question": "<p>Wie heißt die Zahl, die im Periodensystem die Anzahl der Protonen angibt?</p>\n",
+                    "answers": [
+                      "<p>Ordnungszahl</p>\n",
+                      "<p>Massenzahl</p>\n",
+                      "<p>Gruppennummer</p>\n"
+                    ],
+                    "subContentId": "b72ec739-9e21-4ded-beeb-1c4681345881"
+                  },
+                  {
+                    "question": "<p>Was entspricht bei einem neutralen Atom der Ordnungszahl?</p>\n",
+                    "answers": [
+                      "<p>Die Anzahl der Protonen und die Anzahl der Elektronen</p>\n",
+                      "<p>Nur die Neutronenzahl</p>\n",
+                      "<p>Die Summe aus Protonen und Neutronen</p>\n"
+                    ],
+                    "subContentId": "d7f4ce50-cd3e-487f-9d47-f4b422a2ba69"
+                  },
+                  {
+                    "question": "<p>Was haben die Elemente einer Periode im einfachen Schalenmodell gemeinsam?</p>\n",
+                    "answers": [
+                      "<p>Gleich viele besetzte Elektronenschalen</p>\n",
+                      "<p>Gleich viele Protonen</p>\n",
+                      "<p>Immer gleich viele Valenzelektronen</p>\n"
+                    ],
+                    "subContentId": "3dc69927-a06b-4356-ac28-13a9eda6cedb"
+                  },
+                  {
+                    "question": "Elemente  in einer Spalte oder Gruppe haben ...",
+                    "answers": [
+                      "ähnliche Eigenschaften",
+                      "gleich viele Elektronen",
+                      "gleich viele Elektronenschalen"
+                    ],
+                    "subContentId": "5be60076-dfe6-4900-a3d0-39505a96da99"
+                  },
+                  {
+                    "question": "Einige Elemente mit der hoher Ordnungszahl ...",
+                    "answers": [
+                      "können nur künstlich hergestellt werden",
+                      "sind Edelgase",
+                      "haben keine Neutronen"
+                    ],
+                    "subContentId": "f2bf2aec-d545-4006-b72d-41bb87dfdcf6"
+                  },
+                  {
+                    "question": "Alle Elemente in der rechten Spalte sind ...",
+                    "answers": [
+                      "Edelgase",
+                      "Halbmetalle",
+                      "Metalle"
+                    ],
+                    "subContentId": "a959c533-313c-4d13-9bd0-96a10e77fb39"
+                  },
+                  {
+                    "question": "Die meisten Elemente im Periodensystem sind ...",
+                    "answers": [
+                      "Metalle",
+                      "Halbmetalle",
+                      "Nichtmetalle"
+                    ],
+                    "subContentId": "f15e3372-d6d8-497b-8180-e450625dab05"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "fd6e892a-37d5-4802-9db7-c22bb4071f37"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 97.52650176678445,
+            "height": 13.986013986013987,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.25em;\"><strong>Dieser Ausschnitt aus dem Periodensystem wirst du bei den folgenden Aufgaben vielleicht brauchen. Du kannst jederzeit zu dieser Folie zurückkehren!</strong></span></p>\n"
+              },
+              "subContentId": "85002976-d7f8-4eee-aeeb-e1622f5376fe",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 12.720848056537102,
+            "y": 16.083916083916083,
+            "width": 74.20494699646643,
+            "height": 81.81818181818183,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f29c3dc520b4.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 1237,
+                  "height": 693
+                },
+                "decorative": false,
+                "expandImage": "Bild vergrößern",
+                "minimizeImage": "Bild verkleinern"
+              },
+              "subContentId": "66d7e74d-5bd2-4693-99f5-468eb86e3f9b",
+              "metadata": {
+                "contentType": "Image",
+                "license": "PD",
+                "title": "Unbenannt: Image",
+                "authors": [
+                  {
+                    "name": "geralt",
+                    "role": "Author"
+                  }
+                ],
+                "source": "https://pixabay.com/de/illustrations/periodensystem-chemie-wissenschaft-1059755/"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7446996466431095,
+            "y": 3.5183566433566433,
+            "width": 31.802120141342755,
+            "height": 87.41258741258741,
+            "action": {
+              "library": "H5P.MarkTheWords 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswerButton": "Überprüfen",
+                "tryAgainButton": "Wiederholen",
+                "showSolutionButton": "Lösung anzeigen",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "showScorePoints": true
+                },
+                "correctAnswer": "Richtig!",
+                "incorrectAnswer": "Falsch!",
+                "missedAnswer": "Nicht gefunden!",
+                "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yFullTextLabel": "Gesamter lesbarer Text",
+                "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+                "a11ySolutionModeHeader": "Lösungsmodus",
+                "a11yCheckingHeader": "Antworten überprüfen-Modus",
+                "textField": "<p>Markiere alle Edelgase!&nbsp;</p>\n\n<p>Sauerstoff, *Helium*, Stickstoff, Chlor, *Argon*, Blei, *Neon*, *Xenon*, Magnesium, Wasserstoff, *Radon*, Kohlenstoff, Gold, Silber</p>\n",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswerButton": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "2faa496d-b5b4-492f-a591-c4155894b3d0",
+              "metadata": {
+                "contentType": "Mark the Words",
+                "license": "U",
+                "title": "Edelgase"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 35.3356890459364,
+            "y": 3.4965034965034967,
+            "width": 31.802120141342755,
+            "height": 87.41258741258741,
+            "action": {
+              "library": "H5P.MarkTheWords 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswerButton": "Überprüfen",
+                "tryAgainButton": "Wiederholen",
+                "showSolutionButton": "Lösung anzeigen",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "showScorePoints": true
+                },
+                "correctAnswer": "Richtig!",
+                "incorrectAnswer": "Falsch!",
+                "missedAnswer": "Nicht gefunden!",
+                "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yFullTextLabel": "Gesamter lesbarer Text",
+                "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+                "a11ySolutionModeHeader": "Lösungsmodus",
+                "a11yCheckingHeader": "Antworten überprüfen-Modus",
+                "textField": "<p>Markiere alle Metalle!&nbsp;</p>\n\n<p>Sauerstoff, *Gold*, *Magnesium*, Helium, Kohlenstoff, *Blei*, Stickstoff, *Silber*, *Eisen*, Xenon, *Aluminium*, Wasserstoff, Chlor, *Nickel*, *Kupfer*</p>\n",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswerButton": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "metadata": {
+                "contentType": "Mark the Words",
+                "license": "U",
+                "title": "Metalle"
+              },
+              "subContentId": "e8ee3ced-2871-43cb-a3eb-746382e2bf00"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 83.87657342657343,
+            "width": 93.63957597173145,
+            "height": 8.391608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Schwierig? Du kannst jederzeit zurück zum Periodensystem ...</strong></span></p>\n"
+              },
+              "subContentId": "6c26995d-46ce-4547-948e-355a1c6eadfc",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 67.94055201698514,
+            "y": 5.591790516631281,
+            "width": 31.802120141342755,
+            "height": 87.41258741258741,
+            "action": {
+              "library": "H5P.MarkTheWords 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswerButton": "Überprüfen",
+                "tryAgainButton": "Wiederholen",
+                "showSolutionButton": "Lösung anzeigen",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "showScorePoints": true
+                },
+                "correctAnswer": "Richtig!",
+                "incorrectAnswer": "Falsch!",
+                "missedAnswer": "Nicht gefunden!",
+                "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yFullTextLabel": "Gesamter lesbarer Text",
+                "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+                "a11ySolutionModeHeader": "Lösungsmodus",
+                "a11yCheckingHeader": "Antworten überprüfen-Modus",
+                "textField": "<p>Markiere alle Elemente mit 2 Elektronenschalen!</p>\n\n<p>Eisen, Argon, *Neon*, Wasserstoff, Helium, Eisen, *Sauerstoff*, Gold, Blei, Silber, *Stickstoff*, *Kohlenstoff*, Magnesium, Natrium</p>\n",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswerButton": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "metadata": {
+                "contentType": "Mark the Words",
+                "license": "U",
+                "title": "2 Schalen"
+              },
+              "subContentId": "bbd06dde-ce4a-4abe-884e-dd34089f5be4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 45.936395759717314,
+            "height": 96.5034965034965,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "Ziehe die Wörter in die richtigen Felder!",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Welches Element passt zu welchem Symbol?\nH ... *Wasserstoff*\nO ... *Sauerstoff*\nHe ... *Helium*\nFe ... *Eisen*\nPb ... *Blei*\nN ... *Stickstoff*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "c186f1db-6a55-4554-979b-240c45de3a7d",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Elementsymbole"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.236749116607776,
+            "y": 3.146853146853147,
+            "width": 43.639575971731446,
+            "height": 96.85314685314685,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "Ziehe die Wörter in die richtigen Felder!",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Welches Element passt zu welchem Symbol?\nN ... *Stickstoff*\nAu ... *Gold*\nCl ... *Chlor*\nNa ... *Natrium*\nMg ... *Magnesium*\nS ... *Schwefel*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Elementsymbole"
+              },
+              "subContentId": "07a8da0c-dbbb-442b-a007-3ab2d3d84a2f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {
+      "fillGlobalBackground": ""
+    },
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

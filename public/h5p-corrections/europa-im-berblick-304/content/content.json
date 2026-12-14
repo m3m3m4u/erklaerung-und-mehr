@@ -1,0 +1,1642 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 2.8688162544169615,
+            "y": 8.588286713286713,
+            "width": 95.40636042402826,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>Europa</strong></span></p>\n\n<p><span style=\"font-size: 29.25px;\">Grenzen</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Gebirge</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Inseln / Halbinseln</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Flüsse</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "a2dda571-6a12-4525-a036-0e9be07b4131"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/rzwsEG-oWSI",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "aef10991-efd0-49c0-b2a6-5d357d101178",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 17.482517482517483,
+            "width": 90.10600706713781,
+            "height": 48.95104895104895,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Welcher Kontinent ist noch kleiner als Europa?",
+                    "answers": [
+                      "Australien",
+                      "Afrika",
+                      "Asien"
+                    ],
+                    "subContentId": "0e9e9995-e485-4aa0-9902-a3aa246d5f7a"
+                  },
+                  {
+                    "question": "Europa und Asien bilden einen",
+                    "answers": [
+                      "Doppelkontinent",
+                      "Riesenkontinent",
+                      "falschen Kontinent"
+                    ],
+                    "subContentId": "90bd5de2-ba51-4a7c-8cea-ba986ef48925"
+                  },
+                  {
+                    "question": "Europa und Asien gemeinsam bilden",
+                    "answers": [
+                      "Eurasien",
+                      "Aseuropa",
+                      "Eusien"
+                    ],
+                    "subContentId": "ff5ba03d-b47a-4491-818b-219bf94d6e2d"
+                  },
+                  {
+                    "question": "Welches Gebirge bildet die nördlichste Grenze zwischen Asien und Europa?",
+                    "answers": [
+                      "Uralgebirge",
+                      "Kaukasus",
+                      "Pyrenäen"
+                    ],
+                    "subContentId": "6c705bef-bb4f-4a62-a46e-06c68afd0df2"
+                  },
+                  {
+                    "question": "Welcher Fluss bildet die Grenze zwischen Asien und Europa?",
+                    "answers": [
+                      "Uralfluss",
+                      "Don",
+                      "Wolga"
+                    ],
+                    "subContentId": "3008f8f4-7efd-4f34-9907-095ad9e9a0cd"
+                  },
+                  {
+                    "question": "Welcher See bildet die Grenze zwischen Asien und Europa?",
+                    "answers": [
+                      "Kaspisches Meer",
+                      "Totes Meer",
+                      "Aralsee"
+                    ],
+                    "subContentId": "d80bf58d-e685-448a-852b-490860e8cb0d"
+                  },
+                  {
+                    "question": "Welcher Teil Europas ist geologisch am ältesten?",
+                    "answers": [
+                      "Norden",
+                      "Westen",
+                      "Süden"
+                    ],
+                    "subContentId": "6385002f-3ff5-4217-ba7d-81e4c8e75812"
+                  },
+                  {
+                    "question": "Zwischen dem Skandinavischen Gebirge und dem Ural befinden sich ...",
+                    "answers": [
+                      "Tiefländer",
+                      "Hochländer",
+                      "Hochgebirge"
+                    ],
+                    "subContentId": "b778f850-a8b1-4fa0-9cad-c8603fd49833"
+                  },
+                  {
+                    "question": "Das westlichste Hochgebirge Europas heißt ...",
+                    "answers": [
+                      "Pyrenäen",
+                      "Karparten",
+                      "Balkan"
+                    ],
+                    "subContentId": "e44525f5-6798-4c2a-862e-30da97f2f734"
+                  },
+                  {
+                    "question": "Welches Hochgebirge liegt ganz im Osten?",
+                    "answers": [
+                      "Kaukasus",
+                      "Alpen",
+                      "Apenninen"
+                    ],
+                    "subContentId": "ceb1663c-d1ae-4255-84d8-57dfd20de57e"
+                  },
+                  {
+                    "question": "Europa grenzt an den ... Ozean.",
+                    "answers": [
+                      "atlantischen",
+                      "indischen",
+                      "pazifischen"
+                    ],
+                    "subContentId": "600fa140-cc28-4fe3-8979-f3ba5f448cd4"
+                  },
+                  {
+                    "question": "Der nördlichste Teil des Atlantiks in Europa ist das europäische ...",
+                    "answers": [
+                      "Nordmeer",
+                      "Eismeer",
+                      "Kaltmeer"
+                    ],
+                    "subContentId": "c6cf6027-85e0-4ee9-b958-20894cd0da7a"
+                  },
+                  {
+                    "question": "Wie heißt das Meer nördlich von Skandinavien und Russland?",
+                    "answers": [
+                      "Barentsee",
+                      "Kaspisches Meer",
+                      "Schwarzes Meer"
+                    ],
+                    "subContentId": "c73557cd-a90e-4552-b61f-509aa379c248"
+                  },
+                  {
+                    "question": "Die Straße von Gibraltar verbindet den Atlantik mit dem ...",
+                    "answers": [
+                      "Mittelmeer",
+                      "Schwarzen Meer",
+                      "Kaspischen Meer"
+                    ],
+                    "subContentId": "fa52b4b9-ffab-4224-908a-8a46ffb99ceb"
+                  },
+                  {
+                    "question": "Das ... Meer ist eigentlich ein See.",
+                    "answers": [
+                      "kaspische",
+                      "schwarze",
+                      "rote"
+                    ],
+                    "subContentId": "d4176af7-c002-4e17-92e2-cdf46324569c"
+                  },
+                  {
+                    "question": "Die größte Insel Europas ist ...",
+                    "answers": [
+                      "Großbritannien",
+                      "Sizilien",
+                      "Island"
+                    ],
+                    "subContentId": "a6842792-e677-4030-8acd-bd4f0eaead82"
+                  },
+                  {
+                    "question": "Die Mittelmeerinsel Korsika gehört zu ...",
+                    "answers": [
+                      "Frankreich",
+                      "Spanien",
+                      "Italien"
+                    ],
+                    "subContentId": "03ae0617-d78e-47a8-895f-aa68fc71832c"
+                  },
+                  {
+                    "question": "Zu welchem Land gehört die Insel Kreta?",
+                    "answers": [
+                      "Griechenland",
+                      "Italien",
+                      "Türkei"
+                    ],
+                    "subContentId": "5b82ce23-bd65-4e93-bb6a-d2701fec1e30"
+                  },
+                  {
+                    "question": "Sizilien und Sardinien gehören zu ...",
+                    "answers": [
+                      "Italien",
+                      "Griechenland",
+                      "Frankreich"
+                    ],
+                    "subContentId": "6675b0a1-dfbb-4230-9adc-81aaeee54ff2"
+                  },
+                  {
+                    "question": "Spanien und Portugal liegen auf der ... Halbinsel.",
+                    "answers": [
+                      "iberischen",
+                      "spanischen",
+                      "eurasischen"
+                    ],
+                    "subContentId": "08239e63-b2d0-4969-a3bd-4ac3a81e62ec"
+                  },
+                  {
+                    "question": "Die Donau fließt ins ... Meer",
+                    "answers": [
+                      "schwarze",
+                      "kaspische",
+                      "rote"
+                    ],
+                    "subContentId": "d3cda637-4928-49ce-a130-ca365fc1fd5b"
+                  }
+                ]
+              },
+              "subContentId": "bde9db57-5c03-43c5-8be3-bf6ac9287bbe",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Fragen zum Video</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "90612030-7321-4836-8124-7bb98e7fe98a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 38.869257950530034,
+            "y": 3.4965034965034967,
+            "width": 60.07067137809187,
+            "height": 95.45454545454545,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f4163491fa4a.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 509,
+                  "height": 411,
+                  "originalImage": {
+                    "path": "images/file-5f4163311ae67.jpg",
+                    "mime": "image/jpeg",
+                    "height": 720,
+                    "width": 1280
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "6b0e07eb-f98f-48de-adc6-d17c20a74af8",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 17.543706293706293,
+            "width": 30.035335689045937,
+            "height": 80.41958041958043,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Grenze mit der Nr. 1?",
+                    "answers": [
+                      "Uralgebirge",
+                      "Uralfluss",
+                      "Kaspisches Meer",
+                      "Kaukasus"
+                    ],
+                    "subContentId": "9f6a2b82-afb8-4e81-84ff-7c4a3c883d37"
+                  },
+                  {
+                    "question": "Wie heißt die Grenze mit der Nr. 2?",
+                    "answers": [
+                      "Uralfluss",
+                      "Kaspisches Meer",
+                      "Kaukasus",
+                      "Schwarzes Meer"
+                    ],
+                    "subContentId": "9308798f-33ed-487c-9671-914f7e737ff8"
+                  },
+                  {
+                    "question": "Wie heißt die Grenze mit der Nr. 3?",
+                    "answers": [
+                      "Kaspisches Meer",
+                      "Kaukasus",
+                      "Schwarzes Meer",
+                      "Bosporus"
+                    ],
+                    "subContentId": "50c2a47f-05bd-4c75-8823-41ad15d6c35c"
+                  },
+                  {
+                    "question": "Wie heißt die Grenze mit der Nr. 4?",
+                    "answers": [
+                      "Kaukasus",
+                      "Schwarzes Meer",
+                      "Bosporus",
+                      "Ägäisches Meer"
+                    ],
+                    "subContentId": "1d191526-65dd-4dff-8a96-03b3eddad2d2"
+                  },
+                  {
+                    "question": "Wie heißt die Grenze mit der Nr. 5?",
+                    "answers": [
+                      "Schwarzes Meer",
+                      "Bosporus",
+                      "Ägäisches Meer",
+                      "Uralgebirge"
+                    ],
+                    "subContentId": "1fbb8d49-d624-42ac-81e0-d2bf93bfc5a5"
+                  },
+                  {
+                    "question": "Wie heißt die Grenze mit der Nr. 6?",
+                    "answers": [
+                      "Bosporus",
+                      "Ägäisches Meer",
+                      "Uralgebirge",
+                      "Uralfluss"
+                    ],
+                    "subContentId": "8d53bea3-4ef1-44ef-9008-31828f5a8931"
+                  },
+                  {
+                    "question": "Wie heißt die Grenze mit der Nr. 7?",
+                    "answers": [
+                      "Ägäisches Meer",
+                      "Uralgebirge",
+                      "Uralfluss",
+                      "Kaspisches Meer"
+                    ],
+                    "subContentId": "dec391f9-ddba-4e01-89b7-67218f843022"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Grenzen Europas"
+              },
+              "subContentId": "e8ca39a1-b0ec-4a35-8eaf-b6e701c7e9f0"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Übung: Grenzen</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "e5c04594-7570-4342-bfa2-15742945cc9d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 39.21568627450981,
+            "y": 2.150537634408602,
+            "width": 59.912854030501094,
+            "height": 95.91397849462365,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f4150b01731c.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 459,
+                  "height": 370,
+                  "originalImage": {
+                    "path": "images/file-5f4150a56f255.jpg",
+                    "mime": "image/jpeg",
+                    "height": 720,
+                    "width": 1280
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "d3e9be89-b1aa-4e9b-a020-d7d9cd7aea14",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Europa",
+                "authors": [
+                  {
+                    "name": "San Jose",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "3.0"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 17.482517482517483,
+            "width": 30.035335689045937,
+            "height": 80.41958041958043,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. 1?",
+                    "answers": [
+                      "Skandinavisches Gebirge",
+                      "Uralgebirge",
+                      "Karpaten",
+                      "Alpen"
+                    ],
+                    "subContentId": "21d8225a-f63e-4645-bc93-3cd4b1d536a4"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. 2?",
+                    "answers": [
+                      "Uralgebirge",
+                      "Karpaten",
+                      "Alpen",
+                      "Pyrenäen"
+                    ],
+                    "subContentId": "aaf93443-afaf-46b8-9ab5-fbb165a5082e"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. 3?",
+                    "answers": [
+                      "Karpaten",
+                      "Alpen",
+                      "Pyrenäen",
+                      "Apenninen"
+                    ],
+                    "subContentId": "98af9b1e-178f-40f5-ac20-36cae23ae49a"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. 4?",
+                    "answers": [
+                      "Alpen",
+                      "Pyrenäen",
+                      "Apenninen",
+                      "Dinarisches Gebirge"
+                    ],
+                    "subContentId": "d49ccac3-729f-48d3-9d0e-2e28e6c5f4f5"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. 5?",
+                    "answers": [
+                      "Pyrenäen",
+                      "Apenninen",
+                      "Dinarisches Gebirge",
+                      "Balkan"
+                    ],
+                    "subContentId": "1773ded0-677c-4f59-a992-4d876bb97f05"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. 6?",
+                    "answers": [
+                      "Apenninen",
+                      "Dinarisches Gebirge",
+                      "Balkan",
+                      "Kaukasus"
+                    ],
+                    "subContentId": "d4e922f5-3622-4c73-93b3-6573aeda4d4b"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. 7?",
+                    "answers": [
+                      "Dinarisches Gebirge",
+                      "Balkan",
+                      "Kaukasus",
+                      "Skandinavisches Gebirge"
+                    ],
+                    "subContentId": "70dc8247-4b90-45d3-b81a-e6bd7d77dcb8"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. 8?",
+                    "answers": [
+                      "Balkan",
+                      "Kaukasus",
+                      "Skandinavisches Gebirge",
+                      "Uralgebirge"
+                    ],
+                    "subContentId": "3bb6291d-be1c-40c5-ac50-0550f7e7b5db"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. 9?",
+                    "answers": [
+                      "Kaukasus",
+                      "Skandinavisches Gebirge",
+                      "Uralgebirge",
+                      "Karpaten"
+                    ],
+                    "subContentId": "b0d95ebe-3f17-4b79-a4c3-fdc3f4ee8699"
+                  }
+                ]
+              },
+              "subContentId": "1f712d4e-ee16-4c83-9337-b4e9072b81a1",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Gebirge in Europa"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Übung: Gebirge</span></strong></p>\n"
+              },
+              "subContentId": "a32fc14f-1d95-4a42-9ac3-d2819a34f508",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 38.869257950530034,
+            "y": 3.4965034965034967,
+            "width": 60.28665245731305,
+            "height": 95.45454545454545,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f41649023eec.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 509,
+                  "height": 408,
+                  "originalImage": {
+                    "path": "images/file-5f41648764dac.jpg",
+                    "mime": "image/jpeg",
+                    "height": 720,
+                    "width": 1280
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "f694a678-2214-4cb3-880e-861331be06ba",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 17.482517482517483,
+            "width": 30.035335689045937,
+            "height": 80.41958041958043,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt das Meer mit der Nr. 1?",
+                    "answers": [
+                      "Atlantischer Ozean",
+                      "Europäisches Nordmeer",
+                      "Barentsee",
+                      "Nordsee"
+                    ],
+                    "subContentId": "7c2574cf-40f2-4cbb-8fcd-bd09786f64e4"
+                  },
+                  {
+                    "question": "Wie heißt das Meer mit der Nr. 2?",
+                    "answers": [
+                      "Europäisches Nordmeer",
+                      "Barentsee",
+                      "Nordsee",
+                      "Ostsee"
+                    ],
+                    "subContentId": "db451d74-ab02-4f9a-89d1-b5b44fb45941"
+                  },
+                  {
+                    "question": "Wie heißt das Meer mit der Nr. 3?",
+                    "answers": [
+                      "Barentsee",
+                      "Nordsee",
+                      "Ostsee",
+                      "Mittelmeer"
+                    ],
+                    "subContentId": "5c182714-0475-498a-9ae5-f34b4f45de15"
+                  },
+                  {
+                    "question": "Wie heißt das Meer mit der Nr. 4?",
+                    "answers": [
+                      "Nordsee",
+                      "Ostsee",
+                      "Mittelmeer",
+                      "Bosporus"
+                    ],
+                    "subContentId": "494f4203-5c64-407f-afed-2555f5c5d772"
+                  },
+                  {
+                    "question": "Wie heißt das Meer mit der Nr. 5?",
+                    "answers": [
+                      "Ostsee",
+                      "Mittelmeer",
+                      "Bosporus",
+                      "Schwarzes Meer"
+                    ],
+                    "subContentId": "f882382a-93fa-4b19-9a93-854a59373dbd"
+                  },
+                  {
+                    "question": "Wie heißt das Meer mit der Nr. 6?",
+                    "answers": [
+                      "Mittelmeer",
+                      "Bosporus",
+                      "Schwarzes Meer",
+                      "Kaspisches Meer"
+                    ],
+                    "subContentId": "72289b45-5104-40b6-9e3f-ce90422b92dd"
+                  },
+                  {
+                    "question": "Wie heißt das Meer mit der Nr. 7?",
+                    "answers": [
+                      "Bosporus",
+                      "Schwarzes Meer",
+                      "Kaspisches Meer",
+                      "Straße von Gibraltar"
+                    ],
+                    "subContentId": "716c58fd-6858-43be-a599-2dca75600d96"
+                  },
+                  {
+                    "question": "Wie heißt das Meer mit der Nr. 8?",
+                    "answers": [
+                      "Schwarzes Meer",
+                      "Kaspisches Meer",
+                      "Straße von Gibraltar",
+                      "Atlantischer Ozean"
+                    ],
+                    "subContentId": "cb57a734-27b4-485b-bfe1-e9b62f0a32e0"
+                  },
+                  {
+                    "question": "Wie heißt das Meer mit der Nr. 9?",
+                    "answers": [
+                      "Kaspisches Meer",
+                      "Straße von Gibraltar",
+                      "Atlantischer Ozean",
+                      "Europäisches Nordmeer"
+                    ],
+                    "subContentId": "3d782cec-9bd8-47ae-8444-d75dc15538a0"
+                  },
+                  {
+                    "question": "Wie heißt das Meer mit der Nr. 10?",
+                    "answers": [
+                      "Straße von Gibraltar",
+                      "Atlantischer Ozean",
+                      "Europäisches Nordmeer",
+                      "Barentsee"
+                    ],
+                    "subContentId": "2a511691-e315-49fa-94a6-7eac7dcdf671"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Meere in Europa"
+              },
+              "subContentId": "d5c73cb5-bc3f-4ee5-8612-16e61813d0ef"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Übung: Meere</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "875b9649-9be6-4802-897f-b28c7c86c59c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 38.869257950530034,
+            "y": 3.4965034965034967,
+            "width": 60.07067137809187,
+            "height": 95.45454545454545,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f4165b738ce3.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 509,
+                  "height": 412,
+                  "originalImage": {
+                    "path": "images/file-5f4165a207ada.jpg",
+                    "mime": "image/jpeg",
+                    "height": 720,
+                    "width": 1280
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "ddc968d4-8f7f-4dbc-9a9e-d88bd9c663fe",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 17.482517482517483,
+            "width": 30.035335689045937,
+            "height": 80.41958041958043,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Insel/Halbinsel mit der Nr. 1?",
+                    "answers": [
+                      "Island",
+                      "Skandinavien",
+                      "Irland",
+                      "Großbritannien"
+                    ],
+                    "subContentId": "e6169681-d969-4c8e-8fd2-19a9d4dd97ff"
+                  },
+                  {
+                    "question": "Wie heißt die Insel/Halbinsel mit der Nr. 2?",
+                    "answers": [
+                      "Skandinavien",
+                      "Irland",
+                      "Großbritannien",
+                      "Jütland"
+                    ],
+                    "subContentId": "8157e279-f694-4b2c-b5ae-98a1bc41e39a"
+                  },
+                  {
+                    "question": "Wie heißt die Insel/Halbinsel mit der Nr. 3?",
+                    "answers": [
+                      "Irland",
+                      "Großbritannien",
+                      "Jütland",
+                      "Iberische Halbinsel"
+                    ],
+                    "subContentId": "39d30989-c179-4ebc-b471-3da980ca4da6"
+                  },
+                  {
+                    "question": "Wie heißt die Insel/Halbinsel mit der Nr. 4?",
+                    "answers": [
+                      "Großbritannien",
+                      "Jütland",
+                      "Iberische Halbinsel",
+                      "Korsika"
+                    ],
+                    "subContentId": "19b52f1d-e82c-49fd-bdcf-73573e37bc94"
+                  },
+                  {
+                    "question": "Wie heißt die Insel/Halbinsel mit der Nr. 5?",
+                    "answers": [
+                      "Jütland",
+                      "Iberische Halbinsel",
+                      "Korsika",
+                      "Sardinien"
+                    ],
+                    "subContentId": "21dfa8e9-41d6-4273-b4e7-b3f8b4815f89"
+                  },
+                  {
+                    "question": "Wie heißt die Insel/Halbinsel mit der Nr. 6?",
+                    "answers": [
+                      "Iberische Halbinsel",
+                      "Korsika",
+                      "Sardinien",
+                      "Apenninen"
+                    ],
+                    "subContentId": "0024fded-6c0f-4d64-9739-6b9b682d079f"
+                  },
+                  {
+                    "question": "Wie heißt die Insel/Halbinsel mit der Nr. 7?",
+                    "answers": [
+                      "Korsika",
+                      "Sardinien",
+                      "Apenninen",
+                      "Balkan"
+                    ],
+                    "subContentId": "fea9c7a3-335b-4cdc-977c-1b0c63051b4e"
+                  },
+                  {
+                    "question": "Wie heißt die Insel/Halbinsel mit der Nr. 8?",
+                    "answers": [
+                      "Sardinien",
+                      "Apenninen",
+                      "Balkan",
+                      "Sizilien"
+                    ],
+                    "subContentId": "3357cd1e-0c34-4fd0-a6b3-49ce1689a392"
+                  },
+                  {
+                    "question": "Wie heißt die Insel/Halbinsel mit der Nr. 9?",
+                    "answers": [
+                      "Apenninen",
+                      "Balkan",
+                      "Sizilien",
+                      "Malta"
+                    ],
+                    "subContentId": "24ab7d26-efe0-4fbe-aa34-ec40677b80b3"
+                  },
+                  {
+                    "question": "Wie heißt die Insel/Halbinsel mit der Nr. 10?",
+                    "answers": [
+                      "Balkan",
+                      "Sizilien",
+                      "Malta",
+                      "Kreta"
+                    ],
+                    "subContentId": "50807e5e-ef02-4eaa-8adc-0efd465150cc"
+                  },
+                  {
+                    "question": "Wie heißt die Insel/Halbinsel mit der Nr. 11?",
+                    "answers": [
+                      "Sizilien",
+                      "Malta",
+                      "Kreta",
+                      "Zypern"
+                    ],
+                    "subContentId": "63676338-3f98-4000-97ec-6374221d6d2e"
+                  },
+                  {
+                    "question": "Wie heißt die Insel/Halbinsel mit der Nr. 12?",
+                    "answers": [
+                      "Malta",
+                      "Kreta",
+                      "Zypern",
+                      "Island"
+                    ],
+                    "subContentId": "9de72ce7-4353-403e-9fa0-0fcc2102bf25"
+                  },
+                  {
+                    "question": "Wie heißt die Insel/Halbinsel mit der Nr. 13?",
+                    "answers": [
+                      "Kreta",
+                      "Zypern",
+                      "Island",
+                      "Skandinavien"
+                    ],
+                    "subContentId": "42b1deda-f780-4ae7-87c7-81af962b1302"
+                  },
+                  {
+                    "question": "Wie heißt die Insel/Halbinsel mit der Nr. 14?",
+                    "answers": [
+                      "Zypern",
+                      "Island",
+                      "Skandinavien",
+                      "Irland"
+                    ],
+                    "subContentId": "26b7cb57-7f47-4d04-948e-d4b0224495c7"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Inseln / Halbinseln in Europa"
+              },
+              "subContentId": "a84df4ff-ac05-49b7-9b14-5665381fa54b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Übung: (Halb)inseln</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "4f594470-a857-4db4-9ce4-25d94c505b96"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 35.3356890459364,
+            "y": 3.4965034965034967,
+            "width": 63.60424028268551,
+            "height": 93.7062937062937,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f4167c92c7b0.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 509,
+                  "height": 381,
+                  "originalImage": {
+                    "path": "images/file-5f4167be19844.jpg",
+                    "mime": "image/jpeg",
+                    "height": 720,
+                    "width": 1280
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "01ede4c1-4dfb-4726-8671-d9f647cbc05f",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 17.543706293706293,
+            "width": 30.035335689045937,
+            "height": 80.41958041958043,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 1?",
+                    "answers": [
+                      "Tejo",
+                      "Ebro",
+                      "Loire",
+                      "Seine"
+                    ],
+                    "subContentId": "8d337674-cab9-437e-87e4-58f000c812a9"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 2?",
+                    "answers": [
+                      "Ebro",
+                      "Loire",
+                      "Seine",
+                      "Themse"
+                    ],
+                    "subContentId": "e0ea1f36-fc91-4c44-861d-00f6555139b1"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 3?",
+                    "answers": [
+                      "Loire",
+                      "Seine",
+                      "Themse",
+                      "Rhein"
+                    ],
+                    "subContentId": "88c5c13c-6733-4af2-8dd6-72a10c3afa1e"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 4?",
+                    "answers": [
+                      "Seine",
+                      "Themse",
+                      "Rhein",
+                      "Elbe"
+                    ],
+                    "subContentId": "0e812ceb-d048-40f5-b5f7-b43b418c5a1c"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 5?",
+                    "answers": [
+                      "Themse",
+                      "Rhein",
+                      "Elbe",
+                      "Oder"
+                    ],
+                    "subContentId": "e80612e9-b213-4c55-a184-34a75e76820c"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 6?",
+                    "answers": [
+                      "Rhein",
+                      "Elbe",
+                      "Oder",
+                      "Weichsel"
+                    ],
+                    "subContentId": "72a488f8-ab4a-4421-b81a-6078c36d834d"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 7?",
+                    "answers": [
+                      "Elbe",
+                      "Oder",
+                      "Weichsel",
+                      "Dnjepr"
+                    ],
+                    "subContentId": "96d53889-907e-4808-8fb4-89562adc94dc"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 8?",
+                    "answers": [
+                      "Oder",
+                      "Weichsel",
+                      "Dnjepr",
+                      "Don"
+                    ],
+                    "subContentId": "be90bbe4-1dcf-451c-b449-d80344beb4e8"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 9?",
+                    "answers": [
+                      "Weichsel",
+                      "Dnjepr",
+                      "Don",
+                      "Wolga"
+                    ],
+                    "subContentId": "8099b37c-1d0f-43a3-8cfb-1de088ad84d8"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 10?",
+                    "answers": [
+                      "Dnjepr",
+                      "Don",
+                      "Wolga",
+                      "Donau"
+                    ],
+                    "subContentId": "332fc121-cde6-4fee-9f13-6517fd94601a"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 11?",
+                    "answers": [
+                      "Don",
+                      "Wolga",
+                      "Donau",
+                      "Po"
+                    ],
+                    "subContentId": "39104d23-5ec7-41bd-998d-539acd004b35"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 12?",
+                    "answers": [
+                      "Wolga",
+                      "Donau",
+                      "Po",
+                      "Tejo"
+                    ],
+                    "subContentId": "f052108f-086d-4b7f-901c-5f708a18309e"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 13?",
+                    "answers": [
+                      "Donau",
+                      "Po",
+                      "Tejo",
+                      "Ebro"
+                    ],
+                    "subContentId": "361d9bb4-2451-4b7e-9038-3196df8a045b"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 14?",
+                    "answers": [
+                      "Po",
+                      "Tejo",
+                      "Ebro",
+                      "Loire"
+                    ],
+                    "subContentId": "fea8fce1-f6bb-44ac-82c7-afb8b80f15d6"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Flüsse in Europa"
+              },
+              "subContentId": "2691173d-f47e-4bb6-a47c-29c51f63b14e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Übung: Flüsse</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "8400cacb-92e8-41b3-9d2b-8d8a36a08280"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

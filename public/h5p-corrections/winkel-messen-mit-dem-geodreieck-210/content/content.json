@@ -1,0 +1,1662 @@
+{
+  "introPage": {
+    "showIntroPage": false,
+    "startButtonText": "Starte Quiz",
+    "introduction": ""
+  },
+  "progressType": "dots",
+  "passPercentage": 50,
+  "disableBackwardsNavigation": false,
+  "randomQuestions": false,
+  "endGame": {
+    "showResultPage": true,
+    "showSolutionButton": true,
+    "noResultMessage": "Beendet",
+    "message": "Dein Ergebnis:",
+    "overallFeedback": [
+      {
+        "from": 0,
+        "to": 100
+      }
+    ],
+    "solutionButtonText": "Lösung zeigen",
+    "retryButtonText": "Wiederholen",
+    "finishButtonText": "Beenden",
+    "showAnimations": false,
+    "skippable": false,
+    "skipButtonText": "Video überspringen",
+    "showRetryButton": true,
+    "scoreBarLabel": "Du hast @score von @total Punkten erreicht.",
+    "submitButtonText": "Absenden"
+  },
+  "override": {
+    "checkButton": true
+  },
+  "texts": {
+    "prevButton": "Zurück",
+    "nextButton": "Weiter",
+    "finishButton": "Beenden",
+    "textualProgress": "Aktuelle Frage: @current von @total Fragen",
+    "jumpToQuestion": "Frage %d von %total",
+    "questionLabel": "Frage",
+    "readSpeakerProgress": "Frage @current von @total",
+    "unansweredText": "Unbeantwortet",
+    "answeredText": "Beantwortet",
+    "currentQuestionText": "Aktuelle Frage",
+    "submitButton": "Absenden",
+    "navigationLabel": "Fragen"
+  },
+  "questions": [
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "Wie groß ist dieser Winkel?",
+        "answers": [
+          {
+            "text": "27°",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "29°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "24°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "153°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "37°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "type": {
+            "params": {
+              "contentName": "Bild",
+              "file": {
+                "path": "images/file-5ecd925fdb2a9.PNG",
+                "mime": "image/png",
+                "copyright": {
+                  "license": "U"
+                },
+                "width": 572,
+                "height": 310
+              },
+              "decorative": false
+            },
+            "library": "H5P.Image 1.1",
+            "metadata": {
+              "contentType": "Image",
+              "license": "U",
+              "title": "Unbenannt: Image"
+            },
+            "subContentId": "603b6df6-1364-4f4f-8b8e-fb31c443d6d1"
+          },
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Absenden",
+          "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+          "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+          "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "b72a0ce7-66c5-4169-b5c2-b4a8c9351b11",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "Wie groß ist dieser Winkel?",
+        "answers": [
+          {
+            "text": "19°",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "21°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "16°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "161°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "29°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "type": {
+            "params": {
+              "contentName": "Bild",
+              "file": {
+                "path": "images/file-5ecd926f37e3f.PNG",
+                "mime": "image/png",
+                "copyright": {
+                  "license": "U"
+                },
+                "width": 564,
+                "height": 239
+              },
+              "decorative": false
+            },
+            "library": "H5P.Image 1.1",
+            "metadata": {
+              "contentType": "Image",
+              "license": "U",
+              "title": "Unbenannt: Image"
+            },
+            "subContentId": "da4ef1c9-b5bf-4f50-9198-7c27618e2110"
+          },
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Absenden",
+          "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+          "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+          "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "cf8f7c87-40d1-4904-895f-d4a21818df71",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "Wie groß ist dieser Winkel?",
+        "answers": [
+          {
+            "text": "45°",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "47°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "42°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "135°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "55°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "type": {
+            "params": {
+              "contentName": "Bild",
+              "file": {
+                "path": "images/file-5ecd9278a9987.PNG",
+                "mime": "image/png",
+                "copyright": {
+                  "license": "U"
+                },
+                "width": 563,
+                "height": 378
+              },
+              "decorative": false
+            },
+            "library": "H5P.Image 1.1",
+            "metadata": {
+              "contentType": "Image",
+              "license": "U",
+              "title": "Unbenannt: Image"
+            },
+            "subContentId": "cd85d9ae-5c69-4558-95c0-ea2cad18b4dc"
+          },
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Absenden",
+          "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+          "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+          "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "e84b580a-b4ba-4b9e-b52b-cfbdc34856ad",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "Wie groß ist dieser Winkel?",
+        "answers": [
+          {
+            "text": "68°",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "70°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "65°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "112°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "78°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "type": {
+            "params": {
+              "contentName": "Bild",
+              "file": {
+                "path": "images/file-5ecd92bddc097.PNG",
+                "mime": "image/png",
+                "copyright": {
+                  "license": "U"
+                },
+                "width": 569,
+                "height": 445
+              },
+              "decorative": false
+            },
+            "library": "H5P.Image 1.1",
+            "metadata": {
+              "contentType": "Image",
+              "license": "U",
+              "title": "Unbenannt: Image"
+            },
+            "subContentId": "aa2d27eb-87d2-418b-900a-4281ea19fa60"
+          },
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Absenden",
+          "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+          "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+          "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "d175ac5b-d3f7-43dc-8f87-ad040ffacf33",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "Wie groß ist dieser Winkel?",
+        "answers": [
+          {
+            "text": "89°",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "91°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "86°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "99°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "type": {
+            "params": {
+              "contentName": "Bild",
+              "file": {
+                "path": "images/file-5ecd929536a2a.PNG",
+                "mime": "image/png",
+                "copyright": {
+                  "license": "U"
+                },
+                "width": 650,
+                "height": 531
+              },
+              "decorative": false
+            },
+            "library": "H5P.Image 1.1",
+            "metadata": {
+              "contentType": "Image",
+              "license": "U",
+              "title": "Unbenannt: Image"
+            },
+            "subContentId": "07db9f71-f465-47db-9ae7-4232b908f886"
+          },
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Absenden",
+          "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+          "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+          "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "9b871a44-aa34-4f8d-8fae-83d395f8a653",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "Wie groß ist dieser Winkel?",
+        "answers": [
+          {
+            "text": "91°",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "93°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "88°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "89°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "101°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "type": {
+            "params": {
+              "contentName": "Bild",
+              "file": {
+                "path": "images/file-5ecd929d8d04d.PNG",
+                "mime": "image/png",
+                "copyright": {
+                  "license": "U"
+                },
+                "width": 639,
+                "height": 609
+              },
+              "decorative": false
+            },
+            "library": "H5P.Image 1.1",
+            "metadata": {
+              "contentType": "Image",
+              "license": "U",
+              "title": "Unbenannt: Image"
+            },
+            "subContentId": "0460150a-ab70-47e9-b37f-c450a690201c"
+          },
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Absenden",
+          "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+          "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+          "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "9028ffce-dd26-4939-9b17-263c4c64c0a8",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "Wie groß ist dieser Winkel?",
+        "answers": [
+          {
+            "text": "76°",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "78°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "73°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "104°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "86°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "type": {
+            "params": {
+              "contentName": "Bild",
+              "file": {
+                "path": "images/file-5ecd92ac68e5d.PNG",
+                "mime": "image/png",
+                "copyright": {
+                  "license": "U"
+                },
+                "width": 591,
+                "height": 553
+              },
+              "decorative": false
+            },
+            "library": "H5P.Image 1.1",
+            "metadata": {
+              "contentType": "Image",
+              "license": "U",
+              "title": "Unbenannt: Image"
+            },
+            "subContentId": "fcedb5e4-341a-41e2-8c13-2ee77a9c8c8e"
+          },
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Absenden",
+          "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+          "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+          "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "8612be64-bcf4-49ce-9759-366ddc40a1d1",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "Wie groß ist dieser Winkel?",
+        "answers": [
+          {
+            "text": "109°",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "111°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "106°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "71°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "119°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "type": {
+            "params": {
+              "contentName": "Bild",
+              "file": {
+                "path": "images/file-5ecd92d0bf4d4.PNG",
+                "mime": "image/png",
+                "copyright": {
+                  "license": "U"
+                },
+                "width": 771,
+                "height": 533
+              },
+              "decorative": false
+            },
+            "library": "H5P.Image 1.1",
+            "metadata": {
+              "contentType": "Image",
+              "license": "U",
+              "title": "Unbenannt: Image"
+            },
+            "subContentId": "9318ce95-f57d-4220-9ad4-5d3c62477348"
+          },
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Absenden",
+          "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+          "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+          "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "42eec3bb-68ca-40ef-8857-cc94d1548a5a",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "Wie groß ist dieser Winkel?",
+        "answers": [
+          {
+            "text": "122°",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "124°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "119°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "58°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "132°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "type": {
+            "params": {
+              "contentName": "Bild",
+              "file": {
+                "path": "images/file-5ecd92e6e4fae.PNG",
+                "mime": "image/png",
+                "copyright": {
+                  "license": "U"
+                },
+                "width": 798,
+                "height": 570
+              },
+              "decorative": false
+            },
+            "library": "H5P.Image 1.1",
+            "metadata": {
+              "contentType": "Image",
+              "license": "U",
+              "title": "Unbenannt: Image"
+            },
+            "subContentId": "734957ce-a7ea-44c5-8c37-4f582587e40c"
+          },
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Absenden",
+          "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+          "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+          "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "edef3814-e493-488e-a0dd-585deaa83a9d",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "Wie groß ist dieser Winkel?",
+        "answers": [
+          {
+            "text": "131°",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "133°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "128°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "49°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "141°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "type": {
+            "params": {
+              "contentName": "Bild",
+              "file": {
+                "path": "images/file-5ecd92f477a98.PNG",
+                "mime": "image/png",
+                "copyright": {
+                  "license": "U"
+                },
+                "width": 838,
+                "height": 531
+              },
+              "decorative": false
+            },
+            "library": "H5P.Image 1.1",
+            "metadata": {
+              "contentType": "Image",
+              "license": "U",
+              "title": "Unbenannt: Image"
+            },
+            "subContentId": "e0628401-3e1f-4f57-83e1-4ac215c59102"
+          },
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Absenden",
+          "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+          "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+          "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "2a10667c-b81d-432e-9347-222b9b422082",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "Wie groß ist dieser Winkel?",
+        "answers": [
+          {
+            "text": "141°",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "143°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "138°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "39°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "151°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "type": {
+            "params": {
+              "contentName": "Bild",
+              "file": {
+                "path": "images/file-5ecd93001e713.PNG",
+                "mime": "image/png",
+                "copyright": {
+                  "license": "U"
+                },
+                "width": 875,
+                "height": 387
+              },
+              "decorative": false
+            },
+            "library": "H5P.Image 1.1",
+            "metadata": {
+              "contentType": "Image",
+              "license": "U",
+              "title": "Unbenannt: Image"
+            },
+            "subContentId": "1d9d5d54-6850-47af-90d5-3cb494045cb4"
+          },
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Absenden",
+          "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+          "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+          "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "f32e9ef6-5bbe-458a-859f-a8e9df9c017f",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "params": {
+        "question": "Wie groß ist dieser Winkel?",
+        "answers": [
+          {
+            "text": "155°",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "157°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "152°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "25°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "165°",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "auto",
+          "singlePoint": false,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": false,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "media": {
+          "type": {
+            "params": {
+              "contentName": "Bild",
+              "file": {
+                "path": "images/file-5ecd930f8c3a5.PNG",
+                "mime": "image/png",
+                "copyright": {
+                  "license": "U"
+                },
+                "width": 938,
+                "height": 376
+              },
+              "decorative": false
+            },
+            "library": "H5P.Image 1.1",
+            "metadata": {
+              "contentType": "Image",
+              "license": "U",
+              "title": "Unbenannt: Image"
+            },
+            "subContentId": "ff662364-b758-4a6b-b69d-316c7bb0938e"
+          },
+          "disableImageZooming": false
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "UI": {
+          "checkAnswerButton": "Überprüfen",
+          "showSolutionButton": "Lösung zeigen",
+          "tryAgainButton": "Wiederholen",
+          "tipsLabel": "Hinweis zeigen",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Hinweis verfügbar",
+          "feedbackAvailable": "Rückmeldung verfügbar",
+          "readFeedback": "Rückmeldung lesen",
+          "wrongAnswer": "Falsche Antwort",
+          "correctAnswer": "Richtige Antwort",
+          "shouldCheck": "Hätte gewählt werden müssen",
+          "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+          "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+          "submitAnswerButton": "Absenden",
+          "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+          "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+          "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+        },
+        "confirmCheck": {
+          "header": "Beenden?",
+          "body": "Bist Du sicher, dass Du beenden möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Beenden"
+        },
+        "confirmRetry": {
+          "header": "Wiederholen?",
+          "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+        }
+      },
+      "subContentId": "9c9ce41a-7403-443f-99c8-a55bd9146af7",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Unbenannt: Multiple Choice"
+      }
+    }
+  ]
+}

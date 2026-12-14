@@ -1,0 +1,1944 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.5335689045936394,
+            "y": 6.993006993006993,
+            "width": 95.40636042402826,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>Europa</strong></span></p>\n\n<p><span style=\"font-size: 29.25px;\">Staaten in den verschiedenen Teilen Europas</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "c35d5448-51b3-456d-88f8-aa696d218c43"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/8mrvhmg7FtQ",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "bb948ecc-0ebd-4bb6-8796-ff99ec324cae",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 24.475524475524477,
+            "width": 70.14134275618375,
+            "height": 64.6853146853147,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f42cb9eb8c3c.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 509,
+                  "height": 238,
+                  "originalImage": {
+                    "path": "images/file-5f42cb93b5fc9.jpg",
+                    "mime": "image/jpeg",
+                    "height": 720,
+                    "width": 1280
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "8e76f9df-6763-41b0-86ce-6a6d3659e905",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Länder Südeuropas</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "4e32a07d-9104-4fd1-8f5c-c87f949a473b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 74.20494699646643,
+            "y": 24.475524475524477,
+            "width": 24.02826855123675,
+            "height": 64.6853146853147,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt Land 1?",
+                    "answers": [
+                      "Portugal",
+                      "Spanien",
+                      "Italien",
+                      "San Marino"
+                    ],
+                    "subContentId": "891e1da0-e531-4bbb-8301-01e201d37756"
+                  },
+                  {
+                    "question": "Wie heißt Land 2?",
+                    "answers": [
+                      "Spanien",
+                      "Italien",
+                      "San Marino",
+                      "Vatikan"
+                    ],
+                    "subContentId": "df7c5e82-dd14-4982-89a1-edf43b6c91b5"
+                  },
+                  {
+                    "question": "Wie heißt Land 3?",
+                    "answers": [
+                      "Italien",
+                      "San Marino",
+                      "Vatikan",
+                      "Griechenland"
+                    ],
+                    "subContentId": "c222a9eb-0a55-4a27-8d2b-961f66812f9a"
+                  },
+                  {
+                    "question": "Wie heißt Land 4?",
+                    "answers": [
+                      "San Marino",
+                      "Vatikan",
+                      "Griechenland",
+                      "Türkei"
+                    ],
+                    "subContentId": "2dd9852b-f3d6-4586-941d-0049e08b680c"
+                  },
+                  {
+                    "question": "Wie heißt Land 5?",
+                    "answers": [
+                      "Vatikan",
+                      "Griechenland",
+                      "Türkei",
+                      "Zypern"
+                    ],
+                    "subContentId": "75efc627-e088-46e6-91bc-76b17ff28300"
+                  },
+                  {
+                    "question": "Wie heißt Land 6?",
+                    "answers": [
+                      "Griechenland",
+                      "Türkei",
+                      "Zypern",
+                      "Malta"
+                    ],
+                    "subContentId": "af4f552d-f2a5-496c-8708-87447a4d3882"
+                  },
+                  {
+                    "question": "Wie heißt Land 7?",
+                    "answers": [
+                      "Türkei",
+                      "Zypern",
+                      "Malta",
+                      "Portugal"
+                    ],
+                    "subContentId": "77bb7691-ee15-49e5-92ba-3f7564d5f209"
+                  },
+                  {
+                    "question": "Wie heißt Land 8?",
+                    "answers": [
+                      "Zypern",
+                      "Malta",
+                      "Portugal",
+                      "Spanien"
+                    ],
+                    "subContentId": "9f30bf99-3223-47cf-a185-0c83ea690ccd"
+                  },
+                  {
+                    "question": "Wie heißt Land 9?",
+                    "answers": [
+                      "Malta",
+                      "Portugal",
+                      "Spanien",
+                      "Italien"
+                    ],
+                    "subContentId": "6547ff42-44d4-4b31-9a63-b9576963845c"
+                  }
+                ]
+              },
+              "subContentId": "2ef39c50-4c42-4d55-ae14-fb50ebc1f03b",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Staaten Südeuropas"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 65.27826855123675,
+            "y": 0,
+            "width": 34.45229681978798,
+            "height": 8.391608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:left;\"><span style=\"font-size:0.5em;\"><span><span><span><span>Bildquelle: TUBS / CC BY-SA (https://creativecommons.org/licenses/by-sa/3.0) </span></span></span></span></span></p>\n"
+              },
+              "subContentId": "d26a72ec-f758-44bc-bdf4-90ec9c01abe3",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 13.986013986013987,
+            "width": 42.40282685512367,
+            "height": 83.56643356643357,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f42d2d2116cf.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 509,
+                  "height": 508,
+                  "originalImage": {
+                    "path": "images/file-5f42d2c2aecf5.jpg",
+                    "mime": "image/jpeg",
+                    "height": 720,
+                    "width": 1280
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "8e76f9df-6763-41b0-86ce-6a6d3659e905",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Länder Westeuropas</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "4e32a07d-9104-4fd1-8f5c-c87f949a473b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 47.70318021201413,
+            "y": 13.986013986013987,
+            "width": 49.46996466431095,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt Land 1?",
+                    "answers": [
+                      "Großbritannien",
+                      "Irland",
+                      "Frankreich",
+                      "Andorra"
+                    ],
+                    "subContentId": "9658323e-76ea-484e-8d4e-78311c4fda07"
+                  },
+                  {
+                    "question": "Wie heißt Land 2?",
+                    "answers": [
+                      "Irland",
+                      "Frankreich",
+                      "Andorra",
+                      "Belgien"
+                    ],
+                    "subContentId": "aefed0cd-27ca-40f8-9d77-03be25787355"
+                  },
+                  {
+                    "question": "Wie heißt Land 3?",
+                    "answers": [
+                      "Frankreich",
+                      "Andorra",
+                      "Belgien",
+                      "Niederlande"
+                    ],
+                    "subContentId": "48fedc9c-cc18-43df-90ce-f91d4ed20a31"
+                  },
+                  {
+                    "question": "Wie heißt Land 4?",
+                    "answers": [
+                      "Andorra",
+                      "Belgien",
+                      "Niederlande",
+                      "Luxemburg"
+                    ],
+                    "subContentId": "1593f581-4ade-4a74-88b4-818268a2d64f"
+                  },
+                  {
+                    "question": "Wie heißt Land 5?",
+                    "answers": [
+                      "Belgien",
+                      "Niederlande",
+                      "Luxemburg",
+                      "Großbritannien"
+                    ],
+                    "subContentId": "071f3c3e-bda2-4182-bd2b-86c4f92caeda"
+                  },
+                  {
+                    "question": "Wie heißt Land 6?",
+                    "answers": [
+                      "Niederlande",
+                      "Luxemburg",
+                      "Großbritannien",
+                      "Irland"
+                    ],
+                    "subContentId": "6dc8b5fb-00d3-40f0-9b22-ba997f43d831"
+                  },
+                  {
+                    "question": "Wie heißt Land 7?",
+                    "answers": [
+                      "Luxemburg",
+                      "Großbritannien",
+                      "Irland",
+                      "Frankreich"
+                    ],
+                    "subContentId": "ef5cde58-f6f8-45e0-9d48-eade060e5d3f"
+                  }
+                ]
+              },
+              "subContentId": "2ef39c50-4c42-4d55-ae14-fb50ebc1f03b",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Staaten Westeuropas"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 65.27826855123675,
+            "y": 0,
+            "width": 34.45229681978798,
+            "height": 8.741258741258742,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:left;\"><span style=\"font-size:0.5em;\"><span><span><span><span>Bildquelle: TUBS / CC BY-SA (https://creativecommons.org/licenses/by-sa/3.0) </span></span></span></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "deb13547-d895-4024-8e25-d547721bfc92"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 13.986013986013987,
+            "width": 49.50252245730715,
+            "height": 83.56643356643357,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f42d8b8d053b.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 509,
+                  "height": 435,
+                  "originalImage": {
+                    "path": "images/file-5f42d8a7e1e5c.jpg",
+                    "mime": "image/jpeg",
+                    "height": 720,
+                    "width": 1280
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "8e76f9df-6763-41b0-86ce-6a6d3659e905",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Länder Nordeuropas</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "4e32a07d-9104-4fd1-8f5c-c87f949a473b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 53.003533568904594,
+            "y": 13.986013986013987,
+            "width": 44.169611307420496,
+            "height": 84.26573426573427,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt Land 1?",
+                    "answers": [
+                      "Island",
+                      "Norwegen",
+                      "Schweden",
+                      "Finnland"
+                    ],
+                    "subContentId": "3ca5e1e7-7149-4782-8b31-d5a63d9c1142"
+                  },
+                  {
+                    "question": "Wie heißt Land 2?",
+                    "answers": [
+                      "Norwegen",
+                      "Schweden",
+                      "Finnland",
+                      "Dänemark"
+                    ],
+                    "subContentId": "492da33d-71ed-42ae-98c9-bb20f1a08c7c"
+                  },
+                  {
+                    "question": "Wie heißt Land 3?",
+                    "answers": [
+                      "Schweden",
+                      "Finnland",
+                      "Dänemark",
+                      "Island"
+                    ],
+                    "subContentId": "452a27b0-0b55-4781-8817-fe7617d620d4"
+                  },
+                  {
+                    "question": "Wie heißt Land 4?",
+                    "answers": [
+                      "Finnland",
+                      "Dänemark",
+                      "Island",
+                      "Norwegen"
+                    ],
+                    "subContentId": "95a2e9de-1f77-42d3-b23b-ebec29bdbf9e"
+                  },
+                  {
+                    "question": "Wie heißt Land 5?",
+                    "answers": [
+                      "Dänemark",
+                      "Island",
+                      "Norwegen",
+                      "Schweden"
+                    ],
+                    "subContentId": "9bad7713-ce98-4c35-94e5-f09bf5214b6f"
+                  }
+                ]
+              },
+              "subContentId": "2ef39c50-4c42-4d55-ae14-fb50ebc1f03b",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Staaten Nordeuropas"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 65.27826855123675,
+            "y": 0,
+            "width": 34.45229681978798,
+            "height": 8.741258741258742,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:left;\"><span style=\"font-size:0.5em;\"><span><span><span><span>Bildquelle: TUBS / CC BY-SA (https://creativecommons.org/licenses/by-sa/3.0) </span></span></span></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "deb13547-d895-4024-8e25-d547721bfc92"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 13.10751748251748,
+            "width": 37.102473498233216,
+            "height": 84.61538461538461,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f42d685e3751.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 506,
+                  "height": 583,
+                  "originalImage": {
+                    "path": "images/file-5f42d6707cc4e.jpg",
+                    "mime": "image/jpeg",
+                    "height": 720,
+                    "width": 1280
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "8e76f9df-6763-41b0-86ce-6a6d3659e905",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Länder Osteuropas</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "4e32a07d-9104-4fd1-8f5c-c87f949a473b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 40.63604240282685,
+            "y": 13.986013986013987,
+            "width": 37.102473498233216,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt Land 1?",
+                    "answers": [
+                      "Russland",
+                      "Moldawien",
+                      "Ukraine",
+                      "Weißrussland"
+                    ],
+                    "subContentId": "a1e78abf-ae03-463c-9d48-db9d3fa68dd7"
+                  },
+                  {
+                    "question": "Wie heißt Land 2?",
+                    "answers": [
+                      "Moldawien",
+                      "Ukraine",
+                      "Weißrussland",
+                      "Litauen"
+                    ],
+                    "subContentId": "234ea9f7-3c6d-47f1-9d5c-34cce32f2a74"
+                  },
+                  {
+                    "question": "Wie heißt Land 3?",
+                    "answers": [
+                      "Ukraine",
+                      "Weißrussland",
+                      "Litauen",
+                      "Lettland"
+                    ],
+                    "subContentId": "bc6ae5f2-0d9b-453a-b49f-ef9603c7d33b"
+                  },
+                  {
+                    "question": "Wie heißt Land 4?",
+                    "answers": [
+                      "Weißrussland",
+                      "Litauen",
+                      "Lettland",
+                      "Estland"
+                    ],
+                    "subContentId": "f9956b8a-a6c8-4aa6-839c-58343dcab371"
+                  },
+                  {
+                    "question": "Wie heißt Land 5?",
+                    "answers": [
+                      "Litauen",
+                      "Lettland",
+                      "Estland",
+                      "Russland"
+                    ],
+                    "subContentId": "f53a11f8-50e1-4616-bc25-a344141325f1"
+                  },
+                  {
+                    "question": "Wie heißt Land 6?",
+                    "answers": [
+                      "Lettland",
+                      "Estland",
+                      "Russland",
+                      "Moldawien"
+                    ],
+                    "subContentId": "83e91db2-b140-4947-8e94-11dd0cf5e45a"
+                  },
+                  {
+                    "question": "Wie heißt Land 7?",
+                    "answers": [
+                      "Estland",
+                      "Russland",
+                      "Moldawien",
+                      "Ukraine"
+                    ],
+                    "subContentId": "24b22af8-5a72-4918-b487-f248fd258778"
+                  }
+                ]
+              },
+              "subContentId": "2ef39c50-4c42-4d55-ae14-fb50ebc1f03b",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Staaten Osteuropas"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 65.27826855123675,
+            "y": 0,
+            "width": 34.45229681978798,
+            "height": 8.741258741258742,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:left;\"><span style=\"font-size:0.5em;\"><span><span><span><span>Bildquelle: TUBS / CC BY-SA (https://creativecommons.org/licenses/by-sa/3.0) </span></span></span></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "deb13547-d895-4024-8e25-d547721bfc92"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 13.986013986013987,
+            "width": 51.303278750487074,
+            "height": 84.61538461538461,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f42d8880eae7.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 509,
+                  "height": 425,
+                  "originalImage": {
+                    "path": "images/file-5f42d87a395cf.jpg",
+                    "mime": "image/jpeg",
+                    "height": 720,
+                    "width": 1280
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "8e76f9df-6763-41b0-86ce-6a6d3659e905",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Länder Südosteuropas</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "4e32a07d-9104-4fd1-8f5c-c87f949a473b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 56.53710247349823,
+            "y": 13.986013986013987,
+            "width": 37.102473498233216,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt Land 1?",
+                    "answers": [
+                      "Slowenien",
+                      "Kroatien",
+                      "Bosnien Herzegowina",
+                      "Montenegro"
+                    ],
+                    "subContentId": "b77ba258-33b2-46bd-bbe7-e5b817bdda19"
+                  },
+                  {
+                    "question": "Wie heißt Land 2?",
+                    "answers": [
+                      "Kroatien",
+                      "Bosnien Herzegowina",
+                      "Montenegro",
+                      "Albanien"
+                    ],
+                    "subContentId": "c110b484-4f46-4c6e-a468-f899180c9824"
+                  },
+                  {
+                    "question": "Wie heißt Land 3?",
+                    "answers": [
+                      "Bosnien Herzegowina",
+                      "Montenegro",
+                      "Albanien",
+                      "Kosovo"
+                    ],
+                    "subContentId": "f9fc2ed4-1015-4cac-ad00-ac1c02f7194b"
+                  },
+                  {
+                    "question": "Wie heißt Land 4?",
+                    "answers": [
+                      "Montenegro",
+                      "Albanien",
+                      "Kosovo",
+                      "Serbien"
+                    ],
+                    "subContentId": "bac57bcd-6c34-4dad-99e2-a0a1553c5009"
+                  },
+                  {
+                    "question": "Wie heißt Land 5?",
+                    "answers": [
+                      "Albanien",
+                      "Kosovo",
+                      "Serbien",
+                      "Bulgarien"
+                    ],
+                    "subContentId": "2de78cef-d030-4ac4-a71e-acd6b3f2bc6d"
+                  },
+                  {
+                    "question": "Wie heißt Land 6?",
+                    "answers": [
+                      "Nordmazedonien",
+                      "Serbien",
+                      "Bulgarien",
+                      "Rumänien"
+                    ],
+                    "subContentId": "085a4f36-4257-4b75-a567-e03482f1c73f"
+                  },
+                  {
+                    "question": "Wie heißt Land 7?",
+                    "answers": [
+                      "Kosovo",
+                      "Bulgarien",
+                      "Rumänien",
+                      "Slowenien"
+                    ],
+                    "subContentId": "f3de0563-6a14-4806-a1ca-7da5f24ec974"
+                  },
+                  {
+                    "question": "Wie heißt Land 8?",
+                    "answers": [
+                      "Serbien",
+                      "Rumänien",
+                      "Slowenien",
+                      "Kroatien"
+                    ],
+                    "subContentId": "b5408f8b-7316-4c66-b4f0-670a8b2aa4dc"
+                  },
+                  {
+                    "question": "Wie heißt Land 9?",
+                    "answers": [
+                      "Bulgarien",
+                      "Slowenien",
+                      "Kroatien",
+                      "Bosnien Herzegowina"
+                    ],
+                    "subContentId": "b7a16a26-ad10-42ea-a487-b4d976313eaa"
+                  },
+                  {
+                    "question": "Wie heißt Land 10?",
+                    "answers": [
+                      "Rumänien",
+                      "Slowenien",
+                      "Kroatien",
+                      "Bosnien Herzegowina"
+                    ],
+                    "subContentId": "7bc4018b-8150-4c9a-8233-cd0af3270b40"
+                  }
+                ]
+              },
+              "subContentId": "2ef39c50-4c42-4d55-ae14-fb50ebc1f03b",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Staaten Südosteuropas"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 65.27826855123675,
+            "y": 0,
+            "width": 34.45229681978798,
+            "height": 8.741258741258742,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:left;\"><span style=\"font-size:0.5em;\"><span><span><span><span>Bildquelle: TUBS / CC BY-SA (https://creativecommons.org/licenses/by-sa/3.0) </span></span></span></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "deb13547-d895-4024-8e25-d547721bfc92"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 13.986013986013987,
+            "width": 55.19973030115696,
+            "height": 84.61538461538461,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f42da0265b74.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 509,
+                  "height": 395,
+                  "originalImage": {
+                    "path": "images/file-5f42d9f3e5bc0.jpg",
+                    "mime": "image/jpeg",
+                    "height": 720,
+                    "width": 1280
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "8e76f9df-6763-41b0-86ce-6a6d3659e905",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Länder Mitteleuropas</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "4e32a07d-9104-4fd1-8f5c-c87f949a473b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 60.07067137809187,
+            "y": 13.986013986013987,
+            "width": 37.102473498233216,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt Land 1?",
+                    "answers": [
+                      "Deutschland",
+                      "Schweiz",
+                      "Lichtenstein",
+                      "Österreich"
+                    ],
+                    "subContentId": "23c4391c-0788-4e14-a153-a951ec21c37d"
+                  },
+                  {
+                    "question": "Wie heißt Land 2?",
+                    "answers": [
+                      "Schweiz",
+                      "Lichtenstein",
+                      "Österreich",
+                      "Tschechien"
+                    ],
+                    "subContentId": "c669ea50-9a6c-454f-aac8-4af35a4fea61"
+                  },
+                  {
+                    "question": "Wie heißt Land 3?",
+                    "answers": [
+                      "Lichtenstein",
+                      "Österreich",
+                      "Tschechien",
+                      "Polen"
+                    ],
+                    "subContentId": "2a0eac22-b162-4c09-ab9b-17b7079711bb"
+                  },
+                  {
+                    "question": "Wie heißt Land 4?",
+                    "answers": [
+                      "Österreich",
+                      "Tschechien",
+                      "Polen",
+                      "Slowakei"
+                    ],
+                    "subContentId": "c890d653-aa85-469e-b955-8f237e3cc4a6"
+                  },
+                  {
+                    "question": "Wie heißt Land 5?",
+                    "answers": [
+                      "Tschechien",
+                      "Polen",
+                      "Slowakei",
+                      "Ungarn"
+                    ],
+                    "subContentId": "70988cf5-db15-4a4a-a388-d3f12a30ae3e"
+                  },
+                  {
+                    "question": "Wie heißt Land 6?",
+                    "answers": [
+                      "Polen",
+                      "Slowakei",
+                      "Ungarn",
+                      "Deutschland"
+                    ],
+                    "subContentId": "bbebab1a-5714-4067-b2a6-d19044a6a74a"
+                  },
+                  {
+                    "question": "Wie heißt Land 7?",
+                    "answers": [
+                      "Slowakei",
+                      "Ungarn",
+                      "Deutschland",
+                      "Schweiz"
+                    ],
+                    "subContentId": "14b596b5-58a9-41c5-ab7e-bf279cbf25e1"
+                  },
+                  {
+                    "question": "Wie heißt Land 8?",
+                    "answers": [
+                      "Ungarn",
+                      "Deutschland",
+                      "Schweiz",
+                      "Lichtenstein"
+                    ],
+                    "subContentId": "447f02db-192e-41ce-a488-5c9a39fa8a49"
+                  }
+                ]
+              },
+              "subContentId": "2ef39c50-4c42-4d55-ae14-fb50ebc1f03b",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Staaten Mitteleuropas"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 65.27826855123675,
+            "y": 0,
+            "width": 34.45229681978798,
+            "height": 8.741258741258742,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:left;\"><span style=\"font-size:0.5em;\"><span><span><span><span>Bildquelle: TUBS / CC BY-SA (https://creativecommons.org/licenses/by-sa/3.0) </span></span></span></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "deb13547-d895-4024-8e25-d547721bfc92"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 44.169611307420496,
+            "height": 94.40559440559441,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Hauptstädte in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Albanien *Tirana*\nBelgien *Brüssel*\nBosnien und Herzegowina *Sarajevo*\nBulgarien *Sofia*\nDänemark *Kopenhagen*\nDeutschland *Berlin*\nEstland *Tallinn*",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "subContentId": "fbc7e8c2-2276-4f10-b3a1-b43f66385d5b",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Drag Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.090989399293285,
+            "y": 3.5052447552447554,
+            "width": 44.169611307420496,
+            "height": 94.40559440559441,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Hauptstädte in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Finnland *Helsinki*\nFrankreich *Paris*\nGriechenland *Athen*\nIrland *Dublin*\nIsland *Reykjavík*\nItalien *Rom*\nKasachstan *Astana*",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Drag Text"
+              },
+              "subContentId": "a58bf3a0-f57c-4eae-94fe-2ddf8f2711f1"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 44.169611307420496,
+            "height": 94.40559440559441,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Hauptstädte in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Kosovo *Priština*\nKroatien *Zagreb*\nLettland *Riga*\nLiechtenstein *Vaduz*\nLitauen *Vilnius*\nLuxemburg *Luxemburg*\nMalta *Valletta*",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "subContentId": "fbc7e8c2-2276-4f10-b3a1-b43f66385d5b",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Drag Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.236749116607776,
+            "y": 3.4965034965034967,
+            "width": 44.169611307420496,
+            "height": 94.40559440559441,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Hauptstädte in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Nordmazedonien *Skopje*\nMoldawien *Chișinău*\nMontenegro *Podgorica*\nNiederlande *Amsterdam*\nNorwegen *Oslo*\nÖsterreich *Wien*\nPolen *Warschau*",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Drag Text"
+              },
+              "subContentId": "a58bf3a0-f57c-4eae-94fe-2ddf8f2711f1"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 45.936395759717314,
+            "height": 94.40559440559441,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Hauptstädte in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Portugal *Lissabon*\nRumänien *Bukarest*\nRussland *Moskau*\nSchweden *Stockholm*\nSchweiz *Bern*\nSerbien *Belgrad*\nSlowakei *Bratislava*\nSlowenien *Ljubljana*",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "subContentId": "fbc7e8c2-2276-4f10-b3a1-b43f66385d5b",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Drag Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.236749116607776,
+            "y": 3.4965034965034967,
+            "width": 44.169611307420496,
+            "height": 94.40559440559441,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Hauptstädte in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Spanien *Madrid*\nTürkei *Ankara*\nTschechien *Prag*\nUkraine *Kiew*\nUngarn *Budapest*\nGroßbritannien *London*\nWeißrussland *Minsk*\nZypern *Nikosia*",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Drag Text"
+              },
+              "subContentId": "a58bf3a0-f57c-4eae-94fe-2ddf8f2711f1"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

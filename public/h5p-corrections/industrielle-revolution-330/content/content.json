@@ -1,0 +1,1279 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.5203180212014136,
+            "y": 7.019230769230769,
+            "width": 93.63957597173145,
+            "height": 91.60839160839161,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:2.25em;\">Die industrielle Revolution</span></strong></p>\n\n<p><span style=\"font-size: 29.25px;\">Erklärvideo und Übungen</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "ff1a0c35-d975-4ae6-96e9-b8b9257bc854"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Wichtige Begriffe, die im Video vorkommen</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "48534298-b7c7-4812-8287-5a8353a0f44b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.742986798679868,
+            "y": 16.948529411764703,
+            "width": 97.35973597359737,
+            "height": 83.00653594771242,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Kennst du alle Begriffe? Ziehe die Wörter in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "*Wirkungsgrad* - Prozentsatz der Energie, der in Bewegung umgesetzt wird\n*Hammerwerk* - Teil einer Schmiede\n*Zylinder* - röhrenförmiges, hohles Teil einer Dampfmaschine \n*Kolben* - sich bewegender Teil in einem Zylinder\n*Pleuelstange* - Stange, die die Bewegung eines Kolbens auf das Schwungrad überträgt\n*Windstille* - kein Wind weht\n*Spinnmaschine* - Maschine, mit der ein Faden hergestellt wird",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Begriffe"
+              },
+              "subContentId": "9413def2-9f7a-4dc5-a071-176229f9be72"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/aKe1F1GC-hY",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "8ea54da3-7b75-4ad1-8d20-74841e28be69",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 20.97902097902098,
+            "width": 93.63957597173145,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Früher verwendeten die Menschen die Kraft von Wasser und ..., um Maschinen anzutreiben",
+                    "answers": [
+                      "Wind",
+                      "Sonne",
+                      "Metall"
+                    ],
+                    "subContentId": "139bf8fa-e940-4988-a967-9e450dd93bac"
+                  },
+                  {
+                    "question": "<p>Wer baute 1712 eine der ersten praktisch eingesetzten Dampfmaschinen zum Abpumpen von Wasser?</p>\n",
+                    "answers": [
+                      "<p>Thomas Newcomen</p>\n",
+                      "<p>James Watt</p>\n",
+                      "<p>George Stephenson</p>\n"
+                    ],
+                    "subContentId": "f11e4e3e-7326-4450-8582-1a175f996985"
+                  },
+                  {
+                    "question": "James ... verbesserte die Dampfmaschine und erreichte einen Wirkungsgrad von 3 %.",
+                    "answers": [
+                      "Watt",
+                      "Joule",
+                      "Kelvin"
+                    ],
+                    "subContentId": "886bc6c8-7dc6-4b52-a49d-0aa66eec8a4d"
+                  },
+                  {
+                    "question": "Bei einer Dampfmaschine strömt heißer Dampf mit großem ... in einen Zylinder.",
+                    "answers": [
+                      "Druck",
+                      "Knall",
+                      "Sauerstoffgehalt"
+                    ],
+                    "subContentId": "8e89ae12-ce05-4d5b-aba2-bcfbae61237d"
+                  },
+                  {
+                    "question": "Der Kolben treibt über eine ... ein Schwungrad an",
+                    "answers": [
+                      "Pleuelstange",
+                      "Dampfstange",
+                      "Kolbenstange"
+                    ],
+                    "subContentId": "32181597-a5e3-4b3e-b921-f784896995d7"
+                  },
+                  {
+                    "question": "Die ersten Fabriken entstanden in ...",
+                    "answers": [
+                      "Großbritannien",
+                      "Spanien",
+                      "Italien"
+                    ],
+                    "subContentId": "3f2e851d-22db-4e17-bdfb-27c946ee0433"
+                  },
+                  {
+                    "question": "<p>Welche Maschinen wurden in frühen Textilfabriken unter anderem mit Wasserkraft und später auch mit Dampf betrieben?</p>\n",
+                    "answers": [
+                      "<p>Spinnmaschinen und Webstühle</p>\n",
+                      "<p>Autos und Lastwagen</p>\n",
+                      "<p>Computer und Drucker</p>\n"
+                    ],
+                    "subContentId": "6905dded-8ec9-42d2-88d6-cdf9d00c490e"
+                  },
+                  {
+                    "question": "Die großen Mengen benötigter Baumwolle wurden vor allem aus der Kolonie ... eingeführt.",
+                    "answers": [
+                      "Indien",
+                      "Brasilien",
+                      "China"
+                    ],
+                    "subContentId": "75494c73-bd72-44d2-8bb9-0784aec6156d"
+                  },
+                  {
+                    "question": "Dampfmaschine wurden mit ... oder Kohle betrieben.",
+                    "answers": [
+                      "Holz",
+                      "Erdgas",
+                      "Erdöl"
+                    ],
+                    "subContentId": "c7170029-1184-410e-b51f-8dd4b27c0f73"
+                  },
+                  {
+                    "question": "Der ... ist eine Kombination von Segelschiff und Dampfschiff.",
+                    "answers": [
+                      "Dampfsegler",
+                      "Segeldampfer",
+                      "Radsegler"
+                    ],
+                    "subContentId": "5984d017-bf8b-40d0-8a7c-c0f7ee18f7a8"
+                  },
+                  {
+                    "question": "<p>Worauf fuhren Dampflokomotiven im Eisenbahnverkehr?</p>\n",
+                    "answers": [
+                      "<p>Auf Schienen</p>\n",
+                      "<p>Auf Flüssen</p>\n",
+                      "<p>Auf Startbahnen</p>\n"
+                    ],
+                    "subContentId": "6e13f456-a7b3-44ef-aa02-5b63cf3ec7f6"
+                  },
+                  {
+                    "question": "Manche Menschen hatten zu Beginn Angst vor der ... von Lokomotiven",
+                    "answers": [
+                      "Geschwindigkeit",
+                      "Energie",
+                      "Hitze"
+                    ],
+                    "subContentId": "6f1f9895-7309-47a7-a3e3-b6ad96cbf516"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "f3649fdd-6c3a-44eb-8a48-fc880298a131"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Beantworte folgende Fragen zum Video!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "b99b0a1d-0d26-4476-a66f-5ceaaaa3ee24"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 1.7594884488448845,
+            "y": 7.026143790849673,
+            "width": 96.69966996699671,
+            "height": 7.8431372549019605,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Vor- und Nachteil der Industrialisierung</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "f6a83148-4ed3-4b34-b61e-856c2f33d8e0"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.6295379537953796,
+            "y": 16.33977533302774,
+            "width": 98.34983498349835,
+            "height": 83.66013071895425,
+            "action": {
+              "library": "H5P.DragQuestion 1.14",
+              "params": {
+                "scoreShow": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "scoreExplanation": "Richtige Antworten geben +1 Punkte. Bei falschen Antworten gibt es -1 Punkt. Die kleinstmögliche Punktzahl ist 0.",
+                "question": {
+                  "settings": {
+                    "size": {
+                      "width": 1300,
+                      "height": 400
+                    }
+                  },
+                  "task": {
+                    "elements": [
+                      {
+                        "x": 47.945205479452056,
+                        "y": 7.434944237918216,
+                        "width": 16.823302226027398,
+                        "height": 1.9831195776255708,
+                        "dropZones": [
+                          "0",
+                          "1"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong>Umweltverschmutzung</strong></p>\n"
+                          },
+                          "subContentId": "55dbe286-7ad0-4e65-b606-20436dab89fa",
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          }
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 47.945205479452056,
+                        "y": 22.304832713754646,
+                        "width": 16.823302226027398,
+                        "height": 1.9831195776255708,
+                        "dropZones": [
+                          "0",
+                          "1"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong>Produktion von großen Mengen</strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "ddbd2415-690d-4a68-a8a9-bea38b7dbc9a"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 47.945205479452056,
+                        "y": 37.17472118959108,
+                        "width": 16.823302226027398,
+                        "height": 1.9831195776255708,
+                        "dropZones": [
+                          "0",
+                          "1"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong>Transport durch Eisenbahn</strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "b5c68df9-4c85-4572-8272-c5d5b02d727f"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 47.945205479452056,
+                        "y": 52.04460966542751,
+                        "width": 16.823302226027398,
+                        "height": 1.9831195776255708,
+                        "dropZones": [
+                          "0",
+                          "1"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong>schlechte Arbeitsbedingungen</strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "651be690-be05-4db1-a9d9-5ee0aaa157cc"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 47.945205479452056,
+                        "y": 66.91449814126395,
+                        "width": 16.823302226027398,
+                        "height": 1.9831195776255708,
+                        "dropZones": [
+                          "0",
+                          "1"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong>Vereinfachung durch Maschinen</strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "1ab5a0ba-cd67-40db-a3c7-7c3d6ea9d471"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 47.945205479452056,
+                        "y": 81.78438661710037,
+                        "width": 16.823302226027398,
+                        "height": 1.9831195776255708,
+                        "dropZones": [
+                          "0",
+                          "1"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong>schnelle und billige Produktion</strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "beaaa7b6-c766-4e60-b916-2dce366320a9"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 70.77625570776256,
+                        "y": 7.434944237918216,
+                        "width": 16.823302226027398,
+                        "height": 1.9831195776255708,
+                        "dropZones": [
+                          "0",
+                          "1"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong>Abgase und Luftverschmutzung</strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "408de720-ed44-46f5-8614-cc266d9b62f3"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 70.77625570776256,
+                        "y": 22.304832713754646,
+                        "width": 16.823302226027398,
+                        "height": 1.9831195776255708,
+                        "dropZones": [
+                          "0",
+                          "1"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong>Kinderarbeit in Fabriken</strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "49250ce3-0457-4de6-8cd8-1a591e8d02be"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 70.77625744963346,
+                        "y": 37.17008645511747,
+                        "width": 16.823302226027398,
+                        "height": 2.910630993150685,
+                        "dropZones": [
+                          "0",
+                          "1"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong>harte Arbeiten werden durch Maschinen übernommen</strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "2eeb9e13-aef1-40df-8416-3e53f0224e8f"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      }
+                    ],
+                    "dropZones": [
+                      {
+                        "x": 1.1415525114155252,
+                        "y": 7.434018989350527,
+                        "width": 17.622716894977167,
+                        "height": 22.26027397260274,
+                        "correctElements": [
+                          "1",
+                          "2",
+                          "4",
+                          "8",
+                          "5"
+                        ],
+                        "showLabel": true,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": false,
+                        "autoAlign": true,
+                        "label": "<div><strong>Vorteile der Industrialisierung</strong></div>\n"
+                      },
+                      {
+                        "x": 23.972602739726028,
+                        "y": 7.434944237918216,
+                        "width": 17.622716894977167,
+                        "height": 22.26027397260274,
+                        "correctElements": [
+                          "0",
+                          "3",
+                          "6",
+                          "7"
+                        ],
+                        "showLabel": true,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": false,
+                        "autoAlign": true,
+                        "label": "<div><strong>Nachteile der Industrialisierung</strong></div>\n"
+                      }
+                    ]
+                  }
+                },
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableCheckButton": true,
+                  "singlePoint": false,
+                  "applyPenalties": true,
+                  "enableScoreExplanation": true,
+                  "dropZoneHighlighting": "dragging",
+                  "autoAlignSpacing": 2,
+                  "enableFullScreen": false,
+                  "showScorePoints": true,
+                  "showTitle": true
+                },
+                "grabbablePrefix": "Ziehbares Element {num} von {total}.",
+                "grabbableSuffix": "Abgelegt in Ablagezone {num}.",
+                "dropzonePrefix": "Ablagezone {num} von {total}.",
+                "noDropzone": "Keine Ablagezone.",
+                "tipLabel": "Hinweis zeigen",
+                "tipAvailable": "Hinweis verfügbar",
+                "correctAnswer": "Richtige Antwort",
+                "wrongAnswer": "Falsche Antwort",
+                "feedbackHeader": "Rückmeldung",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "scoreExplanationButtonLabel": "Zeige Erklärung der Punktevergabe",
+                "localize": {
+                  "fullscreen": "Vollbild",
+                  "exitFullscreen": "Vollbild beenden"
+                },
+                "submit": "Übermitteln",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "09c835aa-3ca6-4bbf-9ae8-d8e74e0031c0",
+              "metadata": {
+                "contentType": "Drag and Drop",
+                "license": "U",
+                "title": "Ordne die Stichworte richtig zu!"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 1.7594884488448845,
+            "y": 7.026143790849673,
+            "width": 96.69966996699671,
+            "height": 7.8431372549019605,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size: 19.5px;\">Aufbau der Dampfmaschine</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "f6a83148-4ed3-4b34-b61e-856c2f33d8e0"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.6501650165016504,
+            "y": 16.33977533302774,
+            "width": 97.35973597359737,
+            "height": 83.66013071895425,
+            "action": {
+              "library": "H5P.DragQuestion 1.14",
+              "params": {
+                "scoreShow": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "scoreExplanation": "Richtige Antworten geben +1 Punkte. Bei falschen Antworten gibt es -1 Punkt. Die kleinstmögliche Punktzahl ist 0.",
+                "question": {
+                  "settings": {
+                    "size": {
+                      "width": 1000,
+                      "height": 310
+                    },
+                    "background": {
+                      "path": "images/background-5f9f053d69bee.jpg",
+                      "mime": "image/jpeg",
+                      "copyright": {
+                        "license": "U"
+                      },
+                      "width": 1000,
+                      "height": 310
+                    }
+                  },
+                  "task": {
+                    "elements": [
+                      {
+                        "x": 82.19178082191782,
+                        "y": 3.690036900369004,
+                        "width": 9.902283105022832,
+                        "height": 1.3406392694063929,
+                        "dropZones": [
+                          "4",
+                          "0",
+                          "1",
+                          "2",
+                          "3"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong>Pleuelstange</strong></p>\n"
+                          },
+                          "subContentId": "11de4814-77b5-48ec-b757-69651d6a38c0",
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          }
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 82.19178082191782,
+                        "y": 18.45018450184502,
+                        "width": 9.902283105022832,
+                        "height": 1.3406392694063929,
+                        "dropZones": [
+                          "4",
+                          "0",
+                          "1",
+                          "2",
+                          "3"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong>Schwungrad</strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "abc6378c-2bd8-4e79-9f64-6b28192de524"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 82.19178082191782,
+                        "y": 33.210332103321036,
+                        "width": 9.902283105022832,
+                        "height": 1.3406392694063929,
+                        "dropZones": [
+                          "4",
+                          "0",
+                          "1",
+                          "2",
+                          "3"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong>Kolben</strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "0ed4f0d0-c584-4cdc-a6f7-ee241c624dae"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 82.19178082191782,
+                        "y": 47.97047970479705,
+                        "width": 9.902283105022832,
+                        "height": 1.3406392694063929,
+                        "dropZones": [
+                          "4",
+                          "0",
+                          "1",
+                          "2",
+                          "3"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong>Zylinder</strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "c9a7e828-35c6-4f00-b2aa-91d0136a8d6e"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 82.19178082191782,
+                        "y": 62.730627306273064,
+                        "width": 9.902283105022832,
+                        "height": 1.3406392694063929,
+                        "dropZones": [
+                          "4",
+                          "0",
+                          "1",
+                          "2",
+                          "3"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong>Wasserdampf</strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "44a6f1e1-b018-45e6-83d6-ae0a25074ee8"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      }
+                    ],
+                    "dropZones": [
+                      {
+                        "x": 42.23744292237443,
+                        "y": 43.542435424354245,
+                        "width": 10.702054794520548,
+                        "height": 2.497146118721461,
+                        "correctElements": [
+                          "0"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 30,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>Pleuelstange</div>\n"
+                      },
+                      {
+                        "x": 21.689497716894977,
+                        "y": 40.59040590405904,
+                        "width": 10.702054794520548,
+                        "height": 2.497146118721461,
+                        "correctElements": [
+                          "2"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 30,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>Kolben</div>\n"
+                      },
+                      {
+                        "x": 21.689497716894977,
+                        "y": 59.04059040590406,
+                        "width": 10.702054794520548,
+                        "height": 2.497146118721461,
+                        "correctElements": [
+                          "3"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 30,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>Zylinder</div>\n"
+                      },
+                      {
+                        "x": 60.50228310502283,
+                        "y": 22.14022140221402,
+                        "width": 10.702054794520548,
+                        "height": 2.497146118721461,
+                        "correctElements": [
+                          "1"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 30,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>Schwungrad</div>\n"
+                      },
+                      {
+                        "x": 3.4246575342465753,
+                        "y": 11.07011070110701,
+                        "width": 10.702054794520548,
+                        "height": 2.497146118721461,
+                        "correctElements": [
+                          "4"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 30,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>Leitung mit Wasserdampf</div>\n"
+                      }
+                    ]
+                  }
+                },
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableCheckButton": true,
+                  "singlePoint": false,
+                  "applyPenalties": true,
+                  "enableScoreExplanation": true,
+                  "dropZoneHighlighting": "dragging",
+                  "autoAlignSpacing": 2,
+                  "enableFullScreen": false,
+                  "showScorePoints": true,
+                  "showTitle": true
+                },
+                "grabbablePrefix": "Ziehbares Element {num} von {total}.",
+                "grabbableSuffix": "Abgelegt in Ablagezone {num}.",
+                "dropzonePrefix": "Ablagezone {num} von {total}.",
+                "noDropzone": "Keine Ablagezone.",
+                "tipLabel": "Hinweis zeigen",
+                "tipAvailable": "Hinweis verfügbar",
+                "correctAnswer": "Richtige Antwort",
+                "wrongAnswer": "Falsche Antwort",
+                "feedbackHeader": "Rückmeldung",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "scoreExplanationButtonLabel": "Zeige Erklärung der Punktevergabe",
+                "localize": {
+                  "fullscreen": "Vollbild",
+                  "exitFullscreen": "Vollbild beenden"
+                },
+                "submit": "Übermitteln",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "4f8646cc-e4f0-4f09-8bef-af18a8c6549b",
+              "metadata": {
+                "contentType": "Drag and Drop",
+                "license": "U",
+                "title": "Ordne die Teile der Dampfmaschine richtig zu!"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 1.6501650165016504,
+            "y": 3.2679738562091503,
+            "width": 97.35973597359737,
+            "height": 94.77124183006536,
+            "action": {
+              "library": "H5P.Summary 1.10",
+              "params": {
+                "intro": "<p>Finde die richtige Reihenfolge. Was passiert als erstes / als nächstes?</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "solvedLabel": "Fortschritt:",
+                "scoreLabel": "Falsche Antworten:",
+                "resultLabel": "Dein Ergebnis",
+                "labelCorrect": "Richtig.",
+                "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+                "alternativeIncorrectLabel": "Falsch",
+                "labelCorrectAnswers": "Richtige Antwort(en).",
+                "tipButtonLabel": "Tipp anzeigen",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "progressText": "Fortschritt :num von :total",
+                "summaries": [
+                  {
+                    "summary": [
+                      "Feuer erhitzt Wasser im Kessel, das daraufhin verdampft.",
+                      "Da der Kessel geschlossen ist, entsteht Druck aufgrund der Ausdehnung des gasförmigen Wassers.",
+                      "Leitungen führen den Wasserdampf in den Zylinder.",
+                      "Der Schieber lässt dabei jeweils nur eine Öffnung offen: die über oder unter dem Kolben.",
+                      "Je nachdem, wo der Dampf in den Zylinder eintritt, presst der Druck den Kolben aus dem Zylinder heraus oder wieder hinein.",
+                      "Wenn der Kolben an einem Ende des Zylinders angekommen ist, wechselt der Schieber seine Ausrichtung und verdeckt die jeweils andere Öffnung.",
+                      "Der sich auf und ab bewegende Kolben treibt ein Schwungrad an."
+                    ],
+                    "subContentId": "f6b5e56b-940a-4bd3-a594-39eb0e180355",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Da der Kessel geschlossen ist, entsteht Druck aufgrund der Ausdehnung des gasförmigen Wassers.",
+                      "Leitungen führen den Wasserdampf in den Zylinder.",
+                      "Der Schieber lässt dabei jeweils nur eine Öffnung offen: die über oder unter dem Kolben.",
+                      "Je nachdem, wo der Dampf in den Zylinder eintritt, presst der Druck den Kolben aus dem Zylinder heraus oder wieder hinein.",
+                      "Wenn der Kolben an einem Ende des Zylinders angekommen ist, wechselt der Schieber seine Ausrichtung und verdeckt die jeweils andere Öffnung.",
+                      "Der sich auf und ab bewegende Kolben treibt ein Schwungrad an."
+                    ],
+                    "subContentId": "1cee7b10-8551-4d54-b0b2-46ecd8b6964f",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Leitungen führen den Wasserdampf in den Zylinder.",
+                      "Der Schieber lässt dabei jeweils nur eine Öffnung offen: die über oder unter dem Kolben.",
+                      "Je nachdem, wo der Dampf in den Zylinder eintritt, presst der Druck den Kolben aus dem Zylinder heraus oder wieder hinein.",
+                      "Wenn der Kolben an einem Ende des Zylinders angekommen ist, wechselt der Schieber seine Ausrichtung und verdeckt die jeweils andere Öffnung.",
+                      "Der sich auf und ab bewegende Kolben treibt ein Schwungrad an."
+                    ],
+                    "subContentId": "aaeb9d3a-6198-4df3-afda-6c01e777d815",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Der Schieber lässt dabei jeweils nur eine Öffnung offen: die über oder unter dem Kolben.",
+                      "Je nachdem, wo der Dampf in den Zylinder eintritt, presst der Druck den Kolben aus dem Zylinder heraus oder wieder hinein.",
+                      "Wenn der Kolben an einem Ende des Zylinders angekommen ist, wechselt der Schieber seine Ausrichtung und verdeckt die jeweils andere Öffnung.",
+                      "Der sich auf und ab bewegende Kolben treibt ein Schwungrad an, von dem aus die Energie weitergeleitet werden kann."
+                    ],
+                    "subContentId": "125bab39-f3c6-41e6-b1df-a0f0877c46ed",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Je nachdem, wo der Dampf in den Zylinder eintritt, presst der Druck den Kolben aus dem Zylinder heraus oder wieder hinein.",
+                      "Wenn der Kolben an einem Ende des Zylinders angekommen ist, wechselt der Schieber seine Ausrichtung und verdeckt die jeweils andere Öffnung.",
+                      "Der sich auf und ab bewegende Kolben treibt ein Schwungrad an."
+                    ],
+                    "subContentId": "d82379f4-804c-4bb5-b195-2b9aa9cb0644",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Wenn der Kolben an einem Ende des Zylinders angekommen ist, wechselt der Schieber seine Ausrichtung und verdeckt die jeweils andere Öffnung.",
+                      "Der sich auf und ab bewegende Kolben treibt ein Schwungrad an."
+                    ],
+                    "subContentId": "8a70e59b-c757-475a-bbd4-8e933c7c91f0",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Der sich auf und ab bewegende Kolben treibt ein Schwungrad an."
+                    ],
+                    "subContentId": "c8f9c698-2392-4490-84c7-32bc79b489df",
+                    "tip": ""
+                  }
+                ]
+              },
+              "subContentId": "78f91b28-6308-4f32-8dee-55d1db9eb1a5",
+              "metadata": {
+                "contentType": "Summary",
+                "license": "U",
+                "title": "Wie funktioniert die Dampfmaschine?"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

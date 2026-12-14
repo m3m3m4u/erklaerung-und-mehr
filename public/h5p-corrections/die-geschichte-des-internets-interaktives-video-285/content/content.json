@@ -1,0 +1,615 @@
+{
+  "interactiveVideo": {
+    "video": {
+      "startScreenOptions": {
+        "title": "Interaktives Video",
+        "hideStartTitle": false
+      },
+      "textTracks": {
+        "videoTrack": [
+          {
+            "label": "Untertitel",
+            "kind": "subtitles",
+            "srcLang": "en"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "https://youtu.be/zqvFmSBtgdo",
+          "mime": "video/YouTube",
+          "copyright": {
+            "license": "U"
+          }
+        }
+      ]
+    },
+    "assets": {
+      "interactions": [
+        {
+          "x": 5.328596802841918,
+          "y": 6.329113924050633,
+          "width": 35.1875,
+          "height": 19.75,
+          "duration": {
+            "from": 48.771,
+            "to": 48.771
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Das Internet entstand in",
+                  "answers": [
+                    "den USA",
+                    "England",
+                    "Deutschland",
+                    "Frankreich"
+                  ],
+                  "subContentId": "1fd9d6d6-a873-4084-9462-2f5820699297"
+                }
+              ]
+            },
+            "subContentId": "4f8fee18-e619-4209-96bd-d6d93c6a8f03",
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Frage 1"
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 5.328596802841918,
+          "y": 6.329113924050633,
+          "width": 35.1875,
+          "height": 19.75,
+          "duration": {
+            "from": 92.878,
+            "to": 92.878
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Was ist TCP/IP?",
+                  "answers": [
+                    "gemeinsame Kommunikationsregeln",
+                    "eine Art Email",
+                    "ein Programm zur Darstellung von Websites",
+                    "der Vorläufer von Instagram"
+                  ],
+                  "subContentId": "2a6658e5-73c6-4387-8273-9ebcfa5e6876"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Frage 1"
+            },
+            "subContentId": "a8d6a0f1-1786-4b15-91f4-0ab4e2ff62de"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 5.328596802841918,
+          "y": 6.329113924050633,
+          "width": 35.1875,
+          "height": 19.75,
+          "duration": {
+            "from": 138.474,
+            "to": 138.474
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "<p>Wofür steht die Abkürzung URL?</p>\n",
+                  "answers": [
+                    "<p>Uniform Resource Locator (Adresse einer Ressource)</p>\n",
+                    "<p>Universal Routing Language</p>\n",
+                    "<p>United Research Library</p>\n"
+                  ],
+                  "subContentId": "5cc4f607-31b1-4591-af1f-65cecd73fec3"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Frage 1"
+            },
+            "subContentId": "e7b3286f-2b1d-425b-90d2-7295690b4ac2"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 5.328596802841918,
+          "y": 6.329113924050633,
+          "width": 35.1875,
+          "height": 19.75,
+          "duration": {
+            "from": 183.749,
+            "to": 183.749
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Wofür braucht man Browser?",
+                  "answers": [
+                    "für die Darstellung von Internetseiten",
+                    "für das Schreiben von Emails",
+                    "für mobiles Internet",
+                    "vor das Verschicken von Fotos"
+                  ],
+                  "subContentId": "ebc9e487-80c2-49d7-814a-1b3a647a6614"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Frage 1"
+            },
+            "subContentId": "c472f7a6-017c-4fa3-9c3b-5770715ce235"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 5.328596802841918,
+          "y": 6.329113924050633,
+          "width": 35.1875,
+          "height": 19.75,
+          "duration": {
+            "from": 240.192,
+            "to": 240.192
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "<p>Was ermöglicht ein internetfähiges Mobiltelefon?</p>\n",
+                  "answers": [
+                    "<p>Auf Webseiten und Online-Dienste zugreifen</p>\n",
+                    "<p>Nur die lokale Uhrzeit anzeigen</p>\n",
+                    "<p>Nur ohne Verbindung Textnotizen speichern</p>\n"
+                  ],
+                  "subContentId": "928918fb-799f-48b7-a68c-4f43927c238d"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Frage 1"
+            },
+            "subContentId": "395e7954-467b-46d4-8031-2fab15c24183"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 5.328596802841918,
+          "y": 6.329113924050633,
+          "width": 35.1875,
+          "height": 19.75,
+          "duration": {
+            "from": 286.059,
+            "to": 286.059
+          },
+          "libraryTitle": "Single Choice Set",
+          "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 100
+                }
+              ],
+              "behaviour": {
+                "autoContinue": true,
+                "timeoutCorrect": 2000,
+                "timeoutWrong": 3000,
+                "soundEffectsEnabled": true,
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "passPercentage": 100
+              },
+              "l10n": {
+                "nextButtonLabel": "Weiter",
+                "showSolutionButtonLabel": "Lösung anzeigen",
+                "retryButtonLabel": "Wiederholen",
+                "solutionViewTitle": "Lösung",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "muteButtonLabel": "Stumm schalten",
+                "closeButtonLabel": "Schließen",
+                "slideOfTotal": "Seite :num von :total",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "solutionListQuestionNumber": "Frage :num",
+                "shouldSelect": "Should have been selected",
+                "shouldNotSelect": "Should not have been selected",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "choices": [
+                {
+                  "question": "Was davon gab es als erstes?",
+                  "answers": [
+                    "Amazon",
+                    "Google",
+                    "Youtube",
+                    "Facebook"
+                  ],
+                  "subContentId": "f42b1a3c-a35e-4059-8879-e00cfe866d6a"
+                }
+              ]
+            },
+            "metadata": {
+              "contentType": "Single Choice Set",
+              "license": "U",
+              "title": "Frage 1"
+            },
+            "subContentId": "1926d485-6db6-4a29-a689-1729b325b012"
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        }
+      ],
+      "endscreens": [
+        {
+          "time": 291,
+          "label": "4:51 Antwortübermittlung"
+        }
+      ]
+    },
+    "summary": {
+      "task": {
+        "library": "H5P.Summary 1.10",
+        "params": {
+          "intro": "Wähle die korrekte Aussage.",
+          "summaries": [
+            {
+              "subContentId": "1a78a14d-465b-4725-9a74-da8bf82478d6",
+              "tip": ""
+            }
+          ],
+          "overallFeedback": [
+            {
+              "from": 0,
+              "to": 100
+            }
+          ],
+          "solvedLabel": "Fortschritt:",
+          "scoreLabel": "Falsche Antworten:",
+          "resultLabel": "Dein Ergebnis",
+          "labelCorrect": "Richtig.",
+          "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+          "alternativeIncorrectLabel": "Falsch",
+          "labelCorrectAnswers": "Richtige Antwort(en).",
+          "tipButtonLabel": "Tipp anzeigen",
+          "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+          "progressText": "Fortschritt :num von :total"
+        },
+        "subContentId": "454898cd-4678-402e-8ab7-8849f64665dc",
+        "metadata": {
+          "contentType": "Summary",
+          "license": "U",
+          "title": "Unbenannt: Summary"
+        }
+      },
+      "displayAt": 3
+    }
+  },
+  "override": {
+    "autoplay": false,
+    "loop": false,
+    "showBookmarksmenuOnLoad": false,
+    "showRewind10": false,
+    "deactivateSound": false,
+    "preventSkippingMode": "none"
+  },
+  "l10n": {
+    "interaction": "Interaktion",
+    "play": "Abspielen",
+    "pause": "Pause",
+    "mute": "Stummschalten",
+    "unmute": "Lautschalten",
+    "quality": "Videoqualität",
+    "captions": "Untertitel",
+    "close": "Schließen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "summary": "Zusammenfassung",
+    "bookmarks": "Lesezeichen",
+    "endscreen": "Einsendebildschirm",
+    "defaultAdaptivitySeekLabel": "Fortfahren",
+    "continueWithVideo": "Video fortsetzen",
+    "playbackRate": "Abspielgeschwindigkeit",
+    "rewind10": "10 Sekunden zurückspulen",
+    "navDisabled": "Vor- und Zurückspulen ist deaktiviert",
+    "sndDisabled": "Ton ist deaktiviert",
+    "requiresCompletionWarning": "Es müssen alle Fragen richtig beantwortet werden, um weitermachen zu können.",
+    "back": "Zurück",
+    "hours": "Stunden",
+    "minutes": "Minuten",
+    "seconds": "Sekunden",
+    "currentTime": "Aktuelle Zeit:",
+    "totalTime": "Gesamtzeit:",
+    "singleInteractionAnnouncement": "Interaktion ist erschienen:",
+    "multipleInteractionsAnnouncement": "Mehrere Interaktionen sind erscheinen.",
+    "videoPausedAnnouncement": "Video ist angehalten",
+    "content": "Inhalt",
+    "answered": "@answered beantwortet",
+    "endcardTitle": "@answered Frage(n) beantwortet",
+    "endcardInformation": "Du hast @answered Fragen beantwortet. Klicke unten, um deine Ergebnisse abzusenden.",
+    "endcardInformationNoAnswers": "Du hast noch keine Fragen beantwortet.",
+    "endcardInformationMustHaveAnswer": "Du musst mindestens eine Frage beantworten, um deine Antworten absenden zu können.",
+    "endcardSubmitButton": "Antworten absenden",
+    "endcardSubmitMessage": "Deine Antworten wurden abgeschickt!",
+    "endcardTableRowAnswered": "Beantwortete Fragen",
+    "endcardTableRowScore": "Punkte",
+    "endcardAnsweredScore": "beantwortet",
+    "endCardTableRowSummaryWithScore": "Du hast @score von @total Punkten für die @question erhalten, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+    "endCardTableRowSummaryWithoutScore": "Du hast die @question beantwortet, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+    "more": "Mehr Abspieloptionen",
+    "navForwardDisabled": "Navigation vorwärts ist deaktiviert",
+    "endcardInformationOnSubmitButtonDisabled": "Du hast @answered Fragen beantwortet. Klicke unten, um deine Ergebnisse abzusenden.",
+    "videoProgressBar": "Video-Fortschritt"
+  }
+}

@@ -492,6 +492,11 @@ export const mathTopics: Record<string, MathTopic> = {
     ],
     "exercises": [
       {
+        "id": "390",
+        "title": "Teilbarkeit: Regeln und Übungen",
+        "folder": "teilbarkeit-2-390"
+      },
+      {
         "id": "176",
         "title": "Teilbarkeit",
         "folder": "teilbarkeit-176"
@@ -667,12 +672,12 @@ export const mathTopics: Record<string, MathTopic> = {
       },
       {
         "id": "249",
-        "title": "Textaufgaben: Grundwert in Kopf berechnen",
+        "title": "Textaufgaben: Prozentsatz im Kopf berechnen",
         "folder": "textaufgaben-grundwert-in-kopf-berechnen-249"
       },
       {
         "id": "250",
-        "title": "Textaufgaben: Prozentsatz in Kopf berechnen",
+        "title": "Textaufgaben: Grundwert im Kopf berechnen",
         "folder": "textaufgaben-prozentsatz-in-kopf-berechnen-250"
       },
       {
@@ -1471,6 +1476,11 @@ export const mathTopics: Record<string, MathTopic> = {
     ],
     "exercises": [
       {
+        "id": "155",
+        "title": "Übungen zu Flächenmaßen",
+        "folder": "bungen-zu-flachenmaesen-155"
+      },
+      {
         "id": "379",
         "title": "Flächenmaße",
         "folder": "flachenmaese-379"
@@ -1643,6 +1653,11 @@ export const mathTopics: Record<string, MathTopic> = {
       "Wichtig: Vor dem Rechnen immer auf gleiche Einheiten (meist cm) achten!"
     ],
     "exercises": [
+      {
+        "id": "244",
+        "title": "Direkte und indirekte Proportionalität unterscheiden",
+        "folder": "direktes-verhaltnis-indirektes-verhaltnis-oder-kein-verhaltnis-244"
+      },
       {
         "id": "293",
         "title": "Maßstab (Erklärvideo Übungen)",
@@ -1821,6 +1836,11 @@ export const mathTopics: Record<string, MathTopic> = {
     ],
     "exercises": [
       {
+        "id": "399",
+        "title": "Gleichungen: Die Probe",
+        "folder": "die-probe-399"
+      },
+      {
         "id": "117",
         "title": "Gleichungen (Rechenquiz)",
         "folder": "lineare-funktionen-117"
@@ -1913,6 +1933,11 @@ export const mathTopics: Record<string, MathTopic> = {
       "Überschlagsrechnung: Ergebnisse vor dem genauen Rechnen grob schätzen"
     ],
     "exercises": [
+      {
+        "id": "114",
+        "title": "Dezimalzahlen runden",
+        "folder": "kopfrechnen-mit-10-114"
+      },
       {
         "id": "617",
         "title": "Additionen im Kopf lösen",

@@ -6666,11 +6666,6 @@ export const geographieTopics: Record<string, GeographieTopic> = {
         "folder": "kerpen-eine-stadt-mit-geschichte-und-kultur"
       },
       {
-        "id": "kopfrechnen-mit-10-114",
-        "title": "Dezimalzahlen runden",
-        "folder": "kopfrechnen-mit-10-114"
-      },
-      {
         "id": "leverkusen-1478",
         "title": "Leverkusen",
         "folder": "leverkusen-1478"
@@ -7444,11 +7439,6 @@ export const geographieTopics: Record<string, GeographieTopic> = {
         "id": "die-uckermark-eine-historische-region-in-deutschland",
         "title": "Die Uckermark - Eine historische Region in Deutschland",
         "folder": "die-uckermark-eine-historische-region-in-deutschland"
-      },
-      {
-        "id": "direktes-verhaltnis-indirektes-verhaltnis-oder-kein-verhaltnis-244",
-        "title": "direktes Verhältnis, indirektes Verhältnis oder kein Verhältnis",
-        "folder": "direktes-verhaltnis-indirektes-verhaltnis-oder-kein-verhaltnis-244"
       },
       {
         "id": "erstellung-und-praesentation-eigener-inhalte-mit-powerpoint-oder-slides",
@@ -8656,11 +8646,6 @@ export const geographieTopics: Record<string, GeographieTopic> = {
     ],
     "exercises": [
       {
-        "id": "a-or-an-der-unbestimmte-artikel-2-371",
-        "title": "A or An - der unbestimmte Artikel",
-        "folder": "a-or-an-der-unbestimmte-artikel-2-371"
-      },
-      {
         "id": "aussagen-zur-gefuhlsarbeit-792",
         "title": "Aussagen zur Gefühlsarbeit",
         "folder": "aussagen-zur-gefuhlsarbeit-792"
@@ -8745,11 +8730,6 @@ export const geographieTopics: Record<string, GeographieTopic> = {
       "Kulturelle Traditionen, Lebensräume und moderne Herausforderungen"
     ],
     "exercises": [
-      {
-        "id": "bungen-zu-flachenmaesen-155",
-        "title": "Übungen zu Flächenmaßen",
-        "folder": "bungen-zu-flachenmaesen-155"
-      },
       {
         "id": "bursa-5970",
         "title": "Bursa",
@@ -8866,11 +8846,6 @@ export const geographieTopics: Record<string, GeographieTopic> = {
         "folder": "coming-of-age-der-schwierige-weg-zum-erwachsensein"
       },
       {
-        "id": "computer-und-gesundheit-469",
-        "title": "Computer und Gesundheit",
-        "folder": "computer-und-gesundheit-469"
-      },
-      {
         "id": "computerspiele-2-1361",
         "title": "Computerspiele",
         "folder": "computerspiele-2-1361"
@@ -8899,11 +8874,6 @@ export const geographieTopics: Record<string, GeographieTopic> = {
         "id": "das-bairische-eine-besondere-sprache",
         "title": "Das Bairische - Eine besondere Sprache",
         "folder": "das-bairische-eine-besondere-sprache"
-      },
-      {
-        "id": "das-binarsystem-467",
-        "title": "Das Binärsystem",
-        "folder": "das-binarsystem-467"
       },
       {
         "id": "das-bremer-rathaus",
@@ -9579,11 +9549,6 @@ export const geographieTopics: Record<string, GeographieTopic> = {
         "id": "die-polizei-in-deutschland",
         "title": "Die Polizei in Deutschland",
         "folder": "die-polizei-in-deutschland"
-      },
-      {
-        "id": "die-probe-399",
-        "title": "Die Probe",
-        "folder": "die-probe-399"
       },
       {
         "id": "die-rolle-des-mentors-in-abenteuergeschichten",
@@ -11136,11 +11101,6 @@ export const geographieTopics: Record<string, GeographieTopic> = {
         "folder": "mannheim-1504"
       },
       {
-        "id": "maple-leaf-rag-von-scott-joplin-443",
-        "title": "Maple Leaf Rag von Scott Joplin",
-        "folder": "maple-leaf-rag-von-scott-joplin-443"
-      },
-      {
         "id": "marc-uwe-kling-humor-fuer-kinder-und-erwachsene",
         "title": "Marc-Uwe Kling - Humor für Kinder und Erwachsene",
         "folder": "marc-uwe-kling-humor-fuer-kinder-und-erwachsene"
@@ -12159,11 +12119,6 @@ export const geographieTopics: Record<string, GeographieTopic> = {
         "id": "technische-analyse-von-ransomware-und-botnetzen",
         "title": "Technische Analyse von Ransomware und Botnetzen",
         "folder": "technische-analyse-von-ransomware-und-botnetzen"
-      },
-      {
-        "id": "teilbarkeit-2-390",
-        "title": "Teilbarkeit",
-        "folder": "teilbarkeit-2-390"
       },
       {
         "id": "tellur-1183",

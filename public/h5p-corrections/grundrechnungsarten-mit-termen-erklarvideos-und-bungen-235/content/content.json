@@ -1,0 +1,1478 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.5335689045936394,
+            "y": 6.993006993006993,
+            "width": 93.63957597173145,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2>&nbsp;</h2>\n\n<p><strong><span style=\"font-size:2.25em;\">Terme</span></strong></p>\n\n<p><span style=\"font-size:2.25em;\">In diesem Kurs lernst du das das Rechnen mit Termen. Jedes Thema beginnt mit einem Video. Darauf folgen immer dazu passende Übungen. Arbeite die Aufgaben der Reihe nach durch, da sie aufeinander aufbauen!</span></p>\n\n<p>&nbsp;</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "16b8844a-2ad9-406e-a8b7-5216fac42e28"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Einführung"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 3.5335689045936394,
+            "y": 6.993006993006993,
+            "width": 93.68191721132898,
+            "height": 75.26881720430107,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><br>\n<strong><span style=\"font-size:2.25em;\">Einführung</span></strong></p>\n\n<p><span style=\"font-size:2.25em;\">Im ersten Video wird dir erklärt, was Terme sind, welche Terme du schon kennst und was der Unterschied zwischen einem Term und einer Gleichung ist.</span></p>\n\n<p>&nbsp;</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "6d3896fe-dc61-42d5-aab1-e683854b5698"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.5335689045936394,
+            "y": 0,
+            "width": 93.63957597173145,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/3oHh7V8drX0",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              },
+              "subContentId": "c05da3b9-bcaf-43be-8769-e060379d529a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 1.7623674911660776,
+            "y": 38.6013986013986,
+            "width": 95.40636042402826,
+            "height": 55.94405594405595,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "<p>Woraus kann ein Term NICHT bestehen?</p>\n",
+                    "answers": [
+                      "Dreiecke",
+                      "Zahlen",
+                      "Variablen",
+                      "Rechenzeichen"
+                    ],
+                    "subContentId": "92c5b82a-4ab7-4492-b484-217313adabaf"
+                  },
+                  {
+                    "question": "Wie kann man eine Variable noch nennen?",
+                    "answers": [
+                      "Unbekannte oder Platzhalter",
+                      "Figuren",
+                      "Rätselbuchstaben"
+                    ],
+                    "subContentId": "d1fd7d99-65cb-4286-a0eb-70de30f5f132"
+                  },
+                  {
+                    "question": "Wie nennt man die Zahl vor der Variable?",
+                    "answers": [
+                      "Koeffizient",
+                      "Koexistent",
+                      "Klozent"
+                    ],
+                    "subContentId": "374afa6d-f8a4-45b4-a8c8-25f5b76fb110"
+                  },
+                  {
+                    "question": "Welches Rechenzeichen zwischen Koeffizient und Variable kann man weglassen?",
+                    "answers": [
+                      "mal",
+                      "minus",
+                      "plus",
+                      "geteilt"
+                    ],
+                    "subContentId": "7afcef0f-9001-4b7f-ab57-a11a31583136"
+                  },
+                  {
+                    "question": "Was braucht man für eine Gleichung?",
+                    "answers": [
+                      "2 Terme und Gleichzeichen",
+                      "Skizze und Wurzelzeichen",
+                      "Wurzelzeichen und Gleichzeichen",
+                      "Skizze und 2 Terme"
+                    ],
+                    "subContentId": "2a493f63-17d5-42d6-a6f4-60885bad7cb0"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen (Terme Einführung)"
+              },
+              "subContentId": "48c073b3-fe07-4df7-ad6e-5ac4a6299bb4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7623674911660776,
+            "y": 3.5183566433566433,
+            "width": 97.17314487632508,
+            "height": 31.46853146853147,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>&nbsp;</p>\n\n<h2>Übungen</h2>\n\n<p><span style=\"font-size:1.25em;\">Wenn du die Antworten nicht kennst, dann solltest du das Video noch einmal anschauen!</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "48f49b33-7c44-4051-9beb-995b4e48e5ec"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 3.5335689045936394,
+            "y": 6.993006993006993,
+            "width": 93.68191721132898,
+            "height": 75.26881720430107,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><br>\n<strong><span style=\"font-size:2.25em;\">Terme addieren / subtrahieren</span></strong></p>\n\n<p><span style=\"font-size:2.25em;\">Im nächsten Video wird dir erklärt, wie man Terme addiert und subtrahiert (ohne Hochzahlen).</span></p>\n\n<p>&nbsp;</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "827cc161-9c8b-4d23-8400-4088ab499db9"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.5269434628975262,
+            "y": 0,
+            "width": 93.63957597173145,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/gWB_EgOQN3w",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              },
+              "subContentId": "5746aeea-67a0-4b40-83a9-330c7deacfd5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 38.46153846153846,
+            "width": 95.40636042402826,
+            "height": 55.94405594405595,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "3a + 2b + 4a + 5b =",
+                    "answers": [
+                      "7a + 7b",
+                      "11a + 3b",
+                      "8a + 3b"
+                    ],
+                    "subContentId": "66978f25-fd75-4bc1-8c7f-4a57c49cbdfe"
+                  },
+                  {
+                    "question": "5a + 2b + 6a + b =",
+                    "answers": [
+                      "11a + 3b",
+                      "8a + 3b",
+                      "11a + 12b"
+                    ],
+                    "subContentId": "8905c64e-cc55-49be-8d6b-857d41533e8e"
+                  },
+                  {
+                    "question": "3a + 2b + 5a + b =",
+                    "answers": [
+                      "8a + 3b",
+                      "11a + 12b",
+                      "7a + 7b"
+                    ],
+                    "subContentId": "cf5edcf0-0164-4c59-b454-7b2541141ed2"
+                  },
+                  {
+                    "question": "6a + 5b + 5a + 7b =",
+                    "answers": [
+                      "11a + 12b",
+                      "7a + 7b",
+                      "–7a – 3b"
+                    ],
+                    "subContentId": "17303d2e-ef35-4c8e-aff2-f334344a61c9"
+                  },
+                  {
+                    "question": "3a + 3b + 5a + b =",
+                    "answers": [
+                      "8a + 4b",
+                      "11a + 12b",
+                      "7a + 7b"
+                    ],
+                    "subContentId": "936c1cbe-7c4f-45ee-802d-f57509f9bbca"
+                  },
+                  {
+                    "question": "4a – 7b – 3a + 5b =",
+                    "answers": [
+                      "a – 2b",
+                      "–7a – 3b",
+                      "11a + 12b"
+                    ],
+                    "subContentId": "aac56409-b5d9-4ff9-8254-438fc1884625"
+                  },
+                  {
+                    "question": "–2a – 4b + 3a + 6b =",
+                    "answers": [
+                      "a + 2b",
+                      "11a + 12b",
+                      "7a + 7b"
+                    ],
+                    "subContentId": "836f5f33-36f7-4076-97cb-578b6d249679"
+                  },
+                  {
+                    "question": "–4a – 7b – 3a + 4b =",
+                    "answers": [
+                      "–7a – 3b",
+                      "11a + 12b"
+                    ],
+                    "subContentId": "a2a8a424-23b2-4bac-a421-07abf9922559"
+                  },
+                  {
+                    "question": "4a – 7b – 6a + 6b =",
+                    "answers": [
+                      "–2a – b",
+                      "–7a – 3b",
+                      "11a + 12b"
+                    ],
+                    "subContentId": "9a2e1f8c-c6d3-4aad-a6cf-b12f149380c4"
+                  },
+                  {
+                    "question": "3a + 5b – 4a – 8b =",
+                    "answers": [
+                      "–a – 3b",
+                      "–7a – 3b",
+                      "11a + 12b"
+                    ],
+                    "subContentId": "4e36d515-e760-477a-bc75-177dacd44e35"
+                  },
+                  {
+                    "question": "3a + 2b + 4a + 4 + 5b =",
+                    "answers": [
+                      "7a + 7b + 4",
+                      "8a + 3b + 6",
+                      "11a + 12b + 8"
+                    ],
+                    "subContentId": "2307b1c8-da8e-4c5d-bcaf-633677ceacf2"
+                  },
+                  {
+                    "question": "5a + 2b + 6a + 8 + b =",
+                    "answers": [
+                      "11a + 3b + 8",
+                      "8a + 3b + 6",
+                      "–7a – 3b + 8"
+                    ],
+                    "subContentId": "27727232-b007-40ce-97f9-78cd6660ec5d"
+                  },
+                  {
+                    "question": "3a + 2b + 5a + 6 + b =",
+                    "answers": [
+                      "8a + 3b + 6",
+                      "–7a – 3b + 8",
+                      "a – 2b + 5"
+                    ],
+                    "subContentId": "e83e76fb-a10d-4545-a8e0-c4d1f312cb0e"
+                  },
+                  {
+                    "question": "6a + 5b + 5a + 8 + 7b =",
+                    "answers": [
+                      "11a + 12b + 8",
+                      "8a + 3b + 6",
+                      "–7a – 3b + 8"
+                    ],
+                    "subContentId": "fa530bcb-9df8-465a-b16d-aad028891497"
+                  },
+                  {
+                    "question": "3a + 3b + 5a + 4 + b =",
+                    "answers": [
+                      "8a + 4b + 4",
+                      "–7a – 3b + 8",
+                      "a – 2b + 5"
+                    ],
+                    "subContentId": "cb390c1a-180b-44d1-92e9-37a78d607d29"
+                  },
+                  {
+                    "question": "4a – 7b – 3a + 5 + 5b =",
+                    "answers": [
+                      "a – 2b + 5",
+                      "8a + 3b + 6",
+                      "–7a – 3b + 8"
+                    ],
+                    "subContentId": "321fb9fd-ddc1-4df7-9d89-19948db425b8"
+                  },
+                  {
+                    "question": "–2a – 4b + 3a + 2 + 6b =",
+                    "answers": [
+                      "a + 2b + 2",
+                      "a – 2b + 5",
+                      "8a + 3b + 6"
+                    ],
+                    "subContentId": "9c10dd74-7668-4da5-b425-fea462cb566d"
+                  },
+                  {
+                    "question": "–4a – 7b – 3a + 8 + 4b =",
+                    "answers": [
+                      "–7a – 3b + 8",
+                      "8a + 3b + 6",
+                      "–2a – b + 4"
+                    ],
+                    "subContentId": "59480a9a-9a1a-4408-a2e3-51f862b5490f"
+                  },
+                  {
+                    "question": "4a – 7b – 6a + 4 + 6b =",
+                    "answers": [
+                      "–2a – b + 4",
+                      "–7a – 3b + 8",
+                      "–a – 3b + 3"
+                    ],
+                    "subContentId": "dbae6c3d-8ec3-4d17-a492-f92b7fe5d4ff"
+                  },
+                  {
+                    "question": "3a + 5b – 4a + 3 – 8b =",
+                    "answers": [
+                      "–a – 3b + 3",
+                      "–7a – 3b + 8",
+                      "–2a – b + 4"
+                    ],
+                    "subContentId": "374c948e-b584-4ded-8d21-a63db270ab3a"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen (Terme addieren / subtrahieren)"
+              },
+              "subContentId": "1cbe7200-85a1-4673-9841-0f4e35a3f3f3"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7623674911660776,
+            "y": 3.5183566433566433,
+            "width": 97.17314487632508,
+            "height": 31.46853146853147,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>&nbsp;</p>\n\n<h2>Übungen</h2>\n\n<p><span style=\"font-size:1.25em;\">Wenn du die Antworten nicht kennst, dann solltest du das Video noch einmal anschauen!</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d7f26c23-162e-435f-a4ba-b08ef571e213"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 3.5335689045936394,
+            "y": 6.993006993006993,
+            "width": 93.68191721132898,
+            "height": 75.26881720430107,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><br>\n<strong><span style=\"font-size:2.25em;\">Terme multipliziere und dividieren</span></strong></p>\n\n<p><span style=\"font-size:2.25em;\">Im nächsten Video wird dir erklärt, wie man Terme multipliziert und dividiert (ohne Hochzahlen).</span></p>\n\n<p>&nbsp;</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "fcfc0503-1559-43b6-b07d-3db2084b885b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 3.5070671378091873,
+            "y": 0,
+            "width": 93.63957597173145,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/k8LY_a3jXA4",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              },
+              "subContentId": "0a7a9f9e-bed2-4d48-8ce7-a17420244522"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 38.46153846153846,
+            "width": 95.40636042402826,
+            "height": 55.94405594405595,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "(+4a) ∙ (+3b) =",
+                    "answers": [
+                      "(+12ab)",
+                      "(+12a)",
+                      "(-16a)",
+                      "(-12ab)"
+                    ],
+                    "subContentId": "ce393e34-b3a4-4565-a474-b6925ee38683"
+                  },
+                  {
+                    "question": "(-4a) ∙ (-3b) =",
+                    "answers": [
+                      "(+12ab)",
+                      "(-12ab)",
+                      "(+12a)",
+                      "(-16a)"
+                    ],
+                    "subContentId": "33b6464a-cc9c-4c03-ae84-34cb1134d97b"
+                  },
+                  {
+                    "question": "(+3) ∙ (+3b) =",
+                    "answers": [
+                      "(+9b)",
+                      "(-12ab)",
+                      "(+12ab)",
+                      "(+12a)"
+                    ],
+                    "subContentId": "d5b6e1db-7d7a-4efc-9872-71ea79718363"
+                  },
+                  {
+                    "question": "(-3) ∙ (-3b) =",
+                    "answers": [
+                      "(+9b)",
+                      "(-9b)",
+                      "(-12ab)",
+                      "(+12ab)"
+                    ],
+                    "subContentId": "14b78899-e195-425d-ac75-e31a97a8ce6d"
+                  },
+                  {
+                    "question": "(+3b) ∙ (+4a) =",
+                    "answers": [
+                      "(+12ab)",
+                      "(-9b)",
+                      "(+9b)",
+                      "(-12ab)"
+                    ],
+                    "subContentId": "0b2e6264-d829-41f3-a950-b5f82ba62d3a"
+                  },
+                  {
+                    "question": "(-3b) ∙ (-4a) =",
+                    "answers": [
+                      "(+12ab)",
+                      "(-12ab)",
+                      "(+9b)",
+                      "(-9b)"
+                    ],
+                    "subContentId": "4c08b142-36d8-454a-b8ab-f956f2f33a0f"
+                  },
+                  {
+                    "question": "(+4) ∙ (+4a) =",
+                    "answers": [
+                      "(+16a)",
+                      "(+12ab)",
+                      "(+9ab)",
+                      "(+9b)"
+                    ],
+                    "subContentId": "5372df96-c296-4203-a712-35aa6e13b6dc"
+                  },
+                  {
+                    "question": "(+3) ∙ (+4a) =",
+                    "answers": [
+                      "(+12a)",
+                      "(+16a)",
+                      "(+12ab)",
+                      "(+9ab)"
+                    ],
+                    "subContentId": "93b35242-507f-4be6-afd9-bdc43326985a"
+                  },
+                  {
+                    "question": "(+4a) ∙ (-3b) =",
+                    "answers": [
+                      "(-12ab)",
+                      "(+12a)",
+                      "(+16a)",
+                      "(+12ab)"
+                    ],
+                    "subContentId": "7f54a189-587e-4c6c-9083-f1f5377cb19e"
+                  },
+                  {
+                    "question": "(-4a) ∙ (+3b) =",
+                    "answers": [
+                      "(-12ab)",
+                      "(+12ab)",
+                      "(+12a)",
+                      "(+16a)"
+                    ],
+                    "subContentId": "07e22f38-ac55-414e-859e-6962a18cdacb"
+                  },
+                  {
+                    "question": "(+3) ∙ (-3b) =",
+                    "answers": [
+                      "(-9b)",
+                      "(+9ab)",
+                      "(-12ab)",
+                      "(+12a)"
+                    ],
+                    "subContentId": "e73864ac-177e-4633-ab19-040200104bd1"
+                  },
+                  {
+                    "question": "(-3) ∙ (+3b) =",
+                    "answers": [
+                      "(-9b)",
+                      "(+9b)",
+                      "(+12ab)",
+                      "(-12ab)"
+                    ],
+                    "subContentId": "29a22768-0beb-45ef-9f6d-7f21f1a2280f"
+                  },
+                  {
+                    "question": "(+3b) ∙ (-4a) =",
+                    "answers": [
+                      "(-12ab)",
+                      "(-9b)",
+                      "(+9b)",
+                      "(+12ab)"
+                    ],
+                    "subContentId": "043aa114-cea9-47ab-89e3-469a2fc5db2f"
+                  },
+                  {
+                    "question": "(-3b) ∙ (+4a) =",
+                    "answers": [
+                      "(-12ab)",
+                      "(-12a)",
+                      "(-9b)"
+                    ],
+                    "subContentId": "07fd6147-8dd1-4961-8770-84cf644503eb"
+                  },
+                  {
+                    "question": "(+4) ∙ (-4a) =",
+                    "answers": [
+                      "(-16a)",
+                      "(-12ab)",
+                      "(+12ab)",
+                      "(-9b)"
+                    ],
+                    "subContentId": "1d819390-aead-4171-bf15-161bddbbf1a7"
+                  },
+                  {
+                    "question": "(+3) ∙ (+4a) =",
+                    "answers": [
+                      "(+12a)",
+                      "(-16a)",
+                      "(-12ab)"
+                    ],
+                    "subContentId": "e6092d7c-0296-414d-8038-e3158d48c82c"
+                  },
+                  {
+                    "question": "(+12ab) : (+3b) =",
+                    "answers": [
+                      "(+4a)",
+                      "(+4)",
+                      "(+3b)",
+                      "(+3)"
+                    ],
+                    "subContentId": "e77325e2-106f-407c-8d79-9d1de0b19783"
+                  },
+                  {
+                    "question": "(-12ab) : (-3b) =",
+                    "answers": [
+                      "(+4a)",
+                      "(+3)",
+                      "(-3b)",
+                      "(-3)"
+                    ],
+                    "subContentId": "097a7693-ed45-4a5c-86b7-1ec2e1a61e16"
+                  },
+                  {
+                    "question": "(+9b) : (+3b) =",
+                    "answers": [
+                      "(+3)",
+                      "(+4a)",
+                      "(+4)",
+                      "(+3b)"
+                    ],
+                    "subContentId": "481d1f67-8e53-4218-9ab9-b9f4f186d655"
+                  },
+                  {
+                    "question": "(+9b) : (-3b) =",
+                    "answers": [
+                      "(-3)",
+                      "(-4a)",
+                      "(+3)",
+                      "(-3b)"
+                    ],
+                    "subContentId": "01876e4a-2d39-4fd9-b2a6-abc7ee10cc33"
+                  },
+                  {
+                    "question": "(+12ab) : (+4a) =",
+                    "answers": [
+                      "(+3b)",
+                      "(+3)",
+                      "(+4a)",
+                      "(+4)"
+                    ],
+                    "subContentId": "942a1035-eb34-4688-b415-78bab66211c2"
+                  },
+                  {
+                    "question": "(+12ab) : (-4a) =",
+                    "answers": [
+                      "(-3b)",
+                      "(-3)",
+                      "(-4a)",
+                      "(+3)"
+                    ],
+                    "subContentId": "ff4db8ee-7902-471c-b9ff-938537940674"
+                  },
+                  {
+                    "question": "(+16a) : (+4a) =",
+                    "answers": [
+                      "(+4)",
+                      "(+3b)",
+                      "(+3)",
+                      "(+4a)"
+                    ],
+                    "subContentId": "2a9b3926-8f85-4a05-9874-b8fa814212d4"
+                  },
+                  {
+                    "question": "(+12a) : (+4a) =",
+                    "answers": [
+                      "(+3)",
+                      "(-3b)",
+                      "(-3)",
+                      "(-4a)"
+                    ],
+                    "subContentId": "1e356b7f-6731-4273-b220-c2e42e5fd302"
+                  },
+                  {
+                    "question": "(-12ab) : (-3b) =",
+                    "answers": [
+                      "(+4a)",
+                      "(+4)",
+                      "(+3b)",
+                      "(+3)"
+                    ],
+                    "subContentId": "0ec7333d-db18-424b-902c-f3e0afc4aaba"
+                  },
+                  {
+                    "question": "(-12ab) : (+3b) =",
+                    "answers": [
+                      "(-4a)",
+                      "(+3)",
+                      "(-3b)",
+                      "(-3)"
+                    ],
+                    "subContentId": "341f411a-1820-4093-80a8-94d1dfb78171"
+                  },
+                  {
+                    "question": "(-9b) : (-3b) =",
+                    "answers": [
+                      "(+3)",
+                      "(+4a)",
+                      "(+4)",
+                      "(+3b)"
+                    ],
+                    "subContentId": "0161e918-0997-4d15-af25-4d2102d998d4"
+                  },
+                  {
+                    "question": "(-9b) : (+3b) =",
+                    "answers": [
+                      "(-3)",
+                      "(-4a)",
+                      "(+3)",
+                      "(-3b)"
+                    ],
+                    "subContentId": "fde56fa1-8da9-4706-908e-a0b06bf194a5"
+                  },
+                  {
+                    "question": "(-12ab) : (-4a) =",
+                    "answers": [
+                      "(+3b)",
+                      "(+3)",
+                      "(+4a)",
+                      "(+4)"
+                    ],
+                    "subContentId": "ae8f1c1d-5bea-4f6d-98d5-602349d0fdc3"
+                  },
+                  {
+                    "question": "(-12ab) : (+4a) =",
+                    "answers": [
+                      "(-3b)",
+                      "(-3)",
+                      "(-4a)",
+                      "(+3)"
+                    ],
+                    "subContentId": "9872808a-71d9-4dd0-b9d9-30de5155cb27"
+                  },
+                  {
+                    "question": "(-16a) : (-4a) =",
+                    "answers": [
+                      "(+4)",
+                      "(+3b)",
+                      "(+3)",
+                      "(+4a)"
+                    ],
+                    "subContentId": "1670c9bb-548c-45b2-91ef-5f6f35b32080"
+                  },
+                  {
+                    "question": "(+12a) : (+4a) =",
+                    "answers": [
+                      "(+3)",
+                      "(-3b)",
+                      "(-3)",
+                      "(-4a)"
+                    ],
+                    "subContentId": "a5c9ffb5-888f-4b42-b125-6daf0c50d2de"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen (Terme multiplizieren / dividieren)"
+              },
+              "subContentId": "3b111ae1-5b77-40d1-b7e6-72b30e1d0bd4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7623674911660776,
+            "y": 3.5183566433566433,
+            "width": 97.17314487632508,
+            "height": 31.46853146853147,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>&nbsp;</p>\n\n<h2>Übungen</h2>\n\n<p><span style=\"font-size:1.25em;\">Wenn du die Antworten nicht kennst, dann solltest du das Video noch einmal anschauen!</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d0bb3ee0-caac-4cd4-a046-69ee4e33f43d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 38.46153846153846,
+            "width": 95.40636042402826,
+            "height": 55.94405594405595,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Woraus kann ein Term NICHT bestehen??",
+                    "answers": [
+                      "Dreiecke",
+                      "Zahlen",
+                      "Variablen",
+                      "Rechenzeichen"
+                    ],
+                    "subContentId": "6978cb5a-f108-485c-80dc-c09ab2a6befc"
+                  },
+                  {
+                    "question": "(+12ab) : (+3b) =",
+                    "answers": [
+                      "(+4a)",
+                      "(+4)",
+                      "(+3b)",
+                      "(+3)"
+                    ],
+                    "subContentId": "4df410b7-7b3f-450e-a88d-533927342f79"
+                  },
+                  {
+                    "question": "5a + 2b + 6a + b =",
+                    "answers": [
+                      "11a + 3b",
+                      "8a + 3b",
+                      "11a + 12b"
+                    ],
+                    "subContentId": "a4148c72-ff2b-41ba-b0f0-d45a26f5de32"
+                  },
+                  {
+                    "question": "(+4a) ∙ (+3b) =",
+                    "answers": [
+                      "(+12ab)",
+                      "(+12a)",
+                      "(-16a)",
+                      "(-12ab)"
+                    ],
+                    "subContentId": "8a4bfe0c-2f5a-4980-b2da-f17129703ddf"
+                  },
+                  {
+                    "question": "(+12ab) : (+4a) =",
+                    "answers": [
+                      "(+3b)",
+                      "(+3)",
+                      "(+4a)",
+                      "(+4)"
+                    ],
+                    "subContentId": "4ed4a271-0056-4f58-a7da-95e5c1b221a5"
+                  },
+                  {
+                    "question": "Wie kann man eine Variable noch nennen?",
+                    "answers": [
+                      "Unbekannte oder Platzhalter",
+                      "Figuren",
+                      "Rätselbuchstaben"
+                    ],
+                    "subContentId": "ad4adc8e-7ae4-4b55-9a58-537cc7fde5ab"
+                  },
+                  {
+                    "question": "–2a – 4b + 3a + 6b =",
+                    "answers": [
+                      "a + 2b",
+                      "11a + 12b",
+                      "7a + 7b"
+                    ],
+                    "subContentId": "d8f382d1-cbf6-42b7-86a5-dd9a2c694332"
+                  },
+                  {
+                    "question": "(+4) ∙ (+4a) =",
+                    "answers": [
+                      "(+16a)",
+                      "(+12ab)",
+                      "(+9ab)",
+                      "(+9b)"
+                    ],
+                    "subContentId": "85e76235-1bc4-4bc7-bbcb-869f1fb1389b"
+                  },
+                  {
+                    "question": "3a + 5b – 4a – 8b =",
+                    "answers": [
+                      "–a – 3b",
+                      "–7a – 3b",
+                      "11a + 12b"
+                    ],
+                    "subContentId": "1738d7db-204c-4180-b654-6fc95a504b04"
+                  },
+                  {
+                    "question": "Was braucht man für eine Gleichung?",
+                    "answers": [
+                      "2 Terme und Gleichzeichen",
+                      "Skizze und Wurzelzeichen",
+                      "Wurzelzeichen und Gleichzeichen",
+                      "Skizze und 2 Terme"
+                    ],
+                    "subContentId": "9da9e6a4-0241-43f4-82d1-9fadd34b7ae0"
+                  },
+                  {
+                    "question": "(-12ab) : (-3b) =",
+                    "answers": [
+                      "(+4a)",
+                      "(+4)",
+                      "(+3b)",
+                      "(+3)"
+                    ],
+                    "subContentId": "58f08c09-ca1e-46b5-b5ab-9a7298f9797a"
+                  },
+                  {
+                    "question": "3a + 2b + 5a + 6 + b =",
+                    "answers": [
+                      "8a + 3b + 6",
+                      "–7a – 3b + 8",
+                      "a – 2b + 5"
+                    ],
+                    "subContentId": "c1807363-0639-4c55-b1ed-965b900c648a"
+                  },
+                  {
+                    "question": "(+3) ∙ (-3b) =",
+                    "answers": [
+                      "(-9b)",
+                      "(+9ab)",
+                      "(-12ab)",
+                      "(+12a)"
+                    ],
+                    "subContentId": "c36553f0-d580-4989-88cb-4fd679bcd471"
+                  },
+                  {
+                    "question": "Wie nennt man die Zahl vor der Variable?",
+                    "answers": [
+                      "Koeffizient",
+                      "Koexistent",
+                      "Klozent"
+                    ],
+                    "subContentId": "53d43f13-78af-4431-ae3e-1a4699a6d412"
+                  },
+                  {
+                    "question": "(-12ab) : (+4a) =",
+                    "answers": [
+                      "(-3b)",
+                      "(-3)",
+                      "(-4a)",
+                      "(+3)"
+                    ],
+                    "subContentId": "e4d03c71-5d29-46e0-90e3-d62971631824"
+                  },
+                  {
+                    "question": "–2a – 4b + 3a + 2 + 6b =",
+                    "answers": [
+                      "a + 2b + 2",
+                      "a – 2b + 5",
+                      "8a + 3b + 6"
+                    ],
+                    "subContentId": "cbb8f3bc-457a-49c8-8c82-2a1ddfb53930"
+                  },
+                  {
+                    "question": "3a + 5b – 4a + 3 – 8b =",
+                    "answers": [
+                      "–a – 3b + 3",
+                      "–7a – 3b + 8",
+                      "–2a – b + 4"
+                    ],
+                    "subContentId": "3339a70d-3779-463a-8b28-5ca94adad75c"
+                  },
+                  {
+                    "question": "(+3) ∙ (+4a) =",
+                    "answers": [
+                      "(+12a)",
+                      "(-16a)",
+                      "(-12ab)"
+                    ],
+                    "subContentId": "69baf329-3ef7-43c5-a3e9-615d96d52c5b"
+                  },
+                  {
+                    "question": "Welches Rechenzeichen zwischen Koeffizient und Variable kann man weglassen?",
+                    "answers": [
+                      "mal",
+                      "minus",
+                      "plus",
+                      "geteilt"
+                    ],
+                    "subContentId": "5ffc2101-fd2e-4f75-afca-a2a8da27ac99"
+                  },
+                  {
+                    "question": "(+12a) : (+4a) =",
+                    "answers": [
+                      "(+3)",
+                      "(-3b)",
+                      "(-3)",
+                      "(-4a)"
+                    ],
+                    "subContentId": "6d170f47-94e4-4c9d-9067-43bac7dec98c"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen (gemischte Übungen)"
+              },
+              "subContentId": "a986b96f-adb5-4f94-94e4-cc2f93bb59af"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7623674911660776,
+            "y": 3.5183566433566433,
+            "width": 97.17314487632508,
+            "height": 31.46853146853147,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>&nbsp;</p>\n\n<h2>Gemischte Übungen</h2>\n\n<p><span style=\"font-size:1.25em;\">Jetzt kommen noch ein paar gemischte Übungen zum Thema!</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "f11228a3-b2fb-4d2b-91de-14f668def58d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

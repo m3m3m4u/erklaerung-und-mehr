@@ -1,0 +1,858 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 4.3497385620915034,
+            "y": 6.4954525862068975,
+            "width": 79.41176470588236,
+            "height": 75.86206896551725,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:3em;\">Orientierung an der Tastatur</span></strong></p>\n\n<p><span style=\"font-size:2.25em;\">Erklärvideo und Übungen</span></p>\n\n<p>&nbsp;</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "e6c8d48f-8d8a-47fb-9f8f-f3a3f25ee075"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99999999999999,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/2CJGA2nDCkc",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "3c9bc186-8908-4bd3-85e1-70e06039ec8b",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 22.881350391924844,
+            "y": 2.1523057651662225,
+            "width": 76.2636498150969,
+            "height": 47.35072683365689,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Taste Nr. 1?",
+                    "answers": [
+                      "Escape",
+                      "Entfernen",
+                      "Alt Gr"
+                    ],
+                    "subContentId": "4b2a0c19-c783-462d-982e-d54502a62933"
+                  },
+                  {
+                    "question": "Wie heißt die Taste Nr. 2?",
+                    "answers": [
+                      "Funktionstaste F1",
+                      "Num-Lock",
+                      "Leertaste"
+                    ],
+                    "subContentId": "b5b1ae25-b280-4464-a245-1dcbe8fe4877"
+                  },
+                  {
+                    "question": "Wie heißt die Taste Nr. 3?",
+                    "answers": [
+                      "Funktionstaste F5",
+                      "Enter",
+                      "Return"
+                    ],
+                    "subContentId": "ece2bd6a-80f6-472a-924f-6f0c00525b34"
+                  },
+                  {
+                    "question": "Wie heißt die Taste Nr. 4?",
+                    "answers": [
+                      "Backspace",
+                      "Escape",
+                      "Entfernen"
+                    ],
+                    "subContentId": "3fa10e50-b513-457c-b8dc-23ea0add2e10"
+                  },
+                  {
+                    "question": "Wie heißt die Taste Nr. 5?",
+                    "answers": [
+                      "Tabulator",
+                      "Funktionstaste F1",
+                      "Num-Lock"
+                    ],
+                    "subContentId": "28b0a650-37ec-4d07-b45f-02283ef2a250"
+                  },
+                  {
+                    "question": "Wie heißt die Taste Nr. 6?",
+                    "answers": [
+                      "Capslock / Feststelltaste",
+                      "Funktionstaste F5",
+                      "Enter"
+                    ],
+                    "subContentId": "68c8fff4-0c04-4c63-ae50-acbe0e8e7b5a"
+                  },
+                  {
+                    "question": "Wie heißt die Taste Nr. 7?",
+                    "answers": [
+                      "Shift / Umschalttaste",
+                      "Backspace",
+                      "Escape"
+                    ],
+                    "subContentId": "fafa1aa1-ae0d-4fb3-91e4-f37a81c009c0"
+                  },
+                  {
+                    "question": "Wie heißt die Taste Nr. 8?",
+                    "answers": [
+                      "Steuerung / Control",
+                      "Tabulator",
+                      "Funktionstaste F1"
+                    ],
+                    "subContentId": "192c194f-e644-46cb-9369-f392afb4ffae"
+                  },
+                  {
+                    "question": "Wie heißt die Taste Nr. 9?",
+                    "answers": [
+                      "Alt",
+                      "Capslock / Feststelltaste",
+                      "Funktionstaste F5"
+                    ],
+                    "subContentId": "6eb2aa3f-41c4-4b0b-9f95-6f2e4d538774"
+                  },
+                  {
+                    "question": "Wie heißt die Taste Nr. 10?",
+                    "answers": [
+                      "Alt Gr",
+                      "Shift / Umschalttaste",
+                      "Backspace"
+                    ],
+                    "subContentId": "7ffb76df-6fe5-4eda-ba33-cbdc1ef80e2d"
+                  },
+                  {
+                    "question": "Wie heißt die Taste Nr. 11?",
+                    "answers": [
+                      "Leertaste",
+                      "Steuerung / Control",
+                      "Tabulator"
+                    ],
+                    "subContentId": "c910a3b2-7d8e-4200-9b24-f0d84589b44d"
+                  },
+                  {
+                    "question": "Wie heißt die Taste Nr. 12?",
+                    "answers": [
+                      "Return",
+                      "Alt",
+                      "Capslock / Feststelltaste"
+                    ],
+                    "subContentId": "86b3e905-5f50-466c-8b62-2233dc9ff225"
+                  },
+                  {
+                    "question": "Wie heißt die Taste Nr. 13?",
+                    "answers": [
+                      "Entfernen",
+                      "Alt Gr",
+                      "Shift / Umschalttaste"
+                    ],
+                    "subContentId": "0c4521a9-a236-445b-8111-d8246f24e9bb"
+                  },
+                  {
+                    "question": "Wie heißt die Taste Nr. 14?",
+                    "answers": [
+                      "Num-Lock",
+                      "Leertaste",
+                      "Steuerung / Control"
+                    ],
+                    "subContentId": "e986864e-6c91-4701-96ab-eadfade39ae8"
+                  },
+                  {
+                    "question": "Wie heißt die Taste Nr. 15?",
+                    "answers": [
+                      "Enter",
+                      "Return",
+                      "Alt"
+                    ],
+                    "subContentId": "cd06ab9a-8ae5-4e2f-b852-814c671d7d67"
+                  }
+                ]
+              },
+              "subContentId": "16771552-882e-422b-9911-c043aaaa04e3",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 41.754731844224715,
+            "width": 100,
+            "height": 58.18328174973849,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60aa67999af69.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 886,
+                  "height": 261,
+                  "originalImage": {
+                    "path": "images/file-60aa678bd4f6b.jpg",
+                    "mime": "image/jpeg",
+                    "height": 378,
+                    "width": 1134
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "75bc9caf-dbe3-4b15-8924-d3bcdc408d32",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC PDM",
+                "title": "Tastatur",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.085805063969718,
+            "y": 4.304611530332445,
+            "width": 20.70217416412248,
+            "height": 23.675363416828446,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Namen<br>\nverschiedener<br>\nTasten</strong></span></p>\n"
+              },
+              "subContentId": "b6de2fec-ad9c-482f-83a1-7dfe1e3c9f7c",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 22.881350391924844,
+            "y": 2.1523057651662225,
+            "width": 76.2636498150969,
+            "height": 47.35072683365689,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Welche Funktion hat die Taste Nr. 1?",
+                    "answers": [
+                      "Abbruch einer Aktion des Rechners",
+                      "bestätigt eine Eingabe, Zeilenumbruch, Absatz",
+                      "ruft Zusatzfunktion verschiedener Tasten auf"
+                    ]
+                  },
+                  {
+                    "question": "Welche Funktion hat die Taste Nr. 2?",
+                    "answers": [
+                      "ruft meistens die Hilfe auf",
+                      "löscht das Zeichen rechts des Cursors",
+                      "ruft Zusatzfunktion verschiedener Tasten auf"
+                    ]
+                  },
+                  {
+                    "question": "Welche Funktion hat die Taste Nr. 3?",
+                    "answers": [
+                      "ladet zum Beispiel eine Webseite neu, startet Powerpointpräsentationen",
+                      "aktiviert den Ziffernblock",
+                      "fügt Leerzeichen ein"
+                    ]
+                  },
+                  {
+                    "question": "Welche Funktion hat die Taste Nr. 4?",
+                    "answers": [
+                      "zurück / löscht das Zeichen links des Cursors",
+                      "löscht das Zeichen rechts des Cursors",
+                      "bestätigt eine Eingabe, Zeilenumbruch, Absatz"
+                    ]
+                  },
+                  {
+                    "question": "Welche Funktion hat die Taste Nr. 5?",
+                    "answers": [
+                      "springt an eine Stelle nach rechts / Navigation bei Menüs und in Webbrowsern",
+                      "Abbruch einer Aktion des Rechners",
+                      "löscht das Zeichen rechts des Cursors"
+                    ]
+                  },
+                  {
+                    "question": "Welche Funktion hat die Taste Nr. 6?",
+                    "answers": [
+                      "Großbuchstaben und Sonderzeichen werden dauerhaft aktiviert / deaktiviert",
+                      "ruft meistens die Hilfe auf",
+                      "aktiviert den Ziffernblock"
+                    ]
+                  },
+                  {
+                    "question": "Welche Funktion hat die Taste Nr. 7?",
+                    "answers": [
+                      "Großbuchstaben und Sonderzeichen",
+                      "ladet zum Beispiel eine Webseite neu, startet Powerpointpräsentationen",
+                      "löscht das Zeichen rechts des Cursors"
+                    ]
+                  },
+                  {
+                    "question": "Welche Funktion hat die Taste Nr. 8?",
+                    "answers": [
+                      "ruft Zusatzfunktion verschiedener Tasten auf",
+                      "zurück / löscht das Zeichen links des Cursors",
+                      "Abbruch einer Aktion des Rechners"
+                    ]
+                  },
+                  {
+                    "question": "Welche Funktion hat die Taste Nr. 9?",
+                    "answers": [
+                      "ruft Zusatzfunktion verschiedener Tasten auf",
+                      "springt an eine Stelle nach rechts / Navigation bei Menüs und in Webbrowsern",
+                      "ruft meistens die Hilfe auf"
+                    ]
+                  },
+                  {
+                    "question": "Welche Funktion hat die Taste Nr. 10?",
+                    "answers": [
+                      "ruft Zusatzfunktion verschiedener Tasten auf",
+                      "Großbuchstaben und Sonderzeichen werden dauerhaft aktiviert / deaktiviert",
+                      "ladet zum Beispiel eine Webseite neu, startet Powerpointpräsentationen"
+                    ]
+                  },
+                  {
+                    "question": "Welche Funktion hat die Taste Nr. 11?",
+                    "answers": [
+                      "fügt Leerzeichen ein",
+                      "Großbuchstaben und Sonderzeichen",
+                      "zurück / löscht das Zeichen links des Cursors"
+                    ]
+                  },
+                  {
+                    "question": "Welche Funktion hat die Taste Nr. 12?",
+                    "answers": [
+                      "bestätigt eine Eingabe, Zeilenumbruch, Absatz",
+                      "ruft Zusatzfunktion verschiedener Tasten auf",
+                      "springt an eine Stelle nach rechts / Navigation bei Menüs und in Webbrowsern"
+                    ]
+                  },
+                  {
+                    "question": "Welche Funktion hat die Taste Nr. 13?",
+                    "answers": [
+                      "löscht das Zeichen rechts des Cursors",
+                      "ruft Zusatzfunktion verschiedener Tasten auf",
+                      "Großbuchstaben und Sonderzeichen werden dauerhaft aktiviert / deaktiviert"
+                    ]
+                  },
+                  {
+                    "question": "Welche Funktion hat die Taste Nr. 14?",
+                    "answers": [
+                      "aktiviert den Ziffernblock",
+                      "ruft Zusatzfunktion verschiedener Tasten auf",
+                      "Großbuchstaben und Sonderzeichen"
+                    ]
+                  },
+                  {
+                    "question": "Welche Funktion hat die Taste Nr. 15?",
+                    "answers": [
+                      "bestätigt eine Eingabe, Zeilenumbruch, Absatz",
+                      "löscht das Zeichen rechts des Cursors",
+                      "fügt Leerzeichen ein"
+                    ]
+                  }
+                ]
+              },
+              "subContentId": "16771552-882e-422b-9911-c043aaaa04e3",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 41.754731844224715,
+            "width": 100,
+            "height": 58.18328174973849,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60aa67999af69.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 886,
+                  "height": 261,
+                  "originalImage": {
+                    "path": "images/file-60aa678bd4f6b.jpg",
+                    "mime": "image/jpeg",
+                    "height": 378,
+                    "width": 1134
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "75bc9caf-dbe3-4b15-8924-d3bcdc408d32",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC PDM",
+                "title": "Tastatur",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.085805063969718,
+            "y": 4.304611530332445,
+            "width": 20.70217416412248,
+            "height": 23.675363416828446,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Funktionen<br>\nverschiedener<br>\nTasten</strong></span></p>\n"
+              },
+              "subContentId": "b6de2fec-ad9c-482f-83a1-7dfe1e3c9f7c",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1791762278023663,
+            "y": 4.304611530332445,
+            "width": 14.164645480715379,
+            "height": 8.60922306066489,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Shortcuts</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "74e51179-5b49-44c7-8a27-e41afcbb249b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1753953570471287,
+            "y": 17.21844612132978,
+            "width": 42.493936442146136,
+            "height": 77.48300754598401,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Shortcuts in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "kopieren - *Strg + c*\nausschneiden - *Strg + x*\neinfügen - *Strg + v*\nalles markieren - *Strg + a*\nsuchen / finden - *Strg + f*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "subContentId": "59ad2d22-d223-4067-a2d2-d0decb743cc0",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Drag Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 52.300229467256784,
+            "y": 17.21844612132978,
+            "width": 42.493936442146136,
+            "height": 77.48300754598401,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Shortcuts in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "speichern - *Strg + s*\nöffnen - *Strg + o*\ndrucken - *Strg + p*\nEuro-Zeichen (€) - *Alt Gr + e*\nAt-Zeichen (@) - *Alt Gr + q*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Drag Text"
+              },
+              "subContentId": "1e1e85e4-6566-4b89-a25c-9a80b48081fc"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "taskDescription": "<p>Ziehe die Hauptstädte zu den richtigen Ländern!</p>\n",
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "checkAnswer": "Überprüfen",
+  "tryAgain": "Wiederholen",
+  "showSolution": "Lösung anzeigen",
+  "dropZoneIndex": "Ablagefeld @index.",
+  "empty": "Ablagefeld @index ist leer.",
+  "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+  "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+  "tipLabel": "Tipp anzeigen",
+  "correctText": "Richtig!",
+  "incorrectText": "Falsch!",
+  "resetDropTitle": "Ablagefelder zurücksetzen",
+  "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+  "grabbed": "Ziehbarer Text wurde aufgenommen.",
+  "cancelledDragging": "Ziehen abgebrochen.",
+  "correctAnswer": "Korrekte Antwort:",
+  "feedbackHeader": "Rückmeldung",
+  "behaviour": {
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "enableCheckButton": true,
+    "instantFeedback": false
+  },
+  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+  "textField": "Albanien *Tirana*\nBelgien *Brüssel*\nBosnien und Herzegowina *Sarajevo*\nBulgarien *Sofia*\nDänemark *Kopenhagen*\nDeutschland *Berlin*\nEstland *Tallinn*\nFinnland *Helsinki*\nFrankreich *Paris*\nGriechenland *Athen*\nIrland *Dublin*\nIsland *Reykjavík*\nItalien *Rom*\nKasachstan *Astana*\nKosovo *Priština*\nKroatien *Zagreb*\nLettland *Riga*\nLiechtenstein *Vaduz*\nLitauen *Vilnius*\nLuxemburg *Luxemburg*\nMalta *Valletta*\nNordmazedonien *Skopje*\nRepublik Moldau *Chișinău*\nMontenegro *Podgorica*\nNiederlande *Amsterdam*\nNorwegen *Oslo*\nÖsterreich *Wien*\nPolen *Warschau*\nPortugal *Lissabon*\nRumänien *Bukarest*\nRussland *Moskau*\nSchweden *Stockholm*\nSchweiz *Bern*\nSerbien *Belgrad*\nSlowakei *Bratislava*\nSlowenien *Ljubljana*\nSpanien *Madrid*\nTürkei *Ankara*\nTschechien *Prag*\nUkraine *Kiew*\nUngarn *Budapest*\nVereinigtes Königreich *London*\nBelarus *Minsk*\nZypern *Nikosia*",
+  "media": {
+    "disableImageZooming": false
+  },
+  "submitAnswer": "Submit",
+  "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+  "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+  "a11yRetry": "Retry the task. Reset all responses and start the task over again."
+}

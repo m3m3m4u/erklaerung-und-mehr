@@ -1,0 +1,1188 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.268764341703549,
+            "y": 8.60922306066489,
+            "width": 82.80869665648991,
+            "height": 71.02609025048534,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\">Bundesländer Österreichs</span></p>\n\n<p><span style=\"font-size:3em;\"><strong>Niederösterreich</strong></span></p>\n\n<p><span style=\"font-size:1.5em;\">Nachbarn, Flüsse, Gebirge, Gewässer, Städte, Wirtschaft, Verkehr</span></p>\n\n<p><span style=\"font-size:1.5em;\">Erklärvideo und Übungen</span></p>\n<p><a href=\"https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/bevoelkerungsstand/bevoelkerung-zu-jahres-/-quartalsanfang.html\">Statistik Austria: Bevölkerungsstand nach Bundesland</a></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "21309b48-d401-4174-9385-d4a1ba62d9da"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99634108019922,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/aA530VYjMGM",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "3200f188-99ea-46ff-ae36-c6a56b4ffe85",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1753953570471287,
+            "y": 8.60922306066489,
+            "width": 41.40434832824496,
+            "height": 6.456917295498667,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Gewässer Niederösterreichs</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "8a6f30c9-d92f-4273-ad6c-836ad6a0baa9"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1791762278023663,
+            "y": 17.21844612132978,
+            "width": 43.58352455604732,
+            "height": 79.98291069222458,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60d4dfa62b86e.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 775,
+                  "height": 720
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Niederösterreich - Gewässer",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "b8ebc470-d3cf-4f9e-9276-1c8710d8639e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.210641353355605,
+            "y": 4.304611530332445,
+            "width": 33.777231530936675,
+            "height": 92.54914790214757,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Namen der Gewässer in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "a - *Donau*\nb - *Kamp*\nc - *Thaya*\nd - *Ybbs*\ne - *Traisen*\nf - *Leitha*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Gewässer"
+              },
+              "subContentId": "113adf7a-01ef-48cb-89f0-ab1154b01890"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 45.544783161069454,
+            "y": 0,
+            "width": 54.490737411443725,
+            "height": 99.99634108019922,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60d4e1941418c.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 775,
+                  "height": 720
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Niederösterreich - VIertel",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "b8ebc470-d3cf-4f9e-9276-1c8710d8639e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.173499473728941,
+            "y": 6.456917295498668,
+            "width": 38.135583986541405,
+            "height": 15.066140356163558,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Die 4 Viertel Nieder-österreichs</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "8a6f30c9-d92f-4273-ad6c-836ad6a0baa9"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1791762278023663,
+            "y": 23.675363416828446,
+            "width": 40.31290791455014,
+            "height": 76.32097766337077,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Namen der 4 Viertel in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "A - *Waldviertel*\nB - *Weinviertel*\nC - *Mostviertel*\nD - *Industrieviertel*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "4 Viertel"
+              },
+              "subContentId": "113adf7a-01ef-48cb-89f0-ab1154b01890"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.173499473728941,
+            "y": 6.456917295498668,
+            "width": 38.135583986541405,
+            "height": 15.066140356163558,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Großlandschaften und Berge</span></strong><strong><span style=\"font-size:1.5em;\"> Niederösterreichs</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "8a6f30c9-d92f-4273-ad6c-836ad6a0baa9"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 45.51024269369474,
+            "y": 0,
+            "width": 54.49043207020198,
+            "height": 99.99634108019922,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60d4e79a11982.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 775,
+                  "height": 720
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Niederösterreich - Großlandschaften und Berge",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "5e8f8e04-caa5-402f-9167-555acde0b536"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1791762278023663,
+            "y": 30.132280712327116,
+            "width": 39.22517210044259,
+            "height": 62.41686718982045,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Großlandschaft mit der Nr. I?",
+                    "answers": [
+                      "Granit- und Gneishochland",
+                      "Rax",
+                      "Ötscher",
+                      "Alpen / Voralpen"
+                    ],
+                    "subContentId": "7900dbcc-8d01-4b03-b073-e658b7ec4860"
+                  },
+                  {
+                    "question": "Wie heißt die Großlandschaft mit der Nr. II?",
+                    "answers": [
+                      "Alpen- und Karpatenvorland",
+                      "Schneeberg",
+                      "Rax",
+                      "Wiener Becken"
+                    ],
+                    "subContentId": "746fb384-57b6-4c64-a92e-bc5eedbe2333"
+                  },
+                  {
+                    "question": "Wie heißt die Großlandschaft mit der Nr. III?",
+                    "answers": [
+                      "Alpen / Voralpen",
+                      "Granit- und Gneishochland",
+                      "Schneeberg",
+                      "Ötscher"
+                    ],
+                    "subContentId": "9d2d4df5-67a5-46fd-b8b2-8efe72a3a4f9"
+                  },
+                  {
+                    "question": "Wie heißt die Großlandschaft mit der Nr. IV?",
+                    "answers": [
+                      "Wiener Becken",
+                      "Alpen- und Karpatenvorland",
+                      "Granit- und Gneishochland",
+                      "Rax"
+                    ],
+                    "subContentId": "73f2e702-d72c-46fb-82d2-28406890c142"
+                  },
+                  {
+                    "question": "Wie heißt der Berg mit der Nr. 1?",
+                    "answers": [
+                      "Ötscher",
+                      "Alpen / Voralpen",
+                      "Alpen- und Karpatenvorland",
+                      "Schneeberg"
+                    ],
+                    "subContentId": "6ac0caca-163b-4348-a3ef-950b02b0b3ac"
+                  },
+                  {
+                    "question": "Wie heißt der Berg mit der Nr. 2?",
+                    "answers": [
+                      "Rax",
+                      "Wiener Becken",
+                      "Alpen / Voralpen",
+                      "Granit- und Gneishochland"
+                    ],
+                    "subContentId": "e7e62ba6-5b38-4630-b0fe-10b4c35e2d1e"
+                  },
+                  {
+                    "question": "Wie heißt der Berg mit der Nr. 3?",
+                    "answers": [
+                      "Schneeberg",
+                      "Ötscher",
+                      "Wiener Becken",
+                      "Alpen- und Karpatenvorland"
+                    ],
+                    "subContentId": "cbf4b67b-3e4b-4532-9406-29a2eb5539b5"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Großlandschaften und Berge"
+              },
+              "subContentId": "d481ed52-1747-4fd9-bbcf-33660248c5f0"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.173499473728941,
+            "y": 6.456917295498668,
+            "width": 38.135583986541405,
+            "height": 15.066140356163558,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Städte Niederösterreichs</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "8a6f30c9-d92f-4273-ad6c-836ad6a0baa9"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 45.51024269369474,
+            "y": 0,
+            "width": 54.49043207020198,
+            "height": 99.99634108019922,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60d4f03b8d459.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 775,
+                  "height": 720
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Niederösterreich - Städte",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "5e8f8e04-caa5-402f-9167-555acde0b536"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1753953570471287,
+            "y": 30.132280712327113,
+            "width": 39.22517210044259,
+            "height": 62.41686718982045,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 1?",
+                    "answers": [
+                      "St. Pölten",
+                      "Schwechat",
+                      "Klosterneuburg",
+                      "Krems"
+                    ],
+                    "subContentId": "9e056f3e-8d65-4a8c-8f33-c87907d70566"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 2?",
+                    "answers": [
+                      "Waidhofen an der Ybbs",
+                      "Mödling",
+                      "Schwechat",
+                      "Tulln"
+                    ],
+                    "subContentId": "267d1aec-0f3b-47e5-8847-46f11e7ce4ee"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 3?",
+                    "answers": [
+                      "Amstetten",
+                      "Wiener Neustadt",
+                      "Mödling",
+                      "Klosterneuburg"
+                    ],
+                    "subContentId": "c07b3608-4ba1-412f-9f20-d1da1baef5fa"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 4?",
+                    "answers": [
+                      "Krems",
+                      "St. Pölten",
+                      "Wiener Neustadt",
+                      "Schwechat"
+                    ],
+                    "subContentId": "cf1e9e09-872f-46bb-86fb-21f08dcaf595"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 5?",
+                    "answers": [
+                      "Tulln",
+                      "Waidhofen an der Ybbs",
+                      "St. Pölten",
+                      "Mödling"
+                    ],
+                    "subContentId": "4dc23334-b5e7-42d1-ada3-d1bae4a047ed"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 6?",
+                    "answers": [
+                      "Klosterneuburg",
+                      "Amstetten",
+                      "Waidhofen an der Ybbs",
+                      "Wiener Neustadt"
+                    ],
+                    "subContentId": "a9ca1c53-0444-4b17-88d1-f446c6d16934"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 7?",
+                    "answers": [
+                      "Schwechat",
+                      "Krems",
+                      "Amstetten",
+                      "St. Pölten"
+                    ],
+                    "subContentId": "f60786fb-1a3e-4b1d-b5d5-3603096f08b1"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 8?",
+                    "answers": [
+                      "Mödling",
+                      "Tulln",
+                      "Krems",
+                      "Waidhofen an der Ybbs"
+                    ],
+                    "subContentId": "6482ac35-5017-4f7c-9301-aadb819b3f74"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 9?",
+                    "answers": [
+                      "Wiener Neustadt",
+                      "Klosterneuburg",
+                      "Tulln",
+                      "Amstetten"
+                    ],
+                    "subContentId": "4b177264-6491-4670-9521-aeb6662e49bf"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Städte"
+              },
+              "subContentId": "d481ed52-1747-4fd9-bbcf-33660248c5f0"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.169718602973704,
+            "y": 6.456917295498668,
+            "width": 43.58352455604732,
+            "height": 15.066140356163558,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Nachbarn Niederösterreichs</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "8a6f30c9-d92f-4273-ad6c-836ad6a0baa9"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1753953570471287,
+            "y": 17.21844612132978,
+            "width": 42.495173902484076,
+            "height": 77.98363386696168,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60d4f1f4d75de.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 775,
+                  "height": 720
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Niederösterreich - Nachbarn",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "5e8f8e04-caa5-402f-9167-555acde0b536"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 46.851115103088105,
+            "y": 7.453232048759425,
+            "width": 53.14956340204276,
+            "height": 92.54914790214757,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Namen der Nachbarn in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "A - *Tschechien*\nB - *Slowakei*\nC - *Burgenland*\nD - *Steiermark*\nE - *Oberösterreich*\nF - *Wien*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Nachbarn"
+              },
+              "subContentId": "df3700d8-b1c3-49c7-8abe-9548afa342b8"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.263087587630124,
+            "y": 6.456917295498668,
+            "width": 46.852288897750874,
+            "height": 8.60922306066489,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Allgmeine Fragen zum Video</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "84b02299-f2df-4ca1-a495-2bcb3a5d8a8b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.268764341703549,
+            "y": 19.370751886496002,
+            "width": 89.346225339897,
+            "height": 53.80764412915556,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "<p>Wie viele Menschen lebten Anfang 2025 ungefähr in Niederösterreich?</p>\n",
+                    "answers": [
+                      "<p>1,7 Millionen</p>\n",
+                      "<p>0,7 Millionen</p>\n",
+                      "<p>2,7 Millionen</p>\n"
+                    ],
+                    "subContentId": "88f608cf-1817-407f-aad8-b5c231ca69e7"
+                  },
+                  {
+                    "question": "Die Hauptstadt Niederösterreichs ist ...",
+                    "answers": [
+                      "St. Pölten",
+                      "Krems",
+                      "Wiener Neustadt"
+                    ],
+                    "subContentId": "6f49664c-6c11-4b32-a190-1e28703bf7b6"
+                  },
+                  {
+                    "question": "Niederösterreich wird traditionell in ... eingeteilt.",
+                    "answers": [
+                      "vier Viertel",
+                      "drei Drittel",
+                      "sechs Sechstel"
+                    ],
+                    "subContentId": "c6eecde3-6c69-4689-86c1-713d896c1d98"
+                  },
+                  {
+                    "question": "Das Gebiet im Südosten Niederösterreichs wird ... genannt.",
+                    "answers": [
+                      "Industrieviertel",
+                      "Weinviertel",
+                      "Waldviertel"
+                    ],
+                    "subContentId": "6f55413f-0dea-4e88-b966-7bd88c833efc"
+                  },
+                  {
+                    "question": "Der Hauptfluss Niederösterreich ist die ...",
+                    "answers": [
+                      "Donau",
+                      "Salzach",
+                      "Drau"
+                    ],
+                    "subContentId": "16361baa-b920-4b0b-b8e1-9aa6043c3a7b"
+                  },
+                  {
+                    "question": "Im Nordwesten Niederösterreichs liegt das ...",
+                    "answers": [
+                      "Granit- und Gneishochland",
+                      "Alpenvorland",
+                      "Wiener Becken"
+                    ],
+                    "subContentId": "242b7dc5-7a8a-435b-8b74-cae090f14b51"
+                  },
+                  {
+                    "question": "Der höchste Berg Niederösterreichs ist der ...",
+                    "answers": [
+                      "Schneeberg",
+                      "Rax",
+                      "Ötscher"
+                    ],
+                    "subContentId": "087524df-8755-425c-bbe0-a594fc5b2148"
+                  },
+                  {
+                    "question": "St. Pölten ist erst seit ... die Hauptstadt Niederösterreichs.",
+                    "answers": [
+                      "1986",
+                      "1956",
+                      "1936"
+                    ],
+                    "subContentId": "94bd052a-aeb6-4b55-8171-0e646113dc8c"
+                  },
+                  {
+                    "question": "Der Wiener Flughafen liegt eigentlich in Niederösterreich in ...",
+                    "answers": [
+                      "Schwechat",
+                      "Klosterneuburg",
+                      "Wiener Neustadt"
+                    ],
+                    "subContentId": "827fbb05-0b96-4672-b4e5-1eef276402ef"
+                  },
+                  {
+                    "question": "Vor allem das ... ist für Landwirtschaft bekannt.",
+                    "answers": [
+                      "Marchfeld",
+                      "Industrieviertel",
+                      "Waldviertel"
+                    ],
+                    "subContentId": "cab13f09-fc90-4465-a8b8-7ce653ff9f2f"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "allgemeine Fragen zum Video"
+              },
+              "subContentId": "f1528c50-b673-42c3-99a3-6879dc2b9b98"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

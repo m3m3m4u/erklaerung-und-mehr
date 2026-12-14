@@ -1,0 +1,1294 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 2.8688162544169615,
+            "y": 8.588286713286713,
+            "width": 95.40636042402826,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>Geographie Deutschlands</strong></span></p>\n\n<p><span style=\"font-size: 29.25px;\">Großlandschaften</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Gebirge</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Flüsse,&nbsp;Meere, Seen, Inseln</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "2faccfd4-6a82-4a1d-ad67-15e88a2ebf98"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 111.110625,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/I5OAZHZT-QI",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "824bbc70-8516-4f3c-b73e-4b114c79e80d",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 59.36395759717314,
+            "y": 0,
+            "width": 40.63604240282685,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f4d592a6edda.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 476
+                },
+                "decorative": false
+              },
+              "subContentId": "26765191-da3b-42d3-a80e-2c8bc706b07d",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 51.236749116607776,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Übung: Großlandschaften</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "b77df074-f21f-45f2-8532-c7720f39b70c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7314487632508837,
+            "y": 17.727272727272727,
+            "width": 53.003533568904594,
+            "height": 62.93706293706294,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Großlandschaft mit der Nr. 1?",
+                    "answers": [
+                      "Norddeutsches Tiefland",
+                      "Alpen",
+                      "Alpenvorland"
+                    ],
+                    "subContentId": "ee436373-c404-4c36-8d95-afd219e3e972"
+                  },
+                  {
+                    "question": "Wie heißt die Großlandschaft mit der Nr. 2?",
+                    "answers": [
+                      "Mittelgebirge",
+                      "Norddeutsches Tiefland",
+                      "Alpen"
+                    ],
+                    "subContentId": "012f8cd8-d513-4bef-bf2c-091e98153040"
+                  },
+                  {
+                    "question": "Wie heißt die Großlandschaft mit der Nr. 3?",
+                    "answers": [
+                      "Alpenvorland",
+                      "Mittelgebirge",
+                      "Norddeutsches Tiefland"
+                    ],
+                    "subContentId": "0457dfc2-2ddb-45d9-ab43-d64c64988aff"
+                  },
+                  {
+                    "question": "Wie heißt die Großlandschaft mit der Nr. 4?",
+                    "answers": [
+                      "Alpen",
+                      "Alpenvorland",
+                      "Mittelgebirge"
+                    ],
+                    "subContentId": "ed43b914-11b6-4e86-ab59-39c5f2838b0a"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Großlandschaften"
+              },
+              "subContentId": "835b9928-e542-455c-a033-300b5b3a729b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7446996466431095,
+            "y": 91.42027972027972,
+            "width": 54.77031802120141,
+            "height": 8.391608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:left;\"><span style=\"font-size:0.75em;\"><span><span><span><span style=\"color:#202122;\">Bildquelle: Tschubby</span></span> <span><span>/ CC BY-SA / http://creativecommons.org/licenses/by-sa/3.0/)</span></span></span></span></span></p>\n"
+              },
+              "subContentId": "83d3be53-01d2-4937-be1f-b72286af5a9a",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 59.36395759717314,
+            "y": 0,
+            "width": 40.20238176777317,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f4d5941994d8.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 476
+                },
+                "decorative": false
+              },
+              "subContentId": "26765191-da3b-42d3-a80e-2c8bc706b07d",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 17.543706293706293,
+            "width": 53.003533568904594,
+            "height": 62.93706293706294,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt das Mittelgebirge mit der Nr. 1?",
+                    "answers": [
+                      "Schwarzwald",
+                      "Eifel",
+                      "Westerwald"
+                    ],
+                    "subContentId": "ea819fa7-34e0-4055-b95d-b67a1cc8876f"
+                  },
+                  {
+                    "question": "Wie heißt das Mittelgebirge mit der Nr. 2?",
+                    "answers": [
+                      "Schwäbische Alb",
+                      "Hunsrück",
+                      "Taunus"
+                    ],
+                    "subContentId": "dd54906e-45e8-424c-93c9-171a9d9e433f"
+                  },
+                  {
+                    "question": "Wie heißt das Mittelgebirge mit der Nr. 3?",
+                    "answers": [
+                      "Fränkische Alb",
+                      "Schwarzwald",
+                      "Eifel"
+                    ],
+                    "subContentId": "212f86e1-6e9a-49ef-974e-89f799541fd1"
+                  },
+                  {
+                    "question": "Wie heißt das Mittelgebirge mit der Nr. 4?",
+                    "answers": [
+                      "Bayrischer Wald",
+                      "Schwäbische Alb",
+                      "Hunsrück"
+                    ],
+                    "subContentId": "3dfc6a00-9dbd-4727-ad94-44bc8000f4aa"
+                  },
+                  {
+                    "question": "Wie heißt das Mittelgebirge mit der Nr. 5?",
+                    "answers": [
+                      "Oberpfälzer Wald",
+                      "Fränkische Alb",
+                      "Schwarzwald"
+                    ],
+                    "subContentId": "872fef12-5359-439d-8887-9f9d515837d0"
+                  },
+                  {
+                    "question": "Wie heißt das Mittelgebirge mit der Nr. 6?",
+                    "answers": [
+                      "Fichtelgebirge",
+                      "Bayrischer Wald",
+                      "Schwäbische Alb"
+                    ],
+                    "subContentId": "89386ee0-2cd7-4cf6-ac99-7af5bdc18ff0"
+                  },
+                  {
+                    "question": "Wie heißt das Mittelgebirge mit der Nr. 7?",
+                    "answers": [
+                      "Erzgebirge",
+                      "Oberpfälzer Wald",
+                      "Fränkische Alb"
+                    ],
+                    "subContentId": "5911c385-b09b-47c3-bbe2-7e975b2d2fb4"
+                  },
+                  {
+                    "question": "Wie heißt das Mittelgebirge mit der Nr. 8?",
+                    "answers": [
+                      "Thüringer Wald",
+                      "Fichtelgebirge",
+                      "Bayrischer Wald"
+                    ],
+                    "subContentId": "79fc6349-87d8-499f-95c3-5b32172c0bb8"
+                  },
+                  {
+                    "question": "Wie heißt das Mittelgebirge mit der Nr. 9?",
+                    "answers": [
+                      "Rhön",
+                      "Erzgebirge",
+                      "Oberpfälzer Wald"
+                    ],
+                    "subContentId": "aab24630-1620-4be3-bf24-760e6bcfb9a7"
+                  },
+                  {
+                    "question": "Wie heißt das Mittelgebirge mit der Nr. 10?",
+                    "answers": [
+                      "Harz",
+                      "Thüringer Wald",
+                      "Fichtelgebirge"
+                    ],
+                    "subContentId": "26fe94dd-3351-4552-8d03-a0d887bd7499"
+                  },
+                  {
+                    "question": "Wie heißt das Mittelgebirge mit der Nr. 11?",
+                    "answers": [
+                      "Teuteburger Wald",
+                      "Rhön",
+                      "Erzgebirge"
+                    ],
+                    "subContentId": "9f656373-69f3-42b9-891e-98d62616d67e"
+                  },
+                  {
+                    "question": "Wie heißt das Mittelgebirge mit der Nr. 12?",
+                    "answers": [
+                      "Westerwald",
+                      "Harz",
+                      "Thüringer Wald"
+                    ],
+                    "subContentId": "f811615e-bed1-4eab-ac78-b9a2fe445328"
+                  },
+                  {
+                    "question": "Wie heißt das Mittelgebirge mit der Nr. 13?",
+                    "answers": [
+                      "Taunus",
+                      "Teuteburger Wald",
+                      "Rhön"
+                    ],
+                    "subContentId": "aaa383d8-a1ef-49a8-9ddc-c329b8b41ff7"
+                  },
+                  {
+                    "question": "Wie heißt das Mittelgebirge mit der Nr. 14?",
+                    "answers": [
+                      "Eifel",
+                      "Westerwald",
+                      "Harz"
+                    ],
+                    "subContentId": "80b741ff-cee3-4ba3-abf7-58585e12f4d1"
+                  },
+                  {
+                    "question": "Wie heißt das Mittelgebirge mit der Nr. 15?",
+                    "answers": [
+                      "Hunsrück",
+                      "Taunus",
+                      "Teuteburger Wald"
+                    ],
+                    "subContentId": "614feaff-a87e-489a-9233-21e751c6eb57"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Mittelgebirge"
+              },
+              "subContentId": "d6935daf-4def-477f-825c-c2f4280c8920"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 51.236749116607776,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Übung: Mittelgebirge</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0516d3c9-3fc9-4813-ae71-557016a35561"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7358657243816251,
+            "y": 90.90984629029184,
+            "width": 54.77031802120141,
+            "height": 9.090909090909092,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:left;\"><span style=\"font-size:0.6875em;\"><span><span><span><span>Bildquelle: Botaurus-stellaris / CC BY-SA (http://creativecommons.org/licenses/by-sa/3.0/)</span></span></span></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "a0f2cab1-0504-47a9-ade8-3183e326f9e5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 59.46113074204947,
+            "y": 0,
+            "width": 40.28268551236749,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f4d5ce092e89.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 476
+                },
+                "decorative": false
+              },
+              "subContentId": "2ea599b7-bdcb-494b-a271-ff7ee7c8017d",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 17.543706293706293,
+            "width": 53.003533568904594,
+            "height": 62.93706293706294,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 1?",
+                    "answers": [
+                      "Nordsee",
+                      "Chiemsee",
+                      "Ostsee"
+                    ],
+                    "subContentId": "3f5562af-6024-419d-a95e-7f3abe0ef217"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 2?",
+                    "answers": [
+                      "Ostsee",
+                      "Müritz",
+                      "Bodensee"
+                    ],
+                    "subContentId": "c1e3cd7a-0dae-47ff-ac9d-2ab1017484a9"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 3?",
+                    "answers": [
+                      "Bodensee",
+                      "Schweriner See",
+                      "Chiemsee"
+                    ],
+                    "subContentId": "3a939045-e457-4fe8-a942-a13dc98ec039"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 4?",
+                    "answers": [
+                      "Chiemsee",
+                      "Nordsee",
+                      "Müritz"
+                    ],
+                    "subContentId": "37c9de60-35fa-428e-bab9-a451fb7c0557"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 5?",
+                    "answers": [
+                      "Müritz",
+                      "Ostsee",
+                      "Schweriner See"
+                    ],
+                    "subContentId": "335844f5-bb91-423f-89db-08276595a903"
+                  },
+                  {
+                    "question": "Wie heißt das Gewässer mit der Nr. 6?",
+                    "answers": [
+                      "Schweriner See",
+                      "Bodensee",
+                      "Nordsee"
+                    ],
+                    "subContentId": "484dfd39-3b7b-4261-8363-eeb2b3d224fd"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Meere und Seen"
+              },
+              "subContentId": "84e0dd00-17ca-4d2b-b217-eed7aa2b568d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 51.236749116607776,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Übung: Meere und Seen</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "3ca7d9c3-2086-4046-a94d-c97795076e17"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7446996466431095,
+            "y": 91.42027972027972,
+            "width": 54.77031802120141,
+            "height": 8.391608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:left;\"><span style=\"font-size:0.75em;\"><span><span><span><span style=\"color:#202122;\">Bildquelle: Tschubby</span></span> <span><span>/ CC BY-SA / http://creativecommons.org/licenses/by-sa/3.0/)</span></span></span></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "691844ba-f3b9-4d4e-ae90-c13762268d1a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 53.003533568904594,
+            "y": 0,
+            "width": 46.71155099645207,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f4d5e4989b41.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 370,
+                  "height": 401,
+                  "originalImage": {
+                    "path": "images/file-5f4d5e37691a3.JPG",
+                    "mime": "image/jpeg",
+                    "height": 476,
+                    "width": 378
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "7c863078-d133-4868-9276-7fa436337ee1",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 51.236749116607776,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Übung: Flüsse</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0937bde2-376a-45c1-a878-304cee7fc3d8"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 17.543706293706293,
+            "width": 45.936395759717314,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 1?",
+                    "answers": [
+                      "Donau",
+                      "Havel",
+                      "Mosel"
+                    ],
+                    "subContentId": "c97c513e-1b00-4d8f-ae72-2effd4023295"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 2?",
+                    "answers": [
+                      "Rhein",
+                      "Spree",
+                      "Ems"
+                    ],
+                    "subContentId": "b87b7109-9112-4cf9-9af5-f5ed33e5ce11"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 3?",
+                    "answers": [
+                      "Main",
+                      "Oder",
+                      "Weser"
+                    ],
+                    "subContentId": "d71f214d-731b-41a0-a839-1d22698b4f5d"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 4?",
+                    "answers": [
+                      "Neckar",
+                      "Donau",
+                      "Elbe"
+                    ],
+                    "subContentId": "1d00facc-842c-422d-9c46-73f3204e524d"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 5?",
+                    "answers": [
+                      "Mosel",
+                      "Rhein",
+                      "Havel"
+                    ],
+                    "subContentId": "15db4d19-42e3-46d2-af74-3ee92d1d126d"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 6?",
+                    "answers": [
+                      "Ems",
+                      "Main",
+                      "Spree"
+                    ],
+                    "subContentId": "e854f9f9-6e8e-40d9-ba67-747375fe1f77"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 7?",
+                    "answers": [
+                      "Weser",
+                      "Neckar",
+                      "Oder"
+                    ],
+                    "subContentId": "474c07b4-0b3a-4e3b-bbbc-065b3654c62b"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 8?",
+                    "answers": [
+                      "Elbe",
+                      "Mosel",
+                      "Donau"
+                    ],
+                    "subContentId": "4bde3311-129e-430c-8263-a1c534d058a4"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 9?",
+                    "answers": [
+                      "Havel",
+                      "Ems",
+                      "Rhein"
+                    ],
+                    "subContentId": "455eeeaf-9c3a-40b7-a43d-32dd4e49baa8"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 10?",
+                    "answers": [
+                      "Spree",
+                      "Weser",
+                      "Main"
+                    ],
+                    "subContentId": "4389e4c5-18cf-4701-944c-00c61c7cf9e7"
+                  },
+                  {
+                    "question": "Wie heißt der Fluss mit der Nr. 11?",
+                    "answers": [
+                      "Oder",
+                      "Elbe",
+                      "Neckar"
+                    ],
+                    "subContentId": "27ee0a07-1e3e-4c41-8d99-8899cd03918a"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Flüsse"
+              },
+              "subContentId": "379ba66c-4cb5-4aa0-bc3e-d31ca7d6147c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 87.41258741258741,
+            "width": 38.869257950530034,
+            "height": 8.391608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:left;\"><span style=\"font-size:0.75em;\"><span><span><span><span style=\"color:#202122;\">Bildquelle: NordNordWest </span></span><span><span>/ CC BY-SA / http://creativecommons.org/licenses/by-sa/3.0/)</span></span></span></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d272556e-8073-4981-a1bc-df67277ab35d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 38.869257950530034,
+            "y": 59.44055944055944,
+            "width": 60.42402826855123,
+            "height": 40.55944055944056,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f4d60f6ca15e.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 374,
+                  "height": 127,
+                  "originalImage": {
+                    "path": "images/file-5f4d60e77baac.JPG",
+                    "mime": "image/jpeg",
+                    "height": 476,
+                    "width": 378
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "7c863078-d133-4868-9276-7fa436337ee1",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 51.236749116607776,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Übung: Inseln</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "1f3fcfd4-2f56-41a8-bdfb-9e395fe32330"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7446996466431095,
+            "y": 14.012237762237763,
+            "width": 95.22968197879858,
+            "height": 42.30769230769231,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Insel mit der Nr. 1?",
+                    "answers": [
+                      "Rügen",
+                      "Nordfriesische Inseln",
+                      "Usedom"
+                    ],
+                    "subContentId": "2778e9e2-a456-43c1-90a5-691f5d6c5c4a"
+                  },
+                  {
+                    "question": "Wie heißt die Insel mit der Nr. 2?",
+                    "answers": [
+                      "Usedom",
+                      "Ostfriesisch Inseln",
+                      "Fehmarn"
+                    ],
+                    "subContentId": "0ff52d0e-51cc-4ab9-aa47-ec208977cc1f"
+                  },
+                  {
+                    "question": "Wie heißt die Insel mit der Nr. 3?",
+                    "answers": [
+                      "Fehmarn",
+                      "Rügen",
+                      "Nordfriesische Inseln"
+                    ],
+                    "subContentId": "5ff285e8-1d92-4936-8857-6c4c1a550709"
+                  },
+                  {
+                    "question": "Wie heißt die Insel mit der Nr. 4?",
+                    "answers": [
+                      "Nordfriesische Inseln",
+                      "Usedom",
+                      "Ostfriesisch Inseln"
+                    ],
+                    "subContentId": "89f0bf54-b4b3-43fe-9863-ca3d1f6d8660"
+                  },
+                  {
+                    "question": "Wie heißt die Insel mit der Nr. 5?",
+                    "answers": [
+                      "Ostfriesisch Inseln",
+                      "Fehmarn",
+                      "Rügen"
+                    ],
+                    "subContentId": "1696285a-4dc8-42e8-82a5-8da7b80ff285"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Inseln"
+              },
+              "subContentId": "9b84a715-edee-469a-b486-0ba67af272ab"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 90.9090909090909,
+            "width": 33.56890459363957,
+            "height": 8.391608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:left;\"><span style=\"font-size:0.75em;\"><span><span><span><span style=\"color:#202122;\">Bildquelle: Tschubby</span></span> <span><span>/ CC BY-SA / http://creativecommons.org/licenses/by-sa/3.0/)</span></span></span></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "5f73bdf6-898b-494b-8ab0-83d631755a05"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

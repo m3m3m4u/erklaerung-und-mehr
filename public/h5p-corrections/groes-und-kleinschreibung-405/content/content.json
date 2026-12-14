@@ -1,0 +1,438 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 2.7247956403269757,
+            "y": 5.376344086021504,
+            "width": 69.3069306930693,
+            "height": 55.55555555555556,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>Die Groß- und Kleinschreibung im Englischen</strong></span></p>\n\n<p>&nbsp;</p>\n\n<p><span style=\"font-size:1.5em;\">Erklärvideo und Übungen</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "91bdf9d0-07a6-4662-b28b-18d68bdb2d77"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/5xl04wOZoL4",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "4dc4f91b-da8e-4849-b5a4-ebfd2107e870",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 2.7247956403269757,
+            "y": 24.193548387096772,
+            "width": 91.82561307901908,
+            "height": 53.76344086021505,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Bei welchem dieser Sätze wurden die Groß- und Kleinschreibregeln richtig angewendet?",
+                    "answers": [
+                      "Last July Paul was on vacation in France.",
+                      "Last July Paul was on vacation in france.",
+                      "Last July Paul was on Vacation in France."
+                    ],
+                    "subContentId": "f45e4387-be90-4f33-b76b-26d925c5790b"
+                  },
+                  {
+                    "question": "Bei welchem dieser Sätze wurden die Groß- und Kleinschreibregeln richtig angewendet?",
+                    "answers": [
+                      "On Monday we visited the Tower Bridge in London.",
+                      "On monday we visited the Tower Bridge in London.",
+                      "On Monday We visited the Tower Bridge in London."
+                    ],
+                    "subContentId": "6b9761a4-0c40-4845-912d-45f725131ad8"
+                  },
+                  {
+                    "question": "Bei welchem dieser Sätze wurden die Groß- und Kleinschreibregeln richtig angewendet?",
+                    "answers": [
+                      "Dutch, French and German are spoken in Belgium.",
+                      "Dutch, French and German are spoken in Belgium.",
+                      "Dutch, French and German are spoken in Belgium."
+                    ],
+                    "subContentId": "2b35305d-ba90-4f5f-8acf-d3218101ab34"
+                  },
+                  {
+                    "question": "Bei welchem dieser Sätze wurden die Groß- und Kleinschreibregeln richtig angewendet?",
+                    "answers": [
+                      "I will go to Mexico for Christmas.",
+                      "I will go to Mexico for Christmas.",
+                      "I will go to Mexico for Christmas."
+                    ],
+                    "subContentId": "347b1af7-6c9a-4a23-8830-621ec5693c53"
+                  },
+                  {
+                    "question": "Bei welchem dieser Sätze wurden die Groß- und Kleinschreibregeln richtig angewendet?",
+                    "answers": [
+                      "Paul and I have been learning English for three years.",
+                      "Paul and I have been learning english for three years.",
+                      "Paul and i have been learning English for three years."
+                    ],
+                    "subContentId": "8c70ade4-116f-4a40-bf99-4b26a8ba4a47"
+                  },
+                  {
+                    "question": "Bei welchem dieser Sätze wurden die Groß- und Kleinschreibregeln richtig angewendet?",
+                    "answers": [
+                      "Buckingham Palace was a residence of Queen Elizabeth II.",
+                      "Buckingham palace was a residence of Queen Elizabeth II.",
+                      "Buckingham Palace was a residence of Queen Elizabeth II."
+                    ],
+                    "subContentId": "2f09bd0c-516f-4f48-8934-085a85f8036b"
+                  },
+                  {
+                    "question": "Bei welchem dieser Sätze wurden die Groß- und Kleinschreibregeln richtig angewendet?",
+                    "answers": [
+                      "King James celebrates his birthday in April.",
+                      "King james celebrates his birthday in April.",
+                      "King James celebrates his Birthday in April."
+                    ],
+                    "subContentId": "f7c72802-85f4-47f1-8801-a3296b912b02"
+                  },
+                  {
+                    "question": "Bei welchem dieser Sätze wurden die Groß- und Kleinschreibregeln richtig angewendet?",
+                    "answers": [
+                      "Paul stays in Austria from Christmas to Easter.",
+                      "Paul stays in Austria from Christmas to easter.",
+                      "paul stays in Austria from Christmas to Easter."
+                    ],
+                    "subContentId": "8b2ec601-7499-4de3-aef3-3c2249445679"
+                  },
+                  {
+                    "question": "Bei welchem dieser Sätze wurden die Groß- und Kleinschreibregeln richtig angewendet?",
+                    "answers": [
+                      "In South Tyrol people speak more German than Italian.",
+                      "In South tyrol people speak more German than Italian.",
+                      "In South Tyrol people speak more german than italian."
+                    ],
+                    "subContentId": "d8af2361-5845-4ee9-8863-27762c8bec72"
+                  },
+                  {
+                    "question": "Bei welchem dieser Sätze wurden die Groß- und Kleinschreibregeln richtig angewendet?",
+                    "answers": [
+                      "Paul studied in Paris and London.",
+                      "Paul studied in paris and London.",
+                      "paul studied in Paris and London."
+                    ],
+                    "subContentId": "708354ad-e85b-429b-b3a6-38395fdb5f0f"
+                  }
+                ]
+              },
+              "subContentId": "f60d70cc-5734-404d-8a4a-6de92b29b484",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Übung 1"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.7247956403269757,
+            "y": 8.064516129032258,
+            "width": 44.9591280653951,
+            "height": 13.440860215053762,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Übung 1</strong></span></p>\n"
+              },
+              "subContentId": "19c97b7a-7c3a-46fd-a325-ba044cac787b",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 5.4495912806539515,
+            "y": 8.064516129032258,
+            "width": 44.9591280653951,
+            "height": 13.440860215053762,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Übung 2</strong></span></p>\n"
+              },
+              "subContentId": "19c97b7a-7c3a-46fd-a325-ba044cac787b",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 5.4495912806539515,
+            "y": 18.817204301075268,
+            "width": 81.74386920980926,
+            "height": 69.89247311827957,
+            "action": {
+              "library": "H5P.MarkTheWords 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswerButton": "Überprüfen",
+                "tryAgainButton": "Wiederholen",
+                "showSolutionButton": "Lösung anzeigen",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "showScorePoints": true
+                },
+                "correctAnswer": "Richtig!",
+                "incorrectAnswer": "Falsch!",
+                "missedAnswer": "Nicht gefunden!",
+                "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yFullTextLabel": "Gesamter lesbarer Text",
+                "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+                "a11ySolutionModeHeader": "Lösungsmodus",
+                "a11yCheckingHeader": "Antworten überprüfen-Modus",
+                "textField": "<p>*paul* and *i* live in *germany*. *in* *december* we will travel to *london*. *we* want to visit *tower* *bridge*, *big* *ben* and *buckingham* *palace*. *maybe* we'll see the *queen*. *we* want to improve our *english* in *london*. *we* fly on a *Monday* and come back the following *Thursday*. *we'll* be home again at *christmas*.</p>\n",
+                "taskDescription": "<p>Markiere alle Wörter, die mit großen Anfangsbuchstaben geschrieben werden!</p>\n",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswerButton": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "c25750df-f69b-40ca-97f2-d0bf87da2575",
+              "metadata": {
+                "contentType": "Mark the Words",
+                "license": "U",
+                "title": "Übung 2"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

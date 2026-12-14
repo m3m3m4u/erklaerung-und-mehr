@@ -1,0 +1,1841 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 4.322766570605187,
+            "y": 14.245014245014247,
+            "width": 91.87279151943463,
+            "height": 73.42657342657343,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>Der Kreis</strong></span></p>\n\n<ul>\n\t<li><span style=\"font-size:1.5em;\">Durchmesser und Radius</span></li>\n\t<li><span style=\"font-size:1.5em;\">Umfang und Flächeninhalt</span></li>\n\t<li><span style=\"font-size:1.5em;\">Kreisring und Kreissektor</span></li>\n</ul>\n\n<p><span style=\"font-size:1.5em;\">Wir beginnen mit einem Video. Danach kommen einige Übungen. Alle Informationen, die du dafür brauchst, kommen schon im Video vor. Gehe zum Video zurück, wenn du etwas nicht verstehst!</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "9f6c3ee4-2e6c-46c8-a65b-b4ceabe09c0d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 4.3145821325648415,
+            "y": 0,
+            "width": 90.77809798270893,
+            "height": 99.71509971509973,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/LO8ZKlzcnWA",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "2224d5dc-27a0-4519-9ceb-5ee82ee328a3",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.4306887608069163,
+            "y": 2.849002849002849,
+            "width": 93.65994236311239,
+            "height": 96.86609686609687,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Wörter in die richtigen Felder! Alle notwendigen Infos findest du im Video!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Der Radius eines Kreises ist *halb* so lang wie der Durchmesser. Der Durchmesser ist daher *doppelt* so lang wie der Radius.\n\nEine *Sekante* ist eine Gerade, die durch den Kreis geht. Eine *Tangente* berührte den Kreis und eine *Passante* geht am Kreis vorbei.\n\nEin *Kreisring* hat einen kleinen und einen großen Radius. Ein *Kreissektor* ist ein Teil eines Kreises. Der *Kreisbogen* ist ein Teil des Umfangs.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "27654d32-d826-4395-a858-297b6494a3cc",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Lückentext"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.440922190201729,
+            "y": 2.8490028490028494,
+            "width": 93.65994236311239,
+            "height": 85.47008547008548,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "answers": [
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>ist gerundet 3,8</div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>hat ca. 3 Millionen Stellen nach dem Komma</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>ist gerundet 3,14</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>hat unendlich viele Kommastellen.</div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "auto",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "showSolutionButton": "Lösung anzeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis anzeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung vorlesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "submitAnswerButton": "Absenden",
+                  "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "question": "<p>Welche dieser Aussagen stimmen für die Zahl \\(\\pi\\)?</p>\n"
+              },
+              "subContentId": "55372736-9013-42ca-a4ef-e535609f0393",
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "U",
+                "title": "Die Zahl PI"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 8.645533141210374,
+            "y": 5.698005698005699,
+            "width": 27.47889144892132,
+            "height": 25.641025641025642,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5eea8141b737b.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 326,
+                  "height": 154,
+                  "originalImage": {
+                    "path": "images/file-5eea81352147a.JPG",
+                    "mime": "image/jpeg",
+                    "height": 340,
+                    "width": 756
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "8e1c5781-b712-45bf-915e-c1f9ff042491",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.440922190201729,
+            "y": 34.18803418803419,
+            "width": 47.550432276657055,
+            "height": 59.82905982905983,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Was berechnet man mit dieser Formel?",
+                    "answers": [
+                      "Flächeninhalt des Kreises",
+                      "Umfang des Kreises",
+                      "Flächeninhalt des Kreisrings",
+                      "Flächeninhalt des Kreissektors"
+                    ],
+                    "subContentId": "0da18ca9-3e4e-4b0b-bf0a-b98f92d208e7"
+                  }
+                ]
+              },
+              "subContentId": "72eda966-032c-46f2-be9d-695bd79a8f76",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 50.43227665706051,
+            "y": 34.18803418803419,
+            "width": 47.550432276657055,
+            "height": 59.82905982905983,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Was berechnet man mit dieser Formel?",
+                    "answers": [
+                      "Umfang des Kreises",
+                      "Flächeninhalt des Kreises",
+                      "Flächeninhalt des Kreisrings",
+                      "Flächeninhalt des Kreissektors"
+                    ],
+                    "subContentId": "d5c8ddfb-2519-47d0-9322-1abcedc137ed"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              },
+              "subContentId": "6c594064-e461-4b43-bd21-4b96dc5986e7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 57.63688760806916,
+            "y": 5.698005698005699,
+            "width": 31.700288184438037,
+            "height": 24.216524216524217,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5eea817c65b7d.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 369,
+                  "height": 142,
+                  "originalImage": {
+                    "path": "images/file-5eea81750ce14.JPG",
+                    "mime": "image/jpeg",
+                    "height": 340,
+                    "width": 756
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "32f2748b-fe8b-4433-81e5-38cf2eaa2d4f",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 4.322766570605187,
+            "y": 5.698005698005699,
+            "width": 42.02542424584646,
+            "height": 25.641025641025642,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5eea829b6a66b.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 518,
+                  "height": 160,
+                  "originalImage": {
+                    "path": "images/file-5eea82930bbb9.JPG",
+                    "mime": "image/jpeg",
+                    "height": 340,
+                    "width": 756
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "8e1c5781-b712-45bf-915e-c1f9ff042491",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.440922190201729,
+            "y": 34.18803418803419,
+            "width": 47.550432276657055,
+            "height": 59.82905982905983,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Was berechnet man mit dieser Formel?",
+                    "answers": [
+                      "Flächeninhalt des Kreisrings",
+                      "Flächeninhalt des Kreises",
+                      "Umfang des Kreises",
+                      "Flächeninhalt des Kreissektors"
+                    ],
+                    "subContentId": "cbf9eebc-a696-4a92-9441-af87fc162cbc"
+                  }
+                ]
+              },
+              "subContentId": "72eda966-032c-46f2-be9d-695bd79a8f76",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 50.43227665706051,
+            "y": 34.18803418803419,
+            "width": 47.550432276657055,
+            "height": 59.82905982905983,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Was berechnet man mit dieser Formel?",
+                    "answers": [
+                      "Umfang des Kreisrings",
+                      "Flächeninhalt des Kreises",
+                      "Flächeninhalt des Kreisrings",
+                      "Flächeninhalt des Kreissektors"
+                    ],
+                    "subContentId": "c7203b04-14bf-409d-a47f-184e28f56277"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              },
+              "subContentId": "6c594064-e461-4b43-bd21-4b96dc5986e7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 50.43227665706051,
+            "y": 5.698005698005699,
+            "width": 48.29566583899259,
+            "height": 24.216524216524217,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5eea82a9c8d78.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 520,
+                  "height": 132,
+                  "originalImage": {
+                    "path": "images/file-5eea82a29e0a4.JPG",
+                    "mime": "image/jpeg",
+                    "height": 340,
+                    "width": 756
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "32f2748b-fe8b-4433-81e5-38cf2eaa2d4f",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 12.968299711815561,
+            "y": 5.698005698005699,
+            "width": 19.407814801447337,
+            "height": 25.641025641025642,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5eea82ecea1ee.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 459,
+                  "height": 307,
+                  "originalImage": {
+                    "path": "images/file-5eea82e2c884e.JPG",
+                    "mime": "image/jpeg",
+                    "height": 340,
+                    "width": 756
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "8e1c5781-b712-45bf-915e-c1f9ff042491",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.440922190201729,
+            "y": 34.18803418803419,
+            "width": 47.550432276657055,
+            "height": 59.82905982905983,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Was berechnet man mit dieser Formel?",
+                    "answers": [
+                      "Flächeninhalt des Kreissektors",
+                      "Flächeninhalt des Kreises",
+                      "Flächeninhalt des Kreisrings",
+                      "Umfang des Kreises"
+                    ],
+                    "subContentId": "898094c4-dd6e-4abe-a336-66fb3839d101"
+                  }
+                ]
+              },
+              "subContentId": "72eda966-032c-46f2-be9d-695bd79a8f76",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 50.43227665706051,
+            "y": 34.18803418803419,
+            "width": 47.550432276657055,
+            "height": 59.82905982905983,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Was berechnet man mit dieser Formel?",
+                    "answers": [
+                      "Bogenlänge des Kreissktors",
+                      "Flächeninhalt des Kreises",
+                      "Flächeninhalt des Kreisrings",
+                      "Flächeninhalt des Kreissektors"
+                    ],
+                    "subContentId": "6ba17338-c1d8-43e5-a9f2-a5ce287f7f35"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              },
+              "subContentId": "6c594064-e461-4b43-bd21-4b96dc5986e7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 64.8414985590778,
+            "y": 5.698005698005699,
+            "width": 25.243334243342613,
+            "height": 24.216524216524217,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5eea82fbc1e9d.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 523,
+                  "height": 254,
+                  "originalImage": {
+                    "path": "images/file-5eea82f5081d3.JPG",
+                    "mime": "image/jpeg",
+                    "height": 340,
+                    "width": 756
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "32f2748b-fe8b-4433-81e5-38cf2eaa2d4f",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.8736599423631124,
+            "y": 8.555099715099715,
+            "width": 37.46397694524495,
+            "height": 74.64387464387465,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5eea83531adec.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "subContentId": "7301843c-f284-4dda-a086-0bfe74b839eb",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 44.6685878962536,
+            "y": 8.547008547008547,
+            "width": 51.873198847262245,
+            "height": 76.92307692307693,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Wie groß ist der Durchmesser?",
+                    "answers": [
+                      "<p>8 m</p>\n",
+                      "<p>4 m</p>\n",
+                      "<p>12 m</p>\n",
+                      "<p>16 m</p>\n"
+                    ],
+                    "subContentId": "bb14ac03-835e-4477-9c13-4e186ea31ef8"
+                  },
+                  {
+                    "question": "Wie berechnet man den Umfang?",
+                    "answers": [
+                      "u = 2 · 4 · \\(\\pi\\)",
+                      "u = 2 · 8 · \\(\\pi\\)",
+                      "u = 4 · 4 · \\(\\pi\\)",
+                      "u = 4² · \\(\\pi\\)"
+                    ],
+                    "subContentId": "ae64c566-196d-4424-a1c8-ea235d36d2a9"
+                  },
+                  {
+                    "question": "Wie berechnet man den Flächeninhalt?",
+                    "answers": [
+                      "A = 4² · \\(\\pi\\)",
+                      "A = 2² · \\(\\pi\\)",
+                      "A = 2 · 4 · \\(\\pi\\)",
+                      "A = 4 · \\(\\pi\\)"
+                    ],
+                    "subContentId": "39c90698-6d49-46aa-ac5e-71854767d368"
+                  }
+                ]
+              },
+              "subContentId": "768b2eb5-dcc6-4c4c-aa40-340b0eb0b14f",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Kreis berechnen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.8736599423631124,
+            "y": 8.555099715099715,
+            "width": 37.788626863704074,
+            "height": 74.64387464387465,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5eea86efd49a0.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "subContentId": "7301843c-f284-4dda-a086-0bfe74b839eb",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 44.6685878962536,
+            "y": 8.547008547008547,
+            "width": 51.873198847262245,
+            "height": 76.92307692307693,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Wie groß ist der Radius?",
+                    "answers": [
+                      "<p>2,5 m</p>\n",
+                      "<p>5 m</p>\n",
+                      "<p>2 m</p>\n",
+                      "<p>10 m</p>\n"
+                    ],
+                    "subContentId": "ca0022cd-7652-442f-bb58-37e97e752454"
+                  },
+                  {
+                    "question": "Wie berechnet man den Umfang?",
+                    "answers": [
+                      "u = 2 · 2,5 · \\(\\pi\\)",
+                      "u = 2 · 5 · \\(\\pi\\)",
+                      "u = 4 · 2,5 · \\(\\pi\\)",
+                      "u = 2,5² · \\(\\pi\\)"
+                    ],
+                    "subContentId": "494ac2bc-27da-4022-b8ab-1166728b0865"
+                  },
+                  {
+                    "question": "Wie berechnet man den Flächeninhalt?",
+                    "answers": [
+                      "A = 2,5² · \\(\\pi\\)",
+                      "A = 5 · \\(\\pi\\)",
+                      "A = 2 · 2,5 · \\(\\pi\\)",
+                      "A = 2,5 · \\(\\pi\\)"
+                    ],
+                    "subContentId": "44b40ce9-0902-48b6-a78e-682c3b1077d1"
+                  }
+                ]
+              },
+              "subContentId": "768b2eb5-dcc6-4c4c-aa40-340b0eb0b14f",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Kreis berechnen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.8736599423631124,
+            "y": 8.555099715099715,
+            "width": 37.788626863704074,
+            "height": 74.64387464387465,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5eea8a15601e9.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "subContentId": "7301843c-f284-4dda-a086-0bfe74b839eb",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 44.6685878962536,
+            "y": 8.547008547008547,
+            "width": 51.873198847262245,
+            "height": 76.92307692307693,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Was ist das?",
+                    "answers": [
+                      "ein Kreisring",
+                      "ein Kreisbogen",
+                      "ein Kreissektor"
+                    ],
+                    "subContentId": "a8edeb58-d9b3-4a95-9d66-9ba2d01110a9"
+                  },
+                  {
+                    "question": "Wie berechnet man den Umfang?",
+                    "answers": [
+                      "Umfang des großen Kreises plus Umfang des kleinen Kreises",
+                      "Umfang des großen Kreises minus Umfang des kleinen Kreises",
+                      "Umfang des großen Kreises mal Umfang des kleinen Kreises"
+                    ],
+                    "subContentId": "be46119c-a389-44f5-9e89-2761c88aa0b2"
+                  },
+                  {
+                    "question": "Wie berechnet man den Umfang?",
+                    "answers": [
+                      "u = 2 · 5 · \\(\\pi\\) + 2 · 3 · \\(\\pi\\)",
+                      "u = 5 · \\(\\pi\\) + 3 · \\(\\pi\\)",
+                      "u = 5² · \\(\\pi\\) + 2 · 3 · \\(\\pi\\)"
+                    ],
+                    "subContentId": "b487e7b1-2e7e-4767-adf6-9cb1582fee8e"
+                  },
+                  {
+                    "question": "Wie berechnet man den Flächeninhalt?",
+                    "answers": [
+                      "Flächeninhalt des großen Kreises minus Flächeninhalt des kleinen Kreises",
+                      "Flächeninhalt des großen Kreises plus Flächeninhalt des kleinen Kreises",
+                      "Flächeninhalt des großen Kreises mal Flächeninhalt des kleinen Kreises"
+                    ],
+                    "subContentId": "bc663031-c2d1-40c0-8b2a-c31f05b0fdd3"
+                  },
+                  {
+                    "question": "Wie berechnet man den Flächeninhalt?",
+                    "answers": [
+                      "A = 5² · \\(\\pi\\) - 3² · \\(\\pi\\)",
+                      "A = 2 · 5 · \\(\\pi\\) - 2 · 3 · \\(\\pi\\)",
+                      "A = 5 · \\(\\pi\\) - 3 · \\(\\pi\\)"
+                    ],
+                    "subContentId": "3e77f44b-3826-47a0-9a84-45a683d0e9e5"
+                  }
+                ]
+              },
+              "subContentId": "768b2eb5-dcc6-4c4c-aa40-340b0eb0b14f",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Kreisring berechnen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.8736599423631124,
+            "y": 8.555099715099715,
+            "width": 37.788626863704074,
+            "height": 74.64387464387465,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5eea8bca43b69.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "subContentId": "7301843c-f284-4dda-a086-0bfe74b839eb",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 44.6685878962536,
+            "y": 8.547008547008547,
+            "width": 51.873198847262245,
+            "height": 76.92307692307693,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Was ist das?",
+                    "answers": [
+                      "ein Kreisring",
+                      "ein Kreisbogen",
+                      "ein Kreissektor"
+                    ],
+                    "subContentId": "405a02e5-dc3d-40d0-90e9-0b786adb7bc0"
+                  },
+                  {
+                    "question": "Wie berechnet man den Umfang?",
+                    "answers": [
+                      "Umfang des großen Kreises plus Umfang des kleinen Kreises",
+                      "Umfang des großen Kreises minus Umfang des kleinen Kreises",
+                      "Umfang des großen Kreises mal Umfang des kleinen Kreises"
+                    ],
+                    "subContentId": "fcd6bba0-f345-4d03-8e41-2fe9976c8f0d"
+                  },
+                  {
+                    "question": "Wie berechnet man den Umfang?",
+                    "answers": [
+                      "u = 2 · 5 · \\(\\pi\\) + 2 · 10 · \\(\\pi\\)",
+                      "u = 5 · \\(\\pi\\) + 10 · \\(\\pi\\)",
+                      "u = 5² · \\(\\pi\\) + 10² · \\(\\pi\\)"
+                    ],
+                    "subContentId": "b9fb353b-116c-4abd-968a-12317356b966"
+                  },
+                  {
+                    "question": "Wie berechnet man den Flächeninhalt?",
+                    "answers": [
+                      "Flächeninhalt des großen Kreises minus Flächeninhalt des kleinen Kreises",
+                      "Flächeninhalt des großen Kreises plus Flächeninhalt des kleinen Kreises",
+                      "Flächeninhalt des großen Kreises mal Flächeninhalt des kleinen Kreises"
+                    ],
+                    "subContentId": "5ede0282-7876-4492-b01e-dbe410a78a4b"
+                  },
+                  {
+                    "question": "Wie berechnet man den Flächeninhalt?",
+                    "answers": [
+                      "A = 10² · \\(\\pi\\) - 5² · \\(\\pi\\)",
+                      "A = 10 · \\(\\pi\\) - 5 · \\(\\pi\\)",
+                      "A = 5² · \\(\\pi\\) - 10² · \\(\\pi\\)"
+                    ],
+                    "subContentId": "d8ac63d7-6026-4d5a-8746-5fa906664535"
+                  }
+                ]
+              },
+              "subContentId": "768b2eb5-dcc6-4c4c-aa40-340b0eb0b14f",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Kreisring berechnen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.881844380403458,
+            "y": 8.547008547008547,
+            "width": 37.788626863704074,
+            "height": 74.64387464387465,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5eea8c1c5eeda.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "subContentId": "7301843c-f284-4dda-a086-0bfe74b839eb",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 44.6685878962536,
+            "y": 8.547008547008547,
+            "width": 51.873198847262245,
+            "height": 76.92307692307693,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Was ist das?",
+                    "answers": [
+                      "ein Kreissektor",
+                      "ein Kreisring",
+                      "ein Halbkreis"
+                    ],
+                    "subContentId": "f6701562-9e51-4233-8418-8037ab84f9d4"
+                  },
+                  {
+                    "question": "Wie berechnet man die Bogenlänge?",
+                    "answers": [
+                      "Umfang des ganzen Kreises mal 120 durch 360",
+                      "Umfang des ganzen Kreises mal 120 durch 90",
+                      "Umfang des ganzen Kreises mal 360 durch 120"
+                    ],
+                    "subContentId": "7c4ba64f-5d8a-4cfe-9669-90d6ea000f10"
+                  },
+                  {
+                    "question": "Wie berechnet man den Flächeninhalt?",
+                    "answers": [
+                      "Flächeninhalt des ganzen Kreises mal 120 durch 360",
+                      "Flächeninhalt des ganzen Kreises mal 120 durch 90",
+                      "Flächeninhalt des ganzen Kreises mal 360 durch 120"
+                    ],
+                    "subContentId": "56730675-6869-46db-b030-4ff90e21ea38"
+                  },
+                  {
+                    "question": "Wie groß ist der Umfang des Kreissektors?",
+                    "answers": [
+                      "2 mal Radius plus Bogenlänge",
+                      "Radius plus Bogenlänge",
+                      "2 mal Bogenlänge plus Radius"
+                    ],
+                    "subContentId": "449f7a75-ba0a-48b6-ad65-cf738236a52f"
+                  }
+                ]
+              },
+              "subContentId": "768b2eb5-dcc6-4c4c-aa40-340b0eb0b14f",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Kreissektor berechnen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.881844380403458,
+            "y": 8.547008547008547,
+            "width": 37.788626863704074,
+            "height": 74.64387464387465,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5eea8f1875dcb.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "subContentId": "7301843c-f284-4dda-a086-0bfe74b839eb",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 44.6685878962536,
+            "y": 8.547008547008547,
+            "width": 51.873198847262245,
+            "height": 76.92307692307693,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Was ist das?",
+                    "answers": [
+                      "ein Kreissektor",
+                      "ein Kreisring",
+                      "ein Halbkreis"
+                    ],
+                    "subContentId": "c5cc1490-2ac1-4228-9671-97d105fbebe2"
+                  },
+                  {
+                    "question": "Wie berechnet man die Bogenlänge?",
+                    "answers": [
+                      "Umfang des ganzen Kreises mal 70 durch 360",
+                      "Umfang des ganzen Kreises mal 70 durch 90",
+                      "Umfang des ganzen Kreises mal 360 durch 70"
+                    ],
+                    "subContentId": "8c3c231b-ff24-4174-a56b-760a84157f84"
+                  },
+                  {
+                    "question": "Wie berechnet man den Flächeninhalt?",
+                    "answers": [
+                      "Flächeninhalt des ganzen Kreises mal 70 durch 360",
+                      "Flächeninhalt des ganzen Kreises mal 70 durch 90",
+                      "Flächeninhalt des ganzen Kreises mal 360 durch 70"
+                    ],
+                    "subContentId": "0e452feb-0f77-4cd6-8926-633086dd4e1b"
+                  },
+                  {
+                    "question": "Wie groß ist der Umfang des Kreissektors?",
+                    "answers": [
+                      "2 mal Radius plus Bogenlänge",
+                      "Radius plus Bogenlänge",
+                      "2 mal Bogenlänge plus Radius"
+                    ],
+                    "subContentId": "02d42e55-0d77-4b48-a111-14ef0459fecb"
+                  }
+                ]
+              },
+              "subContentId": "768b2eb5-dcc6-4c4c-aa40-340b0eb0b14f",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Kreissektor berechnen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "behaviour": {
+    "autoContinue": true,
+    "timeoutCorrect": 2000,
+    "timeoutWrong": 3000,
+    "soundEffectsEnabled": true,
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "passPercentage": 100
+  },
+  "l10n": {
+    "nextButtonLabel": "Weiter",
+    "showSolutionButtonLabel": "Lösung anzeigen",
+    "retryButtonLabel": "Wiederholen",
+    "solutionViewTitle": "Lösung",
+    "correctText": "Richtig!",
+    "incorrectText": "Falsch!",
+    "muteButtonLabel": "Stumm schalten",
+    "closeButtonLabel": "Schließen",
+    "slideOfTotal": "Seite :num von :total",
+    "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+    "solutionListQuestionNumber": "Frage :num",
+    "shouldSelect": "Should have been selected",
+    "shouldNotSelect": "Should not have been selected",
+    "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+    "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+  },
+  "choices": [
+    {
+      "question": "Ein Computerspiel kostete ursprünglich 30 €. Du erhältst 20 % Rabatt. Wie viel kostet es jetzt?",
+      "answers": [
+        "24",
+        "26",
+        "12",
+        "20"
+      ],
+      "subContentId": "ad7036f1-52bf-4187-88b6-8c03d70d9f4d"
+    },
+    {
+      "question": "Ein Buch kostete ursprünglich 25 €. Du erhältst 20 % Rabatt. Um wie viel € wird es billiger?",
+      "answers": [
+        "5",
+        "7",
+        "3",
+        "1"
+      ],
+      "subContentId": "6e8a21a0-110e-450a-aff0-6b3dea444084"
+    },
+    {
+      "question": "Der Eintritt kostete 15 €. Nun hat er sich um 40 % erhöht. Wie hoch ist er nun?",
+      "answers": [
+        "21",
+        "23",
+        "11",
+        "17"
+      ],
+      "subContentId": "8af76ffa-b3d3-42b5-9474-f0b05c3ff141"
+    },
+    {
+      "question": "Thomas erhält 30 € Taschengeld, Wolfgang nur 70 % davon. Wie viel erhält Wolfgang?",
+      "answers": [
+        "21",
+        "23",
+        "11",
+        "17"
+      ],
+      "subContentId": "0985b752-e667-4d5c-991a-955ac3e55913"
+    },
+    {
+      "question": "Der Nettopreis einer Tasche beträgt 50 €. Dazu kommen 20 % MwSt. Wie hoch ist der Verkaufspreis?",
+      "answers": [
+        "60",
+        "62",
+        "30",
+        "56"
+      ],
+      "subContentId": "9eb6db35-55aa-4b5e-9019-319507afb29c"
+    },
+    {
+      "question": "Ein Computerspiel kostete ursprünglich 20 €. Du erhältst 10 % Rabatt. Wie viel kostet es jetzt?",
+      "answers": [
+        "18",
+        "20",
+        "9",
+        "14"
+      ],
+      "subContentId": "29a3fc97-971d-44b4-bedc-162fc84aa34e"
+    },
+    {
+      "question": "Ein Buch kostete ursprünglich 20 €. Du erhältst 10 % Rabatt. Um wie viel € wird es billiger?",
+      "answers": [
+        "2",
+        "4",
+        "1"
+      ],
+      "subContentId": "b3da66e1-00fc-437c-be21-20071bc1158d"
+    },
+    {
+      "question": "Der Eintritt kostete 10 €. Nun hat er sich um 20 % erhöht. Wie hoch ist er nun?",
+      "answers": [
+        "12",
+        "14",
+        "6",
+        "8"
+      ],
+      "subContentId": "a5cee908-2a5e-4a22-b518-acf378dcdd6b"
+    },
+    {
+      "question": "Thomas erhält 20 € Taschengeld, Wolfgang nur 60 % davon. Wie viel erhält Wolfgang?",
+      "answers": [
+        "12",
+        "14",
+        "6",
+        "8"
+      ],
+      "subContentId": "3922a1ad-fecc-4f5e-8090-61f896c4235c"
+    },
+    {
+      "question": "Der Nettopreis einer Tasche beträgt 15 €. Dazu kommen 20 % MwSt. Wie hoch ist der Verkaufspreis?",
+      "answers": [
+        "18",
+        "20",
+        "9",
+        "14"
+      ],
+      "subContentId": "e2fd4113-220e-4c98-bffb-7aab134aa510"
+    },
+    {
+      "question": "Ein Computerspiel kostete ursprünglich 30 €. Du erhältst 10 % Rabatt. Wie viel kostet es jetzt?",
+      "answers": [
+        "27",
+        "29",
+        "14",
+        "23"
+      ],
+      "subContentId": "f05ee080-169c-4205-a81f-c1beffd1c98c"
+    },
+    {
+      "question": "Ein Buch kostete ursprünglich 15 €. Du erhältst 20 % Rabatt. Um wie viel € wird es billiger?",
+      "answers": [
+        "3",
+        "5",
+        "2",
+        "1"
+      ],
+      "subContentId": "2cc34162-d9b5-4c7b-80e1-16a41cfa2a01"
+    },
+    {
+      "question": "Der Eintritt kostete 8 €. Nun hat er sich um 25 % erhöht. Wie hoch ist er nun?",
+      "answers": [
+        "10",
+        "12",
+        "5",
+        "6"
+      ],
+      "subContentId": "fbd60fff-76b3-4c45-9823-b40aba0e2bc6"
+    },
+    {
+      "question": "Thomas erhält 30 € Taschengeld, Wolfgang nur 70 % davon. Wie viel erhält Wolfgang?",
+      "answers": [
+        "21",
+        "23",
+        "11",
+        "17"
+      ],
+      "subContentId": "7b288201-442a-4c10-93d5-b5a06c0043b8"
+    },
+    {
+      "question": "Der Nettopreis einer Tasche beträgt 60 €. Dazu kommen 20 % MwSt. Wie hoch ist der Verkaufspreis?",
+      "answers": [
+        "72",
+        "74",
+        "36",
+        "68"
+      ],
+      "subContentId": "2515816b-da0d-4bf3-b787-4f6f777380b0"
+    }
+  ]
+}

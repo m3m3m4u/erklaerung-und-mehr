@@ -1,0 +1,876 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.5203180212014136,
+            "y": 7.019230769230769,
+            "width": 93.63957597173145,
+            "height": 91.60839160839161,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:2.25em;\">Elektrischer Strom</span></strong></p>\n\n<p><span style=\"font-size: 29.25px;\">Wechselstrom</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Gleichstrom</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Stromrichtung</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d282ad82-e387-440a-aaa7-99dbd8edc5cf"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/agGnkHB70II",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "dfcbc78a-d1c0-486f-ae7b-28eef40b0d02",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Beantworte folgende Fragen zum Video!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "c59ca335-fc5a-4db3-805c-05d51e441a82"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 20.979020979020984,
+            "width": 93.63957597173145,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Früher dachte man, dass der Strom zum ... Pol fließt.",
+                    "answers": [
+                      "negativen",
+                      "positiven",
+                      "neutralen"
+                    ],
+                    "subContentId": "6cc17b4c-b93e-4c39-abaa-890f86b7d3ac"
+                  },
+                  {
+                    "question": "Heute weiß man, dass der Strom zum ... Pol fließt.",
+                    "answers": [
+                      "positiven",
+                      "negativen",
+                      "neutralen"
+                    ],
+                    "subContentId": "156004b0-e868-468d-aed2-a4f49bd381d0"
+                  },
+                  {
+                    "question": "Elektronen sind ... geladen.",
+                    "answers": [
+                      "negativ",
+                      "positiv",
+                      "neutral"
+                    ],
+                    "subContentId": "35421131-c700-4145-8432-a994a98479a5"
+                  },
+                  {
+                    "question": "Bei der technischen Stromrichtung fließt der Strom zum ... Pol.",
+                    "answers": [
+                      "negativen",
+                      "positiven",
+                      "neutralen"
+                    ],
+                    "subContentId": "5cc1cb8d-4cf2-406a-ab6b-1766f0dbf923"
+                  },
+                  {
+                    "question": "Bei der physikalischen Stromrichtung fließt der Strom zum ... Pol.",
+                    "answers": [
+                      "positiven",
+                      "negativen",
+                      "neutralen"
+                    ],
+                    "subContentId": "7671d9cb-20f2-4492-afe6-e3cf047ae6d2"
+                  },
+                  {
+                    "question": "Bei ... fließt der Strom immer in die gleiche Richtung.",
+                    "answers": [
+                      "Gleichstrom",
+                      "Wechselstrom",
+                      "Starkstrom"
+                    ],
+                    "subContentId": "f12e8445-e308-4a03-9280-03091a51b23f"
+                  },
+                  {
+                    "question": "Bei ... wechselt der Strom regelmäßig die Fließrichtung.",
+                    "answers": [
+                      "Wechselstrom",
+                      "Gleichstrom",
+                      "Starkstrom"
+                    ],
+                    "subContentId": "4d341483-8583-4cf0-b5c2-75273f0186c4"
+                  },
+                  {
+                    "question": "Eine Batterie erzeugt ...",
+                    "answers": [
+                      "Gleichstrom",
+                      "Wechselstrom",
+                      "Starkstrom"
+                    ],
+                    "subContentId": "b48c8e2a-b189-46de-b268-8597221e0957"
+                  },
+                  {
+                    "question": "Eine Solarzelle erzeugt ...",
+                    "answers": [
+                      "Gleichstrom",
+                      "Wechselstrom",
+                      "Starkstrom"
+                    ],
+                    "subContentId": "afc14644-e6ed-45ec-9b57-758123f34515"
+                  },
+                  {
+                    "question": "Ein Generator erzeugt ...",
+                    "answers": [
+                      "Wechselstrom",
+                      "Gleichstrom",
+                      "Starkstrom"
+                    ],
+                    "subContentId": "aa8dcd7a-bf57-4364-b50e-b3ff83c610dd"
+                  },
+                  {
+                    "question": "Thomas Alva ... entwickelte das erste Stromnetz in New York.",
+                    "answers": [
+                      "Edison",
+                      "Watt",
+                      "Joule"
+                    ],
+                    "subContentId": "020ccd87-ec66-47db-9a8a-8e0955343a13"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "c003d09b-a9fe-4fc1-afb9-7fe66b9fef0c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Beantworte folgende Fragen zum Netzgerät!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "3546b207-a7e8-4602-9df4-2d8fbaf0a0ae"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 17.482517482517483,
+            "width": 38.07465879789412,
+            "height": 79.37062937062937,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f8cfe790ddbb.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 253,
+                  "height": 267
+                },
+                "decorative": false
+              },
+              "subContentId": "8afc9faf-8914-4ebf-9a74-193bd6e604e6",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 46.46017699115045,
+            "y": 17.46724890829694,
+            "width": 47.70318021201413,
+            "height": 69.93006993006993,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Welche Art von Strom benötigt dieses Gerät (Input)?",
+                    "answers": [
+                      "Wechselstrom",
+                      "Gleichstrom",
+                      "ist egal"
+                    ],
+                    "subContentId": "906dd840-e6dd-4b57-950c-ee178631c45d"
+                  },
+                  {
+                    "question": "Welche Art von Strom liefert dieses Gerät (Output)?",
+                    "answers": [
+                      "Gleichstrom",
+                      "Wechselstrom",
+                      "Starkstrom"
+                    ],
+                    "subContentId": "ca50e7d8-e5ce-4596-86f3-e8a7d396c63f"
+                  },
+                  {
+                    "question": "Welche Spannung liefert dieses Gerät?",
+                    "answers": [
+                      "12 V",
+                      "240 V",
+                      "110 V"
+                    ],
+                    "subContentId": "9cbe7e5b-ba5c-4447-9ed7-aeb4c7a16f55"
+                  },
+                  {
+                    "question": "Welche Stromstärke liefert dieses Gerät maximal?",
+                    "answers": [
+                      "3 A",
+                      "12 A",
+                      "0,9 A"
+                    ],
+                    "subContentId": "3c737c51-71ca-4f3b-b77b-b090295e9439"
+                  },
+                  {
+                    "question": "Wie hoch ist die maximale Leistung eines Gerätes, das mit diesem Netzgerät betrieben werden kann?",
+                    "answers": [
+                      "12,5 W",
+                      "12,9 W",
+                      "3 W"
+                    ],
+                    "subContentId": "d287120a-21fb-4087-8ca3-2af444922c25"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Netzgerät"
+              },
+              "subContentId": "3c696f7f-8939-4d84-8fa2-49308a5a89ac"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Beantworte folgende Fragen zum Netzgerät!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "3546b207-a7e8-4602-9df4-2d8fbaf0a0ae"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 17.543706293706293,
+            "width": 48.40989399293286,
+            "height": 73.42657342657343,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f8cfeae80fb1.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 382,
+                  "height": 294,
+                  "originalImage": {
+                    "path": "images/file-5f8cfea426ae5.jpg",
+                    "mime": "image/jpeg",
+                    "height": 450,
+                    "width": 600
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "8afc9faf-8914-4ebf-9a74-193bd6e604e6",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 53.003533568904594,
+            "y": 17.482517482517483,
+            "width": 43.99293286219081,
+            "height": 70.27972027972028,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Welche Art von Strom benötigt dieses Gerät (Input)?",
+                    "answers": [
+                      "Wechselstrom",
+                      "Gleichstrom",
+                      "ist egal"
+                    ],
+                    "subContentId": "438b41eb-f1db-4f38-bd04-4795449e158f"
+                  },
+                  {
+                    "question": "Welche Spannung benötigt das Gerät?",
+                    "answers": [
+                      "230 V",
+                      "120 V",
+                      "1200 V"
+                    ],
+                    "subContentId": "05b6f4c4-9ca8-4b23-8b79-96f0c1da3059"
+                  },
+                  {
+                    "question": "Welche Spannung liefert dieses Gerät?",
+                    "answers": [
+                      "12 V",
+                      "230 V",
+                      "110 V"
+                    ],
+                    "subContentId": "500e2d54-c14c-474d-9d96-afb4be624842"
+                  },
+                  {
+                    "question": "Welche Stromstärke liefert dieses Gerät maximal?",
+                    "answers": [
+                      "1200 mA",
+                      "1200 A",
+                      "0,12 A"
+                    ],
+                    "subContentId": "96313130-ad68-4fa2-ac54-da8e9a5a3291"
+                  },
+                  {
+                    "question": "Welche Stromstärke liefert dieses Gerät maximal (in Ampere)?",
+                    "answers": [
+                      "1,2 A",
+                      "0,12 A",
+                      "120 A"
+                    ],
+                    "subContentId": "7a0ab313-63dc-4de7-8ea3-464aa2c34f38"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Netzgerät"
+              },
+              "subContentId": "3c696f7f-8939-4d84-8fa2-49308a5a89ac"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Beantworte folgende Fragen zum Netzgerät!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "3546b207-a7e8-4602-9df4-2d8fbaf0a0ae"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 17.482517482517483,
+            "width": 42.40282685512367,
+            "height": 79.37062937062937,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f8cfd86c1e55.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 221,
+                  "height": 210,
+                  "originalImage": {
+                    "path": "images/file-5f8cfd66590f9.jpg",
+                    "mime": "image/jpeg",
+                    "height": 512,
+                    "width": 298
+                  }
+                },
+                "decorative": false
+              },
+              "subContentId": "8afc9faf-8914-4ebf-9a74-193bd6e604e6",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 47.70318021201413,
+            "y": 17.482517482517483,
+            "width": 47.70318021201413,
+            "height": 69.93006993006993,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Welche Art von Strom benötigt dieses Gerät (Input)?",
+                    "answers": [
+                      "Wechselstrom",
+                      "Gleichstrom",
+                      "ist egal"
+                    ],
+                    "subContentId": "748c510b-1186-41d8-a564-28e63a7cad1f"
+                  },
+                  {
+                    "question": "Welche Art von Strom liefert dieses Gerät (Output)?",
+                    "answers": [
+                      "Gleichstrom",
+                      "Wechselstrom",
+                      "Starkstrom"
+                    ],
+                    "subContentId": "4dad70d1-a9a5-434c-b079-9e59bc053731"
+                  },
+                  {
+                    "question": "Welche Spannung liefert dieses Gerät?",
+                    "answers": [
+                      "12 V",
+                      "240 V",
+                      "110 V"
+                    ],
+                    "subContentId": "ef3d17e2-8287-4a4f-8a02-19924eedd962"
+                  },
+                  {
+                    "question": "Welche Stromstärke liefert dieses Gerät maximal?",
+                    "answers": [
+                      "3 A",
+                      "12 A",
+                      "0,9 A"
+                    ],
+                    "subContentId": "615f948a-0b82-46c6-a5d0-e492478b2a8b"
+                  },
+                  {
+                    "question": "Wie hoch ist die maximale Leistung eines Gerätes, das mit diesem Netzgerät betrieben werden kann?",
+                    "answers": [
+                      "36 W",
+                      "12,9 W",
+                      "3 W"
+                    ],
+                    "subContentId": "2d71570b-64b6-4bb2-9fa2-2ee40b6d4b7d"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Netzgerät"
+              },
+              "subContentId": "3c696f7f-8939-4d84-8fa2-49308a5a89ac"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

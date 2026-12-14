@@ -1,0 +1,1245 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.268764341703549,
+            "y": 8.60922306066489,
+            "width": 82.80869665648991,
+            "height": 71.02609025048534,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\">Bundesländer Österreichs</span></p>\n\n<p><span style=\"font-size:3em;\"><strong>Tirol</strong></span></p>\n\n<p><span style=\"font-size:1.5em;\">Nachbarn, Flüsse, Gebirge, Gewässer, Städte, Wirtschaft, Verkehr</span></p>\n\n<p><span style=\"font-size:1.5em;\">Erklärvideo und Übungen</span></p>\n<p><a href=\"https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/bevoelkerungsstand/bevoelkerung-zu-jahres-/-quartalsanfang.html\">Statistik Austria: Bevölkerungsstand nach Bundesland</a></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "6207012e-78dc-44f3-9a67-5d4b1ffaeb25"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99634108019922,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/oxzr_stAATw",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "6730d861-94f5-4a87-896f-f2eb18003cfe",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1791762278023663,
+            "y": 4.304611530332445,
+            "width": 44.6731126699485,
+            "height": 12.913834590997334,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Gewässer des Tirols</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "fdcf8021-d459-4976-9354-7dd8a9d13149"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1791762278023663,
+            "y": 15.066140356163558,
+            "width": 64.81153394393851,
+            "height": 72.01636613303832,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60d37cab66bad.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 1280,
+                  "height": 720
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Tirol - Flüsse",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "5b767e4f-4c59-4a7d-8d85-28b1243d4493"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 68.6421988759809,
+            "y": 7.533070178081778,
+            "width": 31.34265584923587,
+            "height": 92.54914790214757,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Namen der Gewässer in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "a - *Inn*\nb - *Lech*\nc - *Ziller*\nd - *Drau*\ne - *Gail*\nf - *Achensee*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Gewässer"
+              },
+              "subContentId": "3aeb21e1-245b-4a01-9338-706d8c733497"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1791762278023663,
+            "y": 4.304611530332445,
+            "width": 44.6731126699485,
+            "height": 12.913834590997334,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Täler des Tirols</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "201f9812-84d7-4d6d-abe6-14882aef6788"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1791762278023663,
+            "y": 15.066140356163558,
+            "width": 64.81501308541672,
+            "height": 72.01636613303832,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60d37e3ad4cec.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 1280,
+                  "height": 720
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Tirol - Täler",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "bdfd26f3-9b80-4340-b901-b8061c972530"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 69.72415987308477,
+            "y": 17.21844612132978,
+            "width": 30.266360710324285,
+            "height": 76.32097766337077,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Namen der Täler in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "A - *Inntal*\nB - *Lechtal*\nC - *Ötztal*\nD - *Zillertal*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Täler"
+              },
+              "subContentId": "83d78708-a392-4cd9-9017-aef3902a56e6"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1791762278023663,
+            "y": 4.304611530332445,
+            "width": 44.6731126699485,
+            "height": 12.913834590997334,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Gebirge und Berge des Tirols</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "201f9812-84d7-4d6d-abe6-14882aef6788"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1791762278023663,
+            "y": 15.066140356163558,
+            "width": 64.81501308541672,
+            "height": 72.01636613303832,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60d386b3c83bd.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 1280,
+                  "height": 720
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Tirol - Gebirge und Berge",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "bdfd26f3-9b80-4340-b901-b8061c972530"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 68.64405117577454,
+            "y": 17.21844612132978,
+            "width": 30.493321914449897,
+            "height": 79.63531331115023,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. I?",
+                    "answers": [
+                      "Lechtaler Alpen",
+                      "Kitzbüheler Alpen",
+                      "Zillertaler Alpen",
+                      "Karwendel"
+                    ],
+                    "subContentId": "ae2506b4-ff32-4333-b0f1-1b055cb32f36"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. II?",
+                    "answers": [
+                      "Ötztaler Alpen",
+                      "Kaisergebirge",
+                      "Hohe Tauern",
+                      "Zillertaler Alpen"
+                    ],
+                    "subContentId": "7d6432ed-9b27-4e1b-864d-c8e45389c260"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. III?",
+                    "answers": [
+                      "Stubaier Alpen",
+                      "Lechtaler Alpen",
+                      "Kitzbüheler Alpen",
+                      "Hohe Tauern"
+                    ],
+                    "subContentId": "0fe1f213-5c59-4e8b-a541-bfaae38f22dc"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. IV?",
+                    "answers": [
+                      "Karwendel",
+                      "Ötztaler Alpen",
+                      "Kaisergebirge",
+                      "Kitzbüheler Alpen"
+                    ],
+                    "subContentId": "4c7fdd7f-875b-4166-95d0-51c6eddeb7bf"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. V?",
+                    "answers": [
+                      "Zillertaler Alpen",
+                      "Stubaier Alpen",
+                      "Lechtaler Alpen",
+                      "Kaisergebirge"
+                    ],
+                    "subContentId": "843bdd6d-e185-4067-bd7e-f94a5961a57f"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. VI?",
+                    "answers": [
+                      "Hohe Tauern",
+                      "Karwendel",
+                      "Ötztaler Alpen",
+                      "Lechtaler Alpen"
+                    ],
+                    "subContentId": "46457254-9adb-4917-b05a-4476bcc2611e"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. VII?",
+                    "answers": [
+                      "Kitzbüheler Alpen",
+                      "Zillertaler Alpen",
+                      "Stubaier Alpen",
+                      "Ötztaler Alpen"
+                    ],
+                    "subContentId": "e30627b4-4574-4fa0-a5e3-381acc1cde8e"
+                  },
+                  {
+                    "question": "Wie heißt das Gebirge mit der Nr. VIII?",
+                    "answers": [
+                      "Kaisergebirge",
+                      "Hohe Tauern",
+                      "Karwendel",
+                      "Stubaier Alpen"
+                    ],
+                    "subContentId": "814fb45c-a85f-44e5-9f03-c4226d965488"
+                  },
+                  {
+                    "question": "Wie heißt der Berg mit der Nr. 1?",
+                    "answers": [
+                      "Großglockner",
+                      "Zugspitze",
+                      "Wildspitze"
+                    ],
+                    "subContentId": "0f1a9234-c0c9-4e7b-bcf4-050f9c7ebfd8"
+                  },
+                  {
+                    "question": "Wie heißt der Berg mit der Nr. 2?",
+                    "answers": [
+                      "Wildspitze",
+                      "Großglockner",
+                      "Zugspitze"
+                    ],
+                    "subContentId": "cccaca0d-fbc7-4996-b15a-e418d83ca941"
+                  },
+                  {
+                    "question": "Wie heißt der Berg mit der Nr. 3?",
+                    "answers": [
+                      "Zugspitze",
+                      "Wildspitze",
+                      "Großglockner"
+                    ],
+                    "subContentId": "931b9911-d556-481c-94db-a19f768cdafb"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Gebirge und Berge"
+              },
+              "subContentId": "a5e2d085-959b-4700-b570-3d0034fb836f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1791762278023663,
+            "y": 4.304611530332445,
+            "width": 44.6731126699485,
+            "height": 12.913834590997334,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Städte des Tirols</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "201f9812-84d7-4d6d-abe6-14882aef6788"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1791762278023663,
+            "y": 15.066140356163558,
+            "width": 64.81501308541672,
+            "height": 72.01636613303832,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60d38afe9bb73.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 1280,
+                  "height": 720
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Tirol - Städte",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "bdfd26f3-9b80-4340-b901-b8061c972530"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 71.89652129771042,
+            "y": 15.06331974048052,
+            "width": 23.96550709923681,
+            "height": 73.16469588233396,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 1?",
+                    "answers": [
+                      "Innsbruck",
+                      "Hall im Tirol",
+                      "Landeck",
+                      "Kufstein"
+                    ],
+                    "subContentId": "fd01e860-ce83-4d32-833a-73b0ade6c377"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 2?",
+                    "answers": [
+                      "Kufstein",
+                      "Schwaz",
+                      "Imst",
+                      "Reutte"
+                    ],
+                    "subContentId": "b5412dd4-f5cd-4638-86dc-b2f6203df153"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 3?",
+                    "answers": [
+                      "Reutte",
+                      "Wörgl",
+                      "Telfs",
+                      "Landeck"
+                    ],
+                    "subContentId": "33a0e42d-779f-41b3-9ded-096916473bd7"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 4?",
+                    "answers": [
+                      "Landeck",
+                      "Kitzbühel",
+                      "Hall im Tirol",
+                      "Imst"
+                    ],
+                    "subContentId": "37985475-6425-4d2a-bca3-ae37a15b6cb0"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 5?",
+                    "answers": [
+                      "Imst",
+                      "Lienz",
+                      "Schwaz",
+                      "Telfs"
+                    ],
+                    "subContentId": "b3c04d83-f000-4316-a464-9f0ce72937e1"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 6?",
+                    "answers": [
+                      "Telfs",
+                      "Innsbruck",
+                      "Wörgl",
+                      "Hall im Tirol"
+                    ],
+                    "subContentId": "78971027-d547-45a7-891a-c57a47a7b186"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 7?",
+                    "answers": [
+                      "Hall im Tirol",
+                      "Kufstein",
+                      "Kitzbühel",
+                      "Schwaz"
+                    ],
+                    "subContentId": "2dff11d4-f9af-41d4-8fd2-26ebf134bde6"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 8?",
+                    "answers": [
+                      "Schwaz",
+                      "Reutte",
+                      "Lienz",
+                      "Wörgl"
+                    ],
+                    "subContentId": "0e6947e7-8b67-4d1d-ae52-cbab4247af91"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 9?",
+                    "answers": [
+                      "Wörgl",
+                      "Landeck",
+                      "Innsbruck",
+                      "Kitzbühel"
+                    ],
+                    "subContentId": "1ad0fb65-4172-46c8-8f32-04fccdb4250d"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 10?",
+                    "answers": [
+                      "Kitzbühel",
+                      "Imst",
+                      "Kufstein",
+                      "Lienz"
+                    ],
+                    "subContentId": "595c78b5-884d-4760-8672-add8f1948754"
+                  },
+                  {
+                    "question": "Wie heißt die Stadt mit der Nr. 11?",
+                    "answers": [
+                      "Lienz",
+                      "Telfs",
+                      "Reutte",
+                      "Innsbruck"
+                    ],
+                    "subContentId": "bd5b6c92-1154-4cab-8661-7cd2d2689750"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Städte"
+              },
+              "subContentId": "a5e2d085-959b-4700-b570-3d0034fb836f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1791762278023663,
+            "y": 4.304611530332445,
+            "width": 44.6731126699485,
+            "height": 12.913834590997334,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Nachbarn des Tirols</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "201f9812-84d7-4d6d-abe6-14882aef6788"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.1791762278023663,
+            "y": 15.066140356163558,
+            "width": 64.81501308541672,
+            "height": 72.01636613303832,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60d38c6f7a2fe.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 1280,
+                  "height": 720
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Tirol - Städte",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              },
+              "subContentId": "bdfd26f3-9b80-4340-b901-b8061c972530"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 68.64023761737587,
+            "y": 2.1523057651662225,
+            "width": 31.357801124019097,
+            "height": 97.844035315033,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Namen der Nachbarn in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "A - *Deutschland*\nB - *Salzburg*\nC - *Kärnten*\nD - *Italien*\nE - *Schweiz*\nF - *Vorarlberg*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Nachbarn"
+              },
+              "subContentId": "53b4adef-39bf-4e0e-ad19-d6372897b5aa"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.263087587630124,
+            "y": 6.456917295498668,
+            "width": 46.852288897750874,
+            "height": 8.60922306066489,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Allgmeine Fragen zum Video</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "57308d45-cad1-4c13-9c9b-dab88b0d46eb"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.268764341703549,
+            "y": 19.370751886496002,
+            "width": 89.346225339897,
+            "height": 53.80764412915556,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Die Hauptstadt des Tirols ist ...",
+                    "answers": [
+                      "Innsbruck",
+                      "Landeck",
+                      "Kufstein"
+                    ],
+                    "subContentId": "0b2f4aed-9991-4bf0-9c67-83ec6f34fe98"
+                  },
+                  {
+                    "question": "Das ... gehört zu Italien.",
+                    "answers": [
+                      "Südtirol",
+                      "Osttirol",
+                      "Nordtirol"
+                    ],
+                    "subContentId": "cd13b04e-47f9-4a2c-88cd-7863f2328e92"
+                  },
+                  {
+                    "question": "<p>Wie viele Menschen lebten Anfang 2025 ungefähr in Tirol?</p>\n",
+                    "answers": [
+                      "<p>780 000</p>\n",
+                      "<p>580 000</p>\n",
+                      "<p>980 000</p>\n"
+                    ],
+                    "subContentId": "b76e5d29-034e-4ea5-89b7-0cdb253d199e"
+                  },
+                  {
+                    "question": "Der Hauptfluss des Tirols ist der ...",
+                    "answers": [
+                      "Inn",
+                      "Lech",
+                      "Ziller"
+                    ],
+                    "subContentId": "12fd3dd0-2849-4fa8-8c9e-e714bd0ca73a"
+                  },
+                  {
+                    "question": "Der einzige größere See des Tirols ist der ...",
+                    "answers": [
+                      "Achensee",
+                      "Wolfgangsee",
+                      "Zeller See"
+                    ],
+                    "subContentId": "9c9da594-976e-4b0b-8cb8-abbbbdf09c2b"
+                  },
+                  {
+                    "question": "Der größte Berg des Tirols ist der ...",
+                    "answers": [
+                      "Großglockner",
+                      "Großvenediger",
+                      "Piz Buin"
+                    ],
+                    "subContentId": "012250d1-2cbf-40d4-b263-c49f9412400d"
+                  },
+                  {
+                    "question": "Der Großglockner liegt im ...",
+                    "answers": [
+                      "Osttirol",
+                      "Nordtirol",
+                      "Südtirol"
+                    ],
+                    "subContentId": "5a079d35-679a-48a4-ada9-50548c0c2bb3"
+                  },
+                  {
+                    "question": "Mit der Zugspitze liegt der größte Berg ... an der Grenze zu Tirol.",
+                    "answers": [
+                      "Deutschlands",
+                      "Salzburgs",
+                      "Italiens"
+                    ],
+                    "subContentId": "1f6fee99-06b7-4f82-b949-df4afad37f2f"
+                  },
+                  {
+                    "question": "Das Wahrzeichen Innsbrucks ist das goldene ...",
+                    "answers": [
+                      "Dachl",
+                      "Hausl",
+                      "Fensterl"
+                    ],
+                    "subContentId": "4b3179d1-d6d5-4b02-9c8f-b4e69bf34c90"
+                  },
+                  {
+                    "question": "Das Tirol ist ein Transitland und verbindet Deutschland mit ...",
+                    "answers": [
+                      "Italien",
+                      "Slowenien",
+                      "Tschechien"
+                    ],
+                    "subContentId": "463217f1-c09a-484a-95a6-4f3e3a36f442"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "allgemeine Fragen zum Video"
+              },
+              "subContentId": "9b0b46b5-8fec-46a6-ac8b-aa1d847ebb99"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

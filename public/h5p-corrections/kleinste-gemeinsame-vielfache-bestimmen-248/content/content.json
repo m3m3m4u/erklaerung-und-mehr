@@ -1,0 +1,774 @@
+{
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "behaviour": {
+    "autoContinue": true,
+    "timeoutCorrect": 2000,
+    "timeoutWrong": 3000,
+    "soundEffectsEnabled": true,
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "passPercentage": 100
+  },
+  "l10n": {
+    "nextButtonLabel": "Weiter",
+    "showSolutionButtonLabel": "Lösung anzeigen",
+    "retryButtonLabel": "Wiederholen",
+    "solutionViewTitle": "Lösung",
+    "correctText": "Richtig!",
+    "incorrectText": "Falsch!",
+    "muteButtonLabel": "Stumm schalten",
+    "closeButtonLabel": "Schließen",
+    "slideOfTotal": "Seite :num von :total",
+    "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+    "solutionListQuestionNumber": "Frage :num",
+    "shouldSelect": "Should have been selected",
+    "shouldNotSelect": "Should not have been selected",
+    "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+    "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+  },
+  "choices": [
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (2, 3)",
+      "answers": [
+        "{6}",
+        "{12}",
+        "{10}",
+        "{20}"
+      ],
+      "subContentId": "4905ed0d-dd3d-433b-8a8c-5a55c97733b6"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (4, 6)",
+      "answers": [
+        "{12}",
+        "{10}",
+        "{20}",
+        "{8}"
+      ],
+      "subContentId": "bc16ee08-14c1-4e0d-8f26-537e02f25106"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (2, 5)",
+      "answers": [
+        "{10}",
+        "{20}",
+        "{8}",
+        "{4}"
+      ],
+      "subContentId": "e323ed66-2e16-463c-b151-81cac701a718"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (4, 5)",
+      "answers": [
+        "{20}",
+        "{8}",
+        "{4}",
+        "{24}"
+      ],
+      "subContentId": "6ceec162-3f18-411f-863a-a185280660db"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (4, 8)",
+      "answers": [
+        "{8}",
+        "{4}",
+        "{24}",
+        "{10}"
+      ],
+      "subContentId": "3a283b8b-5d4a-4eb3-844d-7fbeb4864548"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (2, 4)",
+      "answers": [
+        "{4}",
+        "{24}",
+        "{10}",
+        "{6}"
+      ],
+      "subContentId": "3238131d-07d7-4859-8587-a369f72cff07"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (6, 8)",
+      "answers": [
+        "{24}",
+        "{10}",
+        "{6}",
+        "{12}"
+      ],
+      "subContentId": "ff4a8001-64a3-436a-bcfc-227a9c05a097"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (5, 10)",
+      "answers": [
+        "{10}",
+        "{6}",
+        "{12}",
+        "{30}"
+      ],
+      "subContentId": "0331caf5-0d69-46ba-b5bd-94daa4a1be35"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (3, 6)",
+      "answers": [
+        "{6}",
+        "{12}",
+        "{30}",
+        "{15}"
+      ],
+      "subContentId": "0a1e62f8-fa77-47af-8eb9-3e3b3527ea54"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (4, 6)",
+      "answers": [
+        "{12}",
+        "{30}",
+        "{35}"
+      ],
+      "subContentId": "52e918d7-5de5-43ff-84a8-3bf61feba3e2"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (5, 6)",
+      "answers": [
+        "{30}",
+        "{12}",
+        "{35}",
+        "{10}"
+      ],
+      "subContentId": "a88eaec9-4f67-494b-95a0-ee39424ac4e9"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (6, 12)",
+      "answers": [
+        "{12}",
+        "{35}",
+        "{10}",
+        "{9}"
+      ],
+      "subContentId": "1eaef3ad-1543-4259-b0cb-aa10f9eca843"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (5, 7)",
+      "answers": [
+        "{35}",
+        "{10}",
+        "{9}",
+        "{18}"
+      ],
+      "subContentId": "28302d2e-500a-471a-9a75-23223d7a6596"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (2, 10)",
+      "answers": [
+        "{10}",
+        "{9}",
+        "{18}",
+        "{15}"
+      ],
+      "subContentId": "a4ca0ebc-6872-4546-87cc-d0974893cd90"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (3, 9)",
+      "answers": [
+        "{9}",
+        "{18}",
+        "{15}",
+        "{21}"
+      ],
+      "subContentId": "6b44be05-9ecc-4259-94a9-bbffd0324268"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (6, 9)",
+      "answers": [
+        "{18}",
+        "{15}",
+        "{21}",
+        "{20}"
+      ],
+      "subContentId": "9a645e97-2a08-404b-ae31-ec3185c78db9"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (5, 15)",
+      "answers": [
+        "{15}",
+        "{21}",
+        "{20}",
+        "{40}"
+      ],
+      "subContentId": "81bc517d-094f-4d2f-9f11-3e2279e632e1"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (3, 7)",
+      "answers": [
+        "{21}",
+        "{20}",
+        "{40}",
+        "{30}"
+      ],
+      "subContentId": "001b3b1a-af87-44e6-adfd-915ea391d9be"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (4, 5)",
+      "answers": [
+        "{20}",
+        "{40}",
+        "{30}",
+        "{48}"
+      ],
+      "subContentId": "84ebfe88-df49-4656-aa8a-b765a275071f"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (5, 8)",
+      "answers": [
+        "{40}",
+        "{30}",
+        "{48}",
+        "{60}"
+      ],
+      "subContentId": "85b41b49-994f-441a-8db7-b28d136f247e"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (3, 10)",
+      "answers": [
+        "{30}",
+        "{48}",
+        "{60}",
+        "{45}"
+      ],
+      "subContentId": "1c15ef76-ebb6-4289-a989-c79659c9a16f"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (12, 16)",
+      "answers": [
+        "{48}",
+        "{60}",
+        "{45}",
+        "{12}"
+      ],
+      "subContentId": "7fe05bad-d5d0-4767-9051-b378f51dd9f4"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (15, 20)",
+      "answers": [
+        "{60}",
+        "{45}",
+        "{12}",
+        "{18}"
+      ],
+      "subContentId": "1ed4bd75-f287-4de9-b9d4-a2607d9900e9"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (5, 9)",
+      "answers": [
+        "{45}",
+        "{12}",
+        "{18}",
+        "{36}"
+      ],
+      "subContentId": "cf7e4af8-759e-43e0-b0b8-2f30448e4fa9"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (2, 3, 4)",
+      "answers": [
+        "{12}",
+        "{18}",
+        "{36}",
+        "{24}"
+      ],
+      "subContentId": "eacea37b-2b44-47a6-9fb0-4d0fc109e685"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (6, 9)",
+      "answers": [
+        "{18}",
+        "{36}",
+        "{24}",
+        "{30}"
+      ],
+      "subContentId": "ee9155d6-3002-459f-b4a2-4b6b1b33ee29"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (9, 12)",
+      "answers": [
+        "{36}",
+        "{24}",
+        "{30}"
+      ],
+      "subContentId": "1b28bb38-a80e-430d-a79e-7c62f4403a35"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (8, 24)",
+      "answers": [
+        "{24}",
+        "{36}",
+        "{30}",
+        "{42}"
+      ],
+      "subContentId": "4dc39fb0-f99d-45da-a31f-6c6b1a4ed053"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (12, 18)",
+      "answers": [
+        "{36}",
+        "{30}",
+        "{42}",
+        "{45}"
+      ],
+      "subContentId": "8def1b7a-1003-4f04-86ec-fb69847161f3"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (10, 15)",
+      "answers": [
+        "{30}",
+        "{42}",
+        "{45}",
+        "{60}"
+      ],
+      "subContentId": "b8c8e6ea-fd20-411a-9fe0-756a7b9813f0"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (14, 21)",
+      "answers": [
+        "{42}",
+        "{45}",
+        "{60}",
+        "{50}"
+      ],
+      "subContentId": "33d3b07b-0b0f-41ac-92e2-c5c79dfaab2b"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (9, 15)",
+      "answers": [
+        "{45}",
+        "{60}",
+        "{50}",
+        "{120}"
+      ],
+      "subContentId": "f2a701f7-9456-471e-833e-f2faca891c7e"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (4, 5, 6)",
+      "answers": [
+        "{60}",
+        "{50}",
+        "{120}",
+        "{33}"
+      ],
+      "subContentId": "a487efd1-5c08-401f-a94c-054bad4ed60f"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (10, 25)",
+      "answers": [
+        "{50}",
+        "{120}",
+        "{33}",
+        "{21}"
+      ],
+      "subContentId": "de841175-c82f-4298-b014-dc59adb8b254"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (30, 40)",
+      "answers": [
+        "{120}",
+        "{33}",
+        "{21}",
+        "{60}"
+      ],
+      "subContentId": "912ff2fc-15ea-4113-876f-829236af3619"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (3, 11)",
+      "answers": [
+        "{33}",
+        "{21}",
+        "{60}",
+        "{48}"
+      ],
+      "subContentId": "2ca85457-757e-42c1-8231-a4014f746651"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (3, 7)",
+      "answers": [
+        "{21}",
+        "{60}",
+        "{48}",
+        "{80}"
+      ],
+      "subContentId": "0014ad5a-27b6-47cc-a16f-c6ab76f7484b"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (15, 20)",
+      "answers": [
+        "{60}",
+        "{48}",
+        "{80}",
+        "{30}"
+      ],
+      "subContentId": "62cbe994-1b54-4c13-87c2-d7215a5f3b18"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (12, 16)",
+      "answers": [
+        "{48}",
+        "{80}",
+        "{30}",
+        "{75}"
+      ],
+      "subContentId": "9d989e6b-c686-4e47-8c51-23ae5e085b06"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (5, 16)",
+      "answers": [
+        "{80}",
+        "{30}",
+        "{75}",
+        "{56}"
+      ],
+      "subContentId": "248fd802-081b-4fa1-9016-5a5fc005f68b"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (5, 6)",
+      "answers": [
+        "{30}",
+        "{75}",
+        "{56}",
+        "{60}"
+      ],
+      "subContentId": "33fe3a3d-eade-44dd-a7b2-d2beaed97f2b"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (15, 25)",
+      "answers": [
+        "{75}",
+        "{56}",
+        "{60}",
+        "{45}"
+      ],
+      "subContentId": "99b0cf4d-bfdf-4440-b18c-d8ec48c3fce7"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (7, 8)",
+      "answers": [
+        "{56}",
+        "{60}",
+        "{45}",
+        "{24}"
+      ],
+      "subContentId": "ab89a3af-4650-47ce-9bfb-778af2640597"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (12, 15)",
+      "answers": [
+        "{60}",
+        "{45}",
+        "{24}",
+        "{80}"
+      ],
+      "subContentId": "ae616c3a-2b1f-414b-a68b-bb54a10ced17"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (9, 15)",
+      "answers": [
+        "{45}",
+        "{24}",
+        "{80}",
+        "{150}"
+      ],
+      "subContentId": "7e935b68-c3b7-401b-a7b9-acebeff8e237"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (8, 12)",
+      "answers": [
+        "{24}",
+        "{80}",
+        "{150}",
+        "{60}"
+      ],
+      "subContentId": "6c68af96-c78f-408c-a231-0b46a12cd3e5"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (10, 16)",
+      "answers": [
+        "{80}",
+        "{150}",
+        "{60}",
+        "{48}"
+      ],
+      "subContentId": "357cd63f-aa6c-4475-9a83-08366ae71777"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (15, 50)",
+      "answers": [
+        "{150}",
+        "{60}",
+        "{48}",
+        "{36}"
+      ],
+      "subContentId": "86f3c5e4-71fa-496c-a33c-e718c6a17060"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (12, 20)",
+      "answers": [
+        "{60}",
+        "{48}",
+        "{36}",
+        "{90}"
+      ],
+      "subContentId": "49eb88cc-50ae-47ac-a37b-c336da3d06be"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (16, 24)",
+      "answers": [
+        "{48}",
+        "{36}",
+        "{90}",
+        "{72}"
+      ],
+      "subContentId": "7341314d-2267-4eb9-bd63-c4f8b35edc47"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (9, 12)",
+      "answers": [
+        "{36}",
+        "{90}",
+        "{72}",
+        "{84}"
+      ],
+      "subContentId": "4d40e689-963b-4eaa-a7c6-9a2fd07ec681"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (9, 10)",
+      "answers": [
+        "{90}",
+        "{72}",
+        "{84}",
+        "{99}"
+      ],
+      "subContentId": "bb955da9-e930-4e04-87cf-ff5ab5987347"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (8, 18)",
+      "answers": [
+        "{72}",
+        "{84}",
+        "{99}",
+        "{120}"
+      ],
+      "subContentId": "50ec20d3-0eed-4d46-86d3-542dfd623ae0"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (4, 6, 7)",
+      "answers": [
+        "{84}",
+        "{99}",
+        "{120}",
+        "{60}"
+      ],
+      "subContentId": "062d13a9-53d6-41b5-844f-b6f4a980fba5"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (9, 11)",
+      "answers": [
+        "{99}",
+        "{120}",
+        "{60}",
+        "{30}"
+      ],
+      "subContentId": "5bcdf42a-0326-4c68-a723-fcac64fd71d3"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (15, 40)",
+      "answers": [
+        "{120}",
+        "{60}",
+        "{30}",
+        "{54}"
+      ],
+      "subContentId": "70a2473c-0583-447a-8414-14bf8c8d98ae"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (3, 4, 5)",
+      "answers": [
+        "{60}",
+        "{30}",
+        "{54}",
+        "{12}"
+      ],
+      "subContentId": "f72243d8-db4f-4c8b-8821-b4ec38ca92ad"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (5, 6)",
+      "answers": [
+        "{30}",
+        "{54}",
+        "{12}",
+        "{80}"
+      ],
+      "subContentId": "7f7de8c3-4863-4559-9eab-9cc92ac229ef"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (18, 27)",
+      "answers": [
+        "{54}",
+        "{12}",
+        "{80}",
+        "{36}"
+      ],
+      "subContentId": "6a33c95b-e417-4e11-8792-7b25f8b9e688"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (3, 4, 6)",
+      "answers": [
+        "{12}",
+        "{80}",
+        "{36}",
+        "{150}"
+      ],
+      "subContentId": "e1af1696-d623-4ca8-9590-460a28a5666e"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (16, 20)",
+      "answers": [
+        "{80}",
+        "{36}",
+        "{150}",
+        "{72}"
+      ],
+      "subContentId": "ad7ee19a-b73d-4df4-950a-e21446b9d0d2"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (9, 12)",
+      "answers": [
+        "{36}",
+        "{150}",
+        "{72}",
+        "{350}"
+      ],
+      "subContentId": "b8a0848a-3ba2-40ad-b9f1-6c45835f4a08"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (25, 30)",
+      "answers": [
+        "{150}",
+        "{72}",
+        "{350}",
+        "{90}"
+      ],
+      "subContentId": "64313923-5c32-4f74-b476-a9a0e6a58efc"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (8, 9)",
+      "answers": [
+        "{72}",
+        "{350}",
+        "{90}",
+        "{70}"
+      ],
+      "subContentId": "bb82be41-1d73-4d46-addb-168234b3d2d3"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (35, 50)",
+      "answers": [
+        "{350}",
+        "{90}",
+        "{70}",
+        "{75}"
+      ],
+      "subContentId": "ee232671-19c5-42e7-8af7-47bf646b6a08"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (18, 30)",
+      "answers": [
+        "{90}",
+        "{70}",
+        "{75}",
+        "{72}"
+      ],
+      "subContentId": "ffa9e341-a608-4bf0-bca9-9dc2397c015a"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (14, 35)",
+      "answers": [
+        "{70}",
+        "{75}",
+        "{72}",
+        "{48}"
+      ],
+      "subContentId": "3d356f42-d4dd-4cfd-a3e4-bc46f3bdd87c"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (10, 15, 25)",
+      "answers": [
+        "<p>{150}</p>\n",
+        "{72}",
+        "{48}",
+        "{60}"
+      ],
+      "subContentId": "1bb3705c-e5c5-4ce4-b298-9f581330408d"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (4, 6, 9)",
+      "answers": [
+        "<p>{36}</p>\n",
+        "{48}",
+        "{60}",
+        "{110}"
+      ],
+      "subContentId": "7f38976b-3fbf-4246-9349-2136042d711c"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (16, 24)",
+      "answers": [
+        "{48}",
+        "{60}",
+        "{110}",
+        "{36}"
+      ],
+      "subContentId": "161297e5-4350-4aa8-ba08-ad4982d0a4c1"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (12, 20)",
+      "answers": [
+        "{60}",
+        "{110}",
+        "{36}",
+        "{78}"
+      ],
+      "subContentId": "0a88b5c3-4f14-45c0-89de-0983a2d51e9f"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (3, 10, 55)",
+      "answers": [
+        "<p>{330}</p>\n",
+        "{36}",
+        "{78}",
+        "{120}"
+      ],
+      "subContentId": "a8f043d6-45ac-436c-bca4-740db5d63131"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (4, 18)",
+      "answers": [
+        "{36}",
+        "{78}",
+        "{120}",
+        "{60}"
+      ],
+      "subContentId": "3e16d0ca-daaa-4f40-98b0-a3ccc5b3d7b4"
+    },
+    {
+      "question": "Bestimme das kleinste gemeinsame Vielfache: kgV (26, 39)",
+      "answers": [
+        "{78}",
+        "{120}",
+        "{60}",
+        "{30}"
+      ],
+      "subContentId": "3575689a-26d1-44a8-8bc3-3929b221a510"
+    }
+  ]
+}

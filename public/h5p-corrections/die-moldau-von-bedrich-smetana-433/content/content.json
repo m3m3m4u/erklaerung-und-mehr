@@ -1,0 +1,1162 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 4.3497385620915034,
+            "y": 6.4954525862068975,
+            "width": 79.41176470588236,
+            "height": 75.86206896551725,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:3em;\">Die Moldau</span></strong></p>\n\n<p><span style=\"font-size:1.5em;\">von Bedřich Smetana</span></p>\n\n<p>&nbsp;</p>\n\n<p><span style=\"font-size:2.25em;\">Video mit Musik und Informationen</span></p>\n\n<p><span style=\"font-size:2.25em;\">Aufgaben und Fragen zum Werk</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "21b8da86-3e76-430c-a563-7d1d6f6c6c0c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/WlrQ-6UtTCY",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "27aea4ef-3fd5-40f0-be58-35425b190150",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.571428571428571,
+            "y": 7.0588235294117645,
+            "width": 32.14285714285714,
+            "height": 9.411764705882353,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\"><strong>Der Komponist</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "db1a1ca3-b1f3-4a9b-abda-a1c64dfdad36"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 19.354838709677416,
+            "width": 75,
+            "height": 80,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "Ziehe die Wörter in die richtigen Felder!",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "Smetana stammt aus Ostböhmen und wurde *Friedrich* getauft. In seiner Familie sprach man *Deutsch*. \nEr war *Musiklehrer* und gründete eine Musikschule. In Schweden war er einige Jahre *Dirigent*, später *Kapellmeister* in Prag. \nAls er die Moldau komponierte war er bereits *taub*.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "da35f5ef-6cd5-4d97-9b5d-eeb948fb8ecf",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Komponist"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.380952380952381,
+            "y": 4.705882352941177,
+            "width": 89.28571428571428,
+            "height": 9.411764705882353,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\"><strong>Verschiedene Abschnitte und Melodien der Moldau</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "5446f69f-c3ac-46bd-ace3-b00553a86edf"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.571428571428571,
+            "y": 23.58447058823529,
+            "width": 8.333333333333332,
+            "height": 16.470588235294116,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/files-6055ea9602169.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "a0c084c8-3336-4961-871e-1fff37892dd3",
+              "metadata": {
+                "contentType": "Audio",
+                "license": "CC0 1.0",
+                "title": "Hörbeispiel Moldau",
+                "authors": [
+                  {
+                    "name": "Museopen Symphony",
+                    "role": "Author"
+                  }
+                ],
+                "source": "http://museopen.org",
+                "yearFrom": 2021,
+                "yearTo": 2021
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.571428571428571,
+            "y": 42.35294117647059,
+            "width": 8.333333333333332,
+            "height": 16.470588235294116,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/files-6055ebd9255ce.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "CC0 1.0",
+                "title": "Hörbeispiel Moldau",
+                "authors": [
+                  {
+                    "name": "Museopen Symphony",
+                    "role": "Author"
+                  }
+                ],
+                "source": "http://museopen.org",
+                "yearFrom": 2021,
+                "yearTo": 2021
+              },
+              "subContentId": "b449e4c2-8cdb-4cfe-ac89-64d45703b093"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.571428571428571,
+            "y": 61.1764705882353,
+            "width": 8.333333333333332,
+            "height": 16.470588235294116,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/files-6055ebebdcec6.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "CC0 1.0",
+                "title": "Hörbeispiel Moldau",
+                "authors": [
+                  {
+                    "name": "Museopen Symphony",
+                    "role": "Author"
+                  }
+                ],
+                "source": "http://museopen.org",
+                "yearFrom": 2021,
+                "yearTo": 2021
+              },
+              "subContentId": "f801a33b-348b-4e21-92d8-ca0d41786844"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.571428571428571,
+            "y": 80,
+            "width": 8.333333333333332,
+            "height": 16.470588235294116,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/files-6055ebf9dfdbf.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "CC0 1.0",
+                "title": "Hörbeispiel Moldau",
+                "authors": [
+                  {
+                    "name": "Museopen Symphony",
+                    "role": "Author"
+                  }
+                ],
+                "source": "http://museopen.org",
+                "yearFrom": 2021,
+                "yearTo": 2021
+              },
+              "subContentId": "7591a7d9-bc86-4c36-8a3e-817410eae8e0"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 13.095238095238095,
+            "y": 23.529411764705884,
+            "width": 8.333333333333332,
+            "height": 16.470588235294116,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/files-6055ec0b6da3d.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "CC0 1.0",
+                "title": "Hörbeispiel Moldau",
+                "authors": [
+                  {
+                    "name": "Museopen Symphony",
+                    "role": "Author"
+                  }
+                ],
+                "source": "http://museopen.org",
+                "yearFrom": 2021,
+                "yearTo": 2021
+              },
+              "subContentId": "d35e3fd3-97d9-4845-81eb-e4599b50bdf5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 13.095238095238095,
+            "y": 42.35294117647059,
+            "width": 8.333333333333332,
+            "height": 16.470588235294116,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/files-6055ec1e75eae.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "CC0 1.0",
+                "title": "Hörbeispiel Moldau",
+                "authors": [
+                  {
+                    "name": "Museopen Symphony",
+                    "role": "Author"
+                  }
+                ],
+                "source": "http://museopen.org",
+                "yearFrom": 2021,
+                "yearTo": 2021
+              },
+              "subContentId": "e1f04f81-475e-4517-bf60-ab1792546578"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 13.095238095238095,
+            "y": 61.1764705882353,
+            "width": 8.333333333333332,
+            "height": 16.470588235294116,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/files-6055ec2b479b6.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "CC0 1.0",
+                "title": "Hörbeispiel Moldau",
+                "authors": [
+                  {
+                    "name": "Museopen Symphony",
+                    "role": "Author"
+                  }
+                ],
+                "source": "http://museopen.org",
+                "yearFrom": 2021,
+                "yearTo": 2021
+              },
+              "subContentId": "4e3a85bb-5226-474a-807e-2ea10657ff63"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.1904761904761905,
+            "y": 18.823529411764707,
+            "width": 4.761904761904762,
+            "height": 7.0588235294117645,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align: center;\"><span style=\"font-size:1.625em;\"><strong>1</strong></span></p>\n"
+              },
+              "subContentId": "1a31fe98-67d5-4087-ae80-ddd81f48555e",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.1904761904761905,
+            "y": 37.64705882352941,
+            "width": 4.761904761904762,
+            "height": 7.0588235294117645,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align: center;\"><span style=\"font-size:1.625em;\"><strong>2</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "76217a4b-1cdd-4903-8864-6374b85b13bd"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.1904761904761905,
+            "y": 58.8235294117647,
+            "width": 4.761904761904762,
+            "height": 7.0588235294117645,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align: center;\"><span style=\"font-size:1.625em;\"><strong>3</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "eadfbbdb-dc0d-4968-a14c-18a31b8c6f20"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.1904761904761905,
+            "y": 77.6470588235294,
+            "width": 4.761904761904762,
+            "height": 7.0588235294117645,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align: center;\"><span style=\"font-size:1.625em;\"><strong>4</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "05f65787-590b-4ce4-8d9c-14aa67eb7ba0"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 10.714285714285714,
+            "y": 18.823529411764707,
+            "width": 4.761904761904762,
+            "height": 7.0588235294117645,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align: center;\"><span style=\"font-size:1.625em;\"><strong>5</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "97d58e74-012f-4ed7-93ae-3f5e78bad96f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 10.714285714285714,
+            "y": 58.8235294117647,
+            "width": 4.761904761904762,
+            "height": 7.0588235294117645,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align: center;\"><span style=\"font-size:1.625em;\"><strong>7</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "aa2c829f-25fd-44d9-aa92-2a2a34303014"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 10.714285714285714,
+            "y": 37.64705882352941,
+            "width": 4.761904761904762,
+            "height": 7.0588235294117645,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align: center;\"><span style=\"font-size:1.625em;\"><strong>6</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "5e1cfd9b-9630-4bb1-a18a-1b3297956d8b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 26.190476190476193,
+            "y": 18.8456,
+            "width": 69.04761904761905,
+            "height": 56.470588235294116,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Zu welcher Stelle der Moldau passt der Ausschnitt mit der NR. 1?",
+                    "answers": [
+                      "Bauernhochzeit (Polka)",
+                      "2 Schlussakkorde",
+                      "Mondschein",
+                      "Moldau-Melodie (\"Thema\")"
+                    ],
+                    "subContentId": "986dcce4-913e-459c-8ec9-d3284571bc90"
+                  },
+                  {
+                    "question": "Zu welcher Stelle der Moldau passt der Ausschnitt mit der NR. 2?",
+                    "answers": [
+                      "Wald und Jagd (Blechbläser, Pauken)",
+                      "St.-Johannes-Stromschnellen",
+                      "Quellen",
+                      "Mondschein"
+                    ],
+                    "subContentId": "66273951-52b4-490c-846a-cf2b9770e56e"
+                  },
+                  {
+                    "question": "Zu welcher Stelle der Moldau passt der Ausschnitt mit der NR. 3?",
+                    "answers": [
+                      "Moldau-Melodie (\"Thema\")",
+                      "Bauernhochzeit (Polka)",
+                      "2 Schlussakkorde",
+                      "Quellen"
+                    ],
+                    "subContentId": "ddb900ea-24e3-4506-9a9c-27239067c205"
+                  },
+                  {
+                    "question": "Zu welcher Stelle der Moldau passt der Ausschnitt mit der NR. 4?",
+                    "answers": [
+                      "Mondschein",
+                      "Wald und Jagd (Blechbläser, Pauken)",
+                      "St.-Johannes-Stromschnellen",
+                      "2 Schlussakkorde"
+                    ],
+                    "subContentId": "e7ff137e-8b63-49c9-9dc2-4e75a2be9f50"
+                  },
+                  {
+                    "question": "Zu welcher Stelle der Moldau passt der Ausschnitt mit der NR. 5?",
+                    "answers": [
+                      "Quellen",
+                      "Moldau-Melodie (\"Thema\")",
+                      "Bauernhochzeit (Polka)",
+                      "St.-Johannes-Stromschnellen"
+                    ],
+                    "subContentId": "c74b853d-71b3-4ffc-a8f3-df80f2b31c07"
+                  },
+                  {
+                    "question": "Zu welcher Stelle der Moldau passt der Ausschnitt mit der NR. 6?",
+                    "answers": [
+                      "2 Schlussakkorde",
+                      "Mondschein",
+                      "Wald und Jagd (Blechbläser, Pauken)",
+                      "Bauernhochzeit (Polka)"
+                    ],
+                    "subContentId": "30e773eb-3ac2-416b-b00c-918cffcac385"
+                  },
+                  {
+                    "question": "Zu welcher Stelle der Moldau passt der Ausschnitt mit der NR. 7?",
+                    "answers": [
+                      "St.-Johannes-Stromschnellen",
+                      "Quellen",
+                      "Moldau-Melodie (\"Thema\")",
+                      "Wald und Jagd (Blechbläser, Pauken)"
+                    ],
+                    "subContentId": "361aefbf-7d89-429d-bde2-65472a45bc11"
+                  }
+                ]
+              },
+              "subContentId": "f4928a75-6a3a-4019-b60c-7cdd9068ba10",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Melodien"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.571428571428571,
+            "y": 21.176470588235293,
+            "width": 91.66666666666666,
+            "height": 49.411764705882355,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Die Moldau ist eine ...",
+                    "answers": [
+                      "sinfonische Dichtung",
+                      "Sinfonie",
+                      "Sonate"
+                    ],
+                    "subContentId": "b59f2034-bdc3-4ffa-b1e9-6109e4e8cd41"
+                  },
+                  {
+                    "question": "Die Moldau gehört zum Zyklus ...",
+                    "answers": [
+                      "\"Mein Vaterland\"",
+                      "\"Mein Heimatland\"",
+                      "\"Mein Lieblingsland\""
+                    ],
+                    "subContentId": "1dc8f2e3-e5f6-4d3a-80a8-2b7ef74d4ae4"
+                  },
+                  {
+                    "question": "Der Fluss Moldau ist der größte Fluss ...",
+                    "answers": [
+                      "Tschechiens",
+                      "der Slowakei",
+                      "Polens"
+                    ],
+                    "subContentId": "2a72cc93-b1d9-40d6-8d91-1e115eb560f3"
+                  },
+                  {
+                    "question": "Der Fluss Moldau fließt durch die Stadt ...",
+                    "answers": [
+                      "Prag",
+                      "Wien",
+                      "Dresden"
+                    ],
+                    "subContentId": "3bb0bd38-c591-4878-bb7c-a21586192d5a"
+                  },
+                  {
+                    "question": "Der Fluss Moldau mündet in die ...",
+                    "answers": [
+                      "Elbe",
+                      "Oder",
+                      "Weichsel"
+                    ],
+                    "subContentId": "0a0d017e-0b94-4407-803e-7a84475ca6d1"
+                  },
+                  {
+                    "question": "Die Wald- und Jagdszenen werden mit ... dargestellt",
+                    "answers": [
+                      "Hörnern, Trompeten, Posaunen",
+                      "Oboe, Fagott, Klarinette",
+                      "Querflöte, Klarinette, Saxophon"
+                    ],
+                    "subContentId": "81031dd1-aa77-44e0-851c-32e524d465ea"
+                  },
+                  {
+                    "question": "Bedřich Smetana wurde ... geboren.",
+                    "answers": [
+                      "1824",
+                      "1724",
+                      "1924"
+                    ],
+                    "subContentId": "1b95883f-753d-48bb-bed1-0518fd7a1ff2"
+                  },
+                  {
+                    "question": "Die Bauernhochzeit wird mit ... dargestellt.",
+                    "answers": [
+                      "einer Polka",
+                      "einem Walzer",
+                      "einem Marsch"
+                    ],
+                    "subContentId": "2754fd6f-4c3f-4334-b843-d736e14990e5"
+                  },
+                  {
+                    "question": "Smetana erhielt bei der Taufe den Namen ...",
+                    "answers": [
+                      "Friedrich",
+                      "Frank",
+                      "Bernhard"
+                    ],
+                    "subContentId": "2602b1b1-7aee-4806-8017-c6353d4fa592"
+                  },
+                  {
+                    "question": "In Smetanas Familie wurde vor allem ... gesprochen.",
+                    "answers": [
+                      "Deutsch",
+                      "Englisch",
+                      "Tschechisch"
+                    ],
+                    "subContentId": "cb805194-b962-4c9f-8796-29f0cf72de86"
+                  },
+                  {
+                    "question": "Smetana war einige Jahre Dirigent in ...",
+                    "answers": [
+                      "Schweden",
+                      "Norwegen",
+                      "Dänemark"
+                    ],
+                    "subContentId": "e1fbda4e-a111-470c-832e-5ca5b1cea734"
+                  },
+                  {
+                    "question": "Wie heißen die Stromschnellen, die die Moldau passiert.",
+                    "answers": [
+                      "St. Johannes",
+                      "St. Peter",
+                      "St. Paul"
+                    ],
+                    "subContentId": "53e5e9a8-5b0f-4f22-a59f-d94d44d3094f"
+                  },
+                  {
+                    "question": "Smetana wurde mit der Zeit ...",
+                    "answers": [
+                      "taub",
+                      "blind",
+                      "stumm"
+                    ],
+                    "subContentId": "64290704-46ee-4603-9d2c-1b095b8667c6"
+                  },
+                  {
+                    "question": "Wie wird die Mündung in die Elbe musikalisch angedeutet?",
+                    "answers": [
+                      "mit 2 Schlussakkorden",
+                      "mit einer Tonleiter",
+                      "mit sehr langen Tönen"
+                    ],
+                    "subContentId": "15306348-568e-41de-8011-107288001798"
+                  }
+                ]
+              },
+              "subContentId": "15ba0336-ab65-4852-a4eb-c8a05d42c59e",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.571428571428571,
+            "y": 9.4228,
+            "width": 55.95238095238095,
+            "height": 9.411764705882353,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\"><strong>Allgemeine Fragen zum Video</strong></span></p>\n"
+              },
+              "subContentId": "08bf2717-d24c-4a7e-a383-30607b839529",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

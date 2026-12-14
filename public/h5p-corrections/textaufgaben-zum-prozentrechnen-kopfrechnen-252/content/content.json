@@ -1,0 +1,475 @@
+{
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "behaviour": {
+    "autoContinue": true,
+    "timeoutCorrect": 2000,
+    "timeoutWrong": 3000,
+    "soundEffectsEnabled": true,
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "passPercentage": 100
+  },
+  "l10n": {
+    "nextButtonLabel": "Weiter",
+    "showSolutionButtonLabel": "Lösung anzeigen",
+    "retryButtonLabel": "Wiederholen",
+    "solutionViewTitle": "Lösung",
+    "correctText": "Richtig!",
+    "incorrectText": "Falsch!",
+    "muteButtonLabel": "Stumm schalten",
+    "closeButtonLabel": "Schließen",
+    "slideOfTotal": "Seite :num von :total",
+    "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+    "solutionListQuestionNumber": "Frage :num",
+    "shouldSelect": "Should have been selected",
+    "shouldNotSelect": "Should not have been selected",
+    "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+    "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+  },
+  "choices": [
+    {
+      "question": "30 Personen kommen mit dem Fahrrad und 20 Personen mit dem Auto. Wie viel Prozent kommen mit dem Fahrrad?",
+      "answers": [
+        "60",
+        "62",
+        "30",
+        "56"
+      ],
+      "subContentId": "380efcd5-4a28-426b-98b7-465f9299eb4a"
+    },
+    {
+      "question": "Der Nettopreis einer Tasche beträgt 50 €. Dazu kommen 20 % MwSt. Wie hoch ist der Verkaufspreis?",
+      "answers": [
+        "60",
+        "62",
+        "30",
+        "56"
+      ],
+      "subContentId": "7cac01e1-90f6-4bcc-bfbd-ba583627b4f7"
+    },
+    {
+      "question": "Ein Computerspiel kostete ursprünglich 30 €. Du erhältst 20 % Rabatt. Wie viel kostet es jetzt?",
+      "answers": [
+        "24",
+        "26",
+        "12",
+        "20"
+      ],
+      "subContentId": "4b76c538-9308-4003-9647-3c95564e1e95"
+    },
+    {
+      "question": "Von 25 Schularbeiten gibt es 10 Nicht genügend. Wie viel Prozent sind dann negativ?",
+      "answers": [
+        "40",
+        "42",
+        "20",
+        "36"
+      ],
+      "subContentId": "a2fb730c-daa3-42b1-b104-535d3036e357"
+    },
+    {
+      "question": "Ein Computerspiel kostete ursprünglich 20 €. Du erhältst 10 % Rabatt. Wie viel kostet es jetzt?",
+      "answers": [
+        "18",
+        "20",
+        "9",
+        "14"
+      ],
+      "subContentId": "3979ec9f-37a0-4281-940b-f5a06f60d015"
+    },
+    {
+      "question": "Der Eintritt kostete 15 €. Nun hat er sich um 40 % erhöht. Wie hoch ist er nun?",
+      "answers": [
+        "21",
+        "23",
+        "11",
+        "17"
+      ],
+      "subContentId": "ee8d0aac-cb8a-4634-9729-9aafc7b1d416"
+    },
+    {
+      "question": "Der Nettopreis einer Tasche beträgt 15 €. Dazu kommen 20 % MwSt. Wie hoch ist der Verkaufspreis?",
+      "answers": [
+        "18",
+        "20",
+        "9",
+        "14"
+      ],
+      "subContentId": "d6d1ce1a-60e3-4886-8818-9396da3179b7"
+    },
+    {
+      "question": "Ein Vater hat 4 Töchter und 1 Sohn. Wie viel Prozent seiner Kinder sind Töchter?",
+      "answers": [
+        "80",
+        "82",
+        "40",
+        "76"
+      ],
+      "subContentId": "3e7ec6b4-d491-4e2a-8e0e-23885e74474c"
+    },
+    {
+      "question": "7 Personen kommen mit dem Fahrrad und 28 Personen mit dem Auto. Wie viel Prozent kommen mit dem Fahrrad?",
+      "answers": [
+        "20",
+        "22",
+        "10",
+        "16"
+      ],
+      "subContentId": "c1209d46-f1a9-4734-975a-82a036c7599d"
+    },
+    {
+      "question": "Ein Buch kostete ursprünglich 15 €. Du erhältst 20 % Rabatt. Um wie viel € wird es billiger?",
+      "answers": [
+        "3",
+        "5",
+        "2",
+        "1"
+      ],
+      "subContentId": "41630b79-7d93-454a-9a35-4053bbac536b"
+    },
+    {
+      "question": "Der Eintritt kostete 8 €. Nun hat er sich um 25 % erhöht. Wie hoch ist er nun?",
+      "answers": [
+        "10",
+        "12",
+        "5",
+        "6"
+      ],
+      "subContentId": "687957f2-e681-479d-a446-53d527487d6d"
+    },
+    {
+      "question": "3 Personen kommen mit dem Fahrrad und 17 Personen mit dem Auto. Wie viel Prozent kommen mit dem Fahrrad?",
+      "answers": [
+        "15",
+        "17",
+        "8",
+        "11"
+      ],
+      "subContentId": "8a52d036-2a3b-4b87-a007-9c875746a108"
+    },
+    {
+      "question": "14 Personen kommen mit dem Fahrrad und 21 Personen mit dem Auto. Wie viel Prozent kommen mit dem Fahrrad?",
+      "answers": [
+        "40",
+        "42",
+        "20",
+        "36"
+      ],
+      "subContentId": "61a24097-1c90-4fc1-bddd-a6568bcf392e"
+    },
+    {
+      "question": "Von 20 Schularbeiten gibt es 2 Nicht genügend. Wie viel Prozent sind dann negativ?",
+      "answers": [
+        "10",
+        "12",
+        "5",
+        "6"
+      ],
+      "subContentId": "68dfc293-b823-41e4-9717-fd0ea7f9d0a3"
+    },
+    {
+      "question": "35 % einer Klasse sind Mädchen, das sind 7 Kinder. Wie viele Schüler hat die Klasse?",
+      "answers": [
+        "20",
+        "22",
+        "10",
+        "16"
+      ],
+      "subContentId": "b50dbe93-6a57-4922-9bbe-a686416129ac"
+    },
+    {
+      "question": "Markus erhält 40 % Rabatt. Er muss dadurch 20 € weniger zahlen. Wie teuer war das Produkt ursprünglich?",
+      "answers": [
+        "50",
+        "52",
+        "25",
+        "46"
+      ],
+      "subContentId": "d335a935-174c-48f5-b4ae-aa40c777c9e4"
+    },
+    {
+      "question": "Von 20 Schularbeiten gibt es 15 Nicht genügend. Wie viel Prozent sind dann negativ?",
+      "answers": [
+        "75",
+        "77",
+        "38",
+        "71"
+      ],
+      "subContentId": "c6761afb-d127-44f7-b183-2a09d7c1b50a"
+    },
+    {
+      "question": "5 Personen kommen mit dem Fahrrad und 15 Personen mit dem Auto. Wie viel Prozent kommen mit dem Fahrrad?",
+      "answers": [
+        "25",
+        "27",
+        "13",
+        "21"
+      ],
+      "subContentId": "02c134d4-981b-4e03-a913-cac9b926b352"
+    },
+    {
+      "question": "15 % der Äpfel sind faul, das sind 30 Äpfel. Wie viele Äpfel sind es insgesamt?",
+      "answers": [
+        "200",
+        "202",
+        "100",
+        "196"
+      ],
+      "subContentId": "19414c60-0a5a-464c-89e9-88ab9d0eec44"
+    },
+    {
+      "question": "7 % der Äpfel sind faul, das sind 21 Äpfel. Wie viele Äpfel sind es insgesamt?",
+      "answers": [
+        "300",
+        "302",
+        "150",
+        "296"
+      ],
+      "subContentId": "c7a1ab6c-a39b-414b-b2e0-acdbf7d74e40"
+    },
+    {
+      "question": "Ein Vater hat 1 Tochter und 1 Sohn. Wie viel Prozent seiner Kinder sind Töchter?",
+      "answers": [
+        "50",
+        "52",
+        "25",
+        "46"
+      ],
+      "subContentId": "99c2515e-7924-4b62-8417-0747b75a3965"
+    },
+    {
+      "question": "Von 25 Schularbeiten gibt es 5 Nicht genügend. Wie viel Prozent sind dann negativ?",
+      "answers": [
+        "20",
+        "22",
+        "10",
+        "16"
+      ],
+      "subContentId": "f0960c1a-e578-434c-8e4b-fb473471e6eb"
+    },
+    {
+      "question": "Markus erhält 40 % Rabatt. Er muss dadurch 8 € weniger zahlen. Wie teuer war das Produkt ursprünglich?",
+      "answers": [
+        "20",
+        "22",
+        "10",
+        "16"
+      ],
+      "subContentId": "2611654a-10b4-4e12-841c-bbfa8c25e128"
+    },
+    {
+      "question": "Ein Buch kostete ursprünglich 20 €. Du erhältst 10 % Rabatt. Um wie viel € wird es billiger?",
+      "answers": [
+        "2",
+        "4",
+        "1"
+      ],
+      "subContentId": "0ef0d538-c244-4633-a5af-217b513e874d"
+    },
+    {
+      "question": "Der Nettopreis einer Tasche beträgt 60 €. Dazu kommen 20 % MwSt. Wie hoch ist der Verkaufspreis?",
+      "answers": [
+        "72",
+        "74",
+        "36",
+        "68"
+      ],
+      "subContentId": "70e36e9c-b252-4711-8233-c66d0cc33f3e"
+    },
+    {
+      "question": "30 % einer Klasse sind Mädchen, das sind 6 Kinder. Wie viele Schüler hat die Klasse?",
+      "answers": [
+        "20",
+        "22",
+        "10",
+        "16"
+      ],
+      "subContentId": "363ef4ca-b8e0-4a21-99d7-8d2cca793713"
+    },
+    {
+      "question": "3 % der Äpfel sind faul, das sind 12 Äpfel. Wie viele Äpfel sind es insgesamt?",
+      "answers": [
+        "400",
+        "402",
+        "200",
+        "396"
+      ],
+      "subContentId": "24546371-513a-47f7-a675-387ed41cf71d"
+    },
+    {
+      "question": "Markus erhält 30 % Rabatt. Er muss dadurch 15 € weniger zahlen. Wie teuer war das Produkt ursprünglich?",
+      "answers": [
+        "50",
+        "52",
+        "25",
+        "46"
+      ],
+      "subContentId": "514f694b-4ed2-48f9-8b7a-e49d51ad5898"
+    },
+    {
+      "question": "Ein Buch kostete ursprünglich 25 €. Du erhältst 20 % Rabatt. Um wie viel € wird es billiger?",
+      "answers": [
+        "5",
+        "7",
+        "3",
+        "1"
+      ],
+      "subContentId": "870991b3-e9ba-4aa4-bdfa-c78a9a8adc43"
+    },
+    {
+      "question": "60 % einer Klasse sind Mädchen, das sind 12 Kinder. Wie viele Schüler hat die Klasse?",
+      "answers": [
+        "20",
+        "22",
+        "10",
+        "16"
+      ],
+      "subContentId": "779bb345-48ec-455c-9ef4-fd03cc81f798"
+    },
+    {
+      "question": "Markus erhält 30 % Rabatt. Er muss dadurch 12 € weniger zahlen. Wie teuer war das Produkt ursprünglich?",
+      "answers": [
+        "40",
+        "42",
+        "20",
+        "36"
+      ],
+      "subContentId": "1e9f1c51-fa28-44d4-b5b9-8c1d89bc08a5"
+    },
+    {
+      "question": "Von 16 Schularbeiten gibt es 4 Nicht genügend. Wie viel Prozent sind dann negativ?",
+      "answers": [
+        "25",
+        "27",
+        "13",
+        "21"
+      ],
+      "subContentId": "9b7e265c-5c00-4428-96a5-1da9625e5497"
+    },
+    {
+      "question": "Thomas erhält 30 € Taschengeld, Wolfgang nur 70 % davon. Wie viel erhält Wolfgang?",
+      "answers": [
+        "21",
+        "23",
+        "11",
+        "17"
+      ],
+      "subContentId": "4d8be71e-547a-4cd4-984c-2b424b9944c8"
+    },
+    {
+      "question": "Thomas erhält 20 € Taschengeld, Wolfgang nur 60 % davon. Wie viel erhält Wolfgang?",
+      "answers": [
+        "12",
+        "14",
+        "6",
+        "8"
+      ],
+      "subContentId": "20ee526a-0296-4a0b-b811-a1d4630d73c9"
+    },
+    {
+      "question": "Von 24 Schularbeiten gibt es 6 Nicht genügend. Wie viel Prozent sind dann negativ?",
+      "answers": [
+        "25",
+        "27",
+        "13",
+        "21"
+      ],
+      "subContentId": "f0d37bd2-527c-4af4-a12a-ea4869a6af70"
+    },
+    {
+      "question": "Ein Computerspiel kostete ursprünglich 30 €. Du erhältst 10 % Rabatt. Wie viel kostet es jetzt?",
+      "answers": [
+        "27",
+        "29",
+        "14",
+        "23"
+      ],
+      "subContentId": "40568819-b207-4603-87e3-789572a1d169"
+    },
+    {
+      "question": "3 % der Äpfel sind faul, das sind 9 Äpfel. Wie viele Äpfel sind es insgesamt?",
+      "answers": [
+        "300",
+        "302",
+        "150",
+        "296"
+      ],
+      "subContentId": "88afedb1-6b83-4f69-99fb-fe040856d81a"
+    },
+    {
+      "question": "50 % einer Klasse sind Mädchen, das sind 12 Kinder. Wie viele Schüler hat die Klasse?",
+      "answers": [
+        "24",
+        "26",
+        "12",
+        "20"
+      ],
+      "subContentId": "9a22e32c-7f2b-498a-b6ee-2a5206d41245"
+    },
+    {
+      "question": "Ein Vater hat 3 Töchter und 1 Sohn. Wie viel Prozent seiner Kinder sind Töchter?",
+      "answers": [
+        "75",
+        "77",
+        "38",
+        "71"
+      ],
+      "subContentId": "de543981-1127-4f57-b536-6ccb0b998368"
+    },
+    {
+      "question": "5 % der Äpfel sind faul, das sind 30 Äpfel. Wie viele Äpfel sind es insgesamt?",
+      "answers": [
+        "600",
+        "602",
+        "300",
+        "596"
+      ],
+      "subContentId": "3b08ed27-9b53-4027-b1cb-768905c52ded"
+    },
+    {
+      "question": "Thomas erhält 30 € Taschengeld, Wolfgang nur 70 % davon. Wie viel erhält Wolfgang?",
+      "answers": [
+        "21",
+        "23",
+        "11",
+        "17"
+      ],
+      "subContentId": "8b741cb8-32e2-464e-84aa-4f6ac67a5f49"
+    },
+    {
+      "question": "20 % einer Klasse sind Mädchen, das sind 4 Kinder. Wie viele Schüler hat die Klasse?",
+      "answers": [
+        "20",
+        "22",
+        "10",
+        "16"
+      ],
+      "subContentId": "5133a50c-e1db-45ae-a945-54d3e8373823"
+    },
+    {
+      "question": "Markus erhält 25 % Rabatt. Er muss dadurch 40 € weniger zahlen. Wie teuer war das Produkt ursprünglich?",
+      "answers": [
+        "160",
+        "162",
+        "80",
+        "156"
+      ],
+      "subContentId": "4aff49ce-f23c-4c95-afcc-4e78c7c19ac0"
+    },
+    {
+      "question": "Der Eintritt kostete 10 €. Nun hat er sich um 20 % erhöht. Wie hoch ist er nun?",
+      "answers": [
+        "12",
+        "14",
+        "6",
+        "8"
+      ],
+      "subContentId": "f8745892-fcbc-4f55-85fd-1c1312fd9842"
+    }
+  ]
+}

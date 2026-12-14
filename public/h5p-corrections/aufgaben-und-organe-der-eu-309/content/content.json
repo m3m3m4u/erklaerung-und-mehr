@@ -1,0 +1,561 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 2.8688162544169615,
+            "y": 8.588286713286713,
+            "width": 95.40636042402826,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>Die Europäische Union</strong></span></p>\n\n<p><span style=\"font-size: 29.25px;\">Aufgaben und</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Organe der EU</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "5e4a486a-d6bc-4cbb-9dbe-1e1d4917b834"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100.00000000000001,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/eBglVu08214",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "0a26ab97-17f2-443c-a86f-ac4bb94d81a2",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 17.482517482517483,
+            "width": 90.10600706713781,
+            "height": 48.95104895104895,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "<p>Welcher Vertrag begründete 1993 die Europäische Union?</p>\n",
+                    "answers": [
+                      "<p>Vertrag von Maastricht</p>\n",
+                      "<p>Vertrag von Versailles</p>\n",
+                      "<p>Vertrag von Schengen</p>\n"
+                    ],
+                    "subContentId": "0deacc38-ebef-496c-a011-ad425cb60163"
+                  },
+                  {
+                    "question": "<p>Welchen Zweck hat der Europäische Wirtschaftsraum (EWR)?</p>\n",
+                    "answers": [
+                      "<p>Er bindet Island, Liechtenstein und Norwegen an den EU-Binnenmarkt an.</p>\n",
+                      "<p>Er führt in allen Staaten Europas den Euro ein.</p>\n",
+                      "<p>Er umfasst ausschließlich die Länder der Eurozone.</p>\n"
+                    ],
+                    "subContentId": "62c9550b-892c-453d-8d1a-991f7243a356"
+                  },
+                  {
+                    "question": "Freier ... bedeutet, dass innerhalb der EU keine Zölle eingehoben werden.",
+                    "answers": [
+                      "Warenverkehr",
+                      "Zollverkehr",
+                      "Produktverkehr"
+                    ],
+                    "subContentId": "74027c6c-e5ee-418a-8f8c-8bb8fdfd001e"
+                  },
+                  {
+                    "question": "Freier ... bedeutet, dass innerhalb der EU keine Grenzkontrollen gemacht werden sollen.",
+                    "answers": [
+                      "Personenverkehr",
+                      "Menschenverkehr",
+                      "Grenzverkehr"
+                    ],
+                    "subContentId": "7c6a0d16-3e8e-4a52-a2d7-f4373ec51e19"
+                  },
+                  {
+                    "question": "Freier ... bedeutet, dass Dienstleistungen innerhalb der ganzen EU angeboten werden können.",
+                    "answers": [
+                      "Dienstleistungsverkehr",
+                      "Dienstverkehr",
+                      "Personenverkehr"
+                    ],
+                    "subContentId": "6a28d54e-5839-4856-8578-2c97c518bd55"
+                  },
+                  {
+                    "question": "Freier ... bedeutet, dass Vermögen in jedem Land er EU angelegt werden darf.",
+                    "answers": [
+                      "Kapitalverkehr",
+                      "Geldverkehr",
+                      "Vermögensverkehr"
+                    ],
+                    "subContentId": "4c5c91d8-0463-42e0-942d-231352604915"
+                  },
+                  {
+                    "question": "Im ... Abkommen wurde freier Personenverkehr vereinbart.",
+                    "answers": [
+                      "Schengener",
+                      "Brüsseler",
+                      "Luxemburger"
+                    ],
+                    "subContentId": "95dfdbf2-044b-405d-858b-8722e0f38151"
+                  },
+                  {
+                    "question": "Welches dieser Länder ist unter anderen ein Schengen-Staat?",
+                    "answers": [
+                      "Schweiz",
+                      "Russland",
+                      "Ukraine"
+                    ],
+                    "subContentId": "b631d1aa-7d60-4c7c-8955-4ab09685ead3"
+                  },
+                  {
+                    "question": "Die europäische ... hat die Aufgabe, Gesetze zu erarbeiten.",
+                    "answers": [
+                      "Kommission",
+                      "Regierung",
+                      "Verwaltung"
+                    ],
+                    "subContentId": "29c02234-e8ac-47f4-b125-3b854387d581"
+                  },
+                  {
+                    "question": "Die europäische Kommission hat ihren Sitz in ...",
+                    "answers": [
+                      "Brüssel",
+                      "Straßburg",
+                      "Schengen"
+                    ],
+                    "subContentId": "f21c7007-11b4-4641-a9d2-2344c16ce638"
+                  },
+                  {
+                    "question": "Jeder Kommissar kommt aus einem anderen ...",
+                    "answers": [
+                      "Land",
+                      "Kontinent",
+                      "Bundesland"
+                    ],
+                    "subContentId": "d45cc9f2-4ac9-42d8-95ca-c8ce5305c3ca"
+                  },
+                  {
+                    "question": "Jeder Kommissar ist für ein bestimmtes ... zuständig.",
+                    "answers": [
+                      "Ressort",
+                      "Gebäude",
+                      "Bundesland"
+                    ],
+                    "subContentId": "c689f040-502a-479d-82b0-ef115a74ebdc"
+                  },
+                  {
+                    "question": "Das Europäische ... wird alle 5 Jahre durch die Bürger gewählt.",
+                    "answers": [
+                      "Parlament",
+                      "Gericht",
+                      "Grundgesetz"
+                    ],
+                    "subContentId": "4d9c48cb-8688-44f4-a255-30190578979e"
+                  },
+                  {
+                    "question": "Der Sitz des Europäischen Parlamentes liegt in ...",
+                    "answers": [
+                      "Straßburg",
+                      "Brüssel",
+                      "Luxemburg"
+                    ],
+                    "subContentId": "819ead1f-608d-4dae-933e-817c0de9b60f"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "90229499-9960-4c6e-a23e-41ea380c36c5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Fragen zum Video</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "b129515b-0a62-449e-bf74-55d3dbf4e9d0"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 16.083916083916083,
+            "width": 31.802120141342755,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.MarkTheWords 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswerButton": "Überprüfen",
+                "tryAgainButton": "Wiederholen",
+                "showSolutionButton": "Lösung anzeigen",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "showScorePoints": true
+                },
+                "correctAnswer": "Richtig!",
+                "incorrectAnswer": "Falsch!",
+                "missedAnswer": "Nicht gefunden!",
+                "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yFullTextLabel": "Gesamter lesbarer Text",
+                "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+                "a11ySolutionModeHeader": "Lösungsmodus",
+                "a11yCheckingHeader": "Antworten überprüfen-Modus",
+                "taskDescription": "<p>Markiere alle Länder, die außer den EU-Staaten zur Schengenzone gehören!</p>\n",
+                "textField": "<p>Russland, *Schweiz*, *Norwegen*, Türkei, Ukraine, *Lichtenstein*, Weißrussland, Moldawien, Serbien, *Island*, Albanien, *Großbritannien*, Georgien</p>\n",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswerButton": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "7cf12741-cf1a-4385-a824-3b959bb4a143",
+              "metadata": {
+                "contentType": "Mark the Words",
+                "license": "U",
+                "title": "Schengenländer markieren"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 37.04946996466431,
+            "y": 17.543706293706293,
+            "width": 62.897526501766784,
+            "height": 77.62237762237763,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "Ziehe die Wörter in die richtigen Felder!",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "freier *Kapitalverkehr*: frei Wahl bei Anlage von Vermögen\nfreier *Dienstleistungsverkehr*: Dienstleistungen dürfen in der ganzen EU angeboten werden\nfreier *Warenverkehr*: keine  Zölle innerhalb der EU\nfreier *Personenverkehr*: keine Grenzkontrollen innerhalb der EU",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "7c6dea4b-adbc-47ca-9f5b-8bd69d60c387",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Drag Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 33.56890459363957,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Schengener Abkommen</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0d50c5c6-b443-4a0c-afd2-dd3b91d1cbc4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 37.102473498233216,
+            "y": 3.4965034965034967,
+            "width": 61.30742049469964,
+            "height": 18.881118881118883,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Europäischer Binnenmarkt</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "cc9ff22e-5c0c-44f4-abce-23c7e58c5de7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

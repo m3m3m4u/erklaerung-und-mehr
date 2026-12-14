@@ -1,0 +1,919 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 4.761904761904762,
+            "y": 11.772047058823528,
+            "width": 86.9047619047619,
+            "height": 75.29411764705883,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2><span style=\"font-size:1.625em;\">Zinsen und Zinseszinsen</span></h2>\n\n<p><span style=\"font-size:1.625em;\">Zinsen in pro Jahr<br>\nZinsen in einigen Tagen / Monaten / Jahren<br>\nUmkehraufgaben</span></p>\n\n<p><span style=\"font-size:1.625em;\">Erklärvideos und Übungen</span></p>\n"
+              },
+              "subContentId": "776c0ac7-90f2-42c3-83ab-e2b805bba45d",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/RPFoUkR9PvA",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "90cf81fb-e10b-4916-9f93-b9aafdc7021a",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.571428571428571,
+            "y": 7.069858823529413,
+            "width": 57.14285714285714,
+            "height": 11.764705882352942,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2>Formeln und Abkürzungen</h2>\n"
+              },
+              "subContentId": "5806f186-cc03-45f7-8ec8-820986e6aa3b",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 19.327956989247312,
+            "width": 90.41394335511983,
+            "height": 53.76344086021505,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "K steht für ...",
+                    "answers": [
+                      "Kapital",
+                      "Konkurrenz",
+                      "keine  Zinsen"
+                    ],
+                    "subContentId": "f3217e36-520d-4e2b-b222-a5a5d77ec8f6"
+                  },
+                  {
+                    "question": "Z steht für ...",
+                    "answers": [
+                      "Zinsen",
+                      "Zinseszinsen",
+                      "Zeit"
+                    ],
+                    "subContentId": "e68fc0c7-5318-4fc3-859a-66986489b2b5"
+                  },
+                  {
+                    "question": "p steht für ...",
+                    "answers": [
+                      "Prozentsatz",
+                      "Prozentwert",
+                      "Prozentanteil"
+                    ],
+                    "subContentId": "74e45da7-4333-403a-ace8-41d3290e5991"
+                  },
+                  {
+                    "question": "Wie wird Monate abgekürzt?",
+                    "answers": [
+                      "m",
+                      "mo",
+                      "mt"
+                    ],
+                    "subContentId": "6b22e816-f82d-4e26-b097-f7144e75e98a"
+                  },
+                  {
+                    "question": "Wie wird Tage abgekürzt?",
+                    "answers": [
+                      "d",
+                      "t",
+                      "tg"
+                    ],
+                    "subContentId": "cdf4f459-8547-4d1b-85d0-3463d0821999"
+                  },
+                  {
+                    "question": "Mit wie vielen Tagen pro Jahr wird bei der Zinsrechnung gerechnet?",
+                    "answers": [
+                      "360",
+                      "365",
+                      "366"
+                    ],
+                    "subContentId": "a134b7e3-fba5-4490-b738-4e1a27df7d8d"
+                  },
+                  {
+                    "question": "Wie lautet die Formel für die Zinsen in einem Jahr?",
+                    "answers": [
+                      "Z = \\(\\frac{K  \\cdot  p}{100}\\)",
+                      "Z = \\(\\frac{K  \\cdot  100}{p}\\)",
+                      "Z = \\(\\frac{100  \\cdot  p}{k}\\)"
+                    ],
+                    "subContentId": "470953e7-30b2-4470-81bc-cf1b4145952e"
+                  },
+                  {
+                    "question": "Wie lautet die Formel für Zinsen in 5 Monaten?",
+                    "answers": [
+                      "Z = \\(\\frac{K  \\cdot  p \\cdot 5}{100 \\cdot 12}\\)",
+                      "Z = \\(\\frac{K  \\cdot  p \\cdot 5}{12}\\)",
+                      "Z = \\(\\frac{K  \\cdot  p \\cdot 5}{100}\\)"
+                    ],
+                    "subContentId": "0cad44d6-2890-4f4c-88e9-075337c0abd7"
+                  },
+                  {
+                    "question": "Wie lautet die Formel für Zinsen in 101 Tagen?",
+                    "answers": [
+                      "Z = \\(\\frac{K  \\cdot  p \\cdot 101}{100 \\cdot 360}\\)",
+                      "Z = \\(\\frac{K  \\cdot  p \\cdot 360}{100 \\cdot 101}\\)",
+                      "Z = \\(\\frac{K  \\cdot  p \\cdot 101}{360}\\)"
+                    ],
+                    "subContentId": "c430c594-d09c-4ffc-aaf5-765d2391c012"
+                  }
+                ]
+              },
+              "subContentId": "d888a9fb-4bff-4279-80fb-b24767fdd07f",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Abkürzungen und Formeln"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.571428571428571,
+            "y": 7.0772,
+            "width": 57.14285714285714,
+            "height": 21.176470588235293,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2>Zinsen berechnen</h2>\n\n<p>Verwende den Taschenrechner!</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "020ea8c0-d0b9-4c52-be45-eda11e2bcb9d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.571428571428571,
+            "y": 28.235294117647058,
+            "width": 90.41394335511983,
+            "height": 53.76344086021505,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Berechne die Zinsen nach einem Jahr: K = 2000 €, p = 3",
+                    "answers": [
+                      "60",
+                      "6",
+                      "320"
+                    ],
+                    "subContentId": "fe73df46-7843-4519-a234-bf6fe3b0bd4e"
+                  },
+                  {
+                    "question": "Berechne die Zinsen nach einem Jahr: K = 4000 €, p = 5",
+                    "answers": [
+                      "200",
+                      "320",
+                      "210"
+                    ],
+                    "subContentId": "627b4614-cfd7-4073-babe-10cc2d88e513"
+                  },
+                  {
+                    "question": "Berechne die Zinsen nach einem Jahr: K = 300 €, p = 2",
+                    "answers": [
+                      "6",
+                      "210",
+                      "120"
+                    ],
+                    "subContentId": "80010cd4-87e1-49f2-93b9-dd32fc53531c"
+                  },
+                  {
+                    "question": "Berechne die Zinsen nach einem Jahr: K = 8000 €, p = 4",
+                    "answers": [
+                      "320",
+                      "120",
+                      "24"
+                    ],
+                    "subContentId": "83436bd3-d8f4-4fbd-b50a-7a82d718747a"
+                  },
+                  {
+                    "question": "Berechne die Zinsen, wenn 7000 € mit einem Zinssatz von 3 Prozent ein Jahr lang angelegt werden!",
+                    "answers": [
+                      "210",
+                      "24",
+                      "200"
+                    ],
+                    "subContentId": "ae583c19-f62d-4fd7-9f39-48c056dd74c9"
+                  },
+                  {
+                    "question": "Berechne die Zinsen, wenn 6000 € mit einem Zinssatz von 2 Prozent ein Jahr lang angelegt werden!",
+                    "answers": [
+                      "120",
+                      "200",
+                      "60"
+                    ],
+                    "subContentId": "7b2f3655-d343-4ac9-b351-3ef99aa867b4"
+                  },
+                  {
+                    "question": "Berechne die Zinsen, wenn 800 € mit einem Zinssatz von 3 Prozent ein Jahr lang angelegt werden!",
+                    "answers": [
+                      "24",
+                      "60",
+                      "200"
+                    ],
+                    "subContentId": "28215b9c-4052-4997-8889-351173db5633"
+                  },
+                  {
+                    "question": "Berechne die Zinsen, wenn 5000 € mit einem Zinssatz von 4 Prozent ein Jahr lang angelegt werden!",
+                    "answers": [
+                      "200",
+                      "6"
+                    ],
+                    "subContentId": "fa632b2e-8626-455c-b4c3-53a8a770027a"
+                  },
+                  {
+                    "question": "Berechne die Zinsen: K = 1000, p = 2 %, m = 11",
+                    "answers": [
+                      "18,33 €",
+                      "9,83 €",
+                      "5,00 €"
+                    ],
+                    "subContentId": "d8b3efd9-2aa4-486d-9ac6-89e727c9d145"
+                  },
+                  {
+                    "question": "Berechne die Zinsen: K = 2000, p = 2 %, d = 200",
+                    "answers": [
+                      "22,22 €",
+                      "33 €",
+                      "35,00 €"
+                    ],
+                    "subContentId": "2501b602-1df0-4ee1-9fb3-bcb95bae6084"
+                  },
+                  {
+                    "question": "Berechne die Zinsen: K = 3000, p = 3 %, m = 5",
+                    "answers": [
+                      "37,50 €",
+                      "18,33 €",
+                      "9,83 €"
+                    ],
+                    "subContentId": "d18e7956-4b63-4fc2-9c43-6602ff7535a9"
+                  },
+                  {
+                    "question": "Berechne die Zinsen: K = 900, p = 2 %, d = 290",
+                    "answers": [
+                      "14,50 €",
+                      "22,22 €",
+                      "33 €"
+                    ],
+                    "subContentId": "13a220cc-047d-4c34-ac01-a525ef65762a"
+                  },
+                  {
+                    "question": "Berechne die Zinsen, wenn 500 € mit 3 % Zinsen 120 Tage angelegt werden!",
+                    "answers": [
+                      "5,00 €",
+                      "37,50 €",
+                      "18,33 €"
+                    ],
+                    "subContentId": "9e103101-7766-4c1a-aa0f-c9e177727a1c"
+                  },
+                  {
+                    "question": "Berechne die Zinsen, wenn 3000 € mit 2 % Zinsen 7 Monate angelegt werden!",
+                    "answers": [
+                      "35,00 €",
+                      "14,50 €",
+                      "22,22 €"
+                    ],
+                    "subContentId": "d731b101-93f7-486d-898f-34b7fa6e2897"
+                  },
+                  {
+                    "question": "Berechne die Zinsen, wenn 2000 € mit 3 % Zinsen 59 Tage angelegt werden!",
+                    "answers": [
+                      "9,83 €",
+                      "5,00 €",
+                      "37,50 €"
+                    ],
+                    "subContentId": "665a7d85-8aa9-4e03-98e3-8408484ce9bb"
+                  },
+                  {
+                    "question": "Berechne die Zinsen, wenn 1800 € mit 2 % Zinsen 11 Monate angelegt werden!",
+                    "answers": [
+                      "33 €",
+                      "35,00 €",
+                      "14,50 €"
+                    ],
+                    "subContentId": "8023b740-357c-4491-af01-7ec6a1950c40"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Berechnungen mit dem Taschenrechner"
+              },
+              "subContentId": "fe0143db-9055-430e-8886-c2deec7fa49d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/fc4gVOenSZo",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "156353a4-99f6-403c-a4f7-e2f4b8f06b56",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.571428571428571,
+            "y": 21.198541176470588,
+            "width": 69.04761904761905,
+            "height": 78.82352941176471,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "Ziehe die Wörter in die richtigen Felder!",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "K₀ - *Anfangskapital*\nZ  - *Zinsen*\np  - *Zinssatz*\nm  - *Monate*\nd  - *Tage*\nn  - *Jahre*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "5eedc346-adca-47ea-b9c4-ccc88013450c",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Abkürzungen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.571428571428571,
+            "y": 7.0588235294117645,
+            "width": 57.14285714285714,
+            "height": 11.764705882352942,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2>Abkürzungen</h2>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d35890b1-14d1-4662-88e5-847feadd5deb"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 68.21428571428571,
+            "y": 3.2941176470588234,
+            "width": 30,
+            "height": 94.11764705882354,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-606475c60b2b7.PNG",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 468,
+                  "height": 745
+                },
+                "decorative": false
+              },
+              "subContentId": "c1efa85f-0621-4ef1-b3b6-64bdbff36759",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Formeln für die Zinsrechnung",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.571428571428571,
+            "y": 7.066164705882352,
+            "width": 57.14285714285714,
+            "height": 21.176470588235293,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2>Formeln mit Zinseszinsen</h2>\n\n<p>Welche Formel passt zur Textaufgabe?</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0dcb55ab-80db-4216-8184-381b1b62251c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.571428571428571,
+            "y": 30.61764705882353,
+            "width": 54.76190476190476,
+            "height": 61.1764705882353,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "2000 € werden mit einem Zinssatz von 3 % insgesamt 5 Jahre lang angelegt.",
+                    "answers": [
+                      "F",
+                      "E",
+                      "D",
+                      "C"
+                    ],
+                    "subContentId": "3958c2d9-e5b5-4b53-9e94-944f9ea207ad"
+                  },
+                  {
+                    "question": "2000 € werden mit einem Zinssatz von 5 % insgesamt 4 Jahre lang angelegt.",
+                    "answers": [
+                      "D",
+                      "C",
+                      "B",
+                      "A"
+                    ],
+                    "subContentId": "6500289a-04ff-4c0f-ae1e-9ecf4050b508"
+                  },
+                  {
+                    "question": "3000 € werden mit einem Zinssatz von 2 % insgesamt 5 Jahre lang angelegt.",
+                    "answers": [
+                      "A",
+                      "F",
+                      "E",
+                      "D"
+                    ],
+                    "subContentId": "d69543b1-be38-4a93-9ff7-aadb22cfd0fd"
+                  },
+                  {
+                    "question": "3000 € werden mit einem Zinssatz von 2 % insgesamt 7 Jahre lang angelegt.",
+                    "answers": [
+                      "E",
+                      "D",
+                      "C",
+                      "B"
+                    ],
+                    "subContentId": "afe4ca32-05d8-4819-9370-092f0ac8b17e"
+                  },
+                  {
+                    "question": "5000 € werden mit einem Zinssatz von 2 % insgesamt 7 Jahre lang angelegt.",
+                    "answers": [
+                      "C",
+                      "B",
+                      "A",
+                      "F"
+                    ],
+                    "subContentId": "cbf34c84-2e41-4850-9b12-61c0650b0635"
+                  },
+                  {
+                    "question": "7000 € werden mit einem Zinssatz von 4 % insgesamt 4 Jahre lang angelegt.",
+                    "answers": [
+                      "B",
+                      "A",
+                      "F",
+                      "E"
+                    ],
+                    "subContentId": "2eab1f84-d13a-4220-8549-e5b9855c08f8"
+                  }
+                ]
+              },
+              "subContentId": "177520a2-5879-4481-bf13-7e94d274c961",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Formeln mit Zinseszinsen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

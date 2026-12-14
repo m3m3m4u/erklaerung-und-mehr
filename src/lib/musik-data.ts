@@ -509,17 +509,17 @@ export const musikTopics: Record<string, MusikTopic> = {
       },
       {
         "id": "102",
-        "title": "Rhythmusübung 1 (Grundlagen)",
+        "title": "Rhythmusübung 1: Grundlagen",
         "folder": "rhythmusubung-1-102"
       },
       {
         "id": "104",
-        "title": "Rhythmusübung 2 (Achtel & Viertel)",
+        "title": "Rhythmusübung 2",
         "folder": "rhythmusubung-2-104"
       },
       {
         "id": "103",
-        "title": "Rhythmusübung 3 (Kombinationen)",
+        "title": "Rhythmusübung 1: Rhythmen erkennen",
         "folder": "rhythmusubung-3-103"
       },
       {
@@ -529,37 +529,37 @@ export const musikTopics: Record<string, MusikTopic> = {
       },
       {
         "id": "106",
-        "title": "Rhythmus-Memory (Einfach)",
+        "title": "Rhythmus-Memory ohne Noten (mittel)",
         "folder": "rhythmusmemory-einfach-106"
       },
       {
         "id": "107",
-        "title": "Rhythmus-Memory (Mittel)",
+        "title": "Rhythmus-Memory mit Noten (einfach)",
         "folder": "rhythmusmemory-mittel-107"
       },
       {
         "id": "108",
-        "title": "Rhythmus-Memory (Schwer)",
+        "title": "Rhythmus-Memory mit Noten (mittel)",
         "folder": "rhythmusmemory-schwer-108"
       },
       {
         "id": "109",
-        "title": "Rhythmus-Memory ohne Noten (Einfach)",
+        "title": "Rhythmus-Memory mit Noten (schwer)",
         "folder": "rhythmusmemory-ohne-noten-einfach-109"
       },
       {
         "id": "105",
-        "title": "Rhythmus-Memory ohne Noten (Mittel)",
+        "title": "Rhythmusübung 3",
         "folder": "rhythmusmemory-ohne-noten-mittel-105"
       },
       {
         "id": "110",
-        "title": "Rhythmus-Memory ohne Noten (Schwer)",
+        "title": "Rhythmus-Memory ohne Noten (einfach)",
         "folder": "rhythmusmemory-ohne-noten-schwer-110"
       },
       {
         "id": "111",
-        "title": "Rhythmusmemory ohne Noten schwer",
+        "title": "Rhythmus-Memory ohne Noten (schwer)",
         "folder": "werke-der-wiener-klassik-erkennen-memory-111"
       },
       {
@@ -706,6 +706,11 @@ export const musikTopics: Record<string, MusikTopic> = {
       "Romantische Klaviermusik: Chopin Trauermarsch und Brahms Ungarische Tänze"
     ],
     "exercises": [
+      {
+        "id": "443",
+        "title": "Maple Leaf Rag von Scott Joplin",
+        "folder": "maple-leaf-rag-von-scott-joplin-443"
+      },
       {
         "id": "429",
         "title": "40. Sinfonie von Wolfgang Amadeus Mozart",
@@ -962,6 +967,11 @@ export const musikTopics: Record<string, MusikTopic> = {
       "Generalbass & Fuge: Basso continuo als harmonisches Fundament und Fuge als strengste polyphone Form"
     ],
     "exercises": [
+      {
+        "id": "434",
+        "title": "Johann Sebastian Bach – Zeitleiste",
+        "folder": "test-3-434"
+      },
       {
         "id": "610",
         "title": "Johann Sebastian Bach – Leben und Werk",
@@ -1974,7 +1984,7 @@ export const musikTopics: Record<string, MusikTopic> = {
       },
       {
         "id": "435",
-        "title": "Geschichte das Jazz - Teil 1",
+        "title": "Geschichte des Jazz – Teil 1",
         "folder": "geschichte-das-jazz-teil-1-435"
       },
       {
@@ -1984,7 +1994,7 @@ export const musikTopics: Record<string, MusikTopic> = {
       },
       {
         "id": "438",
-        "title": "Geschichte des Jazz – Teil 4",
+        "title": "Geschichte des Jazz – Teil 3",
         "folder": "geschichte-das-jazz-teil-4-438"
       },
       {

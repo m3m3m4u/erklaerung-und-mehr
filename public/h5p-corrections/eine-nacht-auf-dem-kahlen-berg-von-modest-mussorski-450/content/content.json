@@ -1,0 +1,360 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 4.761904761904762,
+            "y": 7.054673721340387,
+            "width": 79.41176470588236,
+            "height": 75.86206896551725,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:3em;\">Eine Nacht auf dem kahlen Berg</span></strong></p>\n\n<p><span style=\"font-size:1.5em;\">von Modest Mussorgski</span></p>\n\n<p>&nbsp;</p>\n\n<p><span style=\"font-size:2.25em;\">Video mit Musik und Informationen</span></p>\n\n<p><span style=\"font-size:2.25em;\">Aufgaben und Fragen zum Werk</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "c246de67-3f93-4443-a2df-7a1161dc4f6d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99634108019922,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/MvEisYG8BuA",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "d917f492-30bb-4215-9cb3-3b3a2afcf369",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.571428571428571,
+            "y": 9.406231628453849,
+            "width": 55.95238095238095,
+            "height": 9.411764705882353,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\"><strong>Allgemeine Fragen zum Video</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "1aa0bb89-72e9-4609-a5bf-864af6079f61"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.571428571428571,
+            "y": 21.176470588235293,
+            "width": 91.66666666666666,
+            "height": 49.411764705882355,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Eine Nacht auf dem kahlen Berg ist ...",
+                    "answers": [
+                      "eine sinfonische Dichtung",
+                      "eine Sinfonie",
+                      "eine Sonate"
+                    ],
+                    "subContentId": "c68b657a-1e21-468f-8768-e6f276a11bfc"
+                  },
+                  {
+                    "question": "Eine Nacht auf dem kahlen Berg ist ein Stück für ...",
+                    "answers": [
+                      "ein Orchester",
+                      "ein Streichquartett",
+                      "ein Bläserensemble"
+                    ],
+                    "subContentId": "98e32500-9b3c-4b31-b2a7-d891fb538f51"
+                  },
+                  {
+                    "question": "Mussorski beschreibt den Tanz der ...",
+                    "answers": [
+                      "Hexen",
+                      "Zauberer",
+                      "Kobolde"
+                    ],
+                    "subContentId": "42105048-a319-4549-9431-fda3b69b4ff6"
+                  },
+                  {
+                    "question": "Eine bekannte Bearbeitung von \"Eine Nacht auf dem kahlen Berg\" stammt von ...",
+                    "answers": [
+                      "Nikolai Rimski-Korsakow",
+                      "Igor Stravinski",
+                      "Sergej Rachmaninov"
+                    ],
+                    "subContentId": "90b8de2e-45e4-48f9-b4fe-cb8535189d72"
+                  },
+                  {
+                    "question": "Wie haben andere Komponisten das Werk aufgenommen?",
+                    "answers": [
+                      "ablehnend",
+                      "begeistert",
+                      "sehr unterschiedlich"
+                    ],
+                    "subContentId": "e11874e0-2226-4e64-8ee6-6de137c4c831"
+                  },
+                  {
+                    "question": "Wann wurde \"Eine Nacht auf dem kahlen Berg\" uraufgeführt?",
+                    "answers": [
+                      "1932",
+                      "1890",
+                      "1860"
+                    ],
+                    "subContentId": "d1cc5e29-bbb2-407e-8063-73ff1d41a503"
+                  },
+                  {
+                    "question": "Aus welchen Land stammt Modest Mussorgski?",
+                    "answers": [
+                      "Russland",
+                      "Norwegen",
+                      "Griechenland"
+                    ],
+                    "subContentId": "59694d06-54b2-40ed-9516-4d6dc1e3c378"
+                  },
+                  {
+                    "question": "Wie heißt der bekannte Klavierzyklus von Modest Mussorgski?",
+                    "answers": [
+                      "Bilder einer Ausstellung",
+                      "Fotos einer Gallerie",
+                      "Zeichungen eines Künstlers"
+                    ],
+                    "subContentId": "2ec4a472-d823-4b0a-90d7-865c5fdcbfab"
+                  },
+                  {
+                    "question": "Modest Mussorgski starb an den Folgen ...",
+                    "answers": [
+                      "seiner Alkoholabhängigkeit",
+                      "seiner Medikamentensucht",
+                      "eines Unfalls"
+                    ],
+                    "subContentId": "01720d69-8f4d-4ddd-bef0-0adfb9c203d3"
+                  },
+                  {
+                    "question": "Modest Mussorgski hinterließ die meisten seiner Kompositionen ...",
+                    "answers": [
+                      "unvollendet",
+                      "verschlüsselt",
+                      "nur als Klavierversion"
+                    ],
+                    "subContentId": "1b64ea53-7906-4574-853f-94f3838e675b"
+                  },
+                  {
+                    "question": "Eine Nacht auf dem kahlen Berg wird als ... bezeichnet.",
+                    "answers": [
+                      "Programmmusik",
+                      "Bildermusik",
+                      "Sinfoniemusik"
+                    ],
+                    "subContentId": "dce94906-5973-4515-a85e-fa9504a207b8"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "244737ea-6044-4cfb-9afa-a85c422a6bfe"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

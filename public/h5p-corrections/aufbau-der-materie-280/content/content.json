@@ -1,0 +1,798 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 65.359477124183,
+            "y": 68.81720430107525,
+            "width": 29.411764705882355,
+            "height": 21.50537634408602,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgb(138, 138, 138)",
+                  "borderWidth": "3",
+                  "borderStyle": "solid",
+                  "borderColor": "#000",
+                  "borderRadius": "0"
+                },
+                "type": "rectangle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              },
+              "subContentId": "2d020242-50c8-4662-a9cd-bcd472bc69c6"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 3.5335689045936394,
+            "y": 6.993006993006993,
+            "width": 95.40636042402826,
+            "height": 83.91608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"color:#000000;\"><span style=\"font-size:2.25em;\"><strong><span style=\"background-color:#ffffff;\">Aufbau der Materie</span></strong></span></span></p>\n\n<p><span style=\"color:#000000;\"><span style=\"font-size: 29.25px;\"><span style=\"background-color:#ffffff;\">Atome - kleinste Teilchen</span></span></span></p>\n\n<p><span style=\"color:#000000;\"><span style=\"font-size: 29.25px;\"><span style=\"background-color:#ffffff;\">Atomhülle und Atomkern</span></span></span></p>\n\n<p><span style=\"color:#000000;\"><span style=\"font-size: 29.25px;\"><span style=\"background-color:#ffffff;\">Schalen und Edelgase</span></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "103623b0-59c3-4909-bdb4-2d843aaea60e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 66.44880174291939,
+            "y": 75.26881720430106,
+            "width": 26.143790849673202,
+            "height": 10.75268817204301,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:center;\"><span style=\"font-size:1.75em;\"><strong>ZUM VIDEO</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0bfdbaf3-f815-450a-9afb-4efad2031e49"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 65.359477124183,
+            "y": 68.81720430107526,
+            "width": 29.193899782135077,
+            "height": 21.50537634408602,
+            "goToSlide": 2,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "title": "ZUM VIDEO"
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/L2-7wkf21Iw",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "77845cee-ff7a-4d2e-9a4b-85065a4645ef",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.5203180212014136,
+            "y": 24.562937062937063,
+            "width": 91.87279151943463,
+            "height": 62.93706293706294,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Was bedeutet das griechische Wort \"atomos\"",
+                    "answers": [
+                      "unzerteilbar",
+                      "unendlich",
+                      "ungleich"
+                    ],
+                    "subContentId": "c866b036-3a43-4904-9bbc-4808b9dce465"
+                  },
+                  {
+                    "question": "Welcher griechische Philosoph sprach schon von kleinsten Teilchen?",
+                    "answers": [
+                      "Demokrit",
+                      "Sokrates",
+                      "Platon"
+                    ],
+                    "subContentId": "989cd150-fccd-46a9-a3de-447ba0c44e05"
+                  },
+                  {
+                    "question": "<p>Welcher Physiker leitete aus Streuversuchen das Kern-Hülle-Modell ab?</p>\n",
+                    "answers": [
+                      "<p>Ernest Rutherford</p>\n",
+                      "<p>Niels Bohr</p>\n",
+                      "<p>Isaac Newton</p>\n"
+                    ],
+                    "subContentId": "45402a99-861e-4c01-8ac0-d28002850da9"
+                  },
+                  {
+                    "question": "<p>Wer beschrieb Elektronen in einem frühen Atommodell auf bestimmten Bahnen um den Atomkern?</p>\n",
+                    "answers": [
+                      "<p>Niels Bohr</p>\n",
+                      "<p>Ernest Rutherford</p>\n",
+                      "<p>Isaac Newton</p>\n"
+                    ],
+                    "subContentId": "762d7301-9ed6-4c72-b33d-3db9cad5e4c7"
+                  },
+                  {
+                    "question": "Im Atomkern befinden sich ...",
+                    "answers": [
+                      "Protonen und Neutronen",
+                      "Protonen und Elektronen",
+                      "Neutronen und Elektronen"
+                    ],
+                    "subContentId": "9cc513bc-d6f8-4c63-9647-44ca23099612"
+                  },
+                  {
+                    "question": "In der Atomhülle befinden sich ...",
+                    "answers": [
+                      "Elektronen",
+                      "Neutronen",
+                      "Protonen"
+                    ],
+                    "subContentId": "a2cb1d4b-c85f-4074-a622-66bee54ce429"
+                  },
+                  {
+                    "question": "<p>Wie sind Protonen elektrisch geladen?</p>\n",
+                    "answers": [
+                      "<p>positiv</p>\n",
+                      "<p>negativ</p>\n",
+                      "<p>ungeladen</p>\n"
+                    ],
+                    "subContentId": "f7b64cef-db43-4ba5-9f36-b5240dabe820"
+                  },
+                  {
+                    "question": "Neutronen sind ...",
+                    "answers": [
+                      "ungeladen",
+                      "positiv geladen",
+                      "negativ geladen"
+                    ],
+                    "subContentId": "b6dcb534-d313-46e9-9885-da3a92dafa28"
+                  },
+                  {
+                    "question": "Elektronen sind ...",
+                    "answers": [
+                      "negativ geladen",
+                      "positiv geladen",
+                      "ungeladen"
+                    ],
+                    "subContentId": "09f1c7a9-cbc6-4b2d-ad41-0d19c3503a49"
+                  },
+                  {
+                    "question": "Die Elektronen befinden sich in verschiedenen ...",
+                    "answers": [
+                      "Schalen",
+                      "Tellern",
+                      "Eimern"
+                    ],
+                    "subContentId": "60b63057-edb0-40a3-b868-b02b4f039e8c"
+                  },
+                  {
+                    "question": "In die 1. Schale passen ... Elektronen.",
+                    "answers": [
+                      "2",
+                      "8",
+                      "18"
+                    ],
+                    "subContentId": "c5b3a9d2-fe22-414f-a4e2-e1c869207352"
+                  },
+                  {
+                    "question": "In die 2. Schale passen ... Elektronen.",
+                    "answers": [
+                      "8",
+                      "2",
+                      "18"
+                    ],
+                    "subContentId": "aab15619-9948-469b-a892-e38b8bcf578f"
+                  },
+                  {
+                    "question": "In die 3. Schale passen ... Elektronen.",
+                    "answers": [
+                      "18",
+                      "8",
+                      "2"
+                    ],
+                    "subContentId": "2d6d517c-9cbd-4858-abe6-a1f8bc5a3c11"
+                  },
+                  {
+                    "question": "Helium, Xenon, Argon und Neon sind.",
+                    "answers": [
+                      "Edelgase",
+                      "Goldgase",
+                      "Adelgase"
+                    ],
+                    "subContentId": "038734c3-724e-4e09-83d1-52cfe48786b5"
+                  },
+                  {
+                    "question": "Edelgase verbinden sich kaum mit anderen Stoffen, weil ...",
+                    "answers": [
+                      "die äußerste Schale vollständig mit Elektronen besetzt ist",
+                      "sie keine Elektronen haben",
+                      "sie keine Neuronen haben"
+                    ],
+                    "subContentId": "d681bcdd-1cad-47c3-bf21-b81fe00b9470"
+                  }
+                ]
+              },
+              "subContentId": "469a0d05-2065-454a-b180-686f50ff9ff2",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.8695677233429393,
+            "y": 5.71014245014245,
+            "width": 93.65994236311239,
+            "height": 14.245014245014247,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\">Zu welchem Teilbereich der Physik passt dieser Begriff am ehesten?</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "614762fe-314e-4e21-be44-b7744b2ad584"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 49.71519434628975,
+            "y": 0,
+            "width": 50,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f29be2ea7599.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false,
+                "expandImage": "Bild vergrößern",
+                "minimizeImage": "Bild verkleinern"
+              },
+              "subContentId": "c68a53da-25ff-4da2-b31b-cbd3927560a8",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.5335689045936394,
+            "y": 10.48951048951049,
+            "width": 39.92932862190813,
+            "height": 76.92307692307692,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "<p>Ein neutrales Heliumatom hat 2 Elektronen. Welches Modell ist richtig?</p>\n",
+                    "answers": [
+                      "C",
+                      "B",
+                      "D",
+                      "A"
+                    ],
+                    "subContentId": "07756cc2-e304-4cc1-8f08-5cc42108996c"
+                  }
+                ]
+              },
+              "subContentId": "3131967a-4dd8-4183-97ad-54a5b01bc022",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Frage zum Atommodell"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 49.37623925974885,
+            "y": 0,
+            "width": 50.625221485344,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f29c0d325883.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false,
+                "expandImage": "Bild vergrößern",
+                "minimizeImage": "Bild verkleinern"
+              },
+              "subContentId": "c68a53da-25ff-4da2-b31b-cbd3927560a8",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.5335689045936394,
+            "y": 10.48951048951049,
+            "width": 39.92932862190813,
+            "height": 76.92307692307692,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "<p>Ein neutrales Sauerstoffatom hat 8 Elektronen. Welches Modell ist richtig?</p>\n",
+                    "answers": [
+                      "D",
+                      "C",
+                      "B",
+                      "A"
+                    ],
+                    "subContentId": "491209eb-543a-45d6-8b2c-9a7700d8d8b6"
+                  }
+                ]
+              },
+              "subContentId": "3131967a-4dd8-4183-97ad-54a5b01bc022",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Frage zum Atommodell"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 49.37623925974885,
+            "y": 0,
+            "width": 50.625221485344,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f29c10406ec7.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false,
+                "expandImage": "Bild vergrößern",
+                "minimizeImage": "Bild verkleinern"
+              },
+              "subContentId": "c68a53da-25ff-4da2-b31b-cbd3927560a8",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.5203180212014136,
+            "y": 10.524475524475525,
+            "width": 44.169611307420496,
+            "height": 76.92307692307692,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "<p>Ein neutrales Kohlenstoffatom hat 6 Elektronen. Welches Modell ist richtig?</p>\n",
+                    "answers": [
+                      "C",
+                      "D",
+                      "B",
+                      "A"
+                    ],
+                    "subContentId": "54c76baf-330e-4e49-a8a3-a9aa2f1205e9"
+                  }
+                ]
+              },
+              "subContentId": "3131967a-4dd8-4183-97ad-54a5b01bc022",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Frage zum Atommodell"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "confirmDialogHeader": "Submit your answers",
+    "confirmDialogText": "This will submit your results, do you want to continue?",
+    "confirmDialogConfirmText": "Submit and see results",
+    "accessibilityProgressBarLabel": "Choose slide to display",
+    "slideshowNavigationLabel": "Slideshow navigation"
+  }
+}

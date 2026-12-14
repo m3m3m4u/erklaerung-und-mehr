@@ -1,0 +1,536 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 4.3497385620915034,
+            "y": 6.4954525862068975,
+            "width": 79.41176470588236,
+            "height": 75.86206896551725,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:3em;\">Soziale Netzwerke</span></strong></p>\n\n<p><span style=\"font-size:2.25em;\">Erklärvideo und Übungen</span></p>\n\n<p>&nbsp;</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "8a1a6b46-8353-460e-a8ba-d2962842d083"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99634108019922,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/5sKdKLOVzT4",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "4c63984c-5abd-4f28-a89b-74fef041a22d",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.268764341703549,
+            "y": 21.523057651662224,
+            "width": 91.66666666666666,
+            "height": 49.411764705882355,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Mit dem ... stellen sich die Mitglieder von sozialen Netzwerken genauer vor.",
+                    "answers": [
+                      "Profil",
+                      "Post",
+                      "Impressum"
+                    ],
+                    "subContentId": "91f03d32-8814-4c3b-9876-973938bd2126"
+                  },
+                  {
+                    "question": "<p>Womit finanzieren sich viele soziale Netzwerke?</p>\n",
+                    "answers": [
+                      "<p>Mit Werbung, für deren Ausrichtung oft Nutzungsdaten verwendet werden.</p>\n",
+                      "<p>Ausschließlich mit Briefmarken.</p>\n",
+                      "<p>Nur durch den Verkauf von Desktop-Computern.</p>\n"
+                    ],
+                    "subContentId": "c4251902-9211-48b6-adc6-d947d055c762"
+                  },
+                  {
+                    "question": "Was kann mit den Privatsphäreneinstellungen geregelt werden?",
+                    "answers": [
+                      "wer was sehen kann",
+                      "welches Passwort verwendet wird",
+                      "ob Werbung sichtbar ist"
+                    ],
+                    "subContentId": "823964cd-4468-45a4-b23b-abed5484af09"
+                  },
+                  {
+                    "question": "<p>Wodurch können Influencerinnen und Influencer Geld verdienen?</p>\n",
+                    "answers": [
+                      "<p>Zum Beispiel durch bezahlte Werbung oder Kooperationen.</p>\n",
+                      "<p>Automatisch mit jedem einzelnen Follower.</p>\n",
+                      "<p>Nur wenn ihre Beiträge keine Bilder enthalten.</p>\n"
+                    ],
+                    "subContentId": "8d8e35f2-a609-4bec-b389-527a65caf4a9"
+                  },
+                  {
+                    "question": "... ist ein soziales Netzwerk und eine Videoplattform.",
+                    "answers": [
+                      "TikTok",
+                      "Twitter",
+                      "Snapchat"
+                    ],
+                    "subContentId": "a39960d7-1294-483a-b208-baa1d10e5a67"
+                  },
+                  {
+                    "question": "... ist eigentlich kein soziales Netzwerk sondern ein Chat-Dienst.",
+                    "answers": [
+                      "WhatsApp",
+                      "Instagram",
+                      "YouTube"
+                    ],
+                    "subContentId": "f90de7a6-5809-4b74-8ad1-be5cee1c93ca"
+                  },
+                  {
+                    "question": "Viele Posten auf sozialen Netzwerken nur ... Erlebnisse.",
+                    "answers": [
+                      "positive",
+                      "negative",
+                      "langweilige"
+                    ],
+                    "subContentId": "3c733eac-0de7-4a7e-9ac7-c34245407fd7"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "b57a1ffa-c117-45c4-b65e-8d06e129448c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.571428571428571,
+            "y": 9.4228,
+            "width": 55.95238095238095,
+            "height": 9.411764705882353,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\"><strong>Allgemeine Fragen zum Video</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0bf15ed2-c7bf-4993-9b4e-1ec8ac35a3e7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 56.658581922861515,
+            "y": 23.675363416828446,
+            "width": 41.91699953583546,
+            "height": 68.87378448531912,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60cd220b8c47b.PNG",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 666,
+                  "height": 554
+                },
+                "decorative": false
+              },
+              "subContentId": "3f809274-9c62-4d32-802b-dab34b8acb38",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "symbole soziale netzwerke",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.571428571428571,
+            "y": 9.4228,
+            "width": 55.95238095238095,
+            "height": 9.411764705882353,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\"><strong>Symbole von sozialen Netzwerken</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "444ca6ce-b050-4796-9791-3611c69c74e3"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.268764341703549,
+            "y": 23.675363416828446,
+            "width": 50.12105323945442,
+            "height": 66.7214787201529,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Welches soziale Netzwerk gehört zu Symbol (1)?",
+                    "answers": [
+                      "Facebook",
+                      "Snapchat",
+                      "YouTube",
+                      "Tik Tok"
+                    ],
+                    "subContentId": "08a149e9-a873-43ea-a78a-cb8a13c1eb85"
+                  },
+                  {
+                    "question": "<p>Zu welchem Dienst gehörte das abgebildete blaue Vogellogo?</p>\n",
+                    "answers": [
+                      "<p>Twitter (heute X)</p>\n",
+                      "<p>TikTok</p>\n",
+                      "<p>Signal</p>\n"
+                    ],
+                    "subContentId": "a876a67b-fb8a-4935-b66f-0b38cb03ebd6"
+                  },
+                  {
+                    "question": "Welches soziale Netzwerk gehört zu Symbol (3)?",
+                    "answers": [
+                      "Signal",
+                      "Tik Tok",
+                      "Snapchat",
+                      "Twitter"
+                    ],
+                    "subContentId": "0dfbac22-68c5-4d1d-b65b-75c71ae0fe7c"
+                  },
+                  {
+                    "question": "Welches soziale Netzwerk gehört zu Symbol (4)?",
+                    "answers": [
+                      "YouTube",
+                      "Facebook",
+                      "WhatsApp",
+                      "Signal"
+                    ],
+                    "subContentId": "8ea40266-5aa5-4a06-9435-12d3d0d74d87"
+                  },
+                  {
+                    "question": "Welches soziale Netzwerk gehört zu Symbol (5)?",
+                    "answers": [
+                      "Instagram",
+                      "Twitter",
+                      "Tik Tok",
+                      "YouTube"
+                    ],
+                    "subContentId": "b1fed5ed-224c-4a12-a0f3-83e43fe0f831"
+                  },
+                  {
+                    "question": "Welches soziale Netzwerk gehört zu Symbol (6)?",
+                    "answers": [
+                      "Snapchat",
+                      "Signal",
+                      "Facebook",
+                      "Instagram"
+                    ],
+                    "subContentId": "4876b35a-4031-4ae3-9e40-3c757d4c6d7a"
+                  },
+                  {
+                    "question": "Welches soziale Netzwerk gehört zu Symbol (7)?",
+                    "answers": [
+                      "WhatsApp",
+                      "YouTube",
+                      "Twitter",
+                      "Snapchat"
+                    ],
+                    "subContentId": "330af6ca-f4ce-4d16-9ae6-508bc76f9472"
+                  },
+                  {
+                    "question": "Welches soziale Netzwerk gehört zu Symbol (8)?",
+                    "answers": [
+                      "Tik Tok",
+                      "Instagram",
+                      "Signal",
+                      "WhatsApp"
+                    ],
+                    "subContentId": "a4cd3fe1-b7e7-4488-afd0-d05da2774b45"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Symbole"
+              },
+              "subContentId": "ee437ca0-72ac-4caf-991a-5f9d38172908"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

@@ -1,0 +1,574 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.5203180212014136,
+            "y": 7.019230769230769,
+            "width": 93.63957597173145,
+            "height": 91.60839160839161,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:2.25em;\">Das Ohmsche Gesetz</span></strong></p>\n\n<p><span style=\"font-size: 29.25px;\">Stromstärke - Spannung - Widerstand</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Widerstände berechnen</span></p>\n\n<p><span style=\"font-size: 29.25px;\">Kurzschluss</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "9a262804-3a11-4fda-b946-4910a596c608"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/cB5K1a6_toE",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "efb51965-7579-416c-b73e-69e3f84e3718",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 20.97902097902098,
+            "width": 93.63957597173145,
+            "height": 59.44055944055944,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Das ohmsche Gesetz beschreibt den Zusammenhang zwischen Spannung, Stromstärke und ...",
+                    "answers": [
+                      "Widerstand",
+                      "Leistung",
+                      "Arbeit"
+                    ],
+                    "subContentId": "458cc97d-2d85-473b-a78d-b614be42ad19"
+                  },
+                  {
+                    "question": "<p>Wie verändert sich die Stromstärke bei gleicher Spannung, wenn der Widerstand größer wird?</p>\n",
+                    "answers": [
+                      "<p>Sie sinkt.</p>\n",
+                      "<p>Sie steigt.</p>\n",
+                      "<p>Sie bleibt gleich.</p>\n"
+                    ],
+                    "subContentId": "f0ec2f9c-4adb-40cd-9f07-e643762f19b7"
+                  },
+                  {
+                    "question": "Wie lautet die Abkürzung für die Stromstärke?",
+                    "answers": [
+                      "I",
+                      "R",
+                      "U"
+                    ],
+                    "subContentId": "b50909dd-ef9e-439f-8893-76587a31a343"
+                  },
+                  {
+                    "question": "Wie lautet die Abkürzung für die Spannung?",
+                    "answers": [
+                      "U",
+                      "I",
+                      "R"
+                    ],
+                    "subContentId": "7719e794-feeb-49a4-95fa-b867a21dd773"
+                  },
+                  {
+                    "question": "Wie lautet die Abkürzung für den Widerstand?",
+                    "answers": [
+                      "R",
+                      "U",
+                      "I"
+                    ],
+                    "subContentId": "f5c6bbb6-56b2-4219-b7a0-a9cf0665a218"
+                  },
+                  {
+                    "question": "Spannung ist Widerstand ... Stromstärke",
+                    "answers": [
+                      "mal",
+                      "plus",
+                      "durch"
+                    ],
+                    "subContentId": "3455141d-06c1-4d2a-a6af-1c533c500723"
+                  },
+                  {
+                    "question": "Widerstand ist Spannung ... Stromstärke",
+                    "answers": [
+                      "durch",
+                      "mal",
+                      "plus"
+                    ],
+                    "subContentId": "687135fb-2295-4cfe-81b7-8029e80b83a3"
+                  },
+                  {
+                    "question": "Stromstärke ist Spannung ... Widerstand",
+                    "answers": [
+                      "durch",
+                      "mal",
+                      "plus"
+                    ],
+                    "subContentId": "abb2076b-927e-4dc3-9a62-19d7eec45fb4"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "e6a3ad72-94ed-4268-8cb1-d43cedb201bb"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Beantworte folgende Fragen zum Video!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "397ab1b5-d2c1-43f0-affc-9cec3f4563dc"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 1.7579505300353355,
+            "y": 21.018356643356643,
+            "width": 68.19787985865725,
+            "height": 75.52447552447553,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Zahlen in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "a)  Stromstärke: 20 A - Widerstand: *2* Ohm - Spannung: 40 V\nb)  Stromstärke: 10 A - Widerstand: 2 Ohm - Spannung: *20* V\nc)  Stromstärke: *30* A - Widerstand: 1 Ohm - Spannung: 30 V\nd)  Stromstärke: 40 A - Widerstand: *1* Ohm - Spannung: 40 V\ne)  Stromstärke: 20 A - Widerstand: 1 Ohm - Spannung: *20* V\nf)  Stromstärke: 10 A - Widerstand: *4* Ohm - Spannung: 40 V",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "457da087-ccf6-4f4d-814a-54285010b799",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Spannung - Widerstand - Stromstärke"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 96.54178674351584,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Berechne Spannung, Stromstärke oder Widerstand!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "0f97bb26-3782-4a29-b7a7-d8ed86724ef3"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 67.13780918727915,
+            "y": 27.972027972027973,
+            "width": 26.8927617910217,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5f8c85985c0f6.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 668,
+                  "height": 503
+                },
+                "decorative": false
+              },
+              "subContentId": "657566b4-be3f-4f5f-a032-0c75a944519c",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "URI-Dreieck",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020,
+                "yearTo": 2020,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 95.40636042402826,
+            "height": 90.9090909090909,
+            "action": {
+              "library": "H5P.Summary 1.10",
+              "params": {
+                "intro": "<p>Was passiert bei einem Kurzschluss?</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "solvedLabel": "Fortschritt:",
+                "scoreLabel": "Falsche Antworten:",
+                "resultLabel": "Dein Ergebnis",
+                "labelCorrect": "Richtig.",
+                "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+                "alternativeIncorrectLabel": "Falsch",
+                "labelCorrectAnswers": "Richtige Antwort(en).",
+                "tipButtonLabel": "Tipp anzeigen",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "progressText": "Fortschritt :num von :total",
+                "summaries": [
+                  {
+                    "summary": [
+                      "Kein Verbraucher ist im Stromkreis.",
+                      "Der Verbraucher braucht zu viel Energie."
+                    ],
+                    "subContentId": "90335063-6c1b-48de-b1a7-b0e3c133da82",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Die Pole der Stromquelle sind direkt verbunden.",
+                      "Die Pole der Stromquelle sind nicht verbunden."
+                    ],
+                    "subContentId": "375dd7ab-b3bb-42e9-ae04-a33366000e52",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Es herrscht wenig Widerstand.",
+                      "Es herrscht viel Widerstand."
+                    ],
+                    "subContentId": "8ba2e3e0-a394-484a-8647-73825a141191",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Es herrscht hohe Stromstärke.",
+                      "Es herrscht niedrige Stromstärke."
+                    ],
+                    "subContentId": "51cb993e-e5cb-4202-a72e-b0106588d538",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Es fließt viel Strom.",
+                      "Es fließt kein Strom."
+                    ],
+                    "subContentId": "9f0c5e66-b46e-4bd8-a01c-c7364996ad61",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Widerstand in der Leitung führt zu Hitze.",
+                      "Widerstand in der Leitung führt zu Kälte."
+                    ],
+                    "subContentId": "02243176-0f3e-48b3-9ee6-e88f7895b841",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Die Hitze führt zu Explosions- oder Brandgefahr.",
+                      "Die Hitze ist ungefährlich."
+                    ],
+                    "subContentId": "cdf0581e-fafa-4650-a7f5-7f04c9b74ac3",
+                    "tip": ""
+                  }
+                ]
+              },
+              "subContentId": "fce49d19-fe6b-4d4c-a4ef-8e26dc2c4b79",
+              "metadata": {
+                "contentType": "Summary",
+                "license": "U",
+                "title": "Kurzschluss"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

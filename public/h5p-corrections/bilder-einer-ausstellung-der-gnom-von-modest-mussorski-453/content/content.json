@@ -1,0 +1,369 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 4.358352455604733,
+            "y": 6.456917295498667,
+            "width": 79.41176470588236,
+            "height": 75.86206896551725,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:3em;\">Bilder einer Ausstellung:<br>\nDer Gnom</span></strong></p>\n\n<p><span style=\"font-size:1.5em;\">von Modest Mussorgski</span></p>\n\n<p>&nbsp;</p>\n\n<p><span style=\"font-size:2.25em;\">Video mit Musik und Informationen</span></p>\n\n<p><span style=\"font-size:2.25em;\">Aufgaben und Fragen zum Werk</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "89906377-bdff-4a65-bb51-6dd3534f43a5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99634108019922,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/FX_uGcvetD4",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "de7ebb10-a310-4393-9400-ad792a1683f3",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.571428571428571,
+            "y": 9.406231628453849,
+            "width": 55.95238095238095,
+            "height": 9.411764705882353,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\"><strong>Allgemeine Fragen zum Video</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "60ad9f54-a4b8-4247-a90d-d394b302f629"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.571428571428571,
+            "y": 21.176470588235293,
+            "width": 91.66666666666666,
+            "height": 49.411764705882355,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Aus wie vielen \"Bildern\" besteht \"Bilder einer Ausstellung?",
+                    "answers": [
+                      "10",
+                      "12",
+                      "15"
+                    ],
+                    "subContentId": "740e03ee-b9cc-4ad7-88fb-7f3ac8eecd13"
+                  },
+                  {
+                    "question": "\"Bilder einer Ausstellung\" stellt Bilder von ... dar.",
+                    "answers": [
+                      "Viktor Hartmann",
+                      "verschiedenen Künstlern",
+                      "Vincent van Gogh"
+                    ],
+                    "subContentId": "e1a2850a-aa50-4075-afd3-a6c5f424a6e5"
+                  },
+                  {
+                    "question": "\"Bilder einer Ausstellung\" entstand ...",
+                    "answers": [
+                      "1874",
+                      "1774",
+                      "1674"
+                    ],
+                    "subContentId": "363bc9f8-1311-4919-9b0b-7583e0f6b0c9"
+                  },
+                  {
+                    "question": "\"Bilder einer Ausstellung\" wird als ... bezeichnet.",
+                    "answers": [
+                      "Programmmusik",
+                      "Bildermusik",
+                      "Sinfoniemusik"
+                    ],
+                    "subContentId": "33747d49-8110-482d-a4b5-1ea718e7a905"
+                  },
+                  {
+                    "question": "Modest Mussorgski stellt die verschiedenen ... des Gnoms dar.",
+                    "answers": [
+                      "Bewegungen",
+                      "Familienmitglieder",
+                      "Abenteuer"
+                    ],
+                    "subContentId": "96a1930c-e710-499f-afb1-2c2039433fb3"
+                  },
+                  {
+                    "question": "Zwischen den Bildern stellt die ... den Weg zwischen den Bildern dar.",
+                    "answers": [
+                      "Promenade",
+                      "Polonaise",
+                      "Marschmusik"
+                    ],
+                    "subContentId": "b1f35430-143c-45df-8973-9bb8e35607b5"
+                  },
+                  {
+                    "question": "Die Originalversion von Modest Mussorgski ist für ...",
+                    "answers": [
+                      "Klavier",
+                      "Orgel",
+                      "Orchester"
+                    ],
+                    "subContentId": "0f9b05ff-6f4a-4e66-aea7-0ecc40ca2530"
+                  },
+                  {
+                    "question": "Maurice Ravel komponierte die bekannteste Bearbeitung für ...",
+                    "answers": [
+                      "Orchester",
+                      "Jazz-Band",
+                      "Orgel"
+                    ],
+                    "subContentId": "5c2f095f-ac92-441d-ae0e-0eecb0a94eee"
+                  },
+                  {
+                    "question": "Aus welchen Land stammt Modest Mussorgski?",
+                    "answers": [
+                      "Russland",
+                      "Norwegen",
+                      "Griechenland"
+                    ],
+                    "subContentId": "76249171-4a97-4cd0-b0b0-e2436024e60a"
+                  },
+                  {
+                    "question": "Wie heißt der bekannte Klavierzyklus von Modest Mussorgski?",
+                    "answers": [
+                      "Bilder einer Ausstellung",
+                      "Fotos einer Gallerie",
+                      "Zeichnungen eines Künstlers"
+                    ],
+                    "subContentId": "327b3990-6120-4938-8f0b-7c89f577574c"
+                  },
+                  {
+                    "question": "Modest Mussorgski starb an den Folgen ...",
+                    "answers": [
+                      "seiner Alkoholabhängigkeit",
+                      "seiner Medikamentensucht",
+                      "eines Unfalls"
+                    ],
+                    "subContentId": "f5fa398b-dd72-4c3c-a2bf-012328abf8a9"
+                  },
+                  {
+                    "question": "Modest Mussorgski hinterließ die meisten seiner Kompositionen ...",
+                    "answers": [
+                      "unvollendet",
+                      "verschlüsselt",
+                      "nur als Klavierversion"
+                    ],
+                    "subContentId": "3d8fc15f-f86b-4bee-ad4b-b8e2e6d9f35d"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "d0f621f6-876a-4925-9275-3f7e2d9173cb"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

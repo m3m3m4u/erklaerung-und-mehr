@@ -1,0 +1,3682 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.5203180212014136,
+            "y": 14.038461538461538,
+            "width": 91.87279151943463,
+            "height": 73.42657342657343,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>Prozentwert / Prozentanteil berechnen</strong></span></p>\n\n<p><span style=\"font-size:1.5em;\">In dieser Einheit lernst du, was ein Prozentwert ist und wie du den Prozentwert berechnen kannst.</span></p>\n\n<p><span style=\"font-size:1.5em;\">Wir beginnen mit einem Video. Danach kommen einige Übungen. Alle Informationen, die du dafür brauchst, kommen schon im Video vor. Gehe zum Video zurück, wenn du etwas nicht verstehst!</span></p>\n\n<p><span style=\"font-size:1.5em;\">Prozentwert und Prozentanteil bedeuten dasselbe. In dieser Einheit wird der Begriff Prozentwert verwendet.</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "396cebb2-d2b7-43f5-b287-af2465ab23b7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 7.204610951008645,
+            "y": 0,
+            "width": 85.01440922190201,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/HenJp9xGIY0",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "7c6eb4fb-6d3f-4e37-bffe-e7e6cb096c86",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Erklärvideo: Prozentwert berechnen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 82.70893371757924,
+            "y": 0,
+            "width": 17.291066282420747,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\">zum Video</span></p>\n"
+              },
+              "subContentId": "f233aa83-00d7-405c-9004-af1a95c53fad",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 80.69164265129683,
+            "y": 0,
+            "width": 19.164265129682995,
+            "height": 8.547008547008547,
+            "goToSlide": 2,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": true,
+            "title": "test"
+          },
+          {
+            "x": 5.763688760806916,
+            "y": 28.490028490028493,
+            "width": 90.77809798270893,
+            "height": 51.282051282051285,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Ein Bauer baut auf 40 % seiner Ackerflächen Kartoffeln an, das sind 120 ha. Wie groß ist seine gesamte Ackerfläche?",
+                    "answers": [
+                      "Ackerfläche für Kartoffeln in ha (120 ha)",
+                      "Teil der Ackerfläche (40 %)",
+                      "Größe der gesamten Ackerfläche"
+                    ],
+                    "subContentId": "04e327e1-9f78-4456-b7fa-658d488c23ee"
+                  },
+                  {
+                    "question": "Eine Jeans kostete 70 €. Im Schlussverkauf kostet sie 49 €. Wie viel Prozent des ursprünglichen Preises kostet die Jeans jetzt?",
+                    "answers": [
+                      "neuer Preis in Euro (49 €)",
+                      "neuer Preis in Prozent",
+                      "ursprünglicher Preis (70 €)"
+                    ],
+                    "subContentId": "ae26eb98-9ded-48c6-a4da-eebec3be2b59"
+                  },
+                  {
+                    "question": "Frau Wagner erhält eine Lohnerhöhung von 180 €. Um Wie viel Prozent verdient sie nun mehr, wenn sie vorher 1200 € verdiente?",
+                    "answers": [
+                      "Lohnerhöhung in Euro (180 €)",
+                      "Lohnerhöhung in Prozent",
+                      "ursprünglicher Lohn (1200 €)"
+                    ],
+                    "subContentId": "7246d1c6-c549-4c4c-9842-856e540eda58"
+                  },
+                  {
+                    "question": "Berechne den Preis mit Mehrwertsteuer, wenn der Preis ohne MwSt. 60 € beträgt und die Mehrwertsteuer 20 % hoch ist.",
+                    "answers": [
+                      "Mehrwertsteuer in Euro",
+                      "Mehrwertsteuer (20 %)",
+                      "Preis ohne Mehrwertsteuer (60 €)"
+                    ],
+                    "subContentId": "3001bb0b-af5a-4f3a-8463-05768b377f36"
+                  },
+                  {
+                    "question": "Auf eine Schule gehen 240 Schüler. 180 davon sind Mädchen. Wie viel Prozent sind das?",
+                    "answers": [
+                      "Anzahl der Mädchen (180)",
+                      "Anzahl Mädchen in Prozent",
+                      "Gesamtzahl der Schüler (240)"
+                    ],
+                    "subContentId": "5c9a3bb6-c9f1-4ea3-b5eb-3f09ba3fa8df"
+                  },
+                  {
+                    "question": "Für einen Ball, der ursprünglich 25 € kostete, erhältst du einen Rabatt von 15 %. Berechne den neuen Preis!",
+                    "answers": [
+                      "neuer Preis des Balles in Euro",
+                      "Rabatt in Prozent (15 %)",
+                      "ursprünglicher Preis (25 €)"
+                    ],
+                    "subContentId": "f6a455ba-618a-4567-8ef4-231a75aa7261"
+                  },
+                  {
+                    "question": "Der Preis einer Tasche (35 €) wird um 6 % erhöht. Berechne den neuen Preis!",
+                    "answers": [
+                      "Preiserhöhung in Euro",
+                      "Preiserhöhung in Prozent (6 %)",
+                      "ursprünglicher Preis (35 €)"
+                    ],
+                    "subContentId": "3e2975a4-ced5-42f7-a418-920b5f0e767f"
+                  },
+                  {
+                    "question": "Bei der Klassensprecherwahl erhält Jonas 12 von 20 möglichen Stimmen. Wie viel Prozent der Stimmen erhält Jonas?",
+                    "answers": [
+                      "Anzahl der Stimmen für Jonas (12)",
+                      "Anzahl der Stimmen in Prozent",
+                      "Gesamtzahl der Stimmen (20)"
+                    ],
+                    "subContentId": "559b15da-7b0c-4fa3-ae72-32e73af19a1a"
+                  },
+                  {
+                    "question": "Ein Paket wiegt 12 kg, 3 kg davon wiegt die Verpackung. Wie viel Prozent entfallen auf die Verpackung?",
+                    "answers": [
+                      "Gewicht der Verpackung (3 kg)",
+                      "Anteil der Verpackungin Prozent",
+                      "Gesamtgewicht (18 kg)"
+                    ],
+                    "subContentId": "48616d1c-b395-498d-a70f-4db413aace97"
+                  },
+                  {
+                    "question": "Ein Auto kostet nach 4 Jahren nur noch 75 % des Neupreises, nämlich 12 000 €. Wie hoch war der Neupreis?",
+                    "answers": [
+                      "neuer Preis des Autos in Euro",
+                      "neuer Preis in Prozent (75 %)",
+                      "ursprünglicher Preis"
+                    ],
+                    "subContentId": "d8fb681e-ad62-46bc-96fa-7e382ef0dcfa"
+                  }
+                ]
+              },
+              "subContentId": "c8ca3c18-fd64-4ec6-9dd4-2306221d5521",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Welcher Wert entspricht dem Prozentwert?"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 5.726844380403459,
+            "y": 11.444586894586893,
+            "width": 92.07492795389048,
+            "height": 14.245014245014247,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:2.25em;\">Welcher Wert entspricht dem Prozentwert?</span></strong></p>\n"
+              },
+              "subContentId": "c1ecf5d6-2fa3-4b6a-803f-ce2f0ad978fe",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 82.70893371757924,
+            "y": 0,
+            "width": 17.291066282420747,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\">zum Video</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "ae8ae329-cf29-4d20-a709-2115b99f1d3a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.DragQuestion 1.14",
+              "params": {
+                "scoreShow": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "scoreExplanation": "Richtige Antworten geben +1 Punkte. Bei falschen Antworten gibt es -1 Punkt. Die kleinstmögliche Punktzahl ist 0.",
+                "question": {
+                  "settings": {
+                    "size": {
+                      "width": 1400,
+                      "height": 520
+                    },
+                    "background": {
+                      "path": "images/background-5ee915c3bec4b.jpg",
+                      "mime": "image/jpeg",
+                      "copyright": {
+                        "license": "U"
+                      },
+                      "width": 1323,
+                      "height": 491
+                    }
+                  },
+                  "task": {
+                    "elements": [
+                      {
+                        "x": 89.03994081063085,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">100</span></p>\n"
+                          },
+                          "subContentId": "d29caeb3-d6ae-48ea-aae5-f0034affde77",
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          }
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 54.793809729618985,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">10</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "bf9759ed-b1c2-4b7f-b6dc-589ccfc1e46d"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 66.20918675662294,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">30</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "56489555-8abb-4073-bf5b-cef501014fcf"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 77.6245637836269,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">60</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "5a03ffdb-6ca8-4c13-a4d9-a60ece2d9483"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 49.08612121611701,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">6</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "5681ce97-2142-4e74-9f80-3fd4ebf5d4de"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 60.50149824312096,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">18</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "56e16158-5f6c-427a-a319-668adf0f8c12"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 71.91687527012492,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">36</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "4a96f6d4-7571-483f-aaed-388e458e4c95"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 94.74762932413283,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">130</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "c7b67f47-e147-47fb-bf82-a258e85ec404"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 83.33225229712887,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">78</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "a9dcdd07-d025-405d-9865-23f9b17faf61"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 1.1415377027003955,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:2.25em;\">:10</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "9c6f66a6-11c3-4b2e-8b87-4e131c6e6c64"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 6.849226216202373,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:2.25em;\"><span><span>·3</span></span></span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "94dcae14-2f7c-43a2-829a-90c91583cbca"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 12.556914729704351,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:2.25em;\"><span><span>·6</span></span></span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "bd8e31ce-409f-4449-b004-154b340d3ea0"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 18.264603243206327,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:2.25em;\"><span><span>·13</span></span></span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "78aed11e-7cc8-4333-bb86-010142904bf6"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      }
+                    ],
+                    "dropZones": [
+                      {
+                        "x": 9.130713936295384,
+                        "y": 46.14952737675339,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "0"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>1</div>\n"
+                      },
+                      {
+                        "x": 9.130713936295384,
+                        "y": 58.45635517505701,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "1"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>2</div>\n"
+                      },
+                      {
+                        "x": 9.130713936295384,
+                        "y": 70.76318297336063,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "2"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>3</div>\n"
+                      },
+                      {
+                        "x": 14.497528824295024,
+                        "y": 46.15223238778813,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "3"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>4</div>\n"
+                      },
+                      {
+                        "x": 14.497528824295024,
+                        "y": 58.45949435786497,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "4"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>5</div>\n"
+                      },
+                      {
+                        "x": 14.497528824295024,
+                        "y": 70.7667563279418,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "5"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>6</div>\n"
+                      },
+                      {
+                        "x": 0.5707688513501977,
+                        "y": 49.536729429559266,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "9"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>7</div>\n"
+                      },
+                      {
+                        "x": 0.5707688513501977,
+                        "y": 65.84385153991107,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "10"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>8</div>\n"
+                      },
+                      {
+                        "x": 22.82921897277907,
+                        "y": 49.227322333810804,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "9"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>9</div>\n"
+                      },
+                      {
+                        "x": 22.944345136500964,
+                        "y": 65.53311225101346,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "10"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>10</div>\n"
+                      },
+                      {
+                        "x": 43.035971391804914,
+                        "y": 46.15223238778813,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "0"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>11</div>\n"
+                      },
+                      {
+                        "x": 43.035971391804914,
+                        "y": 58.45949435786497,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "1"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>12</div>\n"
+                      },
+                      {
+                        "x": 43.035971391804914,
+                        "y": 70.7667563279418,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "3"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>13</div>\n"
+                      },
+                      {
+                        "x": 48.28704482422673,
+                        "y": 46.15223238778813,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "3"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>14</div>\n"
+                      },
+                      {
+                        "x": 48.28704482422673,
+                        "y": 58.45949435786497,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "4"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>15</div>\n"
+                      },
+                      {
+                        "x": 48.28704482422673,
+                        "y": 70.7667563279418,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "6"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>16</div>\n"
+                      },
+                      {
+                        "x": 34.24613108101187,
+                        "y": 49.536729429559266,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "9"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>17</div>\n"
+                      },
+                      {
+                        "x": 34.24613108101187,
+                        "y": 65.53616999065915,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "11"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>18</div>\n"
+                      },
+                      {
+                        "x": 57.07688513501978,
+                        "y": 49.84441097881118,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "9"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>19</div>\n"
+                      },
+                      {
+                        "x": 57.07688513501978,
+                        "y": 64.61312534290339,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "11"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>20</div>\n"
+                      },
+                      {
+                        "x": 77.28210247281677,
+                        "y": 46.15223238778813,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "0"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>21</div>\n"
+                      },
+                      {
+                        "x": 77.28210247281677,
+                        "y": 58.45949435786497,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "1"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>22</div>\n"
+                      },
+                      {
+                        "x": 77.28210247281677,
+                        "y": 70.7667563279418,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "7"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>23</div>\n"
+                      },
+                      {
+                        "x": 82.5331759052386,
+                        "y": 46.15223238778813,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "3"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>24</div>\n"
+                      },
+                      {
+                        "x": 82.5331759052386,
+                        "y": 58.45949435786497,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "4"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>25</div>\n"
+                      },
+                      {
+                        "x": 82.5331759052386,
+                        "y": 70.7667563279418,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "8"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>26</div>\n"
+                      },
+                      {
+                        "x": 68.49226216202374,
+                        "y": 49.536729429559266,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "9"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>27</div>\n"
+                      },
+                      {
+                        "x": 68.49226216202374,
+                        "y": 65.53616999065915,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "12"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>28</div>\n"
+                      },
+                      {
+                        "x": 91.32301621603165,
+                        "y": 49.536729429559266,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "9"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>29</div>\n"
+                      },
+                      {
+                        "x": 91.32301621603165,
+                        "y": 65.53616999065915,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "12"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>30</div>\n"
+                      }
+                    ]
+                  }
+                },
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableCheckButton": true,
+                  "singlePoint": false,
+                  "applyPenalties": true,
+                  "enableScoreExplanation": true,
+                  "dropZoneHighlighting": "dragging",
+                  "autoAlignSpacing": 2,
+                  "enableFullScreen": false,
+                  "showScorePoints": true,
+                  "showTitle": true
+                },
+                "grabbablePrefix": "Ziehbares Element {num} von {total}.",
+                "grabbableSuffix": "Abgelegt in Ablagezone {num}.",
+                "dropzonePrefix": "Ablagezone {num} von {total}.",
+                "noDropzone": "Keine Ablagezone.",
+                "tipLabel": "Hinweis zeigen",
+                "tipAvailable": "Hinweis verfügbar",
+                "correctAnswer": "Richtige Antwort",
+                "wrongAnswer": "Falsche Antwort",
+                "feedbackHeader": "Rückmeldung",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "scoreExplanationButtonLabel": "Zeige Erklärung der Punktevergabe",
+                "localize": {
+                  "fullscreen": "Vollbild",
+                  "exitFullscreen": "Vollbild beenden"
+                },
+                "submit": "Übermitteln",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "b1008683-5d29-4c42-8160-b727f7df3556",
+              "metadata": {
+                "contentType": "Drag and Drop",
+                "license": "U",
+                "title": "Prozentwert berechnen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 80.69164265129685,
+            "y": 0,
+            "width": 19.164265129682995,
+            "height": 8.547008547008547,
+            "goToSlide": 2,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": true,
+            "title": "test"
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 82.70893371757924,
+            "y": 0,
+            "width": 17.291066282420747,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\">zum Video</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "e8c34b3e-0830-4d15-862e-0b27d67880a5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.DragQuestion 1.14",
+              "params": {
+                "scoreShow": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "scoreExplanation": "Richtige Antworten geben +1 Punkte. Bei falschen Antworten gibt es -1 Punkt. Die kleinstmögliche Punktzahl ist 0.",
+                "question": {
+                  "settings": {
+                    "size": {
+                      "width": 1400,
+                      "height": 520
+                    },
+                    "background": {
+                      "path": "images/background-5ee92476e02b6.jpg",
+                      "mime": "image/jpeg",
+                      "copyright": {
+                        "license": "U"
+                      },
+                      "width": 1323,
+                      "height": 491
+                    }
+                  },
+                  "task": {
+                    "elements": [
+                      {
+                        "x": 89.03994081063085,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">100</span></p>\n"
+                          },
+                          "subContentId": "d29caeb3-d6ae-48ea-aae5-f0034affde77",
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          }
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 54.793809729618985,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">1</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "bf9759ed-b1c2-4b7f-b6dc-589ccfc1e46d"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 66.20918675662294,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">3</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "56489555-8abb-4073-bf5b-cef501014fcf"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 77.6245637836269,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">800</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "5a03ffdb-6ca8-4c13-a4d9-a60ece2d9483"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 49.08612121611701,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">8</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "5681ce97-2142-4e74-9f80-3fd4ebf5d4de"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 60.50149824312096,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">24</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "56e16158-5f6c-427a-a319-668adf0f8c12"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 71.91687527012492,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.625em;\">744</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "4a96f6d4-7571-483f-aaed-388e458e4c95"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 94.74762932413283,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">106</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "c7b67f47-e147-47fb-bf82-a258e85ec404"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 83.33225229712887,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">848</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "a9dcdd07-d025-405d-9865-23f9b17faf61"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 1.1415377027003955,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.625em;\">:100</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "9c6f66a6-11c3-4b2e-8b87-4e131c6e6c64"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 6.849226216202373,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:2.25em;\"><span><span>·3</span></span></span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "94dcae14-2f7c-43a2-829a-90c91583cbca"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 12.556914729704351,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">·93</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "bd8e31ce-409f-4449-b004-154b340d3ea0"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 18.264603243206327,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.625em;\">·106</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "78aed11e-7cc8-4333-bb86-010142904bf6"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      },
+                      {
+                        "x": 43.37843270261503,
+                        "y": 86.15083379053785,
+                        "width": 3.196796917808219,
+                        "height": 2.7285818308721375,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14",
+                          "15",
+                          "16",
+                          "17",
+                          "18",
+                          "19",
+                          "20",
+                          "21",
+                          "22",
+                          "23",
+                          "24",
+                          "25",
+                          "26",
+                          "27",
+                          "28",
+                          "29"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><span style=\"font-size:1.75em;\">93</span></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "8da3e768-c67a-4ad1-bc0d-00e868bf3e80"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": true
+                      }
+                    ],
+                    "dropZones": [
+                      {
+                        "x": 9.130713936295384,
+                        "y": 46.14952737675339,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "0"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>1</div>\n"
+                      },
+                      {
+                        "x": 9.130713936295384,
+                        "y": 58.45635517505701,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "1"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>2</div>\n"
+                      },
+                      {
+                        "x": 9.130713936295384,
+                        "y": 70.76318297336063,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "2"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>3</div>\n"
+                      },
+                      {
+                        "x": 14.497528824295024,
+                        "y": 46.15223238778813,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "3"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>4</div>\n"
+                      },
+                      {
+                        "x": 14.497528824295024,
+                        "y": 58.45949435786497,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "4"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>5</div>\n"
+                      },
+                      {
+                        "x": 14.497528824295024,
+                        "y": 70.7667563279418,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "5"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>6</div>\n"
+                      },
+                      {
+                        "x": 0.5707688513501977,
+                        "y": 49.536729429559266,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "9"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>7</div>\n"
+                      },
+                      {
+                        "x": 0.5707688513501977,
+                        "y": 65.84385153991107,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "10"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>8</div>\n"
+                      },
+                      {
+                        "x": 22.82921897277907,
+                        "y": 49.227322333810804,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "9"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>9</div>\n"
+                      },
+                      {
+                        "x": 22.944345136500964,
+                        "y": 65.53311225101346,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "10"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>10</div>\n"
+                      },
+                      {
+                        "x": 43.035971391804914,
+                        "y": 46.15223238778813,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "0"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>11</div>\n"
+                      },
+                      {
+                        "x": 43.035971391804914,
+                        "y": 58.45949435786497,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "1"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>12</div>\n"
+                      },
+                      {
+                        "x": 43.035971391804914,
+                        "y": 70.7667563279418,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "13"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>13</div>\n"
+                      },
+                      {
+                        "x": 48.28704482422673,
+                        "y": 46.15223238778813,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "3"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>14</div>\n"
+                      },
+                      {
+                        "x": 48.28704482422673,
+                        "y": 58.45949435786497,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "4"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>15</div>\n"
+                      },
+                      {
+                        "x": 48.28704482422673,
+                        "y": 70.7667563279418,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "6"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>16</div>\n"
+                      },
+                      {
+                        "x": 34.24613108101187,
+                        "y": 49.536729429559266,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "9"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>17</div>\n"
+                      },
+                      {
+                        "x": 34.24613108101187,
+                        "y": 65.53616999065915,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "11"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>18</div>\n"
+                      },
+                      {
+                        "x": 57.07688513501978,
+                        "y": 49.84441097881118,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "9"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>19</div>\n"
+                      },
+                      {
+                        "x": 57.07688513501978,
+                        "y": 64.61312534290339,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "11"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>20</div>\n"
+                      },
+                      {
+                        "x": 77.28210247281677,
+                        "y": 46.15223238778813,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "0"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>21</div>\n"
+                      },
+                      {
+                        "x": 77.28210247281677,
+                        "y": 58.45949435786497,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "1"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>22</div>\n"
+                      },
+                      {
+                        "x": 77.28210247281677,
+                        "y": 70.7667563279418,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "7"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>23</div>\n"
+                      },
+                      {
+                        "x": 82.5331759052386,
+                        "y": 46.15223238778813,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "3"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>24</div>\n"
+                      },
+                      {
+                        "x": 82.5331759052386,
+                        "y": 58.45949435786497,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "4"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>25</div>\n"
+                      },
+                      {
+                        "x": 82.5331759052386,
+                        "y": 70.7667563279418,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "8"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>26</div>\n"
+                      },
+                      {
+                        "x": 68.49226216202374,
+                        "y": 49.536729429559266,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "9"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>27</div>\n"
+                      },
+                      {
+                        "x": 68.49226216202374,
+                        "y": 65.53616999065915,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "12"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>28</div>\n"
+                      },
+                      {
+                        "x": 91.32301621603165,
+                        "y": 49.536729429559266,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "9"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>29</div>\n"
+                      },
+                      {
+                        "x": 91.32301621603165,
+                        "y": 65.53616999065915,
+                        "width": 3.995433789954338,
+                        "height": 3.496004566210046,
+                        "correctElements": [
+                          "12"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": true,
+                        "autoAlign": true,
+                        "label": "<div>30</div>\n"
+                      }
+                    ]
+                  }
+                },
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableCheckButton": true,
+                  "singlePoint": false,
+                  "applyPenalties": true,
+                  "enableScoreExplanation": true,
+                  "dropZoneHighlighting": "dragging",
+                  "autoAlignSpacing": 2,
+                  "enableFullScreen": false,
+                  "showScorePoints": true,
+                  "showTitle": true
+                },
+                "grabbablePrefix": "Ziehbares Element {num} von {total}.",
+                "grabbableSuffix": "Abgelegt in Ablagezone {num}.",
+                "dropzonePrefix": "Ablagezone {num} von {total}.",
+                "noDropzone": "Keine Ablagezone.",
+                "tipLabel": "Hinweis zeigen",
+                "tipAvailable": "Hinweis verfügbar",
+                "correctAnswer": "Richtige Antwort",
+                "wrongAnswer": "Falsche Antwort",
+                "feedbackHeader": "Rückmeldung",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "scoreExplanationButtonLabel": "Zeige Erklärung der Punktevergabe",
+                "localize": {
+                  "fullscreen": "Vollbild",
+                  "exitFullscreen": "Vollbild beenden"
+                },
+                "submit": "Übermitteln",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "b1008683-5d29-4c42-8160-b727f7df3556",
+              "metadata": {
+                "contentType": "Drag and Drop",
+                "license": "U",
+                "title": "Prozentwert berechnen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 80.69164265129683,
+            "y": 0,
+            "width": 19.164265129682995,
+            "height": 8.547008547008547,
+            "goToSlide": 2,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": true,
+            "title": "test"
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 82.70893371757924,
+            "y": 0,
+            "width": 17.291066282420747,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\">zum Video</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "4ec92959-5bb6-4f84-9c0a-84a758552a4e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.4327348703170029,
+            "y": 3.1363247863247867,
+            "width": 43.22766570605187,
+            "height": 96.86609686609687,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Rechne im Kopf (einfach)</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "25 % von 40 € sind *10 € *.\n20 % von 30 € sind *6 € *.\n10 % von 400 € sind *40 € *.\n50 % von 500 € sind *250 € *.\n20 % von 400 € sind *80 € *.\n10 % von 80 € sind *8 € *.\n75 % von 60 € sind *45 € *.\n30 % von 200 € sind *60 € *.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "a9d424d4-5b18-497f-97d7-2d55f880a2cb",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Kopfrechnen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 50.43227665706051,
+            "y": 2.8490028490028494,
+            "width": 41.78674351585014,
+            "height": 96.86609686609687,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Rechne im Kopf (einfach)</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "60 % von 1 000 € sind *600 € *.\n50 % von 25 € sind *12,50 € *.\n90 % von 300 € sind *270 € *.\n3 % von 600 € sind *18 € *.\n150 % von 20 € sind *30 € *.\n10 % von 250 € sind *25 € *.\n25 % von 80 € sind *20 € *.\n25 % von 600 € sind *150 € *.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Kopfrechnen"
+              },
+              "subContentId": "c98cfc3c-c1c2-41c8-9772-937ff440dabc"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 80.69164265129685,
+            "y": 0,
+            "width": 19.164265129682995,
+            "height": 8.547008547008547,
+            "goToSlide": 2,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": true,
+            "title": "test"
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 82.70893371757924,
+            "y": 0,
+            "width": 17.291066282420747,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\">zum Video</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "674b101c-9ed6-453b-b6d4-f76a96c4cfaf"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.4327348703170029,
+            "y": 3.1363247863247867,
+            "width": 43.22766570605187,
+            "height": 96.86609686609687,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Rechne im Kopf (schwierig)</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "250 % von 30 € sind *75 € *.\n25 % von 14 € sind *3,50 € *.\n15 % von 120 € sind *18 € *.\n16 % von 300 € sind *48 € *.\n60 % von 15 € sind *9 € *.\n75 % von 80 € sind *60 € *.\n20 % von 15 € sind *3 € *.\n10 % von 45 € sind *4,50 € *.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "subContentId": "a9d424d4-5b18-497f-97d7-2d55f880a2cb",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Kopfrechnen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 50.43227665706051,
+            "y": 2.8490028490028494,
+            "width": 41.78674351585014,
+            "height": 96.86609686609687,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Rechne im Kopf (schwierig)</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "40 % von 150 € sind *60 € *.\n12 % von 50 € sind *6 € *.\n60 % von 150 sind *90 € *.\n12,5 % von 400 sind *50 € *.\n90 % von 6 € sind *5,40 € *.\n45 % von 80 € sind *36 € *.\n12 % von 800 € sind *96 € *.\n120 % von 40 € sind *48 € *.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Kopfrechnen"
+              },
+              "subContentId": "c98cfc3c-c1c2-41c8-9772-937ff440dabc"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 80.69164265129685,
+            "y": 0,
+            "width": 19.164265129682995,
+            "height": 8.547008547008547,
+            "goToSlide": 2,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": true,
+            "title": "test"
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 82.70893371757924,
+            "y": 0,
+            "width": 17.291066282420747,
+            "height": 11.396011396011398,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\">zum Video</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "ffa8595e-389a-4efb-b175-cab509da97fc"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.865475504322766,
+            "y": 28.51424501424501,
+            "width": 94.95677233429394,
+            "height": 62.67806267806268,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Ein Computerspiel kostete ursprünglich 30 €. Du erhältst 20 % Rabatt. Wie viel kostet es jetzt?",
+                    "answers": [
+                      "24",
+                      "26",
+                      "12",
+                      "20"
+                    ],
+                    "subContentId": "d6ce8406-9767-4924-afbd-dbad2a2b1835"
+                  },
+                  {
+                    "question": "Ein Buch kostete ursprünglich 25 €. Du erhältst 20 % Rabatt. Um wie viel € wird es billiger?",
+                    "answers": [
+                      "5",
+                      "7",
+                      "3",
+                      "1"
+                    ],
+                    "subContentId": "149f12cf-8e67-4cee-84d2-0012d517f2df"
+                  },
+                  {
+                    "question": "Der Eintritt kostete 15 €. Nun hat er sich um 40 % erhöht. Wie hoch ist er nun?",
+                    "answers": [
+                      "21",
+                      "23",
+                      "11",
+                      "17"
+                    ],
+                    "subContentId": "c7315c59-a3fc-4eca-ac95-0295c22be889"
+                  },
+                  {
+                    "question": "Thomas erhält 30 € Taschengeld, Wolfgang nur 70 % davon. Wie viel erhält Wolfgang?",
+                    "answers": [
+                      "21",
+                      "23",
+                      "11",
+                      "17"
+                    ],
+                    "subContentId": "26a1c40c-2022-418d-9428-ed3baff3afb7"
+                  },
+                  {
+                    "question": "Der Nettopreis einer Tasche beträgt 50 €. Dazu kommen 20 % MwSt. Wie hoch ist der Verkaufspreis?",
+                    "answers": [
+                      "60",
+                      "62",
+                      "30",
+                      "56"
+                    ],
+                    "subContentId": "02696e3b-19c5-4e61-a744-7a2cc54ecd6d"
+                  },
+                  {
+                    "question": "Ein Computerspiel kostete ursprünglich 20 €. Du erhältst 10 % Rabatt. Wie viel kostet es jetzt?",
+                    "answers": [
+                      "18",
+                      "20",
+                      "9",
+                      "14"
+                    ],
+                    "subContentId": "a1c4def0-5708-4f68-9c85-e8f58a7ea552"
+                  },
+                  {
+                    "question": "Ein Buch kostete ursprünglich 20 €. Du erhältst 10 % Rabatt. Um wie viel € wird es billiger?",
+                    "answers": [
+                      "2",
+                      "4",
+                      "1",
+                      "7"
+                    ],
+                    "subContentId": "51de474e-d393-4961-a9e7-b7a15d74755e"
+                  },
+                  {
+                    "question": "Der Eintritt kostete 10 €. Nun hat er sich um 20 % erhöht. Wie hoch ist er nun?",
+                    "answers": [
+                      "12",
+                      "14",
+                      "6",
+                      "8"
+                    ],
+                    "subContentId": "a2b61b23-eb7d-4f11-bc13-2bfb276fdadb"
+                  },
+                  {
+                    "question": "Thomas erhält 20 € Taschengeld, Wolfgang nur 60 % davon. Wie viel erhält Wolfgang?",
+                    "answers": [
+                      "12",
+                      "14",
+                      "6",
+                      "8"
+                    ],
+                    "subContentId": "abe04f87-7d4b-43cc-aeb0-88769781e724"
+                  },
+                  {
+                    "question": "Der Nettopreis einer Tasche beträgt 15 €. Dazu kommen 20 % MwSt. Wie hoch ist der Verkaufspreis?",
+                    "answers": [
+                      "18",
+                      "20",
+                      "9",
+                      "14"
+                    ],
+                    "subContentId": "fca26901-cdac-4f4a-baa3-9f792ff96819"
+                  },
+                  {
+                    "question": "Ein Computerspiel kostete ursprünglich 30 €. Du erhältst 10 % Rabatt. Wie viel kostet es jetzt?",
+                    "answers": [
+                      "27",
+                      "29",
+                      "14",
+                      "23"
+                    ],
+                    "subContentId": "e2b03ac5-49d7-4831-9cb0-49d28cc3b122"
+                  },
+                  {
+                    "question": "Ein Buch kostete ursprünglich 15 €. Du erhältst 20 % Rabatt. Um wie viel € wird es billiger?",
+                    "answers": [
+                      "3",
+                      "5",
+                      "2",
+                      "1"
+                    ],
+                    "subContentId": "7a850783-6319-4391-9bc8-25a4f88b3d5d"
+                  },
+                  {
+                    "question": "Der Eintritt kostete 8 €. Nun hat er sich um 25 % erhöht. Wie hoch ist er nun?",
+                    "answers": [
+                      "10",
+                      "12",
+                      "5",
+                      "6"
+                    ],
+                    "subContentId": "11b38314-1eab-40c4-808c-dfff75723649"
+                  },
+                  {
+                    "question": "Thomas erhält 30 € Taschengeld, Wolfgang nur 70 % davon. Wie viel erhält Wolfgang?",
+                    "answers": [
+                      "21",
+                      "23",
+                      "11",
+                      "17"
+                    ],
+                    "subContentId": "f4ce6437-f56b-444b-b8ca-19f064f0f27b"
+                  },
+                  {
+                    "question": "Der Nettopreis einer Tasche beträgt 60 €. Dazu kommen 20 % MwSt. Wie hoch ist der Verkaufspreis?",
+                    "answers": [
+                      "72",
+                      "74",
+                      "36",
+                      "68"
+                    ],
+                    "subContentId": "1af65097-dbbe-42f4-a56c-0086541f1a5b"
+                  }
+                ]
+              },
+              "metadata": {
+                "title": "Textaufgaben: Prozentwert im Kopf berechnen",
+                "license": "U",
+                "defaultLanguage": "de",
+                "contentType": "Single Choice Set"
+              },
+              "subContentId": "198cc013-fd07-4734-9764-2e1db6629f39"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.881844380403458,
+            "y": 11.396011396011398,
+            "width": 92.07492795389048,
+            "height": 14.245014245014247,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:2.25em;\">Berechne wenn möglich im Kopf!</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "f0dab7ef-3836-4295-b04d-0c28531b041b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 80.69164265129685,
+            "y": 0,
+            "width": 19.164265129682995,
+            "height": 8.547008547008547,
+            "goToSlide": 2,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": true,
+            "title": "test"
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

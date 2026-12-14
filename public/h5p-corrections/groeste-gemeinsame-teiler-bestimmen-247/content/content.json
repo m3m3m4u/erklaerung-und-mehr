@@ -1,0 +1,774 @@
+{
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "behaviour": {
+    "autoContinue": true,
+    "timeoutCorrect": 2000,
+    "timeoutWrong": 3000,
+    "soundEffectsEnabled": true,
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "passPercentage": 100
+  },
+  "l10n": {
+    "nextButtonLabel": "Weiter",
+    "showSolutionButtonLabel": "Lösung anzeigen",
+    "retryButtonLabel": "Wiederholen",
+    "solutionViewTitle": "Lösung",
+    "correctText": "Richtig!",
+    "incorrectText": "Falsch!",
+    "muteButtonLabel": "Stumm schalten",
+    "closeButtonLabel": "Schließen",
+    "slideOfTotal": "Seite :num von :total",
+    "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+    "solutionListQuestionNumber": "Frage :num",
+    "shouldSelect": "Should have been selected",
+    "shouldNotSelect": "Should not have been selected",
+    "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+    "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+  },
+  "choices": [
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (8, 16)",
+      "answers": [
+        "{8}",
+        "{2}",
+        "{6}",
+        "{5}"
+      ],
+      "subContentId": "ede9bf6a-9996-42cb-8777-733bbb7c2497"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (6, 8)",
+      "answers": [
+        "{2}",
+        "{6}",
+        "{5}",
+        "{3}"
+      ],
+      "subContentId": "45509af3-8aff-418e-be14-a82a9bd77e7a"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (24, 18)",
+      "answers": [
+        "{6}",
+        "{5}",
+        "{3}",
+        "{4}"
+      ],
+      "subContentId": "376f72db-32fb-42eb-9f87-c9fe59c92d48"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (10, 15)",
+      "answers": [
+        "{5}",
+        "{3}",
+        "{4}",
+        "{9}"
+      ],
+      "subContentId": "5dc7a796-1cd1-4b74-beff-09fc1b608ecc"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (9, 12)",
+      "answers": [
+        "{3}",
+        "{4}",
+        "{5}",
+        "{10}"
+      ],
+      "subContentId": "bd67f2f7-9458-40cf-9e19-40d830c0e0de"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (8, 12)",
+      "answers": [
+        "{4}",
+        "{5}",
+        "{10}",
+        "{3}"
+      ],
+      "subContentId": "e94f6942-fab7-450c-9666-3b73d1c2020f"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (15, 20)",
+      "answers": [
+        "{5}",
+        "{10}",
+        "{3}",
+        "{1}"
+      ],
+      "subContentId": "985fb713-56f4-45ab-912c-baa40f9de3b7"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (20, 30)",
+      "answers": [
+        "{10}",
+        "{3}",
+        "{1}",
+        "{6}"
+      ],
+      "subContentId": "508a8139-d340-449f-87a5-63831a70a800"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (6, 15)",
+      "answers": [
+        "{3}",
+        "{1}",
+        "{6}",
+        "{4}"
+      ],
+      "subContentId": "c6ff6b05-7b71-478a-9c44-a8c752b44b94"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (5, 8)",
+      "answers": [
+        "{1}",
+        "{6}",
+        "{4}",
+        "{10}"
+      ],
+      "subContentId": "16288457-1c5a-40ba-9463-25e701222650"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (12, 6)",
+      "answers": [
+        "{6}",
+        "{4}",
+        "{10}",
+        "{5}"
+      ],
+      "subContentId": "d5200ea9-2a6d-477d-99b9-8f989201a6c1"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (12, 16)",
+      "answers": [
+        "{4}",
+        "{10}",
+        "{5}",
+        "{2}"
+      ],
+      "subContentId": "7dcb5802-9a17-4a14-91af-58579dafa24b"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (30, 20)",
+      "answers": [
+        "{10}",
+        "{5}",
+        "{2}",
+        "{3}"
+      ],
+      "subContentId": "ac759b80-d8cf-44a9-8f1a-8e2c518e45bf"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (5, 20)",
+      "answers": [
+        "{5}",
+        "{2}",
+        "{3}",
+        "{8}"
+      ],
+      "subContentId": "1364b7ef-d616-4384-a50d-724c41f84b57"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (6, 20)",
+      "answers": [
+        "{2}",
+        "{3}",
+        "{8}",
+        "{11}"
+      ],
+      "subContentId": "a3ef26d7-5d16-413e-abca-309d9e4ad64e"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (6, 9)",
+      "answers": [
+        "{3}",
+        "{8}",
+        "{11}",
+        "{4}"
+      ],
+      "subContentId": "0f52f357-8c97-4f1a-a732-1f66ef7394a1"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (8, 16)",
+      "answers": [
+        "{8}",
+        "{11}",
+        "{4}",
+        "{6}"
+      ],
+      "subContentId": "351c73d0-496e-4e11-8dcf-dc6030bd838b"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (11, 22)",
+      "answers": [
+        "{11}",
+        "{4}",
+        "{6}",
+        "{5}"
+      ],
+      "subContentId": "619dd193-80b6-449b-acdd-05f780fbfc78"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (24, 20)",
+      "answers": [
+        "{4}",
+        "{6}",
+        "{5}",
+        "{10}"
+      ],
+      "subContentId": "66ecfef7-92d8-48c0-9bb2-3720b9762735"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (36, 30)",
+      "answers": [
+        "{6}",
+        "{5}",
+        "{10}",
+        "{7}"
+      ],
+      "subContentId": "9beb7bdc-d90d-444b-94db-ea5d2f39c330"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (20, 25)",
+      "answers": [
+        "{5}",
+        "{10}",
+        "{7}",
+        "{20}"
+      ],
+      "subContentId": "14a21c00-226e-4861-a859-27617af40e40"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (30, 40)",
+      "answers": [
+        "{10}",
+        "{7}",
+        "{20}",
+        "{2}"
+      ],
+      "subContentId": "8347a7b0-660c-4292-bb06-e147728364f2"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (28, 21)",
+      "answers": [
+        "{7}",
+        "{20}",
+        "{2}",
+        "{15}"
+      ],
+      "subContentId": "2340fab8-6a60-46c2-ac5e-a6a9de60eec4"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (20, 40, 80)",
+      "answers": [
+        "{20}",
+        "{2}",
+        "{15}",
+        "{4}"
+      ],
+      "subContentId": "099e6bce-7f4d-483d-8ee9-d328b29c9af8"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (8, 12, 18)",
+      "answers": [
+        "{2}",
+        "{15}",
+        "{7}",
+        "{25}"
+      ],
+      "subContentId": "07c346f2-034e-4e19-8c08-a6f754959efc"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (15, 45)",
+      "answers": [
+        "{15}",
+        "{2}",
+        "{25}",
+        "{20}"
+      ],
+      "subContentId": "ef770179-e912-4444-99e1-42799d7a2350"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (6, 8, 10)",
+      "answers": [
+        "{2}",
+        "{25}",
+        "{20}",
+        "{3}"
+      ],
+      "subContentId": "d4bbd279-1e58-482f-8333-8d6cad1bef78"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (25, 75)",
+      "answers": [
+        "{25}",
+        "{20}",
+        "{3}",
+        "{2}"
+      ],
+      "subContentId": "314fac2c-2a94-45c8-a6a0-4cfcc5bb0e26"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (20, 60)",
+      "answers": [
+        "{20}",
+        "{3}",
+        "{2}",
+        "{16}"
+      ],
+      "subContentId": "1ea89e53-ac40-4655-8e7d-7bec88124408"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (21, 15, 6)",
+      "answers": [
+        "{3}",
+        "{2}",
+        "{16}",
+        "{9}"
+      ],
+      "subContentId": "4f5a7a88-89d5-4812-9719-8f8ccb3d0016"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (10, 18)",
+      "answers": [
+        "{2}",
+        "{16}",
+        "{9}",
+        "{5}"
+      ],
+      "subContentId": "b09efbc4-8210-4123-9391-7c103181b0a0"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (64, 40, 16)",
+      "answers": [
+        "{8}",
+        "{16}",
+        "{9}",
+        "{5}"
+      ],
+      "subContentId": "58d2a1b4-c8da-4e9e-9530-783aa0d5cd94"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (9, 27)",
+      "answers": [
+        "{9}",
+        "{5}",
+        "{8}",
+        "{10}"
+      ],
+      "subContentId": "bfad9c92-27db-48cd-8b52-79fae35dc2e9"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (15, 30, 40)",
+      "answers": [
+        "{5}",
+        "{8}",
+        "{10}",
+        "{15}"
+      ],
+      "subContentId": "e1f49dc2-9316-4987-9066-5c64f00f0674"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (24, 32)",
+      "answers": [
+        "{8}",
+        "{10}",
+        "{15}"
+      ],
+      "subContentId": "5edc89c8-4427-435b-8fad-72416bc35d49"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (10, 30)",
+      "answers": [
+        "{10}",
+        "{15}",
+        "{12}",
+        "{50}"
+      ],
+      "subContentId": "8ac83416-bebe-4e31-8570-399e039fa875"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (45, 60)",
+      "answers": [
+        "{15}",
+        "{10}",
+        "{50}",
+        "{16}"
+      ],
+      "subContentId": "c18e24dd-60d9-4b44-b952-d939addbe753"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (50, 80)",
+      "answers": [
+        "{10}",
+        "{50}",
+        "{16}",
+        "{6}"
+      ],
+      "subContentId": "44114adb-d7c9-4a71-9aae-ceca23854262"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (100, 150)",
+      "answers": [
+        "{50}",
+        "{16}",
+        "{6}",
+        "{5}"
+      ],
+      "subContentId": "80d07a25-1c27-45d4-817a-d5c1f4e6748d"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (40, 64)",
+      "answers": [
+        "<p>{8}</p>\n",
+        "{6}",
+        "{5}",
+        "{15}"
+      ],
+      "subContentId": "ac715de0-914a-4041-8b54-33213198171f"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (12, 18, 30)",
+      "answers": [
+        "{6}",
+        "{5}",
+        "{15}",
+        "{8}"
+      ],
+      "subContentId": "429116c8-b489-46a4-b81f-f67e6f63e687"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (15, 20, 30)",
+      "answers": [
+        "{5}",
+        "{15}",
+        "{8}",
+        "{7}"
+      ],
+      "subContentId": "c2b9e4f3-300c-4c38-a203-e200bebef683"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (30, 45)",
+      "answers": [
+        "{15}",
+        "{8}",
+        "{7}",
+        "{5}"
+      ],
+      "subContentId": "6cb368ba-3888-404b-ad91-215ef054af5e"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (24, 40)",
+      "answers": [
+        "{8}",
+        "{7}",
+        "{5}",
+        "{9}"
+      ],
+      "subContentId": "b524a9b6-063c-4563-95e2-9052d4f8fafc"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (14, 35)",
+      "answers": [
+        "{7}",
+        "{5}",
+        "{9}",
+        "{4}"
+      ],
+      "subContentId": "144b26f1-d899-45c8-8d24-a15c1064d9d4"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (15, 40)",
+      "answers": [
+        "{5}",
+        "{9}",
+        "{4}",
+        "{6}"
+      ],
+      "subContentId": "bae4ab91-2350-4996-853a-8770306022dd"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (81, 90)",
+      "answers": [
+        "{9}",
+        "{4}",
+        "{6}",
+        "{5}"
+      ],
+      "subContentId": "b6f28a47-a378-4e9d-869b-aa385c39b284"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (16, 20, 30)",
+      "answers": [
+        "<p>{2}</p>\n",
+        "{6}",
+        "{5}",
+        "{7}"
+      ],
+      "subContentId": "fb395767-b4c8-4a8c-9fd4-87d4685975a4"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (18, 24)",
+      "answers": [
+        "{6}",
+        "{5}",
+        "{4}",
+        "{1}"
+      ],
+      "subContentId": "aa3df170-1459-4f64-bf96-34de3c96dc95"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (35, 15)",
+      "answers": [
+        "{5}",
+        "{4}",
+        "{1}",
+        "{15}"
+      ],
+      "subContentId": "816d2004-6824-4409-8cd7-3e8873f2a875"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (16, 36)",
+      "answers": [
+        "{4}",
+        "{1}",
+        "{15}",
+        "{3}"
+      ],
+      "subContentId": "e0402f8c-42e8-4cd3-9d43-4239022d7439"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (49, 54)",
+      "answers": [
+        "{1}",
+        "{15}",
+        "{3}",
+        "{2}"
+      ],
+      "subContentId": "9add8ed4-1661-488e-a45c-26de2b4792d4"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (30, 45)",
+      "answers": [
+        "{15}",
+        "{3}",
+        "{2}",
+        "{20}"
+      ],
+      "subContentId": "b602a82c-cf19-4c70-ad5b-8dc5241b22b7"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (18, 30, 39)",
+      "answers": [
+        "{3}",
+        "{2}",
+        "{20}",
+        "{15}"
+      ],
+      "subContentId": "d634ce84-63ea-47da-870c-eb3e0c143568"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (12, 20)",
+      "answers": [
+        "<p>{4}</p>\n",
+        "{20}",
+        "{15}",
+        "{13}"
+      ],
+      "subContentId": "72255a9b-352b-43fb-a47a-01316ed44375"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (40, 60)",
+      "answers": [
+        "{20}",
+        "{15}",
+        "{13}",
+        "{4}"
+      ],
+      "subContentId": "b1509a8f-adee-4e4a-8762-15e4ad775d8b"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (45, 75)",
+      "answers": [
+        "{15}",
+        "{13}",
+        "{4}",
+        "{18}"
+      ],
+      "subContentId": "27d207d4-35d2-4cce-9fe7-7edbfab496ee"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (13, 52)",
+      "answers": [
+        "{13}",
+        "{4}",
+        "{18}",
+        "{14}"
+      ],
+      "subContentId": "ff172b14-bb3f-4f8c-b533-9cf210a05397"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (12, 28, 32)",
+      "answers": [
+        "{4}",
+        "{18}",
+        "{14}",
+        "{3}"
+      ],
+      "subContentId": "7b364a5c-753f-4639-88ec-a5ead7acdf1f"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (56, 18)",
+      "answers": [
+        "<p>{2}</p>\n",
+        "{14}",
+        "{3}",
+        "{9}"
+      ],
+      "subContentId": "4894d544-eaea-4e3d-b24f-2813196f641b"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (28, 70)",
+      "answers": [
+        "{14}",
+        "{3}",
+        "{9}",
+        "{8}"
+      ],
+      "subContentId": "67da4d5c-da22-4875-bc9f-29fc983b038f"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (24, 18, 9)",
+      "answers": [
+        "{3}",
+        "{9}",
+        "{8}",
+        "{25}"
+      ],
+      "subContentId": "a6009cdc-18e1-4dff-930a-7fa7758ff2cb"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (54, 81)",
+      "answers": [
+        "<p>{27}</p>\n",
+        "{8}",
+        "{25}",
+        "{33}"
+      ],
+      "subContentId": "23884357-a217-4c1b-aed4-9d7ed82bfc62"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (16, 24, 32)",
+      "answers": [
+        "{8}",
+        "{25}",
+        "{33}"
+      ],
+      "subContentId": "f959eb87-b758-4826-9a88-66ab125dc3cc"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (75, 100)",
+      "answers": [
+        "{25}",
+        "{33}",
+        "{8}",
+        "{6}"
+      ],
+      "subContentId": "a458ac01-6cd4-4bfe-95a4-11bc2b127ae3"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (66, 99)",
+      "answers": [
+        "{33}",
+        "{8}",
+        "{6}",
+        "{10}"
+      ],
+      "subContentId": "4ff3a0a5-b6a1-43fd-a6cb-16c39c63cc58"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (24, 80)",
+      "answers": [
+        "{8}",
+        "{6}",
+        "{10}",
+        "{3}"
+      ],
+      "subContentId": "75b988b5-d144-4f0c-b1b7-51f98cf52226"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (30, 66)",
+      "answers": [
+        "{6}",
+        "{10}",
+        "{3}",
+        "{5}"
+      ],
+      "subContentId": "b47a1571-2d18-4f3b-aac8-f8d70a00de90"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (20, 40, 50)",
+      "answers": [
+        "{10}",
+        "{3}",
+        "{5}",
+        "{13}"
+      ],
+      "subContentId": "1bc0b601-7771-4136-b09e-b92cc146cc25"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (36, 42, 45)",
+      "answers": [
+        "{3}",
+        "{5}",
+        "{13}",
+        "{16}"
+      ],
+      "subContentId": "26bd68af-5258-4c8d-924b-0e51a36a0ede"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (20, 25, 30)",
+      "answers": [
+        "{5}",
+        "{13}",
+        "{16}",
+        "{20}"
+      ],
+      "subContentId": "cb87a5b2-f703-408f-9aaf-387f69b7500e"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (39, 26)",
+      "answers": [
+        "{13}",
+        "{16}",
+        "{20}",
+        "{18}"
+      ],
+      "subContentId": "29147bca-b19f-42bd-b4ab-7a2eafa3caa1"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (48, 32)",
+      "answers": [
+        "{16}",
+        "{20}",
+        "{18}",
+        "{14}"
+      ],
+      "subContentId": "f1e68c93-5e1c-4efe-9155-c838545cf551"
+    },
+    {
+      "question": "Finde den größten gemeinsamen Teiler: ggT (40, 100, 120)",
+      "answers": [
+        "{20}",
+        "{18}",
+        "{14}",
+        "{3}"
+      ],
+      "subContentId": "16b87fb4-c86c-4f5c-b18e-fba8a20bb66e"
+    }
+  ]
+}

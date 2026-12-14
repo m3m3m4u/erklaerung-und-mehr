@@ -1,0 +1,456 @@
+{
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "behaviour": {
+    "autoContinue": true,
+    "timeoutCorrect": 2000,
+    "timeoutWrong": 3000,
+    "soundEffectsEnabled": true,
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "passPercentage": 100
+  },
+  "l10n": {
+    "nextButtonLabel": "Weiter",
+    "showSolutionButtonLabel": "Lösung anzeigen",
+    "retryButtonLabel": "Wiederholen",
+    "solutionViewTitle": "Lösung",
+    "correctText": "Richtig!",
+    "incorrectText": "Falsch!",
+    "muteButtonLabel": "Stumm schalten",
+    "closeButtonLabel": "Schließen",
+    "slideOfTotal": "Seite :num von :total",
+    "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+    "solutionListQuestionNumber": "Frage :num",
+    "shouldSelect": "Should have been selected",
+    "shouldNotSelect": "Should not have been selected",
+    "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+    "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+  },
+  "choices": [
+    {
+      "question": "Albanien",
+      "answers": [
+        "Tirana",
+        "Andorra la Vella",
+        "Sarajevo",
+        "Kopenhagen"
+      ],
+      "subContentId": "bec307b5-9cf5-492e-b56e-6a54f489b229"
+    },
+    {
+      "question": "Andorra",
+      "answers": [
+        "Andorra la Vella",
+        "Brüssel",
+        "Sofia",
+        "Berlin"
+      ],
+      "subContentId": "8252eb37-1404-423c-b894-771080f28566"
+    },
+    {
+      "question": "Belgien",
+      "answers": [
+        "Brüssel",
+        "Sarajevo",
+        "Kopenhagen",
+        "Tallinn"
+      ],
+      "subContentId": "47d72470-92fe-4402-81ff-97ae2226f737"
+    },
+    {
+      "question": "Bosnien und Herzegowina",
+      "answers": [
+        "Sarajevo",
+        "Sofia",
+        "Berlin",
+        "Helsinki"
+      ],
+      "subContentId": "e303a863-2fec-4f56-a0fc-4d69b2d8b96d"
+    },
+    {
+      "question": "Bulgarien",
+      "answers": [
+        "Sofia",
+        "Kopenhagen",
+        "Tallinn",
+        "Paris"
+      ],
+      "subContentId": "bb0bce25-0ef7-40ed-a59e-14ace1141e87"
+    },
+    {
+      "question": "Dänemark",
+      "answers": [
+        "Kopenhagen",
+        "Berlin",
+        "Helsinki",
+        "Athen"
+      ],
+      "subContentId": "7ba55a31-fc5d-451b-8c1f-d4eee7eb5401"
+    },
+    {
+      "question": "Deutschland",
+      "answers": [
+        "Berlin",
+        "Tallinn",
+        "Paris",
+        "London"
+      ],
+      "subContentId": "f0275625-a86e-4981-8523-10e9d5d0b8dc"
+    },
+    {
+      "question": "Estland",
+      "answers": [
+        "Tallinn",
+        "Helsinki",
+        "Athen",
+        "Dublin"
+      ],
+      "subContentId": "d29f8cac-fb73-472f-8858-8395f8b0c0d4"
+    },
+    {
+      "question": "Finnland",
+      "answers": [
+        "Helsinki",
+        "Paris",
+        "London",
+        "Reykjavík"
+      ],
+      "subContentId": "4c1c3107-1a23-4140-beaa-a1ecf59bddda"
+    },
+    {
+      "question": "Frankreich",
+      "answers": [
+        "Paris",
+        "Athen",
+        "Dublin",
+        "Rom"
+      ],
+      "subContentId": "4f1f5599-5fad-4b08-ba3a-9726d9fc0f74"
+    },
+    {
+      "question": "Griechenland",
+      "answers": [
+        "Athen",
+        "London",
+        "Reykjavík",
+        "Pristina"
+      ],
+      "subContentId": "86e668f1-19de-49bd-8ed8-fac4ee7fabe9"
+    },
+    {
+      "question": "Vereinigtes Königreich",
+      "answers": [
+        "London",
+        "Dublin",
+        "Rom",
+        "Zagreb"
+      ],
+      "subContentId": "5d5f5c10-23f5-4e3c-8317-34dfa00858c5"
+    },
+    {
+      "question": "Irland",
+      "answers": [
+        "Dublin",
+        "Reykjavík",
+        "Pristina",
+        "Riga"
+      ],
+      "subContentId": "4eb01755-ee74-412b-a90d-c5ad4407e71d"
+    },
+    {
+      "question": "Island",
+      "answers": [
+        "Reykjavík",
+        "Rom",
+        "Zagreb",
+        "Vaduz"
+      ],
+      "subContentId": "80088674-e869-4c87-a148-58cd74cf12fb"
+    },
+    {
+      "question": "Italien",
+      "answers": [
+        "Rom",
+        "Pristina",
+        "Riga",
+        "Vilnius"
+      ],
+      "subContentId": "7740772d-b491-4a47-8c2a-1b2cb70539d2"
+    },
+    {
+      "question": "Kosovo",
+      "answers": [
+        "Pristina",
+        "Zagreb",
+        "Vaduz",
+        "Luxemburg"
+      ],
+      "subContentId": "07281d98-5507-4348-9a5f-b9e6657a526f"
+    },
+    {
+      "question": "Kroatien",
+      "answers": [
+        "Zagreb",
+        "Riga",
+        "Vilnius",
+        "Skopje"
+      ],
+      "subContentId": "ec76265f-afdf-48b2-ad6e-14fc187ad56b"
+    },
+    {
+      "question": "Lettland",
+      "answers": [
+        "Riga",
+        "Vaduz",
+        "Luxemburg",
+        "Valletta"
+      ],
+      "subContentId": "524dbf6f-83d7-45f7-a34b-87a26c7fb847"
+    },
+    {
+      "question": "Liechtenstein",
+      "answers": [
+        "Vaduz",
+        "Vilnius",
+        "Skopje",
+        "Chisinau"
+      ],
+      "subContentId": "24a1cde2-ef04-4b9c-9094-4e2a24b6a972"
+    },
+    {
+      "question": "Litauen",
+      "answers": [
+        "Vilnius",
+        "Luxemburg",
+        "Valletta",
+        "Podgorica"
+      ],
+      "subContentId": "7d3e83b8-6e1f-4ff2-baa6-566398431415"
+    },
+    {
+      "question": "Luxemburg",
+      "answers": [
+        "Luxemburg",
+        "Skopje",
+        "Chisinau",
+        "Amsterdam"
+      ],
+      "subContentId": "4c019bb8-3ddf-4a8c-a9f1-aee2d69353b8"
+    },
+    {
+      "question": "Nordmazedonien",
+      "answers": [
+        "Skopje",
+        "Valletta",
+        "Podgorica",
+        "Oslo"
+      ],
+      "subContentId": "b13cd6be-8a1c-4711-b270-b8acee3cb3ad"
+    },
+    {
+      "question": "Malta",
+      "answers": [
+        "Valletta",
+        "Chisinau",
+        "Amsterdam",
+        "Wien"
+      ],
+      "subContentId": "a0dcb6b1-bc8c-48bc-9f99-27d7984a0207"
+    },
+    {
+      "question": "Republik Moldau",
+      "answers": [
+        "Chisinau",
+        "Podgorica",
+        "Oslo",
+        "Warschau"
+      ],
+      "subContentId": "bd9bc862-3989-4e46-bd4b-5eb23afc9751"
+    },
+    {
+      "question": "Montenegro",
+      "answers": [
+        "Podgorica",
+        "Amsterdam",
+        "Wien",
+        "Lissabon"
+      ],
+      "subContentId": "aa0e0008-f518-4dfc-8862-10dc5e6f12d8"
+    },
+    {
+      "question": "Niederlande",
+      "answers": [
+        "Amsterdam",
+        "Oslo",
+        "Warschau",
+        "Bukarest"
+      ],
+      "subContentId": "d9e46cc3-19dc-46ed-ac6f-ec3c15b35fe0"
+    },
+    {
+      "question": "Norwegen",
+      "answers": [
+        "Oslo",
+        "Wien",
+        "Lissabon",
+        "London"
+      ],
+      "subContentId": "258dc676-ea47-413f-8987-6d043147cb39"
+    },
+    {
+      "question": "Österreich",
+      "answers": [
+        "Wien",
+        "Warschau",
+        "Bukarest",
+        "Stockholm"
+      ],
+      "subContentId": "8a976a76-35bf-4435-9bc9-915434bcb8d7"
+    },
+    {
+      "question": "Polen",
+      "answers": [
+        "Warschau",
+        "Lissabon",
+        "London",
+        "Bern"
+      ],
+      "subContentId": "c7824471-20a5-467c-b45b-d63ee397eff4"
+    },
+    {
+      "question": "Portugal",
+      "answers": [
+        "Lissabon",
+        "Bukarest",
+        "Stockholm",
+        "Belgrad"
+      ],
+      "subContentId": "c9f441f6-84e7-4f2e-836f-17b265f35c15"
+    },
+    {
+      "question": "Rumänien",
+      "answers": [
+        "Bukarest",
+        "London",
+        "Bern",
+        "Bratislava"
+      ],
+      "subContentId": "64931ef6-833e-49c4-8ee9-19e12ee107cf"
+    },
+    {
+      "question": "Schweden",
+      "answers": [
+        "Stockholm",
+        "Bern",
+        "Bratislava",
+        "Madrid"
+      ],
+      "subContentId": "14cfc09d-bb6f-4888-9fd0-8cc555c11aba"
+    },
+    {
+      "question": "Schweiz",
+      "answers": [
+        "Bern",
+        "Belgrad",
+        "Ljubljana",
+        "Prag"
+      ],
+      "subContentId": "29ab450f-24c6-46a7-9a69-091448619e7d"
+    },
+    {
+      "question": "Serbien",
+      "answers": [
+        "Belgrad",
+        "Bratislava",
+        "Madrid",
+        "Kiew"
+      ],
+      "subContentId": "381e079f-6c2c-44fd-94f7-9535b5f87c7c"
+    },
+    {
+      "question": "Slowakei",
+      "answers": [
+        "Bratislava",
+        "Ljubljana",
+        "Prag",
+        "Budapest"
+      ],
+      "subContentId": "189f7eca-d9f6-47b3-b0f6-8e9dcce70012"
+    },
+    {
+      "question": "Slowenien",
+      "answers": [
+        "Ljubljana",
+        "Madrid",
+        "Kiew",
+        "Minsk"
+      ],
+      "subContentId": "ee94e50c-d5df-46a3-907e-348e562cb3c9"
+    },
+    {
+      "question": "Spanien",
+      "answers": [
+        "Madrid",
+        "Prag",
+        "Budapest",
+        "Nikosia"
+      ],
+      "subContentId": "53bfe156-a404-4d47-8ced-6d81ff115c1e"
+    },
+    {
+      "question": "Tschechien",
+      "answers": [
+        "Prag",
+        "Kiew",
+        "Minsk",
+        "Tirana"
+      ],
+      "subContentId": "3e6d057f-910f-4cc6-a10a-8f64af6aa6cc"
+    },
+    {
+      "question": "Ukraine",
+      "answers": [
+        "Kiew",
+        "Budapest",
+        "Nikosia",
+        "Andorra la Vella"
+      ],
+      "subContentId": "74690a10-e4d3-467b-9d48-98d18842877d"
+    },
+    {
+      "question": "Ungarn",
+      "answers": [
+        "Budapest",
+        "Minsk",
+        "Tirana",
+        "Brüssel"
+      ],
+      "subContentId": "4cdd5174-b916-4b79-86c9-38786b129e2a"
+    },
+    {
+      "question": "Belarus",
+      "answers": [
+        "Minsk",
+        "Nikosia",
+        "Andorra la Vella",
+        "Sarajevo"
+      ],
+      "subContentId": "8a0aad57-3f35-439d-83a6-29fdcff49ada"
+    },
+    {
+      "question": "Zypern",
+      "answers": [
+        "Nikosia",
+        "Tirana",
+        "Brüssel",
+        "Sofia"
+      ],
+      "subContentId": "e1359df7-169f-4fc4-abb3-71e026a76b6e"
+    }
+  ]
+}
