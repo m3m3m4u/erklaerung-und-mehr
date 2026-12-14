@@ -21,6 +21,7 @@ export interface XAPIStatement {
 
 interface H5PPlayerProps {
   h5pJsonPath: string; // e.g. '/h5p-content/quiz-123'
+  reviewSlug?: string;
   title?: string;
   courseId?: string;
   courseTitle?: string;
@@ -43,6 +44,7 @@ interface H5PWindow {
 
 export default function H5PPlayer({
   h5pJsonPath,
+  reviewSlug,
   title,
   courseId,
   courseTitle,
@@ -50,7 +52,7 @@ export default function H5PPlayer({
   exerciseId,
   onXAPIStatement,
 }: H5PPlayerProps) {
-  const reviewedExercise = getReviewedH5P(h5pJsonPath);
+  const reviewedExercise = getReviewedH5P(reviewSlug ? `/h5p-content/${reviewSlug}` : h5pJsonPath);
   const containerRef = useRef<HTMLDivElement>(null);
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const isHtmlExercise = h5pJsonPath.endsWith('.html') || h5pJsonPath.startsWith('/html/') || h5pJsonPath.includes('.html');

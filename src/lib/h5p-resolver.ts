@@ -253,7 +253,7 @@ export async function resolveH5P(rawQuery: string): Promise<ResolvedH5P> {
     return {
       found: true,
       id: resolvedId,
-      title: formatTitle(baseName),
+      title: reviewedExercise?.title ?? formatTitle(baseName),
       slug: slugify(baseName),
       contentPath: htmlPath,
       sourceFile: relPath,

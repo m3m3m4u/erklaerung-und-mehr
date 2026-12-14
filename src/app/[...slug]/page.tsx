@@ -117,6 +117,7 @@ export default async function DynamicCatchAllPage({ params, searchParams }: Page
         <section className="h5p-standalone-section" style={{ minHeight: '500px' }}>
           <H5PPlayer
             h5pJsonPath={resolved.contentPath!}
+            reviewSlug={resolved.slug}
             title={resolved.title}
           />
         </section>
