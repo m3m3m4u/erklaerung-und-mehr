@@ -4,6 +4,7 @@ import crypto from 'crypto';
 import { resolveLegacyRedirect } from './lib/redirect-resolver';
 import bucharenaMap from './lib/bucharena-map.json';
 import h5pCorrectionFiles from './lib/h5p-correction-files.json';
+import { isReviewedH5PId } from './lib/reviewed-h5p';
 
 const correctedH5PPaths = new Set(h5pCorrectionFiles);
 
@@ -43,9 +44,9 @@ export function proxy(request: NextRequest) {
     }
   }
 
-  // Legacy post URLs /h5p-NNNN -> bucharena HTML file
+  // Unreviewed legacy posts still serve the original Bucharena page directly.
   const h5pPost = url.pathname.match(/^\/h5p-(\d+)\/?$/);
-  if (h5pPost) {
+  if (h5pPost && !isReviewedH5PId(Number(h5pPost[1]))) {
     const file = (bucharenaMap as Record<string, string>)[h5pPost[1]];
     if (file) url.pathname = '/html/bucharena/' + file;
   }

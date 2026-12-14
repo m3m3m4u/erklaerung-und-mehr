@@ -3,6 +3,7 @@ import path from 'path';
 import fs from 'fs/promises';
 import fsSync from 'fs';
 import { applyH5PCompatibilityPatches, extractLibrariesFromZip } from './h5p';
+import bucharenaMap from './bucharena-map.json';
 import h5pCorrectionFiles from './h5p-correction-files.json';
 import h5pMappingsData from './h5p-mappings.json';
 import { getReviewedH5P } from './reviewed-h5p';
@@ -65,6 +66,11 @@ export async function resolveH5P(rawQuery: string): Promise<ResolvedH5P> {
 
   // 1. Try direct lookup in mappings
   let relPath: string | undefined = mappings[query];
+  const postId = query.match(/^h5p-(\d+)$/)?.[1];
+  const bookFile = postId && (bucharenaMap as Record<string, string>)[postId];
+  if (bookFile) {
+    relPath = `html/bucharena/${bookFile}`;
+  }
 
   if (!relPath) {
     const norm = normalize(query);
@@ -177,7 +183,7 @@ export async function resolveH5P(rawQuery: string): Promise<ResolvedH5P> {
 
   // 6. Resolve mapping target
   const filename = path.basename(relPath);
-  const baseSlug = slugify(filename.replace(/\.h5p$/i, ''));
+  const baseSlug = slugify(filename.replace(/\.(h5p|html)$/i, ''));
   const contentPath = `/h5p-content/${baseSlug}`;
   let title = formatTitle(filename);
 
