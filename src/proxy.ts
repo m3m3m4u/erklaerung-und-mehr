@@ -5,11 +5,36 @@ import { resolveLegacyRedirect } from './lib/redirect-resolver';
 import bucharenaMap from './lib/bucharena-map.json';
 import h5pCorrectionFiles from './lib/h5p-correction-files.json';
 import { isReviewedH5PId } from './lib/reviewed-h5p';
+import { allowsMedia, CONSENT_COOKIE } from './lib/consent';
 
 const correctedH5PPaths = new Set(h5pCorrectionFiles);
 
 const AUTH_SECRET = process.env.AUTH_SECRET || 'eum-secret-k7p2xN8wLqR3mT5vY9uJ4sA6bC1dE0fG';
 const SESSION_COOKIE = 'eum_session';
+
+// H5P includes older standalone exports whose scripts run inside same-origin
+// frames. Stop their external media requests in the browser as well as in React.
+const noExternalMedia = [
+  "script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:",
+  "frame-src 'self' blob:",
+  "connect-src 'self'",
+  "media-src 'self' blob: data:",
+  "img-src 'self' data: blob: https://upload.wikimedia.org https://covers.openlibrary.org https://images-na.ssl-images-amazon.com https://m.media-amazon.com",
+].join('; ');
+
+function applyMediaPolicy(request: NextRequest, response: NextResponse, pathname: string) {
+  const destination = request.headers.get('sec-fetch-dest');
+  const isDocument = destination === 'document' || destination === 'iframe' ||
+    pathname.endsWith('.html') || !/\.[^/]+$/.test(pathname);
+  if (!isDocument || request.headers.has('RSC')) return response;
+
+  // Never share an HTML response whose browser policy depends on a cookie.
+  response.headers.set('Cache-Control', 'private, no-store');
+  if (!allowsMedia(request.cookies.get(CONSENT_COOKIE)?.value)) {
+    response.headers.set('Content-Security-Policy', noExternalMedia);
+  }
+  return response;
+}
 
 function verifySessionCookie(token: string): boolean {
   try {
@@ -57,7 +82,7 @@ export function proxy(request: NextRequest) {
       ? url.pathname.slice('/h5p-content'.length)
       : url.pathname;
     url.pathname = '/h5p-corrections' + correctionPath;
-    return NextResponse.rewrite(url);
+    return applyMediaPolicy(request, NextResponse.rewrite(url), url.pathname);
   }
 
   // WebDAV / Hetzner Storage Box rewrites (H5P, html, diagramme_en, diagramme_de, er)
@@ -78,14 +103,15 @@ export function proxy(request: NextRequest) {
     url.port = '443';
     url.protocol = 'https:';
 
-    return NextResponse.rewrite(url, {
+    const response = NextResponse.rewrite(url, {
       request: { headers: requestHeaders },
     });
+    return applyMediaPolicy(request, response, url.pathname);
   }
 
   // Rewritten to a local static path (e.g. /h5p-core/ in public/)
   if (legacyRewritten) {
-    return NextResponse.rewrite(url);
+    return applyMediaPolicy(request, NextResponse.rewrite(url), url.pathname);
   }
 
   // Protect dashboard, student progress, and admin pages
@@ -110,7 +136,7 @@ export function proxy(request: NextRequest) {
     return NextResponse.redirect(targetUrl, 301);
   }
 
-  return NextResponse.next();
+  return applyMediaPolicy(request, NextResponse.next(), url.pathname);
 }
 
 export const config = {

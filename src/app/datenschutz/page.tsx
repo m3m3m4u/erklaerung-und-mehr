@@ -120,12 +120,16 @@ export default function DatenschutzPage() {
                 Wenn Sie sich als Lehrperson oder Schüler:in anmelden, wird ein verschlüsseltes, sitzungsbasiertes HttpOnly-Cookie gesetzt, um Ihren Login-Status während der Sitzung aufrechtzuerhalten. Dieses Cookie ist für die Bereitstellung des geschützten Mitglieder- und Dashboard-Bereichs zwingend erforderlich (Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO, § 165 Abs. 3 TKG 2021).
               </li>
               <li>
-                <strong>Lokale Speicherung (LocalStorage für H5P &amp; Einstellungen):</strong><br />
-                Zur Zwischenspeicherung des Bearbeitungsstands interaktiver Übungen auf Ihrem Endgerät und zur Speicherung Ihrer Cookie-Präferenzen wird der lokale Browserspeicher genutzt.
+                <strong>Bearbeitungsstand und Cookie-Einstellungen:</strong><br />
+                Der Bearbeitungsstand interaktiver Übungen wird im lokalen Browserspeicher zwischengespeichert. Das Präferenz-Cookie speichert Ihre Auswahl für bis zu sechs Monate.
               </li>
               <li>
                 <strong>Optionale Drittanbieter-Inhalte (z. B. YouTube):</strong><br />
-                Werden erst nach Ihrer ausdrücklichen Einwilligung im Cookie-Banner geladen (Art. 6 Abs. 1 lit. a DSGVO). Sie können Ihre Auswahl jederzeit über den Link „Cookie-Einstellungen“ im Footer anpassen oder widerrufen.
+                Werden erst nach Ihrer ausdrücklichen Einwilligung im Cookie-Banner geladen (Art. 6 Abs. 1 lit. a DSGVO). Sie können Ihre Auswahl jederzeit über „Cookie-Einstellungen“ am Seitenende anpassen oder widerrufen.
+              </li>
+              <li>
+                <strong>Optionale Nutzungsstatistik:</strong><br />
+                Erst nach Einwilligung erfassen wir auf unseren Servern, welche Seiten besucht und wie lange sie genutzt werden. Dazu verwenden wir eine zufällige Sitzungskennung im Sitzungsspeicher sowie Angaben zur aufgerufenen Seite, zur verweisenden Seite und zum Gerätetyp.
               </li>
             </ul>
           </section>
@@ -147,7 +151,7 @@ export default function DatenschutzPage() {
               In einzelnen interaktiven Lernmodulen (z. B. H5P-Videopräsentationen) sind Lehrvideos der Plattform YouTube (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland) eingebunden.
             </p>
             <p>
-              Beim Abspielen eines Videos wird eine Verbindung zu den Servern von YouTube hergestellt. Dabei wird YouTube mitgeteilt, welche unserer Seiten Sie besucht haben und Ihre IP-Adresse wird übermittelt.
+              Beim Laden des Videoplayers oder beim Öffnen eines direkten YouTube-Links stellt Ihr Browser eine Verbindung zu YouTube her. Dabei erhält YouTube unter anderem Ihre IP-Adresse.
             </p>
             <p>
               Die Einbindung erfolgt auf Grundlage Ihrer Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO, die Sie über das Cookie-Banner erteilen.

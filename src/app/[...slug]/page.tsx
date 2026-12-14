@@ -6,6 +6,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import H5PPlayer from '@/components/H5PPlayer';
 import { resolveH5P } from '@/lib/h5p-resolver';
+import { getReviewedH5P } from '@/lib/reviewed-h5p';
 import { resolveLegacyRedirect } from '@/lib/redirect-resolver';
 
 interface PageProps {
@@ -37,7 +38,8 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
     };
   }
 
-  const canonical = `/${lastSlug}`;
+  const reviewed = getReviewedH5P(`/h5p-content/${resolved.slug}`);
+  const canonical = reviewed?.url ?? `/${lastSlug}`;
   const title = `${resolved.title || 'Interaktive Übung'} – Erklärung und mehr`;
   const description = `Interaktive H5P-Lernübung: ${resolved.title || 'Übung auf Erklärung und mehr'}.`;
 

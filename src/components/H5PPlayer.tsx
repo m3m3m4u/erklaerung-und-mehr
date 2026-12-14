@@ -3,7 +3,14 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { getReviewedH5P } from '@/lib/reviewed-h5p';
+import { allowsMedia } from '@/lib/consent';
+import { useConsent } from '@/lib/consent-client';
 import TeacherExerciseAssigner from './TeacherExerciseAssigner';
+
+function findYouTubeId(content: string) {
+  const url = content.replace(/\\\//g, '/').replaceAll('&amp;', '&');
+  return url.match(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:embed\/|v\/|watch\?(?:[^\s"'<>]*?[&;])?v=|shorts\/|live\/))([A-Za-z0-9_-]{11})(?![A-Za-z0-9_-])/)?.[1] ?? null;
+}
 
 export interface XAPIStatement {
   actor?: { name?: string; mbox?: string };
@@ -53,6 +60,7 @@ export default function H5PPlayer({
   onXAPIStatement,
 }: H5PPlayerProps) {
   const reviewedExercise = getReviewedH5P(reviewSlug ? `/h5p-content/${reviewSlug}` : h5pJsonPath);
+  const mediaAllowed = allowsMedia(useConsent());
   const containerRef = useRef<HTMLDivElement>(null);
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const isHtmlExercise = h5pJsonPath.endsWith('.html') || h5pJsonPath.startsWith('/html/') || h5pJsonPath.includes('.html');
@@ -132,24 +140,18 @@ export default function H5PPlayer({
     };
   }, [detectedYoutubeId, reloadKey]);
 
-  // Pre-load official YouTube Iframe API on window so it is available to any H5P video instance immediately
-  useEffect(() => {
-    if (typeof window !== 'undefined') {
-      // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      const win = window as any;
-      if (!win.YT && !document.querySelector('script[src*="youtube.com/iframe_api"]')) {
-        const tag = document.createElement('script');
-        tag.src = 'https://www.youtube.com/iframe_api';
-        document.head.appendChild(tag);
-      }
-    }
-  }, []);
-
   const handleIframeLoad = (e: React.SyntheticEvent<HTMLIFrameElement>) => {
     const iframe = e.currentTarget;
     try {
       const doc = iframe.contentDocument || iframe.contentWindow?.document;
       if (doc) {
+        const frame = iframe.contentWindow as (Window & {
+          H5PIntegration?: { contents?: Record<string, { jsonContent?: string }> };
+        }) | null;
+        const content = Object.values(frame?.H5PIntegration?.contents ?? {});
+        const videoId = content.map(entry => findYouTubeId(entry.jsonContent ?? '')).find(Boolean);
+        const videoFrame = doc.querySelector<HTMLIFrameElement>('iframe[src*="youtube"]');
+        setDetectedYoutubeId(videoId ?? findYouTubeId(videoFrame?.src ?? ''));
         // Inject clean styles into iframe to remove margins and scrollbars
         const styleId = 'eum-iframe-cleanup-style';
         if (!doc.getElementById(styleId)) {
@@ -298,15 +300,8 @@ export default function H5PPlayer({
         try {
           const contentRes = await fetch(`${h5pJsonPath}/content/content.json`);
           if (contentRes.ok) {
-            const rawContent = await contentRes.text();
-            const contentText = rawContent.replace(/\\\//g, '/');
-            const ytMatch = contentText.match(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:embed\/|v\/|watch\?(?:[^\s"'<>]*&)?v=|shorts\/))([A-Za-z0-9_-]{11})/i)
-              || contentText.match(/(?:v=|\/)([A-Za-z0-9_-]{11})(?:[&?"']|$)/);
-            if (ytMatch && ytMatch[1] && isMounted) {
-              setDetectedYoutubeId(ytMatch[1]);
-            } else if (isMounted) {
-              setDetectedYoutubeId(null);
-            }
+            const contentText = await contentRes.text();
+            if (isMounted) setDetectedYoutubeId(findYouTubeId(contentText));
           }
         } catch {
           if (isMounted) setDetectedYoutubeId(null);
@@ -680,6 +675,14 @@ export default function H5PPlayer({
           )}
         </div>
       </div>
+      {detectedYoutubeId && !mediaAllowed && (
+        <div className="h5p-media-notice">
+          <span>YouTube-Videos sind deaktiviert. Aufgaben ohne Video bleiben verfügbar.</span>
+          <button type="button" className="admin-action-btn" onClick={() => window.dispatchEvent(new Event('reopen_cookie_banner'))}>
+            Medien-Einstellungen
+          </button>
+        </div>
+      )}
       {loading && <div className="h5p-status">Lade H5P-Modul...</div>}
       {error && (
         <div
@@ -754,7 +757,7 @@ export default function H5PPlayer({
       )}
 
       {/* Backup YouTube direct link underneath the exercise - shown ONLY when the slide with the video is open */}
-      {detectedYoutubeId && isVideoSlideActive && (
+      {mediaAllowed && detectedYoutubeId && isVideoSlideActive && (
         <div
           style={{
             marginTop: 14,

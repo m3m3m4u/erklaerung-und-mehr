@@ -804,6 +804,83 @@ a:hover {
 }
 
 /* Fach- und Themen-Buttons (WordPress Button-Stil) */
+.exercise-search-controls {
+  display: flex;
+  flex: 1 1 320px;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 440px;
+  min-width: 0;
+}
+
+.exercise-search-controls > div:focus-within {
+  outline: 2px solid var(--green-dark);
+  outline-offset: 3px;
+}
+
+.exercise-search-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  font-size: .9rem;
+}
+
+.exercise-search-filter select {
+  max-width: 100%;
+  padding: 5px 8px;
+  border: 1px solid var(--green-border);
+  border-radius: 6px;
+  background: white;
+  color: var(--text-color);
+  font: inherit;
+}
+
+.exercise-search-results {
+  margin-bottom: 20px;
+}
+
+.exercise-search-results h3 {
+  margin: 0;
+}
+
+.exercise-search-status {
+  margin: 4px 0 10px;
+  color: var(--text-muted);
+  font-size: .9rem;
+}
+
+.exercise-search-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr));
+  gap: 8px;
+  margin: 0 0 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.exercise-search-list a {
+  display: grid;
+  gap: 4px;
+  height: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--green-border);
+  border-radius: 8px;
+  color: var(--green-dark);
+  text-decoration: none;
+}
+
+.exercise-search-list a:hover,
+.exercise-search-list a:focus-visible {
+  background: var(--green-light);
+  text-decoration: underline;
+}
+
+.exercise-search-list a span {
+  font-size: .85rem;
+  color: var(--text-muted);
+}
+
 .buttons-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
@@ -3729,6 +3806,19 @@ a:hover {
 
 
 /* Follow-up links below reviewed H5P exercises */
+.h5p-media-notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin: 12px 0;
+  padding: 10px 12px;
+  background: var(--green-light);
+  border: 1px solid var(--green-border);
+  border-radius: 8px;
+}
+
 .h5p-follow-up {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));

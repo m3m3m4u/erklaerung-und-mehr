@@ -4,6 +4,7 @@ import React, { useState, useMemo } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import type { CategorySection } from '@/lib/subject-categories';
+import ExerciseSearchResults from './ExerciseSearchResults';
 
 interface SubjectGridWithSearchProps {
   categories: CategorySection[];
@@ -11,6 +12,7 @@ interface SubjectGridWithSearchProps {
 
 export default function SubjectGridWithSearch({ categories }: SubjectGridWithSearchProps) {
   const [searchQuery, setSearchQuery] = useState('');
+  const [subjectFilter, setSubjectFilter] = useState('');
 
   const normalizedQuery = searchQuery.trim().toLowerCase();
 
@@ -40,6 +42,8 @@ export default function SubjectGridWithSearch({ categories }: SubjectGridWithSea
   }, [allItems, normalizedQuery]);
 
   const totalSubjectsCount = allItems.length;
+  const showExercises = normalizedQuery.length >= 2 || /^\d$/.test(normalizedQuery) || !!subjectFilter;
+  const subjectOptions = allItems.slice().sort((a, b) => a.item.title.localeCompare(b.item.title, 'de'));
 
   return (
     <section className="section-block" style={{ marginTop: 24 }}>
@@ -47,12 +51,12 @@ export default function SubjectGridWithSearch({ categories }: SubjectGridWithSea
         <div>
           <h2 className="section-main-heading" style={{ margin: 0 }}>Themen und Lernfächer</h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', margin: '4px 0 0 0' }}>
-            27 Schulfächer mit über 7.700 interaktiven Übungen und Erklärungen
+            {totalSubjectsCount} Schulfächer mit über 8.000 interaktiven Übungen und Erklärungen
           </p>
         </div>
 
         {/* Live Search Input */}
-        <div style={{ position: 'relative', minWidth: '280px', maxWidth: '420px', flex: '1 1 300px' }}>
+        <div className="exercise-search-controls">
           <div
             style={{
               display: 'flex',
@@ -79,11 +83,11 @@ export default function SubjectGridWithSearch({ categories }: SubjectGridWithSea
               <line x1="21" y1="21" x2="16.65" y2="16.65" />
             </svg>
             <input
-              type="text"
+              type="search"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Fach oder Thema suchen (z. B. Sport, Bruchrechnen, KI...)"
-              aria-label="Schulfächer durchsuchen"
+              placeholder="Fach, Thema oder Übung suchen"
+              aria-label="Fächer und Übungen durchsuchen"
               style={{
                 border: 'none',
                 outline: 'none',
@@ -112,12 +116,25 @@ export default function SubjectGridWithSearch({ categories }: SubjectGridWithSea
               </button>
             )}
           </div>
+          <label className="exercise-search-filter">
+            Fach
+            <select value={subjectFilter} onChange={(e) => setSubjectFilter(e.target.value)}>
+              <option value="">Alle Fächer</option>
+              {subjectOptions.map(({ item }) => (
+                <option key={item.link} value={item.link.replace(/^\//, '')}>{item.title}</option>
+              ))}
+            </select>
+          </label>
         </div>
       </div>
 
+      {showExercises && (
+        <ExerciseSearchResults key={normalizedQuery + ':' + subjectFilter} query={normalizedQuery} subject={subjectFilter} />
+      )}
+
       {/* FILTERED VIEW */}
       {filteredItems !== null ? (
-        <div style={{ marginTop: '16px' }}>
+        (filteredItems.length > 0 || !showExercises) && <div style={{ marginTop: '16px' }}>
           <div style={{ marginBottom: '14px', fontSize: '0.92rem', color: 'var(--text-muted)' }}>
             {filteredItems.length === 1
               ? '1 passendes Fach gefunden:'
@@ -166,12 +183,12 @@ export default function SubjectGridWithSearch({ categories }: SubjectGridWithSea
                 className="button-link"
                 style={{ cursor: 'pointer', border: 'none' }}
               >
-                Alle 27 Schulfächer anzeigen
+                Alle Schulfächer anzeigen
               </button>
             </div>
           )}
         </div>
-      ) : (
+      ) : !subjectFilter && (
         /* STANDARD CATEGORY GROUP VIEW */
         categories.map((cat, idx) => (
           <div key={idx} className="category-group">

@@ -8137,16 +8137,31 @@ export function isReviewedH5PId(id: number) {
   return titles.has(id);
 }
 
+export function getReviewedExercisePath(id: number) {
+  return `/h5p-${String(id).padStart(4, '0')}`;
+}
+
+export function getReviewedExerciseCatalog() {
+  return exercises.map(([id, , subjectSlug, title]) => ({
+    id,
+    title,
+    subject: subjects[subjectSlug],
+    subjectSlug,
+    url: getReviewedExercisePath(id),
+  }));
+}
+
 export function getReviewedH5P(contentPath: string) {
   const exercise = exercisesByPath.get(contentPath);
   if (!exercise) return null;
 
-  const [, , subject, title, nextId] = exercise;
+  const [id, , subject, title, nextId] = exercise;
   const nextTitle = titles.get(nextId);
   if (!nextTitle) return null;
   return {
     title,
+    url: getReviewedExercisePath(id),
     subject: { title: subjects[subject], href: `/${subject}` },
-    next: { title: nextTitle, href: `/h5p-${String(nextId).padStart(4, '0')}` },
+    next: { title: nextTitle, href: getReviewedExercisePath(nextId) },
   };
 }

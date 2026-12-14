@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { allSubjectDatasets } from '@/lib/exercise-catalog';
 import { getAllBuchTipps } from '@/lib/buchtipps/data';
+import { getReviewedExerciseCatalog } from '@/lib/reviewed-h5p';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://erklaerung-und-mehr.org';
@@ -82,6 +83,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.75,
       });
     }
+  }
+
+  // Keep one numbered exercise per subject and title, preferring the base
+  // title over numbered repetitions. Other formats with their own titles remain.
+  const exercises = new Map<string, { url: string; variant: boolean }>();
+  for (const exercise of getReviewedExerciseCatalog()) {
+    const title = exercise.title.toLocaleLowerCase('de').normalize('NFC').trim();
+    const baseTitle = title.replace(/(?:[\s–-]+[2-9]|[\s–-]+\([2-9]\))$/, '');
+    const key = exercise.subjectSlug + ':' + baseTitle;
+    const previous = exercises.get(key);
+    const variant = title !== baseTitle;
+    if (!previous || (previous.variant && !variant)) {
+      exercises.set(key, { url: exercise.url, variant });
+    }
+  }
+  for (const exercise of exercises.values()) {
+    routes.push({ url: baseUrl + exercise.url });
   }
 
   return routes;

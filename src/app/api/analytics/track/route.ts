@@ -1,6 +1,12 @@
+import type { NextRequest } from 'next/server';
 import { recordPageView, updatePageDuration } from '@/lib/analytics';
+import { allowsAnalytics, CONSENT_COOKIE } from '@/lib/consent';
 
-export async function POST(request: Request) {
+export async function POST(request: NextRequest) {
+  if (!allowsAnalytics(request.cookies.get(CONSENT_COOKIE)?.value)) {
+    return new Response(null, { status: 204 });
+  }
+
   try {
     let body: any = null;
 

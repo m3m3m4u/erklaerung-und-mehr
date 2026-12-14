@@ -1,61 +1,48 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
+import { allowsAnalytics, allowsMedia, type ConsentChoice } from '@/lib/consent';
+import { readConsent, saveConsent, useConsent } from '@/lib/consent-client';
 
 export default function CookieBanner() {
-  const [isOpen, setIsOpen] = useState(false);
   const [showSettings, setShowSettings] = useState(false);
-  const [marketingConsent, setMarketingConsent] = useState(true);
+  const [media, setMedia] = useState(false);
+  const [analytics, setAnalytics] = useState(false);
+  const [dismissed, setDismissed] = useState(false);
+  const consent = useConsent();
+  const documentAllowsMedia = useRef<boolean | undefined>(undefined);
 
   useEffect(() => {
-    // Check if user has already given consent
-    const consent = localStorage.getItem('eum_cookie_consent');
-    if (!consent) {
-      setIsOpen(true);
+    if (consent === undefined) return;
+    const allowed = allowsMedia(consent);
+    if (documentAllowsMedia.current !== undefined && documentAllowsMedia.current !== allowed) {
+      // Reapply the server's media policy and tear down any existing third-party frames.
+      window.location.reload();
+      return;
     }
-  }, []);
+    documentAllowsMedia.current = allowed;
+  }, [consent]);
 
-  const handleAcceptAll = () => {
-    localStorage.setItem(
-      'eum_cookie_consent',
-      JSON.stringify({ essential: true, media: true, date: new Date().toISOString() })
-    );
-    setIsOpen(false);
-  };
-
-  const handleAcceptEssential = () => {
-    localStorage.setItem(
-      'eum_cookie_consent',
-      JSON.stringify({ essential: true, media: false, date: new Date().toISOString() })
-    );
-    setIsOpen(false);
-  };
-
-  const handleSaveCustom = () => {
-    localStorage.setItem(
-      'eum_cookie_consent',
-      JSON.stringify({
-        essential: true,
-        media: marketingConsent,
-        date: new Date().toISOString(),
-      })
-    );
-    setIsOpen(false);
+  function applyChoice(choice: ConsentChoice) {
+    saveConsent(choice);
     setShowSettings(false);
-  };
+    setDismissed(true);
+  }
 
   // Re-open listener for footer link
   useEffect(() => {
     const handleReopen = () => {
-      setIsOpen(true);
+      const current = readConsent();
+      setMedia(allowsMedia(current));
+      setAnalytics(allowsAnalytics(current));
       setShowSettings(true);
     };
     window.addEventListener('reopen_cookie_banner', handleReopen);
     return () => window.removeEventListener('reopen_cookie_banner', handleReopen);
   }, []);
 
-  if (!isOpen) return null;
+  if (!showSettings && (consent !== null || dismissed)) return null;
 
   return (
     <div className="cookie-overlay" role="dialog" aria-modal="true" aria-labelledby="cookie-heading">
@@ -65,8 +52,8 @@ export default function CookieBanner() {
         </h3>
         <p className="cookie-desc">
           Wir nutzen Cookies und Web-Technologien, um grundlegende Funktionen unserer Lernplattform
-          bereitzustellen (z. B. H5P-Lerninhalte, Spielstände und Formulare) sowie externe Medien (wie YouTube-Lernvideos)
-          einzubinden. Sie können selbst entscheiden, welche Kategorien Sie zulassen möchten.
+          bereitzustellen (z. B. H5P-Übungen, Spielstände und Formulare). YouTube-Videos und unsere Nutzungsstatistik
+          sind optional. Sie entscheiden, was Sie zulassen.
         </p>
 
         {showSettings && (
@@ -85,13 +72,22 @@ export default function CookieBanner() {
               <label className="cookie-checkbox-label">
                 <input
                   type="checkbox"
-                  checked={marketingConsent}
-                  onChange={(e) => setMarketingConsent(e.target.checked)}
+                  checked={media}
+                  onChange={(e) => setMedia(e.target.checked)}
                 />
                 <span className="cookie-option-title">Externe Medien & Lernvideos (YouTube)</span>
               </label>
               <p className="cookie-option-info">
                 Ermöglicht das direkte Abspielen von eingebetteten YouTube-Erklärvideos innerhalb der H5P-Module.
+              </p>
+            </div>
+            <div className="cookie-option-item">
+              <label className="cookie-checkbox-label">
+                <input type="checkbox" checked={analytics} onChange={(e) => setAnalytics(e.target.checked)} />
+                <span className="cookie-option-title">Nutzungsstatistik</span>
+              </label>
+              <p className="cookie-option-info">
+                Hilft uns zu verstehen, welche Seiten besucht und wie lange sie genutzt werden.
               </p>
             </div>
           </div>
@@ -110,10 +106,10 @@ export default function CookieBanner() {
                 <button onClick={() => setShowSettings(true)} className="cookie-btn-secondary">
                   Einstellungen
                 </button>
-                <button onClick={handleAcceptEssential} className="cookie-btn-secondary">
+                <button onClick={() => applyChoice('essential')} className="cookie-btn-secondary">
                   Nur notwendige
                 </button>
-                <button onClick={handleAcceptAll} className="cookie-btn-primary">
+                <button onClick={() => applyChoice('all')} className="cookie-btn-primary">
                   Alle akzeptieren
                 </button>
               </>
@@ -122,7 +118,10 @@ export default function CookieBanner() {
                 <button onClick={() => setShowSettings(false)} className="cookie-btn-secondary">
                   Zurück
                 </button>
-                <button onClick={handleSaveCustom} className="cookie-btn-primary">
+                <button
+                  onClick={() => applyChoice(media ? (analytics ? 'all' : 'media') : (analytics ? 'analytics' : 'essential'))}
+                  className="cookie-btn-primary"
+                >
                   Auswahl speichern
                 </button>
               </>

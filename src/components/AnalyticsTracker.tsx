@@ -2,6 +2,8 @@
 
 import { useEffect, useRef } from 'react';
 import { usePathname, useSearchParams } from 'next/navigation';
+import { allowsAnalytics } from '@/lib/consent';
+import { readConsent, useConsent } from '@/lib/consent-client';
 
 function getSessionId(): string {
   if (typeof window === 'undefined') return '';
@@ -26,7 +28,7 @@ function getDeviceType(): 'desktop' | 'mobile' | 'tablet' {
 }
 
 function sendTrackEvent(data: Record<string, any>) {
-  if (typeof window === 'undefined') return;
+  if (!allowsAnalytics(readConsent())) return;
   const payload = JSON.stringify(data);
 
   // Try sendBeacon for reliability (especially on page unload)
@@ -50,6 +52,7 @@ function sendTrackEvent(data: Record<string, any>) {
 export default function AnalyticsTracker() {
   const pathname = usePathname();
   const searchParams = useSearchParams();
+  const enabled = allowsAnalytics(useConsent());
 
   const currentViewIdRef = useRef<string>('');
   const startTimeRef = useRef<number>(0);
@@ -63,7 +66,11 @@ export default function AnalyticsTracker() {
   }, []);
 
   useEffect(() => {
-    if (!pathname) return;
+    if (!pathname || !enabled) {
+      currentViewIdRef.current = '';
+      startTimeRef.current = 0;
+      return;
+    }
 
     // Flush duration for previous page if active
     if (currentViewIdRef.current && startTimeRef.current > 0) {
@@ -143,7 +150,7 @@ export default function AnalyticsTracker() {
       document.removeEventListener('visibilitychange', handleVisibilityChange);
       window.removeEventListener('beforeunload', handleUnload);
     };
-  }, [pathname, searchParams]);
+  }, [pathname, searchParams, enabled]);
 
   return null;
 }
