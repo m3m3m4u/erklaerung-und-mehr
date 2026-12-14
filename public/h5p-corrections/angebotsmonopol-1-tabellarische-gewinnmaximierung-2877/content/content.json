@@ -1,0 +1,500 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.758958446750686,
+            "width": 55.55555555555556,
+            "height": 25.82150027220165,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:2.25em;\">Angebotsmonopol:</span></strong></p>\n\n<p><span style=\"font-size:1.625em;\"><strong>Tabellarische Gewinnmaximierung</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "3a145eed-4aae-45ac-87cd-943a3928b5c5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 13.071895424836601,
+            "y": 20.121457881905364,
+            "width": 71.89542483660131,
+            "height": 79.87859591288687,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "decorative": false,
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/image-wFA9tko8.gif",
+                  "mime": "image/gif",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 1920,
+                  "height": 1080
+                }
+              },
+              "subContentId": "c9c34869-d76c-4037-bb06-588d68726d94",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 7,
+            "y": 8,
+            "width": 86,
+            "height": 78,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Ein Anbieter, viele mögliche Nachfrager</strong><br>Ein Angebotsmonopol hat in einem abgegrenzten Markt nur einen Anbieter. Er kann Preis und Absatzmenge nicht unabhängig voneinander wählen: Die Nachfrage bestimmt, welche Menge sich zu einem bestimmten Preis verkaufen lässt.</p>\n<p><strong>Zum Nachlesen</strong><br><a href=\"https://openstax.org/books/principles-microeconomics-3e/pages/9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStax: How a Profit-Maximizing Monopoly Chooses Output and Price</a></p>"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "866a6e1a-3b91-4297-85c4-afa3d3585b5b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://www.youtube.com/watch?v=DbgCDPFyog4&amp;list=PL6lczr4-lROEW0l9W9XdmFEjMZ8-QvXfZ",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              },
+              "subContentId": "d21cf185-4316-464e-8d4d-7c095420873f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 4.357298474945534,
+            "y": 17.2143335148011,
+            "width": 91.50326797385621,
+            "height": 81.76808419530522,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "shouldSelect": "Hätte gewählt werden müssen",
+                  "shouldNotSelect": "Hätte nicht gewählt werden sollen",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Wie ist das Verhältnis von Anbietern zu Nachfragern beim Angebotsmonopol?",
+                    "answers": [
+                      "Einer : Viele",
+                      "Einer : Einer",
+                      "Viele : Einer",
+                      "Wenige : Wenige"
+                    ],
+                    "subContentId": "bcb45519-edf6-4a1e-bcf9-1ba234b8f134"
+                  },
+                  {
+                    "question": "Welches Merkmal beschreibt die Marktstruktur eines Angebotsmonopols?",
+                    "answers": [
+                      "Ein einziger Anbieter bedient den betrachteten Markt.",
+                      "Sehr viele Anbieter verkaufen dasselbe Gut.",
+                      "Ein einziger Käufer steht vielen Anbietern gegenüber.",
+                      "Jeder Anbieter übernimmt einen vorgegebenen Marktpreis."
+                    ],
+                    "subContentId": "cec944d7-5a78-47e4-8b2a-d67cd1a45607"
+                  },
+                  {
+                    "question": "Wie bezeichnet man die Gesamtnachfragefunktion aus Sicht eines Angebotsmonopolisten noch?",
+                    "answers": [
+                      "Preis-Absatz-Funktion",
+                      "Gewinn-Funktion",
+                      "Preis-Gewinn-Funktion",
+                      "Erlösfunktion"
+                    ],
+                    "subContentId": "a9ae5391-34d9-4d5a-8341-dc1973dbf699"
+                  },
+                  {
+                    "question": "Wie bezeichnet man den Angebotsmonopolisten noch?",
+                    "answers": [
+                      "Mengen- oder Preisfixierer",
+                      "Gewinn- oder Erlösfixierer",
+                      "Absatz- oder Umsatzfixierer",
+                      "Umsatzerlösfixierer"
+                    ],
+                    "subContentId": "b22d750e-8914-45ff-a1dd-3591620424f7"
+                  },
+                  {
+                    "question": "Wahr oder falsch? Die Gesamterlöse nehmen bei einer Preisreduzierung immer ab.",
+                    "answers": [
+                      "falsch",
+                      "wahr"
+                    ],
+                    "subContentId": "c5a33386-6cc4-44b8-8cdf-8caf7fe0798a"
+                  },
+                  {
+                    "question": "Wahr oder falsch? Bei einer Angebotsmenge von Null betragen die Gesamtkosten immer auch Null Euro.",
+                    "answers": [
+                      "falsch",
+                      "wahr"
+                    ],
+                    "subContentId": "0a6c872d-0e30-47c9-bde1-0cdd862edfec"
+                  },
+                  {
+                    "question": "Wahr oder falsch? Der erlösmaximierende Preis ist auch der Preis, zu dem der Gewinn maximal ist.",
+                    "answers": [
+                      "falsch",
+                      "wahr"
+                    ],
+                    "subContentId": "20c3379f-8f11-4b48-b4d2-8a3a7959d913"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "0d059de0-7b10-48a7-89dc-44910c6cf515"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 4.303583378700275,
+            "width": 26.143790849673202,
+            "height": 8.60716675740055,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.25em;\"><strong>Fragen zum Video</strong></span></p>\n"
+              },
+              "subContentId": "d8ca6816-d22a-4af1-b2e0-cd5c930a6d9b",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 4.357298474945534,
+            "y": 15.062541825450962,
+            "width": 90.41394335511983,
+            "height": 79.49084305046597,
+            "action": {
+              "library": "H5P.Summary 1.10",
+              "params": {
+                "intro": "<p>Wählen Sie die korrekte Aussage und erstellen Sie Ihre Zusammenfassung.</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "solvedLabel": "Fortschritt:",
+                "scoreLabel": "Falsche Antworten:",
+                "resultLabel": "Dein Ergebnis",
+                "labelCorrect": "Richtig.",
+                "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+                "alternativeIncorrectLabel": "Falsch",
+                "labelCorrectAnswers": "Richtige Antwort(en).",
+                "tipButtonLabel": "Tipp anzeigen",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "progressText": "Fortschritt :num von :total",
+                "summaries": [
+                  {
+                    "summary": [
+                      "Der Angebotsmonopolist ist definitionsgemäß der alleinige Anbieter eines Gutes.",
+                      "Der Angebotsmonopolist ist definitionsgemäß einer von wenigen Anbietern für ein Gut.",
+                      "Beim Angebotsmonopol gibt es definitionsgemäß nur einen Nachfrager für das betrachtete Gut."
+                    ],
+                    "subContentId": "d9d66702-410d-4d3d-a72e-d909daffcf6a",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Weil er der Gesamtnachfragekurve alleine gegenübersteht wird diese auch als Preis-Absatz-Funktion bezeichnet.",
+                      "Weil er den Verkaufspreis und die Verkaufsmenge gemeinsam festlegen kann spricht man auch von der Preis-Absatz-Funktion.",
+                      "Weil er zu jedem Preis eine beliebige Menge absetzen kann spricht man auch von der Preis-Absatz-Funktion."
+                    ],
+                    "subContentId": "791cb476-a5ee-46a1-a390-5c415235f903",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Der Angebotsmonopolist kann entweder den Preis oder die Absatzmenge festlegen.",
+                      "Der Angebotsmonopolist kann Preis und Absatzmenge festlegen.",
+                      "Der Angebotsmonopolist kann weder Preis noch Absatzmenge festlegen."
+                    ],
+                    "subContentId": "263dcb33-79ec-40ab-91e3-66e9c9773d49",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Der Preis welcher den Gewinn maximiert liegt über dem Preis welcher die Erlöse maximiert.",
+                      "Der Preis welcher den Gewinn maximiert liegt unter dem Preis welcher die Erlöse maximiert.",
+                      "Der Preis welcher den Gewinn maximiert liegt bei den Stückkosten an der Kapazitätsgrenze."
+                    ],
+                    "subContentId": "93c60927-9faa-4ebb-895c-9d5e323d8e91",
+                    "tip": ""
+                  }
+                ]
+              },
+              "subContentId": "6b87a3d9-1881-41f2-81f8-fd16c14b1932",
+              "metadata": {
+                "contentType": "Summary",
+                "license": "U",
+                "title": "Zusammenfassung erstellen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 4.303583378700275,
+            "width": 38.12636165577342,
+            "height": 8.60716675740055,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.25em;\"><strong>Zusammenfassung erstellen</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d57260cf-d057-4878-8332-772344b256dd"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {
+      "fillGlobalBackground": "#b8eceb"
+    },
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

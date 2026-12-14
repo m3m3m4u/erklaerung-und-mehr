@@ -1,0 +1,473 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.758958446750686,
+            "width": 61.00217864923747,
+            "height": 23.669708582851513,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>Annuitätendarlehen:</strong></span></p>\n\n<p><strong><span style=\"font-size:1.625em;\">Zinsen, Tilgung, Geldmittelabfluss</span></strong></p>\n<p>Die Rechenaufgaben verwenden einen gleichbleibenden positiven Jahreszins und jährliche Zahlungen am Jahresende. Gebühren und Rundungseffekte bleiben unberücksichtigt.</p>"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "fac5d01e-371f-48c5-b099-80ea230a6921"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 11.764705882352942,
+            "y": 32.061696171317045,
+            "width": 61.00217864923747,
+            "height": 67.77476766029234,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "decorative": false,
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/image-GLR3kLGe.gif",
+                  "mime": "image/gif",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 1280,
+                  "height": 720
+                }
+              },
+              "subContentId": "594141c8-537c-495c-811e-7a54ebe39ae8",
+              "metadata": {
+                "contentType": "Bild",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99784820831066,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://www.youtube.com/watch?v=pYOAnX5CxWw&amp;t=2s",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "b5926d02-5c02-4224-ac2d-a6be4661bad8",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 4.357298474945534,
+            "y": 17.2143335148011,
+            "width": 91.50326797385621,
+            "height": 81.76808419530522,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "shouldSelect": "Hätte gewählt werden müssen",
+                  "shouldNotSelect": "Hätte nicht gewählt werden sollen",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Wie erfolgt die Tilgung beim Annuitätendarlehen?",
+                    "answers": [
+                      "In zunehmenden Beträgen über die Kreditlaufzeit.",
+                      "In gleichbleibenden Beträgen über die Kreditlaufzeit.",
+                      "In abnehmenden Beträgen über die Kreditlaufzeit.",
+                      "Kann man so nicht sicher sagen."
+                    ],
+                    "subContentId": "38d7c377-0936-48ce-aa7b-fa5eaa32cb79"
+                  },
+                  {
+                    "question": "Welche Aussage zu den Zinszahlungen trifft beim Annuitätendarlehen zu?",
+                    "answers": [
+                      "Die Zinszahlungen nehmen über die Kreditlaufzeit ab.",
+                      "Die Zinszahlungen bleiben über die Kreditlaufzeit konstant.",
+                      "Die Zinszahlungen steigen über die Kreditlaufzeit an.",
+                      "Die Zinszahlungen werden in einem Betrag am Laufzeitende bezahlt."
+                    ],
+                    "subContentId": "209cb3e2-e4d1-42b1-9df8-2c3c5552def1"
+                  },
+                  {
+                    "question": "Welche Aussage zur Restschuld trifft beim Annuitätendarlehen zu?",
+                    "answers": [
+                      "Die Restschuld nimmt von Jahr zu Jahr ab.",
+                      "Die Restschuld bleibt bis zum Laufzeitende konstant.",
+                      "Die Restschuld steigt von Jahr zu Jahr.",
+                      "Die Restschuld steigt zunächst, bevor sie abnimmt."
+                    ],
+                    "subContentId": "6c44f453-6b95-411f-aeb8-e16bb3348a23"
+                  },
+                  {
+                    "question": "Wie berechnet man die jährlichen Zinszahlungen?",
+                    "answers": [
+                      "Restschuld am Jahresanfang * Zinssatz",
+                      "Restschuld am Jahresende * Zinssatz",
+                      "Tilgungsleistung * Zinssatz",
+                      "Geldmittelabfluss * Zinssatz"
+                    ],
+                    "subContentId": "7fa4cade-1a77-4188-86ca-cd5d608c70a3"
+                  },
+                  {
+                    "question": "Wie berechnet man den jährlichen Tilgungsbetrag?",
+                    "answers": [
+                      "Annuität - Zinsen",
+                      "Darlehenssumme : Kreditlaufzeit",
+                      "Geldmittelabfluss + Zinsen",
+                      "Tilgung = Darlehensbetrag"
+                    ],
+                    "subContentId": "9667cd64-2e17-4a02-93e7-b9f4e43a8f07"
+                  },
+                  {
+                    "question": "„Der Geldmittelabfluss bleibt beim Annuitätendarlehen über die gesamte Laufzeit konstant.“",
+                    "answers": [
+                      "Stimmt",
+                      "Stimmt nicht"
+                    ],
+                    "subContentId": "aba25dce-7e77-466e-b9c1-791bb65641dd"
+                  },
+                  {
+                    "question": "„Die Tilgungsrate bleibt beim Annuitätendarlehen über die gesamte Laufzeit konstant.“",
+                    "answers": [
+                      "Stimmt nicht",
+                      "Stimmt"
+                    ],
+                    "subContentId": "da9b0323-3c40-4a27-95b5-3b1a4747319d"
+                  },
+                  {
+                    "question": "Die Summe aller Tilgungsleistungen während der Kreditlaufzeit …",
+                    "answers": [
+                      "… entspricht dem Darlehensbetrag.",
+                      "… übersteigt den Darlehensbetrag.",
+                      "… unterschreitet den Darlehensbetrag."
+                    ],
+                    "subContentId": "a3a42482-1564-4ee4-b688-e8d0024a15e2"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice-Fragen (Single Choice Set)",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "0b247a5a-0255-4105-ac0b-2f3d8c1fb5e3"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 4.303583378700275,
+            "width": 27.233115468409586,
+            "height": 8.60716675740055,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.25em;\"><strong>Fragen zum Video</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d6a7ee86-ae01-459a-8e10-cc1d23d414b9"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 4.303583378700275,
+            "width": 38.12636165577342,
+            "height": 8.60716675740055,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.25em;\">Zusammenfassung erstellen</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "977bbd74-a577-442a-86c9-a252122f51cd"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 17.2143335148011,
+            "width": 95.86056644880175,
+            "height": 79.61629250595509,
+            "action": {
+              "library": "H5P.Summary 1.10",
+              "params": {
+                "intro": "<p>Wählen Sie die korrekte Aussage und erstellen Sie Ihre Zusammenfassung.</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "solvedLabel": "Fortschritt:",
+                "scoreLabel": "Falsche Antworten:",
+                "resultLabel": "Dein Ergebnis",
+                "labelCorrect": "Richtig.",
+                "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+                "alternativeIncorrectLabel": "Falsch",
+                "labelCorrectAnswers": "Richtige Antwort(en).",
+                "tipButtonLabel": "Tipp anzeigen",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "progressText": "Fortschritt :num von :total",
+                "summaries": [
+                  {
+                    "summary": [
+                      "Beim Annuitätendarlehen nimmt der Tilgungsanteil über die Kreditlaufzeit zu.",
+                      "Beim Annuitätendarlehen erfolgt die Tilgung gleichmäßig über die Kreditlaufzeit.",
+                      "Beim Annuitätendarlehen erfolgt die Tilgung am Ende der Kreditlaufzeit."
+                    ],
+                    "subContentId": "5701e58a-753f-405e-9681-4aaf7066a7c3",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Die Restschuld zum Jahresanfang sinkt über die komplette Laufzeit.",
+                      "Die Restschuld zum Jahresanfang bleibt über die komplette Laufzeit konstant.",
+                      "Die Restschuld zum Jahresanfang steigt über die komplette Laufzeit konstant."
+                    ],
+                    "subContentId": "c8c78a4a-7be2-40f4-a897-6dee5a8c8f53",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Die jährlichen Zinszahlungen sinken über die Kreditlaufzeit.",
+                      "Die jährlichen Zinszahlungen bleiben über die Kreditlaufzeit konstant.",
+                      "Die jährlichen Zinszahlungen steigen über die Kreditlaufzeit."
+                    ],
+                    "subContentId": "3862b02b-520e-4b95-a232-32ce32c38826",
+                    "tip": ""
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Zusammenfassung (Summary)",
+                "license": "U",
+                "title": "Zusammenfassung erstellen"
+              },
+              "subContentId": "b0fccbf0-62c6-42df-a9fa-f0ac805c7f25"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {
+      "fillGlobalBackground": "#ffddea"
+    },
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

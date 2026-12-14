@@ -1,0 +1,757 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.758958446750688,
+            "width": 95.86056644880175,
+            "height": 25.82150027220165,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:2.25em;\">Angebotsmonopol:</span></strong></p>\n\n<p><span style=\"font-size:1.625em;\"><strong>Grafische Gewinnmaximierung (Stückbetrachtung)</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "373c191d-eeb3-45ea-88d5-6ee801053846"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 13.071895424836603,
+            "y": 23.669708582851513,
+            "width": 68.69553376906319,
+            "height": 76.3236208629115,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "decorative": false,
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/image-HgBWSpD3.gif",
+                  "mime": "image/gif",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 1920,
+                  "height": 1080
+                }
+              },
+              "subContentId": "14edb003-774c-4b1d-8d99-2896b9490678",
+              "metadata": {
+                "contentType": "Bild",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 7,
+            "y": 8,
+            "width": 86,
+            "height": 78,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Grenzkosten und variable Stückkosten</strong><br>Variable Stückkosten sind variable Gesamtkosten geteilt durch die Menge. Grenzkosten geben an, wie stark die Kosten bei einer kleinen zusätzlichen Menge ansteigen. Nur bei konstanten variablen Stückkosten fallen beide Größen zusammen. Der Schnittpunkt von Grenzerlös und Grenzkosten ist ein Kandidat für ein inneres Gewinnmaximum; Randpunkte müssen gegebenenfalls ebenfalls geprüft werden.</p>\n<p><strong>Zum Nachlesen</strong><br><a href=\"https://openstax.org/books/principles-microeconomics-3e/pages/9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStax: How a Profit-Maximizing Monopoly Chooses Output and Price</a></p>"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "81d1f475-17c5-4648-942f-da598db33480"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://www.youtube.com/watch?v=JKwAeKbwtKU&amp;t=2s",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Monopol Gewinnmaximum Stückbetrachtung"
+              },
+              "subContentId": "e0e0143d-c077-440d-ace9-9b9eaf0a9aa1"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091507,
+            "y": 17.2143335148011,
+            "width": 92.5925925925926,
+            "height": 81.76808419530522,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "shouldSelect": "Hätte gewählt werden müssen",
+                  "shouldNotSelect": "Hätte nicht gewählt werden sollen",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Wie lautet der Preis zu dem die Nachfragemenge „Null“ beträgt?",
+                    "answers": [
+                      "Prohibitivpreis",
+                      "Grenzpreis",
+                      "Grenzerlös",
+                      "Schlusspreis"
+                    ],
+                    "subContentId": "0350f6e3-6aee-4fa2-9d50-abc2f1a5cb18"
+                  },
+                  {
+                    "question": "Wie bezeichnet man die Nachfragemenge zu einem Preis von 0,00 Euro?",
+                    "answers": [
+                      "Sättigungsmenge",
+                      "Grenzmenge",
+                      "Gesamtnachfragemenge"
+                    ],
+                    "subContentId": "4413f1d2-a5e6-4bcb-9dc0-8eb785474b09"
+                  },
+                  {
+                    "question": "Welche Achsenabschnitte hat die Grenzerlösgerade bei einer linear fallenden Preis-Absatz-Funktion?",
+                    "answers": [
+                      "Prohibitivpreis und halbe Sättigungsmenge",
+                      "Prohibitivpreis und Ursprung",
+                      "Sättigungsmenge und halber Prohibitivpreis",
+                      "Sättigungsmenge und Ursprung"
+                    ],
+                    "subContentId": "3f2d1aa0-6d5e-468e-af2a-7b133e79afb1"
+                  },
+                  {
+                    "question": "Wann entsprechen die Grenzkosten den variablen Stückkosten?",
+                    "answers": [
+                      "Wenn die variablen Stückkosten konstant sind.",
+                      "Bei jeder Kostenfunktion unabhängig von ihrer Form.",
+                      "Nur wenn alle Kosten Fixkosten sind.",
+                      "Immer wenn der Erlös maximal ist."
+                    ],
+                    "subContentId": "d1ae609e-d32a-4bb9-bacf-fa9e333de330"
+                  },
+                  {
+                    "question": "Welche Bedingung erfüllt ein inneres Gewinnmaximum bei differenzierbaren Kosten und Erlösen?",
+                    "answers": [
+                      "Grenzerlös = Grenzkosten",
+                      "Grenzerlös = Grenzgewinn",
+                      "Grenzkosten = Grenzgewinn"
+                    ],
+                    "subContentId": "55d253ba-4518-4731-a3e9-95ce1f2748f4"
+                  },
+                  {
+                    "question": "Welche Information liefert der Cournot’sche Punkt?",
+                    "answers": [
+                      "Die gewinnmaximale Preis-Mengen-Kombination",
+                      "Die erlösmaximale Preis-Mengen-Kombination",
+                      "Nur den gewinnmaximalen Preis",
+                      "Nur die gewinnmaximale Menge"
+                    ],
+                    "subContentId": "ae829723-de3a-41c9-9522-7fb5a75123d7"
+                  },
+                  {
+                    "question": "Auf welcher Funktion liegt der Cournot’sche Punkt?",
+                    "answers": [
+                      "Auf der Preis-Absatz-Funktion",
+                      "Auf der Grenzerlösfunktion",
+                      "Auf der Grenzkostenfunktion"
+                    ],
+                    "subContentId": "66994788-1b58-432a-8243-0796e2c912db"
+                  }
+                ]
+              },
+              "subContentId": "4d4ff045-bc4c-4efd-bbbb-e59706bba775",
+              "metadata": {
+                "contentType": "Single Choice-Fragen (Single Choice Set)",
+                "license": "U",
+                "title": "Fragen zum Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 4.303583378700275,
+            "width": 41.394335511982575,
+            "height": 8.60716675740055,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.25em;\"><strong>Fragen zum Video</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "9c50adcf-3160-4647-9b06-c3a430cdb76d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 54.46623093681917,
+            "y": 0,
+            "width": 45.44640522875817,
+            "height": 99.99784820831066,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "taskDescription": "<p>Ziehen Sie die Worte an die richtige Stelle.</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Absenden",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "1 *Bedingung im Gewinnmaximum*\n2 *Grenzerlösfunktion*\n3 *Preis-Absatz-Funktion*\n4 *Grenzkostenfunktion*"
+              },
+              "metadata": {
+                "contentType": "Wörter einordnen (Drag the Words)",
+                "license": "U",
+                "title": "Zuordnungsaufgabe Teil 1"
+              },
+              "subContentId": "b072bba6-3d4e-435e-b9f4-6a468c9b5b03"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 17.2143335148011,
+            "width": 53.37502069613612,
+            "height": 66.78171579565725,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "decorative": false,
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/image-T7gmGAJx.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 2957,
+                  "height": 1873
+                }
+              },
+              "subContentId": "646d0c6a-7c47-45f1-9449-240959c87aa0",
+              "metadata": {
+                "contentType": "Bild",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 4.303583378700275,
+            "width": 33.769063180827885,
+            "height": 8.60716675740055,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.25em;\"><strong>Zuordnungsaufgabe Teil 1</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "74e47e12-a3d0-475b-b671-d51ef627ac4b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 54.46623093681917,
+            "y": 0,
+            "width": 45.44640522875817,
+            "height": 99.99784820831066,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "taskDescription": "<p>Ziehen Sie die Worte an die richtige Stelle.</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Absenden",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "1 *Gewinnmaximaler Preis*\n2 *Prohibitivpreis*\n3 *Gewinnmaximale Menge*\n4 *Cournot’scher Punkt*\n5 *Sättigungsmenge*"
+              },
+              "metadata": {
+                "contentType": "Wörter einordnen (Drag the Words)",
+                "license": "U",
+                "title": "Zuordnungsaufgabe Teil 2"
+              },
+              "subContentId": "213e0f36-8e64-4fdf-814f-4ebcf9fbd222"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 17.2143335148011,
+            "width": 53.37502069613612,
+            "height": 66.78171579565725,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "decorative": false,
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/image-eB96L5wk.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 2957,
+                  "height": 1873
+                }
+              },
+              "subContentId": "2830786a-27a5-46ed-8505-7e740d42860c",
+              "metadata": {
+                "contentType": "Bild",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 4.303583378700275,
+            "width": 33.769063180827885,
+            "height": 8.60716675740055,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.25em;\"><strong>Zuordnungsaufgabe Teil 2</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "7319f7a8-813d-43ec-814c-915cff014413"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 4.303583378700275,
+            "width": 38.12636165577342,
+            "height": 8.60716675740055,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.25em;\">Zusammenfassung erstellen</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "f9721ae0-1545-4cdb-ada5-d3f67508bf8f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 17.2143335148011,
+            "width": 95.86056644880175,
+            "height": 79.61629250595509,
+            "action": {
+              "library": "H5P.Summary 1.10",
+              "params": {
+                "intro": "<p>Wählen Sie die korrekte Aussage und erstellen Sie Ihre Zusammenfassung.</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "solvedLabel": "Fortschritt:",
+                "scoreLabel": "Falsche Antworten:",
+                "resultLabel": "Dein Ergebnis",
+                "labelCorrect": "Richtig.",
+                "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+                "alternativeIncorrectLabel": "Falsch",
+                "labelCorrectAnswers": "Richtige Antwort(en).",
+                "tipButtonLabel": "Tipp anzeigen",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "progressText": "Fortschritt :num von :total",
+                "summaries": [
+                  {
+                    "summary": [
+                      "Bei linear fallender Preis-Absatz-Funktion schneidet die Grenzerlösgerade die Mengenachse bei der halben Sättigungsmenge.",
+                      "Die Grenzerlöse schneiden die Preisachse bei der Hälfte des Prohibitivpreises.",
+                      "Die Grenzerlöse schneiden die Mengenachse bei der Sättigungsmenge."
+                    ],
+                    "subContentId": "5d175469-a9ce-447e-ae33-a77cff420a1b",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "In einem inneren, differenzierbaren Gewinnmaximum entsprechen die Grenzerlöse den Grenzkosten.",
+                      "Im Gewinnmaximum entsprechen die Erlöse den Kosten.",
+                      "Im Gewinnmaximum entsprechen die Gewinne den Kosten."
+                    ],
+                    "subContentId": "a993c342-9471-4b33-9271-6d4bbc120a17",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Der Cournot'sche Punkt liegt auf der Preis-Absatz-Funktion.",
+                      "Der Cournot'sche Punkt liegt im Schnittpunkt von Grenzerlösen und Grenzkosten.",
+                      "Der Cournot'sche Punkt liegt auf der Mengenachse."
+                    ],
+                    "subContentId": "93153176-c569-4eb2-afb9-c8d54f6cc95a",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Der Cournot'sche Punkt liefert die gewinnmaximale Preis-Mengen-Kombination.",
+                      "Der Cournot'sche Punkt liefert ausschließlich die gewinnmaximale Menge.",
+                      "Der Cournot'sche Punkt liefert ausschließlich den gewinnmaximalen Preis."
+                    ],
+                    "subContentId": "91cd42f5-225c-4dda-82df-5076627e65d9",
+                    "tip": ""
+                  }
+                ]
+              },
+              "subContentId": "7bc79dbf-91be-4f78-a0ac-04d0a13335e0",
+              "metadata": {
+                "contentType": "Zusammenfassung (Summary)",
+                "license": "U",
+                "title": "Zusammenfassung erstellen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 40,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {
+      "fillGlobalBackground": "#b8eceb"
+    },
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}
