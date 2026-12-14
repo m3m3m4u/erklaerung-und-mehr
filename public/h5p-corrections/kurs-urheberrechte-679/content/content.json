@@ -1,0 +1,575 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 3.264983470948312,
+            "y": 21.523057651662224,
+            "width": 91.66541364033567,
+            "height": 73.17839601565156,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "<p>Was sollte man vor dem Hochladen eines fremden Fotos prüfen?</p>\n",
+                    "answers": [
+                      "<p>Ob eine Erlaubnis oder Lizenz vorliegt oder eine gesetzliche Ausnahme greift.</p>\n",
+                      "<p>Nur ob das Foto im Internet auffindbar ist.</p>\n",
+                      "<p>Nur ob man das Foto zuschneidet.</p>\n"
+                    ],
+                    "subContentId": "9a14e72d-449b-4ef8-860d-be604212abd1"
+                  },
+                  {
+                    "question": "Die sinngemäße Wiedergabe einer Textstelle wird als ... Zitat bezeichnet.",
+                    "answers": [
+                      "indirektes",
+                      "direktes",
+                      "ungefähres"
+                    ],
+                    "subContentId": "f195f768-8a3d-4a5d-bdf3-f2be888e2559"
+                  },
+                  {
+                    "question": "Zitate benötigen eine ...",
+                    "answers": [
+                      "Quellenangabe",
+                      "Erlaubnis des Autors",
+                      "Markierung mit Farbe"
+                    ],
+                    "subContentId": "1d4307c5-d716-4510-b67c-b0f50ef541cf"
+                  },
+                  {
+                    "question": "<p>Welche zusätzliche Angabe ist bei einer veränderlichen Internetquelle häufig sinnvoll?</p>\n",
+                    "answers": [
+                      "<p>Das Abrufdatum.</p>\n",
+                      "<p>Das Geburtsdatum aller Leserinnen und Leser.</p>\n",
+                      "<p>Die Bildschirmauflösung.</p>\n"
+                    ],
+                    "subContentId": "4c80287c-d300-43da-b9ee-a4613ebb0397"
+                  },
+                  {
+                    "question": "<p>Welche Lizenzen erlauben eine Nutzung unter vorgegebenen Bedingungen?</p>\n",
+                    "answers": [
+                      "<p>Creative-Commons-Lizenzen</p>\n",
+                      "<p>Dateiformate</p>\n",
+                      "<p>Webbrowser</p>\n"
+                    ],
+                    "subContentId": "2e862a94-1e86-4946-94aa-02ab9edd379b"
+                  },
+                  {
+                    "question": "<p>Wie lange sind Werke in Österreich im Regelfall geschützt, gerechnet ab dem Tod der Urheberin oder des Urhebers?</p>\n",
+                    "answers": [
+                      "<p>70 Jahre</p>\n",
+                      "<p>7 Jahre</p>\n",
+                      "<p>17 Jahre</p>\n"
+                    ],
+                    "subContentId": "2acf33f1-c005-4f64-8e05-0701f8299cff"
+                  },
+                  {
+                    "question": "Werke ohne Urheberrecht werden als ... domain bezeichnet.",
+                    "answers": [
+                      "public",
+                      "political",
+                      "personal"
+                    ],
+                    "subContentId": "b018fce8-434d-469b-a0fd-4023d55c9ab3"
+                  },
+                  {
+                    "question": "<p>Was solltest du vor der Veröffentlichung eines Fotos mit erkennbaren Personen beachten?</p>\n",
+                    "answers": [
+                      "<p>Ob du das Bild veröffentlichen darfst und die Rechte der Personen gewahrt sind.</p>\n",
+                      "<p>Ob das Bild weniger als 5 MB groß ist.</p>\n",
+                      "<p>Ob das Bild im Querformat aufgenommen wurde.</p>\n"
+                    ],
+                    "subContentId": "e79e4c66-7362-4194-b905-1b8141821f8f"
+                  },
+                  {
+                    "question": "<p>Was bedeutet BY bei Creative Commons?</p>\n",
+                    "answers": [
+                      "<p>Namensnennung und angemessene Angaben zur Quelle und Lizenz.</p>\n",
+                      "<p>Ausschließlich nichtkommerzielle Nutzung.</p>\n",
+                      "<p>Keine Angabe zur Quelle.</p>\n"
+                    ],
+                    "subContentId": "57c1fd2b-09bb-4f48-9497-d08a305cd590"
+                  },
+                  {
+                    "question": "Was bedeutet das Kürzel nc (Creative Commons)?",
+                    "answers": [
+                      "Kommerzielle Nutzung ist nicht erlaubt.",
+                      "Der Name des Autors muss genannt werden.",
+                      "Das veränderte Werk muss unter den gleichen Bedingungen weitergegeben werden.",
+                      "Bearbeitung des Werkes ist nicht erlaubt."
+                    ],
+                    "subContentId": "f5d27bce-59aa-484e-a75f-cec2bba7e082"
+                  },
+                  {
+                    "question": "<p>Was bedeutet ND bei Creative Commons?</p>\n",
+                    "answers": [
+                      "<p>Eine bearbeitete Fassung darf unter dieser Lizenz nicht weitergegeben werden.</p>\n",
+                      "<p>Das unveränderte Werk darf nie geteilt werden.</p>\n",
+                      "<p>Veröffentlichung ohne Namensnennung ist erlaubt.</p>\n"
+                    ],
+                    "subContentId": "63236df9-4dd1-46b3-869b-00cfc5872072"
+                  },
+                  {
+                    "question": "Was bedeutet das Kürzel sa (Creative Commons)?",
+                    "answers": [
+                      "Das veränderte Werk muss unter den gleichen Bedingungen weitergegeben werden.",
+                      "Bearbeitung des Werkes ist nicht erlaubt.",
+                      "Kommerzielle Nutzung ist nicht erlaubt.",
+                      "Der Name des Autors muss genannt werden."
+                    ],
+                    "subContentId": "c7498cfe-9243-436b-8a18-7318bdb0bab2"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "ad6cdfab-87b6-4650-b9a3-9d0ed7636c71"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.571428571428571,
+            "y": 9.4228,
+            "width": 55.95238095238095,
+            "height": 9.411764705882353,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\"><strong>Allgemeine Fragen zum Video</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "8ab9c7ac-71e8-4b26-96ea-20545fed4699"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 3.571428571428571,
+            "y": 9.4228,
+            "width": 55.95238095238095,
+            "height": 9.411764705882353,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\"><strong>Creative Commons - kombiniert</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "b8f1fee2-3b91-437e-8351-4ae8a7c6ef03"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2536299628014618,
+            "y": 21.523057651662224,
+            "width": 67.55446306187335,
+            "height": 75.33070178081779,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "<p>Welche Bedingungen zeigen die Symbole bei Nummer 1?</p>\n",
+                    "answers": [
+                      "Namensnennung, keine Bearbeitung",
+                      "kein Copyright",
+                      "Namensnennung",
+                      "Namensnennung, keine kommerzielle Verwendung, Weitergabe unter gleichen Bedingungen"
+                    ],
+                    "subContentId": "a8d53b95-397b-488d-b6e5-e07587b51c94"
+                  },
+                  {
+                    "question": "<p>Welche Bedingungen zeigen die Symbole bei Nummer 2?</p>\n",
+                    "answers": [
+                      "Namensnennung, keine kommerzielle Verwendung, Weitergabe unter gleichen Bedingungen",
+                      "Namensnennung, keine Bearbeitung",
+                      "Namensnennung, Weitergabe unter gleichen Bedingungen",
+                      "Namensnennung, keine kommerzielle Verwendung"
+                    ],
+                    "subContentId": "9ffab654-79f8-4fac-8367-52d532223d8d"
+                  },
+                  {
+                    "question": "<p>Welche Bedingungen zeigen die Symbole bei Nummer 3?</p>\n",
+                    "answers": [
+                      "Namensnennung, keine kommerzielle Verwendung",
+                      "Namensnennung, keine kommerzielle Verwendung, Weitergabe unter gleichen Bedingungen",
+                      "kein Copyright",
+                      "Namensnennung, keine kommerzielle Verwendung, keine Bearbeitung"
+                    ],
+                    "subContentId": "929915b8-93b9-4029-8d2c-749674615a81"
+                  },
+                  {
+                    "question": "<p>Welche Bedingungen zeigen die Symbole bei Nummer 4?</p>\n",
+                    "answers": [
+                      "Namensnennung, keine kommerzielle Verwendung, keine Bearbeitung",
+                      "Namensnennung, keine kommerzielle Verwendung",
+                      "Namensnennung, keine Bearbeitung",
+                      "Namensnennung"
+                    ],
+                    "subContentId": "72c43d39-60e9-4f77-8f0d-4f1b5142f0fd"
+                  },
+                  {
+                    "question": "<p>Welche Bedingungen zeigen die Symbole bei Nummer 5?</p>\n",
+                    "answers": [
+                      "Namensnennung",
+                      "Namensnennung, keine kommerzielle Verwendung, keine Bearbeitung",
+                      "Namensnennung, keine kommerzielle Verwendung, Weitergabe unter gleichen Bedingungen",
+                      "Namensnennung, Weitergabe unter gleichen Bedingungen"
+                    ],
+                    "subContentId": "3c515cd3-2327-4792-84c8-1f8688ecc149"
+                  },
+                  {
+                    "question": "<p>Welche Bedingungen zeigen die Symbole bei Nummer 6?</p>\n",
+                    "answers": [
+                      "Namensnennung, Weitergabe unter gleichen Bedingungen",
+                      "Namensnennung",
+                      "Namensnennung, keine kommerzielle Verwendung",
+                      "kein Copyright"
+                    ],
+                    "subContentId": "1924d4a8-4517-4128-ae24-4b994be68df2"
+                  },
+                  {
+                    "question": "<p>Welche Bedingungen zeigen die Symbole bei Nummer 7?</p>\n",
+                    "answers": [
+                      "<p>CC0: Soweit rechtlich möglich, Verzicht auf Urheberrechte und verwandte Schutzrechte.</p>\n",
+                      "Namensnennung, Weitergabe unter gleichen Bedingungen",
+                      "Namensnennung, keine kommerzielle Verwendung, keine Bearbeitung",
+                      "Namensnennung, keine Bearbeitung"
+                    ],
+                    "subContentId": "34caf7b1-169b-4cb0-8ef8-fce91a1112cc"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "creative commons kombiniert"
+              },
+              "subContentId": "184239f8-6201-41c3-8f85-addd9f2b3cfd"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 74.09199174528045,
+            "y": 6.456917295498667,
+            "width": 22.881350391924844,
+            "height": 86.67141608805512,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-60cd1a6e5eeee.PNG",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 364,
+                  "height": 698
+                },
+                "decorative": false
+              },
+              "subContentId": "2aba0897-3eaa-4496-8086-cc9251df8840",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "creative commons kombiniert",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.571428571428571,
+            "y": 9.4228,
+            "width": 55.95238095238095,
+            "height": 9.411764705882353,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.75em;\"><strong>Creative Commons - Abkürzungen</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "f5e693fa-9d6b-47b0-a4fc-1734e7231fed"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 4.358352455604733,
+            "y": 21.523057651662224,
+            "width": 68.64405117577454,
+            "height": 73.17839601565156,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Abkürzungen in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "*BY* – Namensnennung\n*NC* – nur nichtkommerzielle Nutzung\n*ND* – keine Weitergabe bearbeiteter Fassungen unter dieser Lizenz\n*SA* – bearbeitete Fassungen unter denselben Bedingungen weitergeben\n*CC0* – soweit rechtlich möglich, Verzicht auf Urheberrechte und verwandte Schutzrechte",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "subContentId": "a0ba76a1-1ff2-48f1-8295-001f3f0c241f",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Abkürzungen zuordnen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

@@ -1,0 +1,2068 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 1.1097494553376905,
+            "y": 3.2863010752688173,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Winkel</strong></span></span></p>\n"
+              },
+              "subContentId": "04c2a76b-d645-4904-a291-c1f4e0433376",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Winkel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 34.48275862068965,
+            "y": 15.384615384615385,
+            "width": 56.50723025583982,
+            "height": 69.8901098901099,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgba(0, 51, 102, 0.15)",
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)",
+                  "borderRadius": "5"
+                },
+                "type": "rectangle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "subContentId": "5c067d7d-c921-4648-b8c5-9f16150e224f",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 42.48366013071895,
+            "y": 21.50537634408602,
+            "width": 40.04449388209121,
+            "height": 30.329670329670332,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span><strong>In dieser Lerneinheit erfährst du alles über die verschiedenen Winkel, die es gibt.<br>\n<br>\nWenn du bereit bist, klicke unterhalb in der Navigationsleiste auf den Pfeil rechts!</strong></span></p>\n"
+              },
+              "subContentId": "3ff79899-91ae-4bc9-9626-84c5aa9b7400",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Einführung",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 72.30255839822024,
+            "y": 76.92307692307692,
+            "width": 9.791251627934665,
+            "height": 6.813186813186814,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5cf7931a53abf.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 88,
+                  "height": 31
+                },
+                "alt": "CC-BY-SA",
+                "title": "CC-BY-SA",
+                "decorative": false
+              },
+              "subContentId": "2a505d3b-8df1-49ae-b645-66bbfbbc98ec",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "CC-BY-SA",
+                "authors": [
+                  {
+                    "name": "CreativeCommons.org",
+                    "role": "Originator"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "source": "https://creativecommons.org/share-your-work/licensing-types-examples/#by-sa",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 83.42602892102336,
+            "y": 77.80219780219781,
+            "width": 5.339265850945495,
+            "height": 6.153846153846154,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>SC</strong></p>\n"
+              },
+              "subContentId": "56bb65d4-a3bb-4c28-b447-b771d784c54a",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 4.139433551198257,
+            "y": 14.623655913978494,
+            "width": 21.586915325606835,
+            "height": 80.21505376344085,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "alt": "Schraube",
+                "title": "Schraube",
+                "file": {
+                  "path": "images/file-5e9d5330e36e0.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 202,
+                  "height": 380
+                },
+                "decorative": false
+              },
+              "subContentId": "e020e6a9-be7f-4db6-9837-7ed8ac1c21e3",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Schraube",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Einleitung"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 2.224607843137255,
+            "y": 15.342752688172043,
+            "width": 93.46405228758171,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h3><span style=\"color:#ffffff;\"><strong><span style=\"background-color:#003366;\">&nbsp;Der Anschlagwinkel:&nbsp; </span></strong></span></h3>\n"
+              },
+              "subContentId": "3ff79899-91ae-4bc9-9626-84c5aa9b7400",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Anschlagwinkel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 30.10752688172043,
+            "width": 57.734204793028326,
+            "height": 21.50537634408602,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>Der <span style=\"color:#003366;\"><strong>Anschlagwinkel</strong></span> dient zur Überprüfung rechter Winkel und der Kontrolle ebener Flächen.</p>\n\n<p>Er ist auch ein wichtiges Hilfsmittel beim Höhenreißen.</p>\n"
+              },
+              "subContentId": "5a847fb6-91a0-42cc-9fae-a11170502f03",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Anschlagwinkel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.1097494553376905,
+            "y": 3.2863010752688173,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Winkel</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Winkel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              },
+              "subContentId": "b1821e79-2ead-43da-ac1c-8bf933617595"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 61.00217864923747,
+            "y": 15.03225806451613,
+            "width": 30.501089324618736,
+            "height": 81.72043010752688,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5ea6d2caeaf19.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 535,
+                  "height": 725
+                },
+                "alt": "Anschlagwinkel",
+                "title": "Anschlagwinkel",
+                "decorative": false
+              },
+              "subContentId": "3f577a78-dfb7-4cb4-8372-f87cc75ad29c",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Anschlagwinkel",
+                "authors": [
+                  {
+                    "name": "Günter Helbok",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Anschlagwinkel"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 2.224607843137255,
+            "y": 15.342752688172043,
+            "width": 93.46405228758171,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h3><span style=\"color:#ffffff;\"><strong><span style=\"background-color:#003366;\">&nbsp;Der Flachwinkel:&nbsp; </span></strong></span></h3>\n"
+              },
+              "subContentId": "3ff79899-91ae-4bc9-9626-84c5aa9b7400",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Flachwinkel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 30.10752688172043,
+            "width": 57.734204793028326,
+            "height": 21.50537634408602,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>Der <span style=\"color:#003366;\"><strong>Flachwinkel</strong></span> dient zur Überprüfung der Rechtwinkligkeit.</p>\n\n<p>Er kann flach auf das Werkstück gelegt werden.</p>\n"
+              },
+              "subContentId": "5a847fb6-91a0-42cc-9fae-a11170502f03",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Flachwinkel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.1097494553376905,
+            "y": 3.2863010752688173,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Winkel</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Winkel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              },
+              "subContentId": "b1821e79-2ead-43da-ac1c-8bf933617595"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 61.00217864923747,
+            "y": 15.03225806451613,
+            "width": 33.75885737242035,
+            "height": 81.72043010752688,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "alt": "Flachwinkel",
+                "title": "Flachwinkel",
+                "file": {
+                  "path": "images/file-5ea6d49762a9a.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 510,
+                  "height": 625
+                },
+                "decorative": false
+              },
+              "subContentId": "3f577a78-dfb7-4cb4-8372-f87cc75ad29c",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Flachwinkel",
+                "authors": [
+                  {
+                    "name": "Günter Helbok",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Flachwinkel"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 2.224607843137255,
+            "y": 15.342752688172043,
+            "width": 93.46405228758171,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h3><span style=\"color:#ffffff;\"><strong><span style=\"background-color:#003366;\">&nbsp;Der Haarwinkel:&nbsp; </span></strong></span></h3>\n"
+              },
+              "subContentId": "3ff79899-91ae-4bc9-9626-84c5aa9b7400",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Haarwinkel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 30.10752688172043,
+            "width": 57.734204793028326,
+            "height": 21.50537634408602,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>Für sehr genaue Winkelprüfungen verwendet man einen <span style=\"color:#003366;\"><strong>Haarwinkel</strong></span>.</p>\n"
+              },
+              "subContentId": "5a847fb6-91a0-42cc-9fae-a11170502f03",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Haarwinkel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.1097494553376905,
+            "y": 3.2863010752688173,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Winkel</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Winkel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              },
+              "subContentId": "b1821e79-2ead-43da-ac1c-8bf933617595"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 61.00217864923747,
+            "y": 15.03225806451613,
+            "width": 31.118298835404527,
+            "height": 81.72043010752688,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "alt": "Haarwinkel",
+                "title": "Haarwinkel",
+                "file": {
+                  "path": "images/file-5ea6d5a4d3720.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 519,
+                  "height": 690
+                },
+                "decorative": false
+              },
+              "subContentId": "3f577a78-dfb7-4cb4-8372-f87cc75ad29c",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Haarwinkel",
+                "authors": [
+                  {
+                    "name": "Günter Helbok",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Haarwinkel"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 34.85838779956427,
+            "y": 30.10752688172043,
+            "width": 59.80392156862745,
+            "height": 59.99999999999999,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "alt": "Zentrierwinkel",
+                "title": "Zentrierwinkel",
+                "file": {
+                  "path": "images/file-5ea6d68b30dd7.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 812,
+                  "height": 412
+                },
+                "decorative": false
+              },
+              "subContentId": "3f577a78-dfb7-4cb4-8372-f87cc75ad29c",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Zentrierwinkel",
+                "authors": [
+                  {
+                    "name": "Günter Helbok",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 2.224607843137255,
+            "y": 15.342752688172043,
+            "width": 93.46405228758171,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h3><span style=\"color:#ffffff;\"><strong><span style=\"background-color:#003366;\">&nbsp;Der Zentrierwinkel:&nbsp; </span></strong></span></h3>\n"
+              },
+              "subContentId": "3ff79899-91ae-4bc9-9626-84c5aa9b7400",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Zentrierwinkel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 30.017849462365593,
+            "width": 28.32244008714597,
+            "height": 45.16129032258064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>Der <span style=\"color:#003366;\"><strong>Zentrierwinkel</strong></span> dient zur Ermittlung des Mittelpunktes einer kreisförmigen Fläche.</p>\n"
+              },
+              "subContentId": "5a847fb6-91a0-42cc-9fae-a11170502f03",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Zentrierwinkel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.1097494553376905,
+            "y": 3.2863010752688173,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Winkel</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Winkel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              },
+              "subContentId": "b1821e79-2ead-43da-ac1c-8bf933617595"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Zentrierwinkel"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 2.224607843137255,
+            "y": 15.352817204301077,
+            "width": 28.104575163398692,
+            "height": 8.172043010752688,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgba(0, 51, 102, 0.15)",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)",
+                  "borderRadius": "10"
+                },
+                "type": "rectangle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "subContentId": "5c067d7d-c921-4648-b8c5-9f16150e224f",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 4.139433551198257,
+            "y": 17.204301075268816,
+            "width": 24.836601307189543,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Hast du dir alles gemerkt?</strong></p>\n"
+              },
+              "subContentId": "3ff79899-91ae-4bc9-9626-84c5aa9b7400",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Alles gemerkt?",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 30.03337041156841,
+            "y": 37.362637362637365,
+            "width": 66.51835372636262,
+            "height": 56.70329670329671,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Ja? Dann bist du jetzt dran. Beantworte im Anschluss ein paar Fragen zu den Inhalten, die du gerade durchgearbeitet hast.&nbsp;</strong></p>\n\n<p>&nbsp;</p>\n\n<p>Wenn du soweit bist, drückst du unten in der Navigationsleiste auf den Pfeil nach rechts</p>\n"
+              },
+              "subContentId": "5a847fb6-91a0-42cc-9fae-a11170502f03",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Aufgabenstellung",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.1097494553376905,
+            "y": 3.2863010752688173,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Winkel</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Winkel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              },
+              "subContentId": "221521c1-647b-466f-a994-dbe04a73f9b6"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Alles gemerkt?"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.053763440860216,
+            "width": 95.43937708565072,
+            "height": 78.68131868131869,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "answers": [
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Anschlagwinkel</strong></div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Flachwinkel</strong></div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Haarwinkel</strong></div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Zentrierwinkel</strong></div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 40,
+                    "feedback": "Das war wohl noch nichts. Lies die Inhalte besser noch einmal durch."
+                  },
+                  {
+                    "from": 41,
+                    "to": 54,
+                    "feedback": "Da geht noch mehr, oder?"
+                  },
+                  {
+                    "from": 55,
+                    "to": 74,
+                    "feedback": "Das war schon ganz ok."
+                  },
+                  {
+                    "from": 75,
+                    "to": 89,
+                    "feedback": "Du bist fast schon ein Profi."
+                  },
+                  {
+                    "from": 90,
+                    "to": 100,
+                    "feedback": "Super gemacht!"
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "multi",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "question": "<p><strong>Welcher Winkel dient auch als Hilfsmittel beim Höhenreißen?</strong></p>\n",
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "showSolutionButton": "Lösung zeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis zeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung lesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                  "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                  "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+                  "submitAnswerButton": "Absenden"
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Bist Du sicher, dass Du beenden möchtest?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "CC BY-SA",
+                "title": "Frage 1",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              },
+              "subContentId": "18b85054-a89f-431f-a4f6-cecee2800d35"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.1097494553376905,
+            "y": 3.2863010752688173,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Winkel</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Winkel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              },
+              "subContentId": "a3c0ed02-4b4e-4731-8e7c-30f0db5c1e51"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Frage 1"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 1.1097494553376905,
+            "y": 3.2863010752688173,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Winkel</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Winkel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              },
+              "subContentId": "832fe4e8-3c6d-4490-9584-d94728cfd5f4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.053763440860216,
+            "width": 95.43937708565072,
+            "height": 78.68131868131869,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "answers": [
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Anschlagwinkel</strong></div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Flachwinkel</strong></div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Haarwinkel</strong></div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Zentrierwinkel</strong></div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 40,
+                    "feedback": "Das war wohl noch nichts. Lies die Inhalte besser noch einmal durch."
+                  },
+                  {
+                    "from": 41,
+                    "to": 54,
+                    "feedback": "Da geht noch mehr, oder?"
+                  },
+                  {
+                    "from": 55,
+                    "to": 74,
+                    "feedback": "Das war schon ganz ok."
+                  },
+                  {
+                    "from": 75,
+                    "to": 89,
+                    "feedback": "Du bist fast schon ein Profi."
+                  },
+                  {
+                    "from": 90,
+                    "to": 100,
+                    "feedback": "Super gemacht!"
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "multi",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "question": "<p><strong>Welcher Winkel dient zur Ermittlung von Mittelpunkten kreisförmiger Werkstücke?</strong></p>\n",
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "showSolutionButton": "Lösung zeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis zeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung lesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                  "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                  "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+                  "submitAnswerButton": "Absenden"
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Bist Du sicher, dass Du beenden möchtest?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "CC BY-SA",
+                "title": "Frage 1",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              },
+              "subContentId": "eb552e88-28a9-42bd-9ab0-746fa62334df"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Frage 2"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 1.1097494553376905,
+            "y": 3.2863010752688173,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Winkel</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Winkel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2020
+              },
+              "subContentId": "399f466a-be95-4f94-8cc5-90045b52f0d5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.010752688172044,
+            "width": 77.34204793028323,
+            "height": 81.72043010752688,
+            "action": {
+              "library": "H5P.DragQuestion 1.14",
+              "params": {
+                "scoreShow": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "scoreExplanation": "Richtige Antworten geben +1 Punkte. Bei falschen Antworten gibt es -1 Punkt. Die kleinstmögliche Punktzahl ist 0.",
+                "question": {
+                  "settings": {
+                    "size": {
+                      "width": 800,
+                      "height": 300
+                    },
+                    "background": {
+                      "path": "images/background-5ea6da2d40925.png",
+                      "mime": "image/png",
+                      "copyright": {
+                        "license": "CC BY-SA",
+                        "title": "Winkel",
+                        "author": "Günter Helbok",
+                        "year": "2020",
+                        "source": "https://www.psbregenz.at",
+                        "version": "4.0"
+                      },
+                      "width": 800,
+                      "height": 300
+                    }
+                  },
+                  "task": {
+                    "elements": [
+                      {
+                        "x": 78.75,
+                        "y": 6.666666666666667,
+                        "width": 9.275,
+                        "height": 1.65,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong>Anschlagwinkel</strong></p>\n"
+                          },
+                          "subContentId": "74f5e9fb-6e15-472a-b551-b21d5e254132",
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "CC BY-SA",
+                            "title": "Anschlagwinkel",
+                            "authors": [
+                              {
+                                "name": "Christian Schett",
+                                "role": "Author"
+                              }
+                            ],
+                            "licenseVersion": "4.0",
+                            "yearFrom": 2020
+                          }
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 45,
+                        "y": 6.666666666666667,
+                        "width": 9.275,
+                        "height": 1.65,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong>Flachwinkel</strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "CC BY-SA",
+                            "title": "Flachwinkel",
+                            "authors": [
+                              {
+                                "name": "Christian Schett",
+                                "role": "Author"
+                              }
+                            ],
+                            "licenseVersion": "4.0",
+                            "yearFrom": 2020
+                          },
+                          "subContentId": "cda36bec-af2d-4375-bbec-05655476e1fe"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 10,
+                        "y": 6.666666666666667,
+                        "width": 9.275,
+                        "height": 1.65,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong>Haarwinkel</strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "CC BY-SA",
+                            "title": "Haarwinkel",
+                            "authors": [
+                              {
+                                "name": "Christian Schett",
+                                "role": "Author"
+                              }
+                            ],
+                            "licenseVersion": "4.0",
+                            "yearFrom": 2020
+                          },
+                          "subContentId": "11310c7d-0195-4ca3-98f6-bd7e263f0073"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      }
+                    ],
+                    "dropZones": [
+                      {
+                        "x": 3.75,
+                        "y": 73.33333333333333,
+                        "width": 10,
+                        "height": 2.5,
+                        "correctElements": [
+                          "0"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 80,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": false,
+                        "autoAlign": true,
+                        "label": "<div><strong>Anschlagwinkel</strong></div>\n"
+                      },
+                      {
+                        "x": 40,
+                        "y": 76.66666666666667,
+                        "width": 10,
+                        "height": 2.5,
+                        "correctElements": [
+                          "2"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 80,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": false,
+                        "autoAlign": true,
+                        "label": "<div><strong>Haarwinkel</strong></div>\n"
+                      },
+                      {
+                        "x": 72.5,
+                        "y": 80,
+                        "width": 10,
+                        "height": 2.5,
+                        "correctElements": [
+                          "1"
+                        ],
+                        "showLabel": false,
+                        "backgroundOpacity": 80,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": false,
+                        "autoAlign": true,
+                        "label": "<div><strong>Flachwinkel</strong></div>\n"
+                      }
+                    ]
+                  }
+                },
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 40,
+                    "feedback": "Das war wohl nichts. Lies die Inhalte besser noch einmal durch."
+                  },
+                  {
+                    "from": 41,
+                    "to": 54,
+                    "feedback": "Da geht noch mehr, oder?"
+                  },
+                  {
+                    "from": 55,
+                    "to": 74,
+                    "feedback": "Das war schon ganz ok."
+                  },
+                  {
+                    "from": 75,
+                    "to": 89,
+                    "feedback": "Du bist schon fast ein Profi."
+                  },
+                  {
+                    "from": 90,
+                    "to": 100,
+                    "feedback": "Super gemacht!"
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableCheckButton": true,
+                  "singlePoint": false,
+                  "applyPenalties": true,
+                  "enableScoreExplanation": true,
+                  "dropZoneHighlighting": "dragging",
+                  "autoAlignSpacing": 2,
+                  "enableFullScreen": false,
+                  "showScorePoints": true,
+                  "showTitle": true
+                },
+                "grabbablePrefix": "Ziehbares Element {num} von {total}.",
+                "grabbableSuffix": "Abgelegt in Ablagezone {num}.",
+                "dropzonePrefix": "Ablagezone {num} von {total}.",
+                "noDropzone": "Keine Ablagezone.",
+                "tipLabel": "Hinweis zeigen",
+                "tipAvailable": "Hinweis verfügbar",
+                "correctAnswer": "Richtige Antwort",
+                "wrongAnswer": "Falsche Antwort",
+                "feedbackHeader": "Rückmeldung",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "scoreExplanationButtonLabel": "Zeige Erklärung der Punktevergabe",
+                "localize": {
+                  "fullscreen": "Vollbild",
+                  "exitFullscreen": "Vollbild beenden"
+                },
+                "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+                "submit": "Übermitteln"
+              },
+              "subContentId": "74d49676-97b4-4313-a6b4-e8cdc3d58eb8",
+              "metadata": {
+                "contentType": "Drag and Drop",
+                "license": "U",
+                "title": "Ziehe die richtige Bezeichnung auf den passenden Winkel!"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Frage 3"
+          }
+        ]
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {
+      "fillGlobalBackground": "#ffffff"
+    },
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "enablePrintButton": true,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    },
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtsumme",
+    "showSolutions": "Lösungen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Schlagwortliste verbergen",
+    "showKeywords": "Schlagwortliste anzeigen",
+    "fullscreen": "Vollbildmodus",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare zeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die Cursortasten für links und rechts, um die Folien in die jeweilige Richtung zu verschieben, wenn der Präsentationsbereich angewählt ist",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die Cursortasten links und rechts um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Schaubild @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

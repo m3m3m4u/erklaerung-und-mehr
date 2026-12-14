@@ -1,0 +1,954 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 8.607074154247377,
+            "width": 95.86056644880175,
+            "height": 79.61543592678824,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:3em;\">Bedřich Smetana</span></strong></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Erklärvideo und Übungen</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "dff56334-2e6b-4f64-ab5f-fd72e6484f52"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091507,
+            "y": 15.06237976993291,
+            "width": 80.61002178649238,
+            "height": 84.93439257725925,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "Ziehe die Wörter in die richtigen Felder!",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "*Schullaufbahn* - schulischer Werdegang einer Person\n*Konzertpianist* - Klavierspieler, der bei Konzerten auftritt\n*Dozent* - eine Person, die in der Lehre tätig ist\n*intensiv* - gründlich, eindringlich, kräftig auf etwas gerichtet",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Wörter zuordnen"
+              },
+              "subContentId": "1eeed811-e012-4af4-a0e4-e90a18ca81c2"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 6.455305615685532,
+            "width": 44.66230936819172,
+            "height": 10.758842692809221,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Wichtige Begriffe</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "5627dc6e-c943-439e-ab4a-4531b7f24264"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091507,
+            "y": 15.06237976993291,
+            "width": 80.61002178649238,
+            "height": 84.93439257725925,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "Ziehe die Wörter in die richtigen Felder!",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "*Position* - berufliche Stellung\n*zunehmend* - in Zahl, Menge oder Häufigkeit mehr werdend\n*psychisch* - die Psyche / die Seele betreffen\n*Stil* - besondere Art, etwas zu gestalten\n*Zyklus* - Reihe von aufeinanderfolgenden Werken",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Wörter zuordnen"
+              },
+              "subContentId": "88cc513c-1a09-4979-8907-c2bf5b418246"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 6.455305615685532,
+            "width": 44.66230936819172,
+            "height": 10.758842692809221,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Wichtige Begriffe</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "57758342-e3f8-4f73-8308-1f3117c2a10d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/4e1QDpmm6gw",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "40d1b9a6-3fc6-4768-a058-70004e4a115a",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 6.455305615685532,
+            "width": 44.66230936819172,
+            "height": 10.758842692809221,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Fragen zum Video</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "7f797924-2f1b-45b0-9016-5ecea92a1b21"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 19.365916847056596,
+            "width": 90.41394335511983,
+            "height": 75.31189884966454,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Smetana kommt aus der tschechischen Hauptstadt ...",
+                    "answers": [
+                      "Prag",
+                      "Warschau",
+                      "Moskau",
+                      "Kiew"
+                    ],
+                    "subContentId": "d9b1240c-95fa-42ee-8f6f-f7ef6bba3f32"
+                  },
+                  {
+                    "question": "Smetana verließ Tschechien und ging nach ...",
+                    "answers": [
+                      "Schweden",
+                      "Norwegen",
+                      "Belgien",
+                      "Polen"
+                    ],
+                    "subContentId": "5a22ee3c-84f0-406d-b1a8-c5189f7f844a"
+                  },
+                  {
+                    "question": "Dort war er Dirigent, Komponist und ...",
+                    "answers": [
+                      "Pianist",
+                      "Organist",
+                      "Violinist",
+                      "Sänger"
+                    ],
+                    "subContentId": "75fe7ed1-0cd0-4b36-8e17-9836bb9a478a"
+                  },
+                  {
+                    "question": "Smetana zog sich zurück, weil er ... wurde.",
+                    "answers": [
+                      "taub",
+                      "blind",
+                      "krank",
+                      "verhaftet"
+                    ],
+                    "subContentId": "9fef34a1-ce63-427f-9620-16a2d4e203e6"
+                  },
+                  {
+                    "question": "Zu seinen wichtigsten Werken gehört der Zyklus \"Mein ...\"",
+                    "answers": [
+                      "Vaterland",
+                      "Mutterland",
+                      "Heimatland",
+                      "Traumland"
+                    ],
+                    "subContentId": "740766dc-380b-4f48-ab77-114bd1d8a5a3"
+                  },
+                  {
+                    "question": "Das Stück ... wurde nach einem Fluss benannt.",
+                    "answers": [
+                      "Die Moldau",
+                      "Der Rhein",
+                      "Die Donau",
+                      "Die Weichsel"
+                    ],
+                    "subContentId": "c09beb19-b160-45aa-bf1b-5be570d4b1d8"
+                  },
+                  {
+                    "question": "In vielen seiner Stücke wird seine ... sichtbar.",
+                    "answers": [
+                      "Heimatverbundenheit",
+                      "Reisefreude",
+                      "Tierliebe",
+                      "romantische Art"
+                    ],
+                    "subContentId": "e6c0303e-8529-4c1a-8baa-230938350d2f"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zum Video"
+              },
+              "subContentId": "41c493f1-d49d-4f90-b4bd-cd034c46c9a5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091507,
+            "y": 6.455305615685532,
+            "width": 66.44880174291939,
+            "height": 10.758842692809221,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Das Leben Smetanas in Stichworten</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "dbd16f04-1d09-4e06-9a4a-68fcd8b9e75c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 12.910611231371064,
+            "width": 94.77124183006536,
+            "height": 87.0861611158211,
+            "action": {
+              "library": "H5P.Summary 1.10",
+              "params": {
+                "intro": "<p>Finde die richtige Reihenfolge. Was passierte zuerst?</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "solvedLabel": "Fortschritt:",
+                "scoreLabel": "Falsche Antworten:",
+                "resultLabel": "Dein Ergebnis",
+                "labelCorrect": "Richtig.",
+                "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+                "alternativeIncorrectLabel": "Falsch",
+                "labelCorrectAnswers": "Richtige Antwort(en).",
+                "tipButtonLabel": "Tipp anzeigen",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "progressText": "Fortschritt :num von :total",
+                "summaries": [
+                  {
+                    "summary": [
+                      "Smetana wurde 1824 in Letomisch (Tschechien) geboren.",
+                      "Er studiere Komposition und Klavier.",
+                      "Er gründete zusammen mit Franz Liszt eine Musikschule.",
+                      "Aus politischen Gründen ging er einige Jahre nach Göteborg (Schweden).",
+                      "Zurück in Prag wurde er Dirigent des Nationalorchesters.",
+                      "Wegen seiner Taubheit und psychischen Problemen zog er sich aus der Öffentlichkeit zurück.",
+                      "Er starb 1874 in einer psychiatrischen Klinik in Prag."
+                    ],
+                    "subContentId": "8cccb638-ca4c-4994-ba21-99f71fd2752a",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Er studiere Komposition und Klavier.",
+                      "Er gründete zusammen mit Franz Liszt eine Musikschule.",
+                      "Aus politischen Gründen ging er einige Jahre nach Göteborg (Schweden).",
+                      "Zurück in Prag wurde er Dirigent des Nationalorchesters.",
+                      "Wegen seiner Taubheit und psychischen Problemen zog er sich aus der Öffentlichkeit zurück.",
+                      "Er starb 1874 in einer psychiatrischen Klinik in Prag."
+                    ],
+                    "subContentId": "b3494a85-6d3e-43bc-9201-b38966a42e59",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Er gründete zusammen mit Franz Liszt eine Musikschule.",
+                      "Aus politischen Gründen ging er einige Jahre nach Göteborg (Schweden).",
+                      "Zurück in Prag wurde er Dirigent des Nationalorchesters.",
+                      "Wegen seiner Taubheit und psychischen Problemen zog er sich aus der Öffentlichkeit zurück.",
+                      "Er starb 1874 in einer psychiatrischen Klinik in Prag."
+                    ],
+                    "subContentId": "94421f47-4dae-494d-87bb-b8bcdec46d5b",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Aus politischen Gründen ging er einige Jahre nach Göteborg (Schweden).",
+                      "Zurück in Prag wurde er Dirigent des Nationalorchesters.",
+                      "Wegen seiner Taubheit und psychischen Problemen zog er sich aus der Öffentlichkeit zurück.",
+                      "Er starb 1874 in einer psychiatrischen Klinik in Prag."
+                    ],
+                    "subContentId": "0cf5a458-bab4-4f25-b749-4b0e936d57f1",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Zurück in Prag wurde er Dirigent des Nationalorchesters.",
+                      "Wegen seiner Taubheit und psychischen Problemen zog er sich aus der Öffentlichkeit zurück.",
+                      "Er starb 1874 in einer psychiatrischen Klinik in Prag."
+                    ],
+                    "subContentId": "249d976e-c1f2-465b-913f-995a17649bdc",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Wegen seiner Taubheit und psychischen Problemen zog er sich aus der Öffentlichkeit zurück.",
+                      "Er starb 1874 in einer psychiatrischen Klinik in Prag."
+                    ],
+                    "subContentId": "aa1dde0c-cd6f-4915-89d3-92fbed3e9b33",
+                    "tip": ""
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Summary",
+                "license": "U",
+                "title": "In Stichworten"
+              },
+              "subContentId": "e3a2255d-3f93-459c-8cd5-7b0d8a74e225"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 6.455305615685532,
+            "width": 66.44542483660132,
+            "height": 23.669453924180285,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Richtig oder falsch?</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "6a8e79a7-907a-4b8c-8da7-1da7f278001d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 15.06237976993291,
+            "width": 90.41394335511983,
+            "height": 81.76720446535008,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "answers": [
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "\n\t\n\t\t\n\t\n\t\n\t\t\n\t\t\tBedřich Smetana war ein tschechischer Komponist.\n\t\t\n\t\n\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "\n\t\n\t\t\n\t\n\t\n\t\t\n\t\t\tEr war ein erfolgreicher Konzertpianist.\n\t\t\n\t\n\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "\n\t\n\t\t\n\t\n\t\n\t\t\n\t\t\tSmetana verließ Tschechien aus privaten Gründen.\n\t\t\n\t\n\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "\n\t\n\t\t\n\t\n\t\n\t\t\n\t\t\tSmetana wurde später Dirigent des tschechischen Nationaltheaters.\n\t\t\n\t\n\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "\n\t\n\t\t\n\t\n\t\n\t\t\n\t\t\tSmetana komponierte auch Opern.\n\t\t\n\t\n\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "auto",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "submitAnswerButton": "Submit",
+                  "showSolutionButton": "Lösung anzeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis anzeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung vorlesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "question": "<p>Markiere alle richtigen Aussagen!</p>\n"
+              },
+              "subContentId": "0ed8eedb-4068-4c40-b6f5-5eb2dce6ed18",
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "U",
+                "title": "Richtig oder falsch?"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 6.455305615685532,
+            "width": 66.44542483660132,
+            "height": 23.669453924180285,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Richtig oder falsch?</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "2554604a-971d-4ad9-8df3-fff9e5069830"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 15.06237976993291,
+            "width": 90.41394335511983,
+            "height": 81.76720446535008,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "answers": [
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Smetana arbeitete und lebte lange in Prag.</div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Schon mit 25 wurde er taub.</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Heimatverbundenheit war für Smetana immer sehr wichtig.</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Er komponierte den Zyklus \"Mein Vaterland\".</div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "auto",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "submitAnswerButton": "Submit",
+                  "showSolutionButton": "Lösung anzeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis anzeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung vorlesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "question": "<p>Markiere alle richtigen Aussagen!</p>\n"
+              },
+              "subContentId": "32bcb9ba-a4b4-43ef-977d-7ef8c1a5f6f2",
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "U",
+                "title": "Richtig oder falsch?"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "confirmDialogHeader": "Submit your answers",
+    "confirmDialogText": "This will submit your results, do you want to continue?",
+    "confirmDialogConfirmText": "Submit and see results",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

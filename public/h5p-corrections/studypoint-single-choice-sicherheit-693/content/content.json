@@ -1,0 +1,128 @@
+{
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "behaviour": {
+    "autoContinue": true,
+    "timeoutCorrect": 2000,
+    "timeoutWrong": 3000,
+    "soundEffectsEnabled": true,
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "passPercentage": 100
+  },
+  "l10n": {
+    "nextButtonLabel": "Weiter",
+    "showSolutionButtonLabel": "Lösung anzeigen",
+    "retryButtonLabel": "Wiederholen",
+    "solutionViewTitle": "Lösung",
+    "correctText": "Richtig!",
+    "incorrectText": "Falsch!",
+    "muteButtonLabel": "Stumm schalten",
+    "closeButtonLabel": "Schließen",
+    "slideOfTotal": "Seite :num von :total",
+    "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+    "solutionListQuestionNumber": "Frage :num",
+    "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+    "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+    "shouldSelect": "Should have been selected",
+    "shouldNotSelect": "Should not have been selected"
+  },
+  "choices": [
+    {
+      "question": "Was macht ein Passwort schwerer zu erraten?",
+      "answers": [
+        "Ausreichende Länge und eine nicht leicht erratbare Zeichenfolge",
+        "Nur der eigene Vorname",
+        "Die Folge 123456",
+        "Dasselbe Wort zweimal hintereinander"
+      ],
+      "subContentId": "b329763d-b145-4f74-b3ca-8c960d180103"
+    },
+    {
+      "question": "Was sollte ein Passwort nicht enthalten?",
+      "answers": [
+        "Namen",
+        "Zahlen",
+        "Sonderzeichen"
+      ],
+      "subContentId": "7921a507-8a35-4073-b237-a9be326fe555"
+    },
+    {
+      "question": "Was ist wichtig, wenn du mehrere Online-Konten hast?",
+      "answers": [
+        "Für jedes Konto ein eigenes Passwort verwenden.",
+        "Überall dasselbe Passwort verwenden.",
+        "Das Passwort an Freundinnen und Freunde weitergeben.",
+        "Passwörter im Benutzernamen wiederholen."
+      ],
+      "subContentId": "d9dc5fec-01d0-4df9-ad85-f66355df76f9"
+    },
+    {
+      "question": "Eine ... schützt den Computer vor Zugriffen aus dem Netzwerk.",
+      "answers": [
+        "Firewall",
+        "Festplatte",
+        "CD"
+      ],
+      "subContentId": "3752f528-2678-4720-98f7-d1f6279d75cb"
+    },
+    {
+      "question": "Ein ... ist eine Sicherheitskopie der Daten.",
+      "answers": [
+        "Backup",
+        "Backdown",
+        "Backflow"
+      ],
+      "subContentId": "891a69a2-601a-4dd7-bd60-bc1049970cb0"
+    },
+    {
+      "question": "Ein Backup kann auf einem externen Datenträger oder einer ... erstellt werden.",
+      "answers": [
+        "Cloud",
+        "Diskette",
+        "E-Mail"
+      ],
+      "subContentId": "01c5d9c9-99d4-4f4b-b397-cbfd1e9ca42a"
+    },
+    {
+      "question": "Wie nennt man Programme, die absichtlich Schaden anrichten oder Daten ausspähen?",
+      "answers": [
+        "Malware",
+        "Backups",
+        "Webbrowser"
+      ],
+      "subContentId": "99fc99b6-39c0-40d8-99c9-68ef01494162"
+    },
+    {
+      "question": "... verbreiten sich, indem sie Kopien von sich selbst in Programme oder Datenträge schreiben.",
+      "answers": [
+        "Computerviren",
+        "Backups",
+        "Firewalls"
+      ],
+      "subContentId": "2ee8fc2e-9e2e-4664-9b89-000517299096"
+    },
+    {
+      "question": "Was kennzeichnet einen Trojaner?",
+      "answers": [
+        "Er tarnt sich als nützliches oder harmloses Programm.",
+        "Er verschlüsselt zuverlässig deine Sicherungskopien für dich.",
+        "Er ist ein anderes Wort für eine Firewall."
+      ],
+      "subContentId": "92d13ae9-9e25-45ae-b5ff-5c05511fd783"
+    },
+    {
+      "question": "Um keine Malware zu bekommen, sollte man keine ... von unbekannten E-Mails öffnen.",
+      "answers": [
+        "Anhänge",
+        "Texte",
+        "Absender"
+      ],
+      "subContentId": "7e55581e-22eb-4bbd-a3c6-b8e2e85d66a5"
+    }
+  ]
+}

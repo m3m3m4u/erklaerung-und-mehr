@@ -1,0 +1,40 @@
+{
+  "taskDescription": "<p>Ziehe die Jahreszahlen in die richtigen Felder!</p>\n",
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "checkAnswer": "Überprüfen",
+  "tryAgain": "Wiederholen",
+  "showSolution": "Lösung anzeigen",
+  "dropZoneIndex": "Ablagefeld @index.",
+  "empty": "Ablagefeld @index ist leer.",
+  "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+  "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+  "tipLabel": "Tipp anzeigen",
+  "correctText": "Richtig!",
+  "incorrectText": "Falsch!",
+  "resetDropTitle": "Ablagefelder zurücksetzen",
+  "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+  "grabbed": "Ziehbarer Text wurde aufgenommen.",
+  "cancelledDragging": "Ziehen abgebrochen.",
+  "correctAnswer": "Korrekte Antwort:",
+  "feedbackHeader": "Rückmeldung",
+  "behaviour": {
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "enableCheckButton": true,
+    "instantFeedback": false
+  },
+  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+  "textField": "*1929* - Beginn der Weltwirtschaftskrise\n*1935* - Verabschiedung der antisemitischen Nürnberger Gesetze\n*1936* - Olympische Sommerspiele in Berlin\n*1933* - Reichstagsbrand\n*1932* - Die NSDAP wird im Juli stärkste Partei; im November bleibt sie trotz Stimmenverlusten stärkste Partei (33,1 %).\n*1934* - Nach Hindenburgs Tod vereinigt Hitler die Ämter des Reichspräsidenten und des Reichskanzlers.",
+  "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+  "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+  "media": {
+    "disableImageZooming": false
+  },
+  "submitAnswer": "Absenden"
+}

@@ -1,0 +1,3501 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 1.1097494553376905,
+            "y": 3.2863010752688173,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Wörterbuch</strong></span></span></p>\n"
+              },
+              "subContentId": "04c2a76b-d645-4904-a291-c1f4e0433376",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 34.48275862068965,
+            "y": 15.384615384615385,
+            "width": 56.50723025583982,
+            "height": 69.8901098901099,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgba(0, 51, 102, 0.15)",
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)",
+                  "borderRadius": "5"
+                },
+                "type": "rectangle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "subContentId": "5c067d7d-c921-4648-b8c5-9f16150e224f",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 42.48366013071895,
+            "y": 21.50537634408602,
+            "width": 38.99782135076253,
+            "height": 30.32258064516129,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span><strong>In dieser Lerneinheit geht es um den richtigen Gebrauch des Wörterbuchs.<br>\n<br>\nWenn du bereit bist, klicke unterhalb in der Navigationsleiste auf den Pfeil rechts!</strong></span></p>\n"
+              },
+              "subContentId": "3ff79899-91ae-4bc9-9626-84c5aa9b7400",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Einführung",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 72.30255839822024,
+            "y": 76.92307692307692,
+            "width": 9.791251627934665,
+            "height": 6.813186813186814,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5cf7931a53abf.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 88,
+                  "height": 31
+                },
+                "alt": "CC-BY-SA",
+                "title": "CC-BY-SA",
+                "decorative": false
+              },
+              "subContentId": "2a505d3b-8df1-49ae-b645-66bbfbbc98ec",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "CC-BY-SA",
+                "authors": [
+                  {
+                    "name": "CreativeCommons.org",
+                    "role": "Originator"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "source": "https://creativecommons.org/share-your-work/licensing-types-examples/#by-sa",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 83.42602892102336,
+            "y": 77.80219780219781,
+            "width": 5.339265850945495,
+            "height": 6.153846153846154,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>SC</strong></p>\n"
+              },
+              "subContentId": "56bb65d4-a3bb-4c28-b447-b771d784c54a",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 9.803921568627452,
+            "y": 21.50537634408602,
+            "width": 17.21132897603486,
+            "height": 76.34408602150538,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "alt": "Lehrperson",
+                "title": "Lehrperson",
+                "file": {
+                  "path": "images/file-5cf7c79aa662f.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 206,
+                  "height": 427
+                },
+                "decorative": false
+              },
+              "subContentId": "b842130e-cc21-4f9b-a436-7569b9f18dda",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Lehrperson",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Einleitung"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 2.2246941045606228,
+            "y": 15.384615384615385,
+            "width": 49.83314794215795,
+            "height": 17.142857142857142,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgba(0, 51, 102, 0.15)",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)",
+                  "borderRadius": "10"
+                },
+                "type": "rectangle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "subContentId": "5c067d7d-c921-4648-b8c5-9f16150e224f",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "CC BY-SA",
+                "title": "Rahmen",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 7.625272331154684,
+            "y": 19.354838709677416,
+            "width": 40.08714596949891,
+            "height": 10.32258064516129,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Der Umgang mit dem Wörterbuch:</strong></p>\n"
+              },
+              "subContentId": "3ff79899-91ae-4bc9-9626-84c5aa9b7400",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Übersicht",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 7.625272331154684,
+            "y": 36.55913978494623,
+            "width": 88.76529477196885,
+            "height": 56.70329670329671,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>In dieser Lerneinheit erfährst du, wie dir das Wörterbuch im Deutschunterricht und beim Lernen zu Hause hilfreich zur Seite stehen kann.</p>\n\n<p>Die <strong>Angaben</strong> in dieser Lerneinheit <strong>beziehen sich auf das <span style=\"color:#003366;\">Österreichische Wörterbuch</span></strong>, gelten aber grundsätzlich für jedes andere Wörterbuch auch.</p>\n\n<p><span style=\"color:#003366;\"><strong>Auf den folgenden Seiten erhältst du weitere Informationen zum Wörterbuch.</strong></span></p>\n"
+              },
+              "subContentId": "5a847fb6-91a0-42cc-9fae-a11170502f03",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 3.225806451612903,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Wörterbuch</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "3698b174-9802-47c6-8a7d-d4fcce93c64a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Überblick"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.053763440860214,
+            "width": 41.1764705882353,
+            "height": 8.172043010752688,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h3><span style=\"color:#ffffff;\"><strong><span style=\"background-color:#003366;\">&nbsp;1. Der Aufbau des Wörterbuchs:&nbsp;</span></strong></span></h3>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Aufbau",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "6dd3ca30-59b6-4cc0-a97d-78c37e724f61"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 7.625272331154684,
+            "y": 27.956989247311824,
+            "width": 88.77995642701525,
+            "height": 63.44086021505376,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>Wenn du das Wörterbuch durchblätterst, fällt dir auf, dass es in <span style=\"color:#003366;\"><strong>zwei große Abschnitte</strong></span> unterteilt ist:</p>\n\n<ol>\n\t<li><span style=\"color:#003366;\"><strong>Wörterverzeichnis</strong></span> <strong>(Wörter von A - Z):</strong><br>\n\tIn diesem Teil findest du die Wörter in alphabetischer Reihenfolge aufgelistet. Bei jedem Wort stehen weitere Erklärungen. Dazu noch mehr auf den folgenden Seiten.</li>\n\t<li><strong><span style=\"color:#003366;\">Erklärungsteil</span>:</strong><br>\n\tDieser Teil enthält allgemeine Informationen zur deutschen Sprache, wie <strong>z. B. Rechtschreibregeln</strong> oder grammatische Ausdrücke. Ein Blick in diesen Teil lohnt sich.</li>\n</ol>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Aufbau des Wörterbuchs",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0"
+              },
+              "subContentId": "19e805f9-81be-47b4-a679-13ae7374eed6"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 3.225806451612903,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Wörterbuch</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "2b4008b1-1f5c-4b56-a028-bd67bcbecc63"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "1. Aufbau des Wörterbuchs"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.033612903225807,
+            "width": 72.76688453159042,
+            "height": 8.172043010752688,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h3><span style=\"color:#ffffff;\"><strong><span style=\"background-color:#003366;\">&nbsp;2. Was du aus dem Wörterbuch herauslesen kannst:&nbsp;</span></strong></span></h3>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Informationen im Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "6dd3ca30-59b6-4cc0-a97d-78c37e724f61"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 7.625272331154684,
+            "y": 81.72043010752688,
+            "width": 32.46187363834423,
+            "height": 6.021505376344086,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Trennung des Wortes:</strong> Kar-tof-fel</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Trennung",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0"
+              },
+              "subContentId": "19e805f9-81be-47b4-a679-13ae7374eed6"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 3.225806451612903,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Wörterbuch</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "2b4008b1-1f5c-4b56-a028-bd67bcbecc63"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 7.625272331154684,
+            "y": 27.906666666666663,
+            "width": 49.891067538126364,
+            "height": 12.473118279569892,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Kar|tof|fel</strong> <span style=\"color:#16a085;\">die</span> (<span style=\"color:#2980b9;\">ugs.</span> auch: der), <strong><span style=\"color:#f39c12;\">-/-n</span></strong>: <em>Erdapfel</em></p>\n"
+              },
+              "subContentId": "d8073ce8-fe0c-4606-8116-7901c653c7a8",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Kartoffel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 13.071895424836601,
+            "y": 32.25806451612903,
+            "width": 0.5446623093681917,
+            "height": 1.7204301075268815,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgb(236, 29, 56)",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderColor": "#000",
+                  "borderRadius": "0"
+                },
+                "type": "circle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "subContentId": "cf141838-3b71-4975-bffe-dc5d48689580",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 9.803921568627452,
+            "y": 34.368387096774185,
+            "width": 0.10893246187363835,
+            "height": 44.73118279569892,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "1",
+                  "borderStyle": "solid",
+                  "borderColor": "#000"
+                },
+                "type": "vertical-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "41a788e0-96b5-4df3-8832-c28174cd66c4",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 13.071895424836603,
+            "y": 35.41333333333333,
+            "width": 0.10893246187363835,
+            "height": 36.12903225806451,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "1",
+                  "borderStyle": "solid",
+                  "borderColor": "#000"
+                },
+                "type": "vertical-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              },
+              "subContentId": "717ea86a-9ade-4df1-ba44-809b085ec961"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 11.982570806100219,
+            "y": 73.24602150537635,
+            "width": 83.66013071895425,
+            "height": 6.021505376344086,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"color:#ff3838;\"><strong>Betonungszeichen: </strong></span><span>Verrät dir beispielweise, ob der Selbstlaut kurz oder lang gesprochen wird.</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Betonung",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0"
+              },
+              "subContentId": "eaeeebd4-2849-44c8-8e08-f9c9fb88dd05"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 19.607843137254903,
+            "y": 34.32795698924731,
+            "width": 0.10893246187363835,
+            "height": 29.677419354838708,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "1",
+                  "borderStyle": "solid",
+                  "borderColor": "#000"
+                },
+                "type": "vertical-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              },
+              "subContentId": "fbc56cfd-0df6-4ccf-94af-ad95c56fa45e"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 18.51851851851852,
+            "y": 65.3763440860215,
+            "width": 17.21132897603486,
+            "height": 6.021505376344086,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"color:#16a085;\"><strong>Artikel</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Artikel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0"
+              },
+              "subContentId": "65720b4e-ff61-4270-bbc1-0809cf8d9aa4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 23.965141612200437,
+            "y": 34.34817204301075,
+            "width": 0.10893246187363835,
+            "height": 21.0752688172043,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "1",
+                  "borderStyle": "solid",
+                  "borderColor": "#000"
+                },
+                "type": "vertical-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              },
+              "subContentId": "eac6037f-97a0-4693-96e1-9068a696ffeb"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 22.875816993464053,
+            "y": 57.84946236559139,
+            "width": 71.67755991285404,
+            "height": 6.021505376344086,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"color:#2980b9;\">Besonderheiten</span>, </strong>z. B. <span style=\"color:#2980b9;\"><strong>Herkunft</strong></span> (lat. / griech. usw) oder <span style=\"color:#2980b9;\"><strong>ugs.</strong></span> (umgangssprachlich)</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Besonderheiten",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "a07530cb-c7c6-4b39-bbce-a03244019e5a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 35.947712418300654,
+            "y": 33.11827956989247,
+            "width": 0.10893246187363835,
+            "height": 6.021505376344086,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "1",
+                  "borderStyle": "solid",
+                  "borderColor": "#000"
+                },
+                "type": "vertical-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              },
+              "subContentId": "eee2d07b-25d2-4fc5-a88d-8262c0419abc"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 34.095860566448806,
+            "y": 40.86021505376344,
+            "width": 62.96296296296296,
+            "height": 14.623655913978494,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"color:#f39c12;\"><strong>Endungen für den 2. Fall und die Mehrzahl:</strong></span> Die Schale <em>der Kartoffel</em> / die Kartoffel<strong>n</strong><br>\nWenn es keine Änderung gibt: -</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "2. Fall / Mehrzahl",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "5454d59d-253e-4b30-a74e-c513d246892a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 47.930283224400874,
+            "y": 30.06731182795699,
+            "width": 11.764705882352942,
+            "height": 0.2150537634408602,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "1",
+                  "borderStyle": "solid",
+                  "borderColor": "#000"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "c00b6c70-0309-48cd-8b87-df483cd95f38",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 61.00217864923747,
+            "y": 27.923440860215052,
+            "width": 23.74727668845316,
+            "height": 6.021505376344086,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><em><strong>Erklärung, Bedeutung</strong></em></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Bedeutung",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "006ee0af-5ab6-491e-9148-4c193dc1546d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "2. Was du aus dem Wörterbuch herauslesen kannst"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.033612903225807,
+            "width": 59.694989106753816,
+            "height": 8.172043010752688,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h3><span style=\"color:#ffffff;\"><strong><span style=\"background-color:#003366;\">&nbsp;3. Infokasten bei besonderen Wörtern:&nbsp;&nbsp;</span></strong></span></h3>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Infokasten",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "6dd3ca30-59b6-4cc0-a97d-78c37e724f61"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 7.625272331154684,
+            "y": 23.62236559139785,
+            "width": 27.01525054466231,
+            "height": 8.172043010752688,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgb(3, 76, 45)",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderColor": "#000",
+                  "borderRadius": "0"
+                },
+                "type": "rectangle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              },
+              "subContentId": "b4becb81-3c7d-4a73-8c6d-5ba173fcca4d"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 51.63398692810458,
+            "y": 25.806451612903224,
+            "width": 37.908496732026144,
+            "height": 6.021505376344086,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"color:#ffffff;\"><strong><span style=\"background-color:#034c2d;\">&nbsp;Wort </span><span>&nbsp;</span></strong></span>(mit Besonderheiten) inkl. Trennung</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Präsens - Perfekt",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "19e805f9-81be-47b4-a679-13ae7374eed6"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 3.225806451612903,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Wörterbuch</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "618a25f7-bf67-477c-aea4-4b95f10e11a8"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 7.625272331154684,
+            "y": 30.047096774193548,
+            "width": 27.01525054466231,
+            "height": 64.08602150537634,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgba(3, 76, 45, 0.21)",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderColor": "#000",
+                  "borderRadius": "0"
+                },
+                "type": "rectangle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              },
+              "subContentId": "663e4289-d471-41c9-9bc0-63486d2f2707"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 8.387799564270153,
+            "y": 25.591397849462364,
+            "width": 9.586056644880175,
+            "height": 6.021505376344086,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"color:#ffffff;\"><span style=\"background-color:#034c2d;\">ken|nen,</span></span></strong></p>\n"
+              },
+              "subContentId": "43303863-29c2-465c-9ac0-b3f3e561723a",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "kennen",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 8.714596949891067,
+            "y": 32.19763440860215,
+            "width": 23.74727668845316,
+            "height": 61.93548387096774,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:0.75em;\">kannte/gekannt: Ich kenne sie als große Sängerin; wir kennen keine Rücksicht | (ugs.) erkennen<br>\n<span style=\"color:#c0392b;\">Großschreibung bei Nominalisierung:</span><br>\ner ist ums <strong>K</strong>ennen (nur geringfügig) kleiner <span style=\"color:#ffffff;\"><strong><span style=\"background-color:#c0392b;\">&nbsp;R -&gt;&nbsp;</span></strong></span> S. 892, <span style=\"color:#c0392b;\">2.1<br>\nGetrennt- und Zusammenschreibung bei \"kennen lernen\" = \"kennenlernen\":</span><br>\n- ich möchte sie kennen lernen (= kennenlernen)<br>\n- um sie kennen zu lernen (=kennenzulernen)&nbsp;<span style=\"color:#ffffff;\"><strong><span style=\"background-color:#c0392b;\">&nbsp;R -&gt;&nbsp;</span></strong></span> S. 901, <span style=\"color:#c0392b;\">1.7.2</span></span></p>\n"
+              },
+              "subContentId": "e769a440-464c-4826-83bf-b1612e849cdf",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Text",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 35.947712418300654,
+            "y": 27.956989247311824,
+            "width": 14.09,
+            "height": 27.831977000000002,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "1",
+                  "borderStyle": "solid",
+                  "borderColor": "#000"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "f906e4e1-7613-4366-a5d1-5a1e8a6d8b01",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 35.947712418300654,
+            "y": 47.31182795698924,
+            "width": 14.09,
+            "height": 27.831977000000002,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "1",
+                  "borderStyle": "solid",
+                  "borderColor": "#000"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              },
+              "subContentId": "23431dfc-5dc2-4bd9-ab36-6ed707fc7709"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 51.633986928104584,
+            "y": 45.026881720430104,
+            "width": 41.1764705882353,
+            "height": 21.0752688172043,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>Verweis auf <strong><span style=\"color:#c0392b;\">besondere Rechtschreibregeln</span></strong> in Bezug auf dieses Wort.<br>\nAngabe der <strong><span style=\"color:#ffffff;\"><span style=\"background-color:#c0392b;\">&nbsp;Regel </span></span></strong>&nbsp;und der <span style=\"color:#c0392b;\"><strong>Seite im Wörterbuch</strong></span>, wo diese Regel nachzulesen ist.</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Präsens - Perfekt",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "a13376d3-f498-4738-99b1-ba3879b3faa5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.63398692810458,
+            "y": 34.19354838709677,
+            "width": 41.1764705882353,
+            "height": 6.021505376344086,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>Beispiele, wie das Wort verwendet wird.</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Beispiele",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "e9d62224-22c7-496f-ba8d-b70c80fb582c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 35.947712418300654,
+            "y": 36.344086021505376,
+            "width": 14.09,
+            "height": 27.831977000000002,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "1",
+                  "borderStyle": "solid",
+                  "borderColor": "#000"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              },
+              "subContentId": "104874ea-5af8-41df-9681-8be2d3add7fd"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "3. Infokasten"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.033612903225807,
+            "width": 72.76688453159042,
+            "height": 8.172043010752688,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h3><span style=\"color:#ffffff;\"><strong><span style=\"background-color:#003366;\">&nbsp;4. Weitere Informationen im Wörterbuch:&nbsp;</span></strong></span></h3>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Weitere Informationen im Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "6dd3ca30-59b6-4cc0-a97d-78c37e724f61"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 7.625272331154684,
+            "y": 81.72043010752688,
+            "width": 32.46187363834423,
+            "height": 6.021505376344086,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Trennung des Wortes:</strong> Ka-ta-to-nie</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Trennung",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0"
+              },
+              "subContentId": "19e805f9-81be-47b4-a679-13ae7374eed6"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 3.225806451612903,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Wörterbuch</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "2b4008b1-1f5c-4b56-a028-bd67bcbecc63"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 7.625272331154684,
+            "y": 27.923440860215052,
+            "width": 56.42701525054466,
+            "height": 12.473118279569892,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Ka|ta|to|nie</strong>&nbsp;<span style=\"color:#16a085;\">die</span>, <strong><span style=\"color:#f39c12;\">-/-n</span></strong>: (gr.) (Med):<em> eine Art der Schizophrenie</em></p>\n"
+              },
+              "subContentId": "d8073ce8-fe0c-4606-8116-7901c653c7a8",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Katatonie",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 9.803921568627452,
+            "y": 34.368387096774185,
+            "width": 0.10893246187363835,
+            "height": 44.73118279569892,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "1",
+                  "borderStyle": "solid",
+                  "borderColor": "#000"
+                },
+                "type": "vertical-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "41a788e0-96b5-4df3-8832-c28174cd66c4",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 18.627450980392158,
+            "y": 35.483870967741936,
+            "width": 0.10893246187363835,
+            "height": 36.12903225806451,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "1",
+                  "borderStyle": "solid",
+                  "borderColor": "#000"
+                },
+                "type": "vertical-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              },
+              "subContentId": "717ea86a-9ade-4df1-ba44-809b085ec961"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 11.982570806100219,
+            "y": 73.24602150537635,
+            "width": 83.66013071895425,
+            "height": 6.021505376344086,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"color:#ff3838;\"><strong>Betonungszeichen: </strong></span><span>Verrät dir beispielweise, ob der Selbstlaut kurz oder lang gesprochen wird.</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Betonung",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0"
+              },
+              "subContentId": "eaeeebd4-2849-44c8-8e08-f9c9fb88dd05"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 21.895424836601308,
+            "y": 34.40860215053763,
+            "width": 0.10893246187363835,
+            "height": 29.677419354838708,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "1",
+                  "borderStyle": "solid",
+                  "borderColor": "#000"
+                },
+                "type": "vertical-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              },
+              "subContentId": "fbc56cfd-0df6-4ccf-94af-ad95c56fa45e"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 21.13289760348584,
+            "y": 65.3763440860215,
+            "width": 17.21132897603486,
+            "height": 6.021505376344086,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"color:#16a085;\"><strong>Artikel</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Artikel",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0"
+              },
+              "subContentId": "65720b4e-ff61-4270-bbc1-0809cf8d9aa4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 24.836601307189543,
+            "y": 34.368387096774185,
+            "width": 0.10893246187363835,
+            "height": 12.473118279569892,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "1",
+                  "borderStyle": "solid",
+                  "borderColor": "#000"
+                },
+                "type": "vertical-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              },
+              "subContentId": "eac6037f-97a0-4693-96e1-9068a696ffeb"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 27.342047930283226,
+            "y": 37.84946236559139,
+            "width": 71.67755991285404,
+            "height": 6.021505376344086,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"color:#2980b9;\">Besonderheiten</span>, </strong>z. B. <span style=\"color:#2980b9;\"><strong>Herkunft</strong></span> (lat. / <strong><span style=\"color:#2980b9;\">gr.</span></strong> usw) oder <span style=\"color:#2980b9;\"><strong>Med.</strong></span> (Begriff aus der Medizin)</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Besonderheiten",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "a07530cb-c7c6-4b39-bbce-a03244019e5a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 31.263616557734206,
+            "y": 33.11827956989247,
+            "width": 0.10893246187363835,
+            "height": 3.8709677419354835,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "1",
+                  "borderStyle": "solid",
+                  "borderColor": "#000"
+                },
+                "type": "vertical-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              },
+              "subContentId": "eee2d07b-25d2-4fc5-a88d-8262c0419abc"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 23.965141612200437,
+            "y": 47.251397849462364,
+            "width": 73.8562091503268,
+            "height": 14.623655913978494,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"color:#f39c12;\"><strong>Endungen für den 2. Fall und die Mehrzahl:</strong></span> Die Folgen <em>der Katatonie</em> / die Katatonie<strong>n</strong><br>\nWenn es keine Änderung gibt: -</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "2. Fall / Mehrzahl",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "5454d59d-253e-4b30-a74e-c513d246892a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 60.7843137254902,
+            "y": 30.10752688172043,
+            "width": 11.764705882352942,
+            "height": 0.2150537634408602,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "1",
+                  "borderStyle": "solid",
+                  "borderColor": "#000"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "c00b6c70-0309-48cd-8b87-df483cd95f38",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 73.8562091503268,
+            "y": 27.956989247311824,
+            "width": 23.74727668845316,
+            "height": 6.021505376344086,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><em><strong>Erklärung, Bedeutung</strong></em></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Bedeutung",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "006ee0af-5ab6-491e-9148-4c193dc1546d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 17.647058823529413,
+            "y": 32.25806451612903,
+            "width": 1.9607843137254903,
+            "height": 0.2150537634408602,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(255, 0, 0)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "bb8aba38-e724-4633-9609-e01abcb63c52",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "4. Weitere Informationen im Wörterbuch"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.033612903225807,
+            "width": 58.60566448801743,
+            "height": 8.172043010752688,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h3><span style=\"color:#ffffff;\"><strong><span style=\"background-color:#003366;\">&nbsp;5. Der Umgang mit dem Wörterbuch:&nbsp;&nbsp;</span></strong></span></h3>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Umgang mit dem Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "6dd3ca30-59b6-4cc0-a97d-78c37e724f61"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 7.625272331154684,
+            "y": 27.923440860215052,
+            "width": 88.77995642701525,
+            "height": 44.73118279569892,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"color:#003366;\"><strong>Der Umgang mit dem Wörterbuch will geübt sein. </strong></span>Natürlich kann jeder von uns das Alphabet, doch das bedeutet nicht, dass jeder von uns automatisch gut mit dem Wörterbuch arbeiten kann.</p>\n\n<p>Wichtig ist schließlich auch, dass du das gesuchte Wort nicht nur findest, sondern <strong>rasch findest</strong>.</p>\n\n<p>Dabei helfen dir zwei nützliche Funktionen des Wörterbuchs: die <strong>Grenzwörter</strong> und die <strong>Farbmarkierungen auf der Seite</strong> des Buches.</p>\n\n<p><span style=\"color:#003366;\"><strong>Was es mit den Grenzwörtern auf sich hat, erkläre ich dir auf der nächsten Seite.</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Umgang mit dem Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "19e805f9-81be-47b4-a679-13ae7374eed6"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 3.225806451612903,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Wörterbuch</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "4b08fac7-2d38-424f-8a80-d20a76141283"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "5. Umgang mit dem Wörterbuch"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.053763440860214,
+            "width": 58.60566448801743,
+            "height": 8.172043010752688,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h3><span style=\"color:#ffffff;\"><strong><span style=\"background-color:#003366;\">&nbsp;5. Grenzwörter:&nbsp;&nbsp;</span></strong></span></h3>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Grenzwörter",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "6dd3ca30-59b6-4cc0-a97d-78c37e724f61"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 7.625272331154684,
+            "y": 27.889892473118277,
+            "width": 88.77995642701525,
+            "height": 66.23655913978494,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>Auf jeder Seite des Wörterverzeichnisses im Wörterbuch stehen oben - jeweils links und rechts - die <span style=\"color:#c0392b;\"><strong>Grenzwörter</strong></span>. Es handelt sich dabe jeweils um <strong>das erste Wort auf der Seite</strong> bzw. <strong>das letzte Wort auf der Seite</strong>.</p>\n\n<p style=\"text-align: center;\"><strong>Beispiel:</strong><br>\n<strong><span style=\"color:#c0392b;\">Hart - hauen</span></strong></p>\n\n<p>Angenommen, du suchst das Wort \"<strong>Haus</strong>\". Wirst du es auf der Seite mit den Grenzwörtern \"Hart - hauen\" finden?<br>\n<br>\nRichtig, <strong>du wirst auf dieser Seite nicht fündig</strong>. \"hauen\" ist das letzte Wort auf der Seite, nach dem \"<strong>hau</strong>\" kommt ein \"<strong>e</strong>\", das Wort \"Haus\" hat aber nach dem \"<strong>hau</strong>\" ein \"<strong>s</strong>\", darum muss es im Wörterbuch weiter hinten stehen.</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Umgang mit dem Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "19e805f9-81be-47b4-a679-13ae7374eed6"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 3.225806451612903,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Wörterbuch</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "4b08fac7-2d38-424f-8a80-d20a76141283"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "6. Grenzwörter"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 2.2246941045606228,
+            "y": 15.384615384615385,
+            "width": 49.83314794215795,
+            "height": 17.142857142857142,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgba(0, 51, 102, 0.15)",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)",
+                  "borderRadius": "10"
+                },
+                "type": "rectangle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "subContentId": "5c067d7d-c921-4648-b8c5-9f16150e224f",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 7.78642936596218,
+            "y": 21.978021978021978,
+            "width": 40.04449388209121,
+            "height": 6.153846153846154,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Hast du dir alles gemerkt?</strong></p>\n"
+              },
+              "subContentId": "3ff79899-91ae-4bc9-9626-84c5aa9b7400",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Alles gemerkt?",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 30.03337041156841,
+            "y": 37.362637362637365,
+            "width": 66.51835372636262,
+            "height": 56.70329670329671,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Ja? Dann bist du jetzt dran. Beantworte im Anschluss ein paar Fragen zu den Inhalten, die du gerade durchgearbeitet hast.&nbsp;</strong></p>\n\n<p>&nbsp;</p>\n\n<p>Wenn du soweit bist, drückst du unten in der Navigationsleiste auf den Pfeil nach rechts</p>\n"
+              },
+              "subContentId": "5a847fb6-91a0-42cc-9fae-a11170502f03",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Aufgabenstellung",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 3.225806451612903,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Wörterbuch</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "6df1bb54-dd4c-41f5-8152-4f1eca3d47c4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Alles gemerkt?"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.053763440860214,
+            "width": 95.43937708565072,
+            "height": 78.68131868131869,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "answers": [
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Weblinks zu weiterführenden Informationen</strong></div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Wortliste von A - Z</strong></div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Bilder mit Wortbeschreibungen</strong></div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Erklärungsteil (z. B. mit Rechtschreibregeln)</strong></div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 40,
+                    "feedback": "Das war wohl noch nichts. Lies die Inhalte besser noch einmal durch."
+                  },
+                  {
+                    "from": 41,
+                    "to": 54,
+                    "feedback": "Da geht noch mehr, oder?"
+                  },
+                  {
+                    "from": 55,
+                    "to": 74,
+                    "feedback": "Das war schon ganz ok."
+                  },
+                  {
+                    "from": 75,
+                    "to": 89,
+                    "feedback": "Du bist fast schon ein Profi."
+                  },
+                  {
+                    "from": 90,
+                    "to": 100,
+                    "feedback": "Super gemacht!"
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "multi",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "showSolutionButton": "Lösung zeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis zeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung lesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                  "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                  "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+                  "submitAnswerButton": "Absenden"
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Bist Du sicher, dass Du beenden möchtest?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "question": "<p><strong>Welche zwei Teile enthält ein Wörterbuch üblicherweise?</strong></p>\n",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "subContentId": "43a230e0-199c-40a1-8cb8-970b57b3e8b2",
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "CC BY-SA",
+                "title": "Frage 1",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 3.225806451612903,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Wörterbuch</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "6fe29750-c90f-4eec-8922-f614ae602dee"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Frage 1"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 12.893139784946236,
+            "width": 97.82135076252723,
+            "height": 83.44086021505376,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p><strong>Ordne den Abkürzungen die passende Bedeutung zu!</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 39,
+                    "feedback": "Das war wohl noch nichts."
+                  },
+                  {
+                    "from": 40,
+                    "to": 54,
+                    "feedback": "Das kannst du doch bestimmt besser?"
+                  },
+                  {
+                    "from": 55,
+                    "to": 74,
+                    "feedback": "Da geht noch mehr, oder?"
+                  },
+                  {
+                    "from": 75,
+                    "to": 89,
+                    "feedback": "Das war schon ganz gut."
+                  },
+                  {
+                    "from": 90,
+                    "to": 100,
+                    "feedback": "Prima. Gut gemacht."
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "( -es/er) *2. Fall/Mehrzahl*\n(ugs.) *umgangssprachlich*\n(lat. gr. fr.) *Herkunft des Wortes*\n(Med. EDV) *Sachbereich*",
+                "ariaDraggableIndex": "@index of @count draggables.",
+                "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "subContentId": "8e963f54-fe7c-4c4b-b5c1-eb9e260bb0f4",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Frage 2"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 3.225806451612903,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Wörterbuch</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "c5546e8a-0222-407f-865e-5d02206a525c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Frage 2"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 12.893139784946236,
+            "width": 95.42483660130719,
+            "height": 85.59139784946235,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "answers": [
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Alphabetwörter</strong></div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "<div><strong>Das klingt zwar seltsam, ist aber richtig!</strong></div>\n",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Einschränkwörter</strong></div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Grenzwörter</strong></div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Suchwörter</strong></div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 40,
+                    "feedback": "Das war wohl noch nichts. Lies die Inhalte besser noch einmal durch."
+                  },
+                  {
+                    "from": 41,
+                    "to": 54,
+                    "feedback": "Da geht noch mehr, oder?"
+                  },
+                  {
+                    "from": 55,
+                    "to": 74,
+                    "feedback": "Das war schon ganz ok."
+                  },
+                  {
+                    "from": 75,
+                    "to": 89,
+                    "feedback": "Du bist fast schon ein Profi."
+                  },
+                  {
+                    "from": 90,
+                    "to": 100,
+                    "feedback": "Super gemacht!"
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "multi",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "question": "<p><strong>Auf jeder Seite im Wortverzeichnis stehen oben zwei Wörter. Wie nennen wir diese?</strong></p>\n",
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "showSolutionButton": "Lösung zeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis zeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung lesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                  "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                  "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+                  "submitAnswerButton": "Absenden"
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Bist Du sicher, dass Du beenden möchtest?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "subContentId": "43a230e0-199c-40a1-8cb8-970b57b3e8b2",
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "CC BY-SA",
+                "title": "Frage 3",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 3.225806451612903,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Wörterbuch</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "5dc564d2-d697-4aa9-b91c-81ff334d82d8"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Frage 3"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.023526881720429,
+            "width": 95.64270152505446,
+            "height": 79.13978494623656,
+            "action": {
+              "library": "H5P.TrueFalse 1.8",
+              "params": {
+                "correct": "true",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false
+                },
+                "l10n": {
+                  "trueText": "Wahr",
+                  "falseText": "Falsch",
+                  "score": "Du hast @score von @total Punkten erreicht.",
+                  "checkAnswer": "Überprüfen",
+                  "showSolutionButton": "Lösung anzeigen",
+                  "tryAgain": "Wiederholen",
+                  "wrongAnswerMessage": "Falsche Antwort",
+                  "correctAnswerMessage": "Richtige Antwort",
+                  "scoreBarLabel": "You got :num out of :total points",
+                  "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                  "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                  "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+                  "submitAnswer": "Absenden"
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "question": "<p><strong>Findet man eine Erklärung aller Abkürzungen im Umschlag des Österreichischen Wörterbuches (ÖWB)?</strong></p>\n",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "subContentId": "b34888ab-360a-466e-ba2c-1313dc2c45b4",
+              "metadata": {
+                "contentType": "True/False Question",
+                "license": "CC BY-SA",
+                "title": "Frage 4",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 3.225806451612903,
+            "width": 43.355119825708066,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Wörterbuch</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Wörterbuch",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "878f27b7-ab35-417b-85bd-9ab3b069afa7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Frage 4"
+          }
+        ]
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {
+      "fillGlobalBackground": "#ffffff"
+    },
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "enablePrintButton": true,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    },
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtsumme",
+    "showSolutions": "Lösungen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Schlagwortliste verbergen",
+    "showKeywords": "Schlagwortliste anzeigen",
+    "fullscreen": "Vollbildmodus",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare zeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die Cursortasten für links und rechts, um die Folien in die jeweilige Richtung zu verschieben, wenn der Präsentationsbereich angewählt ist",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die Cursortasten links und rechts um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Schaubild @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Entered fullscreen",
+    "accessibilityExitedFullscreen": "Exited fullscreen",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

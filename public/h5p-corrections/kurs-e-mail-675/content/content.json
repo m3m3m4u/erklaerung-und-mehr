@@ -1,0 +1,1150 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 20.97902097902098,
+            "width": 83.03886925795052,
+            "height": 55.94405594405595,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Das Wort E-Mail kommt vom englischen Begriff \"... mail\"",
+                    "answers": [
+                      "electronic",
+                      "endless",
+                      "electric"
+                    ],
+                    "subContentId": "4f745c36-92b3-44d4-ac99-d51d15c4dce4"
+                  },
+                  {
+                    "question": "Ein E-Mail ist ein elektronischer ...",
+                    "answers": [
+                      "Brief",
+                      "Paketdienst",
+                      "Anruf"
+                    ],
+                    "subContentId": "8655671b-f961-4fb8-832b-128978c764d6"
+                  },
+                  {
+                    "question": "Ein anderes Wort für Anhang ist ...",
+                    "answers": [
+                      "Attachment",
+                      "Anrede",
+                      "Adresse"
+                    ],
+                    "subContentId": "95db3166-9f87-40c6-a3af-ec6b822016dd"
+                  },
+                  {
+                    "question": "Unerwünschte Mails sind Spammails oder ...",
+                    "answers": [
+                      "Junkmail",
+                      "Funmail",
+                      "Errormails"
+                    ],
+                    "subContentId": "f0a65567-26a4-4744-bd44-421533c0ca74"
+                  },
+                  {
+                    "question": "Vor dem @ einer E-Mail steht der ...",
+                    "answers": [
+                      "Benutzername",
+                      "Domainname",
+                      "Vorname"
+                    ],
+                    "subContentId": "f69b1b82-9293-499e-bc34-c0e8d924a2f7"
+                  },
+                  {
+                    "question": "Direkt nach dem @ einer E-Mail steht der ...",
+                    "answers": [
+                      "Domainname",
+                      "Benutzername",
+                      "Vorname"
+                    ],
+                    "subContentId": "10381abc-9218-4041-91d5-60d7a3320f4f"
+                  },
+                  {
+                    "question": "Das Symbol @ wird ... -Zeichen genannt.",
+                    "answers": [
+                      "AT",
+                      "IN",
+                      "OF"
+                    ],
+                    "subContentId": "309f6781-5d0d-475f-a034-3222155db519"
+                  },
+                  {
+                    "question": "Das Symbol @ wird auch ... genannt.",
+                    "answers": [
+                      "Klammeraffe",
+                      "Punktdrache",
+                      "Strichelefant"
+                    ],
+                    "subContentId": "1a0b0603-2054-430e-a6be-4b827e1c5ea9"
+                  },
+                  {
+                    "question": "Wie finanzieren sich kostenlose E-Mail-Adressen meistens?",
+                    "answers": [
+                      "Werbung",
+                      "Steuern",
+                      "Spenden"
+                    ],
+                    "subContentId": "a31c8b6c-3447-420a-8d56-1852c679d870"
+                  },
+                  {
+                    "question": "In welchem Ordner kommen E-Mails an?",
+                    "answers": [
+                      "Posteingang",
+                      "Postausgang",
+                      "Entwürfe"
+                    ],
+                    "subContentId": "976b0062-186d-4bb5-b040-432055f090f9"
+                  },
+                  {
+                    "question": "Wo landen gelöschte E-Mails?",
+                    "answers": [
+                      "Papierkorb",
+                      "Mülleimer",
+                      "Mülltonne"
+                    ],
+                    "subContentId": "81a1a439-17d4-43d4-a4da-4d91739ae52a"
+                  },
+                  {
+                    "question": "Wie heißt das Mailprogramm von Microsoft?",
+                    "answers": [
+                      "Outlook",
+                      "Inlook",
+                      "Atlook"
+                    ],
+                    "subContentId": "6a1e9631-8504-45ae-953e-17b2485af860"
+                  },
+                  {
+                    "question": "Die Priorität gibt die ... eines Mails an.",
+                    "answers": [
+                      "Wichtigkeit",
+                      "Uhrzeit",
+                      "Farbe"
+                    ],
+                    "subContentId": "1aa3b536-2c00-4fda-880d-95ba9bae02f2"
+                  },
+                  {
+                    "question": "CC steht für ...",
+                    "answers": [
+                      "Kopie",
+                      "Absender",
+                      "Blindkopie"
+                    ],
+                    "subContentId": "7afa26a3-6018-4aef-b42c-5114d7853976"
+                  },
+                  {
+                    "question": "BCC steht für ...",
+                    "answers": [
+                      "Blindkopie",
+                      "Kopie",
+                      "Absender"
+                    ],
+                    "subContentId": "d9f1918e-81d4-4d42-927a-1483481c5c97"
+                  },
+                  {
+                    "question": "Der Text einer E-Mail beginnt mit der ...",
+                    "answers": [
+                      "Anrede",
+                      "Überschrift",
+                      "E-Mail-Adresse"
+                    ],
+                    "subContentId": "72609536-0db9-4282-8730-e47c5a53a9bc"
+                  },
+                  {
+                    "question": "In welches Feld schreibt man das Thema des Mails?",
+                    "answers": [
+                      "Betreff",
+                      "Anrede",
+                      "CC"
+                    ],
+                    "subContentId": "bb3cd935-9a4c-4860-913d-8b1348ff6630"
+                  },
+                  {
+                    "question": "Anhänge von unbekannten Absendern können ... enthalten.",
+                    "answers": [
+                      "Viren",
+                      "Bakterien",
+                      "Parasiten"
+                    ],
+                    "subContentId": "8bea24d7-f51b-411a-95cd-f720880381fa"
+                  },
+                  {
+                    "question": "Wie heißt der Versuch, Anwender per E-Mail zu verleiten, auf gefälschten Websites Zugangsdaten für das Onlinebanking einzugeben.",
+                    "answers": [
+                      "Phishing",
+                      "Angling",
+                      "Catching"
+                    ],
+                    "subContentId": "2b788a7f-5794-4d6f-be9c-a450e09a83ab"
+                  }
+                ]
+              },
+              "subContentId": "20b42215-53f1-4145-9997-3496e0304270",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zu Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 79.50530035335689,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Beantworte die Fragen zum Video!</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "9ec1a38d-d383-4074-8d37-3661cfad5fde"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 2.097902097902098,
+            "width": 97.17314487632508,
+            "height": 97.9020979020979,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Teile des E-Mails in die richtigen Felder, sodass die Reihenfolge passt!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "An: *camp@example.org*\nBetreff: *Anmeldung Fußballcamp*\n----------------------------------------------------\n*Sehr geehrte Damen und Herren!*\n*Auf Ihrer Homepage habe ich vom Fußballcamp gelesen.* *Ich würde gerne meinen Neffen Tick, Trick und Track anmelden.*\n*Mit freundlichen Grüßen*\n*Donald Duck*",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "submitAnswer": "Submit",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "subContentId": "b191c9b1-eef6-4769-8265-59e63db49397",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "E-Mail schreiben 1"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 97.17314487632508,
+            "height": 96.5034965034965,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Teile des E-Mails in die richtigen Felder, sodass die Reihenfolge passt!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "An: *donald@example.org*\nBetreff: *AW Anmeldung Fußballcamp*\n----------------------------------------------------\n*Sehr geehrter Herr Duck!*\n*Danke für die Anmeldung Ihrer Neffen.* *Weitere Informationen erhalten Sie 4 Wochen vor Beginn des Camps.*\n*Mit freundlichen Grüßen*\n*Die Campleitung*",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "submitAnswer": "Submit",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "subContentId": "b191c9b1-eef6-4769-8265-59e63db49397",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "E-Mail schreiben 2"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 74.20494699646643,
+            "height": 90.9090909090909,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "answers": [
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>daniel.example.org</div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>donald@example.org</div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>dagobert@example.org</div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>post@example.net</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>gustav@@example.org</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>goofie@beispiel net.org</div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "auto",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "showSolutionButton": "Lösung anzeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis anzeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung vorlesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "submitAnswerButton": "Submit"
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "question": "<p>Welche 3 dieser E-Mail-Adressen sind ganz sicher falsch?</p>\n"
+              },
+              "subContentId": "83212ff3-61c0-4486-8b16-8a7430360bf9",
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "U",
+                "title": "falsche E-Mail-Adressen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 97.17314487632508,
+            "height": 48.95104895104895,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Teile der E-Mail-Adresse in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "*rezeption*@*example*.*com*",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "submitAnswer": "Submit",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "subContentId": "aa019df2-2190-4457-8a50-ccd3e83a6cb5",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Drag Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 48.95104895104895,
+            "width": 97.17314487632508,
+            "height": 48.95104895104895,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>Ziehe die Teile der E-Mail-Adresse in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "*direktion*@*example*.*org*",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "submitAnswer": "Submit",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Drag Text"
+              },
+              "subContentId": "2a700d6c-330b-4066-822a-12e5f2bcac34"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 47.02797202797203,
+            "width": 100,
+            "height": 0.3496503496503497,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "1",
+                  "borderStyle": "solid",
+                  "borderColor": "#000"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "aae74e00-3dd6-4597-a0bb-9079f26b19fd",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 20.97902097902098,
+            "width": 37.102473498233216,
+            "height": 76.92307692307692,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>An: dagobert@example.org<br>\nCC: goofie@example.net<br>\nBCC: minnie@example.com</p>\n\n<p>Betreff: Anmeldung Fußballcamp</p>\n\n<p>Hallo Dagobert!</p>\n\n<p>Ich habe Tick, Trick und Track für das Fußballcamp angemeldet. Kannst du bitte noch in dieser Woche die Campgebühr überweisen?<br>\n&nbsp;</p>\n\n<p>LG<br>\nDonald</p>\n"
+              },
+              "subContentId": "8d17b352-6460-4bda-a474-e566d76ee9cc",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7667844522968197,
+            "y": 6.993006993006993,
+            "width": 79.50530035335689,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Beantworte die Fragen zu diesem E-Mail!</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "02180a24-aaa4-4e09-9b7e-995b7ced89b5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 44.04151943462898,
+            "y": 21.057692307692307,
+            "width": 51.236749116607776,
+            "height": 52.44755244755245,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wer ist der Absender dieses Mails?",
+                    "answers": [
+                      "Donald Duck",
+                      "Dagobert Duck",
+                      "Goofie"
+                    ],
+                    "subContentId": "9575b313-55e6-4919-b5c9-4654d1c89f5e"
+                  },
+                  {
+                    "question": "An wen wird dieses Mail geschickt?",
+                    "answers": [
+                      "Dagobert Duck",
+                      "Donald Duck",
+                      "an die Campveranstalter"
+                    ],
+                    "subContentId": "38dfca52-a7c6-478e-9631-1ee930a17424"
+                  },
+                  {
+                    "question": "Wer steht im Feld CC und erhält eine sichtbare Kopie?",
+                    "answers": [
+                      "Goofie",
+                      "Dagobert Duck",
+                      "die Campveranstalter"
+                    ],
+                    "subContentId": "aaa696df-bcdd-4984-8010-96b2c3b9e12b"
+                  },
+                  {
+                    "question": "Wer kann anhand der Empfängerliste erkennen, dass Minnie eine Blindkopie bekommt?",
+                    "answers": [
+                      "Donald als Absender",
+                      "Goofie allein",
+                      "Alle Empfänger im Feld An oder CC"
+                    ],
+                    "subContentId": "1d3dfefc-6de4-42d1-992c-e676409fb9d2"
+                  }
+                ]
+              },
+              "subContentId": "ccbbaeb4-b88e-44fe-ad60-bf295dde3464",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Empfänger von Mails"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 20.97902097902098,
+            "width": 95.40636042402826,
+            "height": 62.93706293706294,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Österreich",
+                    "answers": [
+                      "at",
+                      "oe",
+                      "as"
+                    ],
+                    "subContentId": "96232b9d-3247-46bf-b844-e5d93ac99d27"
+                  },
+                  {
+                    "question": "Deutschland",
+                    "answers": [
+                      "de",
+                      "ge",
+                      "dl"
+                    ],
+                    "subContentId": "1dbe4d88-0a91-4755-9cf6-3a018cdd6dde"
+                  },
+                  {
+                    "question": "Schweiz",
+                    "answers": [
+                      "ch",
+                      "sc",
+                      "sz"
+                    ],
+                    "subContentId": "bd82535b-5c1a-4164-be22-3aa841adb9bd"
+                  },
+                  {
+                    "question": "Türkei",
+                    "answers": [
+                      "tr",
+                      "tu",
+                      "tk"
+                    ],
+                    "subContentId": "ef702bff-6f24-4040-9cce-c877f0d69857"
+                  },
+                  {
+                    "question": "Niederlande",
+                    "answers": [
+                      "nl",
+                      "ho",
+                      "ni"
+                    ],
+                    "subContentId": "23732426-fc6f-487c-94d1-1a78558bfc01"
+                  },
+                  {
+                    "question": "Frankreich",
+                    "answers": [
+                      "fr",
+                      "fa",
+                      "rf"
+                    ],
+                    "subContentId": "1d640847-5cd2-4392-aeee-080effb3c12a"
+                  },
+                  {
+                    "question": "Großbritannien",
+                    "answers": [
+                      "uk",
+                      "gr",
+                      "en"
+                    ],
+                    "subContentId": "5b5dd3a6-9e93-4a7a-a679-60aa8b974118"
+                  },
+                  {
+                    "question": "USA",
+                    "answers": [
+                      "us",
+                      "am",
+                      "sa"
+                    ],
+                    "subContentId": "e0444c08-f8dc-4ed6-940f-ae9e1c8b105e"
+                  },
+                  {
+                    "question": "China",
+                    "answers": [
+                      "cn",
+                      "ch",
+                      "ci"
+                    ],
+                    "subContentId": "52707da7-02a6-4124-ba4b-ec0b18c5ca8e"
+                  },
+                  {
+                    "question": "Australien",
+                    "answers": [
+                      "au",
+                      "as",
+                      "at"
+                    ],
+                    "subContentId": "3c1f12db-8dd3-4302-91a5-5699fbcb0dfc"
+                  },
+                  {
+                    "question": "Italien",
+                    "answers": [
+                      "it",
+                      "ia",
+                      "in"
+                    ],
+                    "subContentId": "69046bc6-1d30-4435-8dda-6c6c5f2254b1"
+                  },
+                  {
+                    "question": "Spanien",
+                    "answers": [
+                      "es",
+                      "sp",
+                      "sa"
+                    ],
+                    "subContentId": "11bd4943-5b24-4625-b784-218fb85174ef"
+                  },
+                  {
+                    "question": "Russland",
+                    "answers": [
+                      "ru",
+                      "rl",
+                      "rs"
+                    ],
+                    "subContentId": "ea18cabb-f100-40d8-8efc-9549503d498a"
+                  },
+                  {
+                    "question": "Schweden",
+                    "answers": [
+                      "se",
+                      "sc",
+                      "sw"
+                    ],
+                    "subContentId": "44e1ad5b-c95c-4b0d-8d6e-fd0c8b222277"
+                  },
+                  {
+                    "question": "Kroatien",
+                    "answers": [
+                      "hr",
+                      "kr",
+                      "kt"
+                    ],
+                    "subContentId": "34592e73-2d7d-4b71-b124-134e1f53324c"
+                  }
+                ]
+              },
+              "subContentId": "8805bedf-ed51-4c21-a63c-5450fdc139ff",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Top-Level-Domains"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 7.019230769230769,
+            "width": 79.50530035335689,
+            "height": 10.48951048951049,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Wie heißt der Top-Level-Domain dieses Landes?</strong></span></p>\n"
+              },
+              "subContentId": "e1f2aaef-b33f-43bd-a339-33d4c140cc3e",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

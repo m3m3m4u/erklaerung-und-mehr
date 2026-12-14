@@ -1,0 +1,35 @@
+{
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100
+    }
+  ],
+  "checkAnswerButton": "Überprüfen",
+  "tryAgainButton": "Wiederholen",
+  "showSolutionButton": "Lösung anzeigen",
+  "behaviour": {
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "enableCheckButton": true,
+    "showScorePoints": true
+  },
+  "correctAnswer": "Richtig!",
+  "incorrectAnswer": "Falsch!",
+  "missedAnswer": "Nicht gefunden!",
+  "displaySolutionDescription": "Die Lösungen sind nun im Text markiert.",
+  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+  "a11yFullTextLabel": "Gesamter lesbarer Text",
+  "a11yClickableTextLabel": "Gesamter Text, wo Wörter markiert werden können",
+  "a11ySolutionModeHeader": "Lösungsmodus",
+  "a11yCheckingHeader": "Antworten überprüfen-Modus",
+  "taskDescription": "<p>Markiere alle EU-Mitgliedstaaten, die zur Eurozone gehören (Stand: Dezember 2026).</p>\n",
+  "textField": "<p>*Frankreich* / Dänemark / *Österreich* / *Spanien* / *Griechenland* / Norwegen / *Deutschland* / *Portugal* / Schweiz / *Belgien* / *Irland* / Schweden / *Luxemburg* / Island / *Finnland* / *Niederlande* / Tschechien / Polen / *Slowakei* / *Zypern* / *Lettland* / *Litauen* / *Estland* / *Italien* / *Slowenien* / *Malta* / *Kroatien* / *Bulgarien* / Rumänien / Ungarn</p>\n",
+  "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+  "media": {
+    "disableImageZooming": false
+  },
+  "submitAnswerButton": "Absenden"
+}

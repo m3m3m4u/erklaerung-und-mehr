@@ -1,0 +1,82 @@
+{
+  "title": "Giuseppe Verdi",
+  "language": "und",
+  "mainLibrary": "H5P.CoursePresentation",
+  "embedTypes": [
+    "div"
+  ],
+  "authors": [
+    {
+      "name": "erklaerung-und-mehr.org",
+      "role": "Author"
+    }
+  ],
+  "source": "http://erklaerung-und-mehr.org",
+  "license": "CC BY",
+  "licenseVersion": "4.0",
+  "yearFrom": "2022",
+  "yearTo": "2022",
+  "defaultLanguage": "de",
+  "preloadedDependencies": [
+    {
+      "machineName": "H5P.AdvancedText",
+      "majorVersion": "1",
+      "minorVersion": "1"
+    },
+    {
+      "machineName": "H5P.DragText",
+      "majorVersion": "1",
+      "minorVersion": "10"
+    },
+    {
+      "machineName": "FontAwesome",
+      "majorVersion": "4",
+      "minorVersion": "5"
+    },
+    {
+      "machineName": "H5P.JoubelUI",
+      "majorVersion": "1",
+      "minorVersion": "3"
+    },
+    {
+      "machineName": "H5P.FontIcons",
+      "majorVersion": "1",
+      "minorVersion": "0"
+    },
+    {
+      "machineName": "H5P.Transition",
+      "majorVersion": "1",
+      "minorVersion": "0"
+    },
+    {
+      "machineName": "H5P.Question",
+      "majorVersion": "1",
+      "minorVersion": "5"
+    },
+    {
+      "machineName": "jQuery.ui",
+      "majorVersion": "1",
+      "minorVersion": "10"
+    },
+    {
+      "machineName": "H5P.Video",
+      "majorVersion": "1",
+      "minorVersion": "6"
+    },
+    {
+      "machineName": "H5P.SingleChoiceSet",
+      "majorVersion": "1",
+      "minorVersion": "11"
+    },
+    {
+      "machineName": "H5P.Summary",
+      "majorVersion": "1",
+      "minorVersion": "10"
+    },
+    {
+      "machineName": "H5P.CoursePresentation",
+      "majorVersion": "1",
+      "minorVersion": "26"
+    }
+  ]
+}

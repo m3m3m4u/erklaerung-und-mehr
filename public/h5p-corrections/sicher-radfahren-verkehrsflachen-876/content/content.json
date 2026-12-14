@@ -1,0 +1,1019 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091507,
+            "y": 8.607074154247377,
+            "width": 70.80610021786492,
+            "height": 64.55305615685532,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.75em;\">sicher Rad fahren</span></strong></p>\n\n<p><span style=\"font-size:3em;\"><strong>Verkehrsflächen<br>\nWo darf ich fahren?</strong></span></p>\n\n<p><strong><span style=\"font-size:1.75em;\">Erklärvideo und Übungen</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "e11db6ac-606c-432c-af57-fdb08c44c8e1"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99677234719216,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/VX0G4q7OLOg",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "4ea1d4dc-0fa0-4194-9869-7b10a158bcda",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 4.303537077123688,
+            "width": 93.68191721132898,
+            "height": 8.607074154247377,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Bodenmarkierungen</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "3b8a018f-24f3-4c11-8d93-00c2b90dfb99"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.062379769932907,
+            "width": 43.57298474945534,
+            "height": 75.31189884966454,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt die Linie Nummer 1?",
+                    "answers": [
+                      "Haltelinie",
+                      "Zebrastreifen",
+                      "Blockmarkierung",
+                      "Richtungspfeile"
+                    ],
+                    "subContentId": "57619db4-4f52-41ba-b322-b237469de7a0"
+                  },
+                  {
+                    "question": "Wie heißt die Linie Nummer 2?",
+                    "answers": [
+                      "Sperrlinie",
+                      "Haltelinie",
+                      "Zebrastreifen",
+                      "Blockmarkierung"
+                    ],
+                    "subContentId": "6767fee8-3f35-4558-996b-4961f8ff1eed"
+                  },
+                  {
+                    "question": "Wie heißt die Linie Nummer 3?",
+                    "answers": [
+                      "Leitlinie",
+                      "Sperrlinie",
+                      "Haltelinie",
+                      "Zebrastreifen"
+                    ],
+                    "subContentId": "ae32396e-76f3-4d70-85b6-3f40326bff7e"
+                  },
+                  {
+                    "question": "Wie heißt die Linie Nummer 4?",
+                    "answers": [
+                      "Sperrfläche",
+                      "Leitlinie",
+                      "Sperrlinie",
+                      "Haltelinie"
+                    ],
+                    "subContentId": "e075b9c7-3297-4453-9782-3c82e65e750b"
+                  },
+                  {
+                    "question": "Wie heißt die Linie Nummer 5?",
+                    "answers": [
+                      "Richtungspfeile",
+                      "Sperrfläche",
+                      "Leitlinie",
+                      "Sperrlinie"
+                    ],
+                    "subContentId": "0f2b205f-623e-49f6-835b-522b8f89013f"
+                  },
+                  {
+                    "question": "Wie heißt die Linie Nummer 6?",
+                    "answers": [
+                      "Blockmarkierung",
+                      "Richtungspfeile",
+                      "Sperrfläche",
+                      "Leitlinie"
+                    ],
+                    "subContentId": "4ab4ed81-c896-4916-8bf3-3bb137d40dd9"
+                  },
+                  {
+                    "question": "Wie heißt die Linie Nummer 7?",
+                    "answers": [
+                      "Zebrastreifen",
+                      "Blockmarkierung",
+                      "Richtungspfeile",
+                      "Sperrfläche"
+                    ],
+                    "subContentId": "2b1cc214-b66d-4edf-a4bf-339d0b420985"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Bilder zuordnen"
+              },
+              "subContentId": "9ce66ef3-4438-4b31-a0dc-fe8dadbfd7b8"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 49.363398692810456,
+            "y": 0,
+            "width": 50.62358747896125,
+            "height": 99.99677234719216,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/image-TgEHMEP8.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 756,
+                  "height": 756
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "59e30f06-3937-40c1-ab0f-bf84bc262736"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 4.303537077123688,
+            "width": 93.68191721132898,
+            "height": 8.607074154247377,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Bedeutung der Bodenmarkierungen</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "740a65a0-598c-4d18-aecd-2c89a5e314d0"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 17.214148308494753,
+            "width": 93.68191721132898,
+            "height": 75.31189884966454,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Diese Fläche darf ich nicht befahren.",
+                    "answers": [
+                      "Sperrfläche",
+                      "Zebrastreifen",
+                      "Sperrlinie",
+                      "Haltelinie"
+                    ],
+                    "subContentId": "7435f8f8-dde9-4e55-839a-096696267421"
+                  },
+                  {
+                    "question": "Diese Markierung kennzeichnet eine Radfahrerüberfahrt.",
+                    "answers": [
+                      "Blockmarkierung",
+                      "Sperrfläche",
+                      "Zebrastreifen",
+                      "Sperrlinie"
+                    ],
+                    "subContentId": "cd180e9b-14dd-46d0-bc62-eba76df5f9e9"
+                  },
+                  {
+                    "question": "Diese Linie darf ich überfahren, wenn es notwendig ist.",
+                    "answers": [
+                      "Leitlinie",
+                      "Blockmarkierung",
+                      "Sperrfläche",
+                      "Zebrastreifen"
+                    ],
+                    "subContentId": "184de2f7-da5a-4ee9-bdce-d0290877e3e8"
+                  },
+                  {
+                    "question": "Hier muss ich mich richtig einordnen und in Pfeilrichtung weiterfahren.",
+                    "answers": [
+                      "Richtungspfeile",
+                      "Leitlinie",
+                      "Blockmarkierung",
+                      "Sperrfläche"
+                    ],
+                    "subContentId": "fa64bd50-cf88-4f5c-b1eb-9083e16d0e4b"
+                  },
+                  {
+                    "question": "Vor dieser Linie muss ich anhalten.",
+                    "answers": [
+                      "Haltelinie",
+                      "Richtungspfeile",
+                      "Leitlinie",
+                      "Blockmarkierung"
+                    ],
+                    "subContentId": "cbb0af63-ebd5-403f-99e1-c61dd83aed84"
+                  },
+                  {
+                    "question": "Diese Linie darf ich nicht überfahren.",
+                    "answers": [
+                      "Sperrlinie",
+                      "Haltelinie",
+                      "Richtungspfeile",
+                      "Leitlinie"
+                    ],
+                    "subContentId": "a647dfe6-2d40-459c-839d-06f50349b996"
+                  },
+                  {
+                    "question": "Hier muss ich Fußgänger unbehindert die Straße überqueren lassen.",
+                    "answers": [
+                      "Zebrastreifen",
+                      "Sperrlinie",
+                      "Haltelinie",
+                      "Richtungspfeile"
+                    ],
+                    "subContentId": "804a0de5-224c-4e5d-a2c5-e0f61b45de7a"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Bilder zuordnen"
+              },
+              "subContentId": "6b15b3d0-a9d9-4c57-a998-1200f3371634"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 4.303537077123688,
+            "width": 93.68191721132898,
+            "height": 8.607074154247377,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Richtig oder Falsch?</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "18eff3ae-cb93-41d6-abdf-dc6a13e66c7e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 17.214148308494753,
+            "width": 94.77124183006536,
+            "height": 81.76720446535008,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "answers": [
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Ein rundes blaues Radwegschild kennzeichnet einen Radweg, den ich mit einem üblichen einspurigen Fahrrad ohne Anhänger in meiner Fahrtrichtung benützen muss.</div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>\n\n\t\n\t\t\n\t\t\t\n\t\t\tAuch Autos dürfen auf einem Radweg fahren.\n\t\t\t\n\t\t\n\t\n\n</div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>\n\n\t\n\t\t\n\t\t\t\n\t\t\tIch muss nicht auf die Fußgänger achten, weil Radfahrer immer Vorrang haben.\n\t\t\t\n\t\t\n\t\n\n</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>\n\n\t\n\t\t\n\t\t\t\n\t\t\tEin rechteckiges blaues Radwegschild zeigt einen Radweg an, den ich benützen darf, aber nicht benutzen muss.\n\t\t\t\n\t\t\n\t\n\n</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Auf dem Radweg ist es meistens sicherer als auf der Straße.</div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "auto",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "submitAnswerButton": "Submit",
+                  "showSolutionButton": "Lösung anzeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis anzeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung vorlesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "question": "<p>Wähle alle richtigen Sätze!</p>\n"
+              },
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "U",
+                "title": "Richtig oder falsch"
+              },
+              "subContentId": "78378e85-e809-4d7a-8e77-68c321b0d894"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 4.303537077123688,
+            "width": 93.68191721132898,
+            "height": 8.607074154247377,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Richtig oder Falsch?</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d205a5d2-fe54-4275-8dc2-589457ea5d0d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 17.214148308494753,
+            "width": 94.77124183006536,
+            "height": 81.76720446535008,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "answers": [
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Auf einem Radstreifen darf ich immer in beide Richtungen fahren.</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Es gibt Wege, die für Radfahrer und für Fußgänger sind.</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Wenn bei Radwegen Pfeile am Boden sind, dann darf ich nur in diese Richtung fahren.</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Bei gemischten Rad- und Gehwegen darf ich die Fußgänger nicht behindern.</div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div>Ein Radweg darf grundsätzlich in beide Richtungen befahren werden, sofern keine Richtung vorgeschrieben ist. Das gilt nicht automatisch für Radfahrstreifen.</div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "auto",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "submitAnswerButton": "Submit",
+                  "showSolutionButton": "Lösung anzeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis anzeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung vorlesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "a11yCheck": "Die Antworten überprüfen. Die Auswahlen werden als richtig, falsch oder fehlend markiert.",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "question": "<p>Wähle alle richtigen Sätze!</p>\n"
+              },
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "U",
+                "title": "Richtig oder falsch"
+              },
+              "subContentId": "7f72b825-6673-4213-ab00-18eef8f58200"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 4.303537077123688,
+            "width": 93.68191721132898,
+            "height": 8.607074154247377,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.5em;\">Verkehrszeichen</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "e7de5216-13ca-4765-964e-83b0bdcffa7f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 14.632026062220541,
+            "width": 62.091503267973856,
+            "height": 75.31189884966454,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Welches Verkehrszeichen zeigt Bild 1?",
+                    "answers": [
+                      "Radweg (darf nicht auf der Straße fahren)",
+                      "gemeinsamer Rad- und Gehweg (darf auch auf der Straße fahren)",
+                      "geteilter Rad- und Gehweg (darf auch auf der Straße fahren)",
+                      "Radweg (darf auch auf der Straße fahren)"
+                    ],
+                    "subContentId": "bdd7ba15-604d-45c5-94f2-c90d4a374a5d"
+                  },
+                  {
+                    "question": "Welches Verkehrszeichen zeigt Bild 2?",
+                    "answers": [
+                      "geteilter Rad- und Gehweg (darf nicht auf der Straße fahren)",
+                      "Radweg (darf nicht auf der Straße fahren)",
+                      "gemeinsamer Rad- und Gehweg (darf auch auf der Straße fahren)",
+                      "geteilter Rad- und Gehweg (darf auch auf der Straße fahren)"
+                    ],
+                    "subContentId": "2e8720f0-57d5-4d23-8db7-94934c877367"
+                  },
+                  {
+                    "question": "Welches Verkehrszeichen zeigt Bild 3?",
+                    "answers": [
+                      "gemeinsamer Rad- und Gehweg (darf nicht auf der Straße fahren)",
+                      "geteilter Rad- und Gehweg (darf nicht auf der Straße fahren)",
+                      "Radweg (darf nicht auf der Straße fahren)",
+                      "gemeinsamer Rad- und Gehweg (darf auch auf der Straße fahren)"
+                    ],
+                    "subContentId": "3228198f-805b-4d25-9186-d802ad194e2e"
+                  },
+                  {
+                    "question": "Welches Verkehrszeichen zeigt Bild 4?",
+                    "answers": [
+                      "Radweg (darf auch auf der Straße fahren)",
+                      "gemeinsamer Rad- und Gehweg (darf nicht auf der Straße fahren)",
+                      "geteilter Rad- und Gehweg (darf nicht auf der Straße fahren)",
+                      "Radweg (darf nicht auf der Straße fahren)"
+                    ],
+                    "subContentId": "e7e365da-2a4a-4cba-b21c-9bf178ea7107"
+                  },
+                  {
+                    "question": "Welches Verkehrszeichen zeigt Bild 5?",
+                    "answers": [
+                      "geteilter Rad- und Gehweg (darf auch auf der Straße fahren)",
+                      "Radweg (darf auch auf der Straße fahren)",
+                      "gemeinsamer Rad- und Gehweg (darf nicht auf der Straße fahren)",
+                      "geteilter Rad- und Gehweg (darf nicht auf der Straße fahren)"
+                    ],
+                    "subContentId": "b0729d09-ba2b-4aba-bb39-bb9c27075c2f"
+                  },
+                  {
+                    "question": "Welches Verkehrszeichen zeigt Bild 6?",
+                    "answers": [
+                      "gemeinsamer Rad- und Gehweg (darf auch auf der Straße fahren)",
+                      "geteilter Rad- und Gehweg (darf auch auf der Straße fahren)",
+                      "Radweg (darf auch auf der Straße fahren)",
+                      "gemeinsamer Rad- und Gehweg (darf nicht auf der Straße fahren)"
+                    ],
+                    "subContentId": "f97c872a-fd44-4071-8f93-ef8342d87db0"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Bilder zuordnen"
+              },
+              "subContentId": "e43b843b-bcc2-4d54-9f26-684e2748b2a0"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 66.44880174291939,
+            "y": 6.455305615685532,
+            "width": 32.40915032679739,
+            "height": 85.36130345530992,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/image-sWjUHBuD.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 567,
+                  "height": 756
+                },
+                "decorative": false
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "35f9c6fc-9b44-4feb-b67c-217a19830943"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "confirmDialogHeader": "Submit your answers",
+    "confirmDialogText": "This will submit your results, do you want to continue?",
+    "confirmDialogConfirmText": "Submit and see results",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

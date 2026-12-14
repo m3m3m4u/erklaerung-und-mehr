@@ -1,0 +1,2429 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 4.301075268817204,
+            "width": 56.42701525054466,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Exzerpt (Auszug)</strong></span></span></p>\n"
+              },
+              "subContentId": "04c2a76b-d645-4904-a291-c1f4e0433376",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Exzerpt",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 34.85838779956427,
+            "y": 15.053763440860214,
+            "width": 56.50723025583982,
+            "height": 69.8901098901099,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgba(0, 51, 102, 0.15)",
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)",
+                  "borderRadius": "5"
+                },
+                "type": "rectangle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "subContentId": "5c067d7d-c921-4648-b8c5-9f16150e224f",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 41.394335511982575,
+            "y": 21.451612903225804,
+            "width": 43.355119825708066,
+            "height": 30.32258064516129,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span><strong>In dieser Lerneinheit möchte ich dir ein paar grundlegende Dinge über das Exzerpt (den Auszug) erzählen.<br>\n<br>\nWenn du bereit bist, klicke unterhalb in der Navigationsleiste auf den Pfeil rechts!</strong></span></p>\n"
+              },
+              "subContentId": "3ff79899-91ae-4bc9-9626-84c5aa9b7400",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Einführung",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 72.30255839822024,
+            "y": 76.92307692307692,
+            "width": 9.791251627934665,
+            "height": 6.813186813186814,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5cf7931a53abf.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 88,
+                  "height": 31
+                },
+                "alt": "CC-BY-SA",
+                "title": "CC-BY-SA",
+                "decorative": false
+              },
+              "subContentId": "2a505d3b-8df1-49ae-b645-66bbfbbc98ec",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "CC-BY-SA",
+                "authors": [
+                  {
+                    "name": "CreativeCommons.org",
+                    "role": "Originator"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "source": "https://creativecommons.org/share-your-work/licensing-types-examples/#by-sa",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 83.42602892102336,
+            "y": 77.80219780219781,
+            "width": 5.339265850945495,
+            "height": 6.153846153846154,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>SC</strong></p>\n"
+              },
+              "subContentId": "56bb65d4-a3bb-4c28-b447-b771d784c54a",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 9.803921568627452,
+            "y": 21.50537634408602,
+            "width": 17.21132897603486,
+            "height": 76.34408602150538,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "alt": "Lehrperson",
+                "title": "Lehrperson",
+                "file": {
+                  "path": "images/file-5cf7c79aa662f.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 206,
+                  "height": 427
+                },
+                "decorative": false
+              },
+              "subContentId": "b842130e-cc21-4f9b-a436-7569b9f18dda",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Lehrperson",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Einleitung"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 4.301075268817204,
+            "width": 56.42701525054466,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Exzerpt (Auszug)</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Exzerpt",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "e549562d-d58e-4456-b5ce-3b39c08ce2c7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.224607843137255,
+            "y": 15.362903225806452,
+            "width": 49.891067538126364,
+            "height": 12.473118279569892,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgba(0, 51, 102, 0.15)",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)",
+                  "borderRadius": "10"
+                },
+                "type": "rectangle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              },
+              "subContentId": "c90b58af-e115-483a-a960-19686e9eaaed"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 7.625272331154684,
+            "y": 19.354838709677416,
+            "width": 40.08714596949891,
+            "height": 8.387096774193548,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Das solltest du über das Exzerpt wissen:</strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Übersicht",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "08ddfd9e-3338-4fd2-ba7b-767655c0f5a1"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 10.893246187363834,
+            "y": 36.512043010752684,
+            "width": 85.5119825708061,
+            "height": 56.55913978494623,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>Ein <span style=\"color:#003366;\"><strong>Exzerpt</strong></span> (lat. <em>excerptum</em>, eigentlich \"<em>herauspflücken</em>\")</p>\n\n<p>ist ein <strong>Auszug aus einem Text</strong> oder eine <strong>kurze Zusammenstellung</strong> der für die Beantwortung einer (oder mehrerer) Fragestellung(en) wichtigsten Gedanken eines längeren Textes.<br>\n<br>\nSiehe auch <a href=\"https://de.wikipedia.org/wiki/Exzerpt\" target=\"_blank\"><strong>Wikipedia</strong></a></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Warum Beistriche im einfachen Satz?",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "957056f3-9c2e-4d99-9b67-b4a00a178300"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Überblick"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 4.301075268817204,
+            "width": 56.42701525054466,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Exzerpt (Auszug)</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Exzerpt",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "e549562d-d58e-4456-b5ce-3b39c08ce2c7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.224607843137255,
+            "y": 15.362903225806452,
+            "width": 49.891067538126364,
+            "height": 12.473118279569892,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgba(0, 51, 102, 0.15)",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)",
+                  "borderRadius": "10"
+                },
+                "type": "rectangle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              },
+              "subContentId": "c90b58af-e115-483a-a960-19686e9eaaed"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 7.625272331154684,
+            "y": 19.354838709677416,
+            "width": 40.08714596949891,
+            "height": 8.387096774193548,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Wozu wird ein Exzerpt benötigt?</strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Wozu braucht man ein Exzerpt?",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "08ddfd9e-3338-4fd2-ba7b-767655c0f5a1"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 10.893246187363834,
+            "y": 36.512043010752684,
+            "width": 85.5119825708061,
+            "height": 27.526881720430104,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<ul>\n\t<li><strong>Herausfiltern</strong> der wichtigsten Informationen aus einem Text.</li>\n\t<li><strong>Gliederung</strong> eines umfangreichen Textes auf die wesentlichen Punkte.</li>\n\t<li><strong>Vorbereitung</strong> auf Referate, Seminararbeiten...</li>\n</ul>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Wozu man ein Exzerpt braucht",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "957056f3-9c2e-4d99-9b67-b4a00a178300"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 11.982570806100219,
+            "y": 66.42473118279571,
+            "width": 82.57080610021787,
+            "height": 27.741935483870964,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgb(0, 51, 102)",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderColor": "rgba(0, 0, 0, 0)",
+                  "borderRadius": "3"
+                },
+                "type": "rectangle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "subContentId": "a2a6ab04-b735-4348-890d-0be0271675ed",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "CC BY-SA",
+                "title": "Rahmen",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 15.250544662309368,
+            "y": 70.96774193548387,
+            "width": 77.12418300653594,
+            "height": 18.924731182795696,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2><span style=\"color:#ffffff;\"><span style=\"background-color:#003366;\">\"Experpieren isoliert und hebt eine Sache heraus.\"</span><br>\n<em><span style=\"background-color:#003366;\">Jean Paul</span></em></span></h2>\n"
+              },
+              "subContentId": "2fc14e91-e36a-4b14-a940-1c24d1accf48",
+              "metadata": {
+                "contentType": "Text",
+                "license": "C",
+                "title": "Zitat von Jean Paul",
+                "authors": [
+                  {
+                    "name": "Jean Paul",
+                    "role": "Author"
+                  }
+                ],
+                "yearFrom": 1936,
+                "licenseExtras": "Jean Paul: Bemerkungen über den Menschen. In: Jean Paul: Sämtliche Werke. Historisch-kritische Ausgabe. Hrsg. von Eduard Berend. 2. Abt.: Nachlaß. Bd. 5. Hermann Böhlaus Nachfolger, Weimar 1936, Reprint: ISBN 3-412-01485-0, S. 97.",
+                "source": "https://de.wikipedia.org/wiki/Exzerpt#cite_note-8"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Wozu braucht man ein Exzerpt?"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 4.301075268817204,
+            "width": 56.42701525054466,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Exzerpt (Auszug)</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Exzerpt",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "e549562d-d58e-4456-b5ce-3b39c08ce2c7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.224607843137255,
+            "y": 15.362903225806452,
+            "width": 49.891067538126364,
+            "height": 12.473118279569892,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgba(0, 51, 102, 0.15)",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)",
+                  "borderRadius": "10"
+                },
+                "type": "rectangle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              },
+              "subContentId": "c90b58af-e115-483a-a960-19686e9eaaed"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 7.625272331154684,
+            "y": 19.354838709677416,
+            "width": 40.08714596949891,
+            "height": 8.387096774193548,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Wie fasse ich einen Text richtig zusammen?</strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Wie fasse ich richtig zusammen?",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "08ddfd9e-3338-4fd2-ba7b-767655c0f5a1"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 10.893246187363834,
+            "y": 36.46516129032258,
+            "width": 85.5119825708061,
+            "height": 44.73118279569892,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"color:#003366;\">Das richtige Weglassen ist der Schlüssel zum Erfolg.</span></strong></p>\n\n<p>Bevor du einen Text zusammenfasst, musst du dir überlegen, wofür dein Exzerpt dienen soll (Vorbereitung auf ein Referat, einen Test...).</p>\n\n<p>Mache dir Gedanken darüber, welche Inhalte des Textes interessant und wichtig sind und welche Informationen du weglassen kannst. Streiche nebensächliche Informationen durch!</p>\n\n<p>Achte darauf, dass deine Zusammenfassung verständlich ist. Vermeide z. B. Fremdwörter bzw. erkläre, was sie bedeuten.</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Richtig zusammenfassen",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "957056f3-9c2e-4d99-9b67-b4a00a178300"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Wie fasse ich richtig zusammen?"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 4.301075268817204,
+            "width": 56.42701525054466,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Exzerpt (Auszug)</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Exzerpt",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "e549562d-d58e-4456-b5ce-3b39c08ce2c7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.224607843137255,
+            "y": 15.362903225806452,
+            "width": 49.891067538126364,
+            "height": 12.473118279569892,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgba(0, 51, 102, 0.15)",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)",
+                  "borderRadius": "10"
+                },
+                "type": "rectangle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              },
+              "subContentId": "c90b58af-e115-483a-a960-19686e9eaaed"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 7.625272331154684,
+            "y": 19.354838709677416,
+            "width": 40.08714596949891,
+            "height": 8.387096774193548,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Stichwörter oder Mindmap?</strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Stichwörter oder Mindmap?",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "08ddfd9e-3338-4fd2-ba7b-767655c0f5a1"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 10.893246187363834,
+            "y": 36.512043010752684,
+            "width": 85.5119825708061,
+            "height": 51.18279569892473,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>Die Teile des Textes, die dir wichtig erscheinen, kannst du entweder in Form von <strong>Stichwörter</strong>n notieren oder dir eine <strong><a href=\"https://imindmap.thinkbuzan.com/v1/#52875632b356ed9449000004\" target=\"_blank\">Mindmap</a> </strong>erstellen.</p>\n\n<p>Welche Methode \"besser\" ist, ist Geschmackssache. Finde heraus, was dir mehr zusagt.</p>\n\n<p>&nbsp;</p>\n\n<p>Nachdem du die wichtigsten Inhalte stichwortartig erfasst hast, verfasst du aus diesen Stichwörtern nun einen \"neuen\" Text. Dieser sollte natürlich kürzer sein als der Originaltext, die wichtigsten Punkte des Originaltextes enthalten und verständlich sein.</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Stichwörter oder Mindmap?",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "957056f3-9c2e-4d99-9b67-b4a00a178300"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Stichwörter oder Mindmap?"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 4.301075268817204,
+            "width": 56.42701525054466,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Exzerpt (Auszug)</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Exzerpt",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "e549562d-d58e-4456-b5ce-3b39c08ce2c7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.224607843137255,
+            "y": 15.362903225806452,
+            "width": 49.891067538126364,
+            "height": 12.473118279569892,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgba(0, 51, 102, 0.15)",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)",
+                  "borderRadius": "10"
+                },
+                "type": "rectangle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              },
+              "subContentId": "c90b58af-e115-483a-a960-19686e9eaaed"
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 7.625272331154684,
+            "y": 19.354838709677416,
+            "width": 40.08714596949891,
+            "height": 8.387096774193548,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Übungen zum Exzerpt</strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Übungen zum Exzerpt",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "08ddfd9e-3338-4fd2-ba7b-767655c0f5a1"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 10.893246187363834,
+            "y": 36.55913978494623,
+            "width": 85.5119825708061,
+            "height": 51.18279569892473,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>Exzerpieren will geübt sein, daher findest du hier die Links zu zwei Übungen, die dir bei den ersten Schritten helfen sollen:</p>\n\n<ol>\n\t<li><strong>Übung</strong> <a href=\"https://h5p.org/node/179327\" target=\"_blank\">\"Die Bürgschaft\" (Friedrich Schiller)</a></li>\n\t<li><strong>Übung</strong> <a href=\"https://h5p.org/node/533598\" target=\"_blank\">\"Geschichte der Schule\" (Wikipedia)</a></li>\n</ol>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Übungen",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "957056f3-9c2e-4d99-9b67-b4a00a178300"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Übungen zum Exzerpt"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 2.2246941045606228,
+            "y": 15.384615384615385,
+            "width": 49.83314794215795,
+            "height": 17.142857142857142,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "shape": {
+                  "fillColor": "rgba(0, 51, 102, 0.15)",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)",
+                  "borderRadius": "10"
+                },
+                "type": "rectangle",
+                "line": {
+                  "borderColor": "#000000",
+                  "borderWidth": "1",
+                  "borderStyle": "solid"
+                }
+              },
+              "subContentId": "5c067d7d-c921-4648-b8c5-9f16150e224f",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 7.78642936596218,
+            "y": 21.978021978021978,
+            "width": 40.04449388209121,
+            "height": 6.153846153846154,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Hast du dir alles gemerkt?</strong></p>\n"
+              },
+              "subContentId": "3ff79899-91ae-4bc9-9626-84c5aa9b7400",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Alles gemerkt?",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 30.03337041156841,
+            "y": 37.362637362637365,
+            "width": 66.51835372636262,
+            "height": 56.70329670329671,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Ja? Dann bist du jetzt dran. Beantworte im Anschluss ein paar Fragen zu den Inhalten, die du gerade durchgearbeitet hast.&nbsp;</strong></p>\n\n<p>&nbsp;</p>\n\n<p>Wenn du soweit bist, drückst du unten in der Navigationsleiste auf den Pfeil nach rechts.</p>\n"
+              },
+              "subContentId": "5a847fb6-91a0-42cc-9fae-a11170502f03",
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Aufgabenstellung",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 4.301075268817204,
+            "width": 56.42701525054466,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Exzerpt (Auszug)</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Exzerpt",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "2bd52234-2ab6-44e1-9cfe-fb7a9914e9dd"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Alles gemerkt?"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 4.301075268817204,
+            "width": 56.42701525054466,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Exzerpt (Auszug)</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Exzerpt",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "a7c3fc6c-f322-46ab-a997-d7342b41255b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 15.04367741935484,
+            "width": 97.82135076252723,
+            "height": 78.70967741935483,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "answers": [
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Exzerpt bedeutet wortwörtlich übersetzt \"<em>zusammenfassen</em>\"</strong></div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Exzerpt bedeutet wortwörtlich übersetzt \"<em>herauspflücken</em>\"</strong></div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Das Wort \"Exzerpt\" stammt aus dem Griechischen.</strong></div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Das Wort \"Exzerpt\" stammt aus dem Lateinischen.</strong></div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 39,
+                    "feedback": "Schau dir den Lerninhalt besser noch einmal an."
+                  },
+                  {
+                    "from": 40,
+                    "to": 54,
+                    "feedback": "Ok, aber das könnte noch besser sein."
+                  },
+                  {
+                    "from": 55,
+                    "to": 74,
+                    "feedback": "Für den Anfang nicht schlecht."
+                  },
+                  {
+                    "from": 75,
+                    "to": 89,
+                    "feedback": "Das hast du schon ganz gut gemacht."
+                  },
+                  {
+                    "from": 90,
+                    "to": 100,
+                    "feedback": "Spitze."
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "auto",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "showSolutionButton": "Lösung zeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis zeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung lesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                  "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                  "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+                  "submitAnswerButton": "Absenden"
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Bist Du sicher, dass Du beenden möchtest?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "question": "<p><strong>Welche Aussagen zum Exzerpt sind richtig? Kreuze an!</strong></p>\n",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "subContentId": "c054b2a6-235f-4cde-b4dd-1f09fda96363",
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "CC BY-SA",
+                "title": "Frage 1",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Frage 1"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 15.053763440860214,
+            "width": 97.82135076252723,
+            "height": 78.70967741935483,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "answers": [
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>...einen Test.</strong></div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>...ein Referat.</strong></div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>...eine Seminararbeit.</strong></div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>...auf eine Schularbeit.</strong></div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 40,
+                    "feedback": "Das war wohl noch nichts. Lies die Inhalte besser noch einmal durch."
+                  },
+                  {
+                    "from": 41,
+                    "to": 54,
+                    "feedback": "Da geht noch mehr, oder?"
+                  },
+                  {
+                    "from": 55,
+                    "to": 74,
+                    "feedback": "Das war schon ganz ok."
+                  },
+                  {
+                    "from": 75,
+                    "to": 89,
+                    "feedback": "Du bist fast schon ein Profi."
+                  },
+                  {
+                    "from": 90,
+                    "to": 100,
+                    "feedback": "Super gemacht!"
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "multi",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "showSolutionButton": "Lösung zeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis zeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung lesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                  "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                  "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+                  "submitAnswerButton": "Absenden"
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Bist Du sicher, dass Du beenden möchtest?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "question": "<p><strong>Kreuze die richtige(n) Antwort(en) an!</strong><br>\nDas Exzerpt dient zur Vorbereitung auf...</p>\n",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "subContentId": "43a230e0-199c-40a1-8cb8-970b57b3e8b2",
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "CC BY-SA",
+                "title": "Frage 2",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 4.301075268817204,
+            "width": 56.42701525054466,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Exzerpt (Auszug)</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Exzerpt",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "53c87614-82ff-424f-a568-b12d09e948b0"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Frage 2"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 15.033612903225807,
+            "width": 54.248366013071895,
+            "height": 78.70967741935483,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "answers": [
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Grafik</strong></div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Stichwortzettel</strong></div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Mindmap</strong></div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Auszug</strong></div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 40,
+                    "feedback": "Das war wohl noch nichts. Lies die Inhalte besser noch einmal durch."
+                  },
+                  {
+                    "from": 41,
+                    "to": 54,
+                    "feedback": "Da geht noch mehr, oder?"
+                  },
+                  {
+                    "from": 55,
+                    "to": 74,
+                    "feedback": "Das war schon ganz ok."
+                  },
+                  {
+                    "from": 75,
+                    "to": 89,
+                    "feedback": "Du bist fast schon ein Profi."
+                  },
+                  {
+                    "from": 90,
+                    "to": 100,
+                    "feedback": "Super gemacht!"
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "multi",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "showSolutionButton": "Lösung zeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis zeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung lesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                  "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                  "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+                  "submitAnswerButton": "Absenden"
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Bist Du sicher, dass Du beenden möchtest?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "question": "<p><strong>Wie nennt man das, was du in der Abbildung siehst?</strong></p>\n",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "subContentId": "43a230e0-199c-40a1-8cb8-970b57b3e8b2",
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "CC BY-SA",
+                "title": "Frage 3",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 4.301075268817204,
+            "width": 56.42701525054466,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Exzerpt (Auszug)</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Exzerpt",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "5bb4397c-04f8-4e82-8484-2f97a03d89cc"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 56.64488017429194,
+            "y": 23.65591397849462,
+            "width": 40.57073498825478,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5d04c907cff6a.png",
+                  "mime": "image/png",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 1150,
+                  "height": 574
+                },
+                "alt": "Gedankenkarte",
+                "title": "Gedankenkarte",
+                "decorative": false
+              },
+              "subContentId": "470bbb32-d702-4408-aed8-ced86b04337a",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Image"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Frage 3"
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 10.989010989010989,
+            "width": 99.77753058954393,
+            "height": 0.6593406593406593,
+            "action": {
+              "library": "H5P.Shape 1.0",
+              "params": {
+                "line": {
+                  "borderWidth": "2",
+                  "borderStyle": "solid",
+                  "borderColor": "rgb(0, 51, 102)"
+                },
+                "type": "horizontal-line",
+                "shape": {
+                  "fillColor": "#ffffff",
+                  "borderColor": "#000000",
+                  "borderWidth": "0",
+                  "borderStyle": "solid",
+                  "borderRadius": "0"
+                }
+              },
+              "subContentId": "eee1f2c4-7e12-4e0a-9330-23a456262430",
+              "metadata": {
+                "contentType": "Shapes",
+                "license": "U",
+                "title": "Unbenannt: Shapes"
+              }
+            },
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 15.053763440860214,
+            "width": 97.82135076252723,
+            "height": 78.70967741935483,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "answers": [
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Zusammenfassung</strong></div>\n"
+                  },
+                  {
+                    "correct": true,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Auszug</strong></div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Stichwortsammlung</strong></div>\n"
+                  },
+                  {
+                    "correct": false,
+                    "tipsAndFeedback": {
+                      "tip": "",
+                      "chosenFeedback": "",
+                      "notChosenFeedback": ""
+                    },
+                    "text": "<div><strong>Kurztext</strong></div>\n"
+                  }
+                ],
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 40,
+                    "feedback": "Das war wohl noch nichts. Lies die Inhalte besser noch einmal durch."
+                  },
+                  {
+                    "from": 41,
+                    "to": 54,
+                    "feedback": "Da geht noch mehr, oder?"
+                  },
+                  {
+                    "from": 55,
+                    "to": 74,
+                    "feedback": "Das war schon ganz ok."
+                  },
+                  {
+                    "from": 75,
+                    "to": 89,
+                    "feedback": "Du bist fast schon ein Profi."
+                  },
+                  {
+                    "from": 90,
+                    "to": 100,
+                    "feedback": "Super gemacht!"
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "multi",
+                  "singlePoint": false,
+                  "randomAnswers": true,
+                  "showSolutionsRequiresInput": true,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "autoCheck": false,
+                  "passPercentage": 100,
+                  "showScorePoints": true
+                },
+                "UI": {
+                  "checkAnswerButton": "Überprüfen",
+                  "showSolutionButton": "Lösung zeigen",
+                  "tryAgainButton": "Wiederholen",
+                  "tipsLabel": "Hinweis zeigen",
+                  "scoreBarLabel": "Du hast :num von :total Punkten",
+                  "tipAvailable": "Hinweis verfügbar",
+                  "feedbackAvailable": "Rückmeldung verfügbar",
+                  "readFeedback": "Rückmeldung lesen",
+                  "wrongAnswer": "Falsche Antwort",
+                  "correctAnswer": "Richtige Antwort",
+                  "shouldCheck": "Hätte gewählt werden müssen",
+                  "shouldNotCheck": "Hätte nicht gewählt werden sollen",
+                  "noInput": "Bitte antworte, bevor du die Lösung ansiehst",
+                  "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                  "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                  "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+                  "submitAnswerButton": "Absenden"
+                },
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Bist Du sicher, dass Du beenden möchtest?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Bist Du sicher, dass Du die Aufgabe wiederholen möchtest?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "question": "<p><strong>Wie wird das Exzerpt noch genannt?</strong></p>\n",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "subContentId": "43a230e0-199c-40a1-8cb8-970b57b3e8b2",
+              "metadata": {
+                "contentType": "Multiple Choice",
+                "license": "CC BY-SA",
+                "title": "Frage 4",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 4.301075268817204,
+            "width": 56.42701525054466,
+            "height": 6.236559139784946,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1em;\"><span style=\"color:#003366;\"><strong>Lerninhalt: Exzerpt</strong></span></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "CC BY-SA",
+                "title": "Exzerpt",
+                "authors": [
+                  {
+                    "name": "Christian Schett",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2019
+              },
+              "subContentId": "5f64a2f6-3037-4e6b-b94f-a8877c0252ad"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {},
+        "keywords": [
+          {
+            "main": "Frage 4"
+          }
+        ]
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {
+      "fillGlobalBackground": "#ffffff"
+    },
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "enablePrintButton": true,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    },
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtsumme",
+    "showSolutions": "Lösungen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Schlagwortliste verbergen",
+    "showKeywords": "Schlagwortliste anzeigen",
+    "fullscreen": "Vollbildmodus",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare zeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die Cursortasten für links und rechts, um die Folien in die jeweilige Richtung zu verschieben, wenn der Präsentationsbereich angewählt ist",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die Cursortasten links und rechts um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Schaubild @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Entered fullscreen",
+    "accessibilityExitedFullscreen": "Exited fullscreen",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

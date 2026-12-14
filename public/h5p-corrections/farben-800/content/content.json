@@ -1,0 +1,2861 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 5.446623093681917,
+            "y": 8.607074154247377,
+            "width": 20.697167755991288,
+            "height": 10.758842692809221,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>Farben</strong></span></p>\n"
+              },
+              "subContentId": "63dc9fa5-72d2-4ae5-b022-4619b50e6853",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 5.446623093681917,
+            "y": 23.669453924180285,
+            "width": 56.64488017429194,
+            "height": 60.249519079731634,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>Höre die Farbwörter und ordne sie den passenden Farbfeldern zu.</p>"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "6b98933c-134c-4f6c-9e9f-15c95af60ba2"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "keywords": [
+          {
+            "main": "Titelseite"
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 10.893246187363834,
+            "y": 15.062379769932909,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/rot.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "rot"
+              },
+              "subContentId": "140dabdc-6251-4ad4-a2a1-483a0f4f6e1e",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 10.893246187363834,
+            "y": 58.09775054116979,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/blau.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "blau"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "3e0847c4-b2ce-466d-8c5c-4a961856c86e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 42.48366013071895,
+            "y": 15.062379769932909,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/gelb.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "gelb"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "53336fb8-9966-4aea-9186-bb7a69edc800"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 42.48366013071895,
+            "y": 58.09775054116979,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/gruen.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "grün"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "f59bef96-b58c-497a-8a0a-7c3f50be995d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 74.07407407407408,
+            "y": 58.09775054116979,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/braun.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "braun"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "b43f80f8-9e9f-46c8-8699-48343421d0aa"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 74.07407407407408,
+            "y": 15.062379769932909,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/schwarz.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "schwarz"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "e5ac31dd-4407-43ac-b1ca-39bab6fec969"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.06237976993291,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">1</span></strong></p>\n"
+              },
+              "subContentId": "5a4944e5-3bfe-45e4-8f00-1bb97974c639",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 58.09775054116979,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">2</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "423feeb2-e620-45c6-88b9-aa7f4b2d498e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 33.769063180827885,
+            "y": 15.062379769932909,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">3</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "66092680-4cc5-42f3-9785-f92f26159bb9"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 33.769063180827885,
+            "y": 58.09775054116979,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">4</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "08b2ef27-a106-4f2b-b9ec-0dfd87a172c8"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 65.359477124183,
+            "y": 15.062379769932909,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">5</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "fb8caa6c-8e8c-469e-b41b-22631a9d38a5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 65.359477124183,
+            "y": 58.09775054116979,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">6</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "56e3b06c-3b2b-4677-8667-9b5f75b4b600"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 4.303537077123688,
+            "width": 45.751633986928105,
+            "height": 8.607074154247377,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Wörter kennenlernen (Teil 1)</strong></span></p>\n"
+              },
+              "subContentId": "a6f673b5-ad0b-4920-a612-896e88b51459",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 10.893246187363834,
+            "y": 15.06237976993291,
+            "width": 20.697167755991288,
+            "height": 6.455305615685532,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:center;\"><strong><span style=\"font-size:1.25em;\">rot</span></strong></p>\n"
+              },
+              "subContentId": "9e7c36c6-2d20-4e14-9ed0-8d28cfdfbbe3",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 42.48366013071895,
+            "y": 58.09775054116979,
+            "width": 19.607843137254903,
+            "height": 6.455305615685532,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:center;\"><strong><span style=\"font-size:1.25em;\">blau</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "f4c94069-344b-46f5-a681-a603378df105"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 10.893246187363834,
+            "y": 58.09775054116979,
+            "width": 20.697167755991288,
+            "height": 6.455305615685532,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:center;\"><strong><span style=\"font-size:1.25em;\">gelb</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d9ecaa4c-3efa-4fb8-a4e6-d3465e6da712"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 42.48366013071895,
+            "y": 15.062379769932909,
+            "width": 19.607843137254903,
+            "height": 6.455305615685532,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:center;\"><strong><span style=\"font-size:1.25em;\">grün</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "b484e29f-e8b6-4aee-a2a2-6bb6bd37c4bf"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 74.07407407407408,
+            "y": 15.062379769932909,
+            "width": 19.607843137254903,
+            "height": 6.455305615685532,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:center;\"><strong><span style=\"font-size:1.25em;\">braun</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "315774fe-e5b6-48f8-818b-a39994bf00eb"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 74.07407407407408,
+            "y": 58.09775054116979,
+            "width": 19.607843137254903,
+            "height": 6.455305615685532,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:center;\"><strong><span style=\"font-size:1.25em;\">schwarz</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "ad767ec0-af9a-47cd-813b-58052a937ee8"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 23.669453924180285,
+            "width": 6.5359477124183005,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/rot.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "949e3e13-71a6-478c-a2d7-ae1bc71d29a5",
+              "metadata": {
+                "contentType": "Audio",
+                "license": "U",
+                "title": "Unbenannt: Audio"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 66.44880174291939,
+            "y": 23.669453924180285,
+            "width": 6.5359477124183005,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/blau.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "U",
+                "title": "Unbenannt: Audio"
+              },
+              "subContentId": "2dd922a1-5ece-42f2-a7e6-9c000884b226"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 66.44880174291939,
+            "y": 68.85659323397901,
+            "width": 6.5359477124183005,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/gelb.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "U",
+                "title": "Unbenannt: Audio"
+              },
+              "subContentId": "e99f49a2-72c2-4406-9979-434bd87edf35"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 68.85659323397901,
+            "width": 6.5359477124183005,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/gruen.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "U",
+                "title": "Unbenannt: Audio"
+              },
+              "subContentId": "307b3ee6-14fa-4a31-acd3-6c5ef7dd1b57"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 34.85838779956427,
+            "y": 23.669453924180285,
+            "width": 6.5359477124183005,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/braun.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "U",
+                "title": "Unbenannt: Audio"
+              },
+              "subContentId": "4b39bea5-f8e0-41d6-b949-a845de894160"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 34.85838779956427,
+            "y": 68.85659323397901,
+            "width": 6.5359477124183005,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/schwarz.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "U",
+                "title": "Unbenannt: Audio"
+              },
+              "subContentId": "87295092-4120-40f6-999a-a5b8d6ee5de3"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "keywords": [
+          {
+            "main": "Kennenlernen 1"
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 10.893246187363834,
+            "y": 15.062379769932909,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/rosa.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "rosa"
+              },
+              "subContentId": "4a108205-fea2-49ca-a0e0-9c4dcdea2173",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 10.893246187363834,
+            "y": 58.09775054116979,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/grau.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "grau"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "1f84e030-439c-4fcc-bf77-e1677de8c4ce"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 42.48366013071895,
+            "y": 15.062379769932909,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/orange.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "orange"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "8289d021-691f-46dd-b081-7d25f8d1e603"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 42.48366013071895,
+            "y": 58.09775054116979,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/weiss.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "weiß"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "b291f1b1-839c-4667-998f-2859b4f4764b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 74.07407407407408,
+            "y": 58.09775054116979,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/lila.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "lila"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "f25a0220-c512-4e87-b5af-76bf59c8079d"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 74.07407407407408,
+            "y": 15.062379769932909,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/tuerkis.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "türkis"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "17b94053-3b6b-4be2-a44a-f1e647101b22"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.06237976993291,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">7</span></strong></p>\n"
+              },
+              "subContentId": "232e9c3f-3b33-4cc8-9e38-7e331566c2d3",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 58.09775054116979,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">8</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "e8c0e8cd-b477-41d9-bcf4-49c9e79bd1d4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 33.769063180827885,
+            "y": 15.062379769932909,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">9</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "be54d066-75a9-44eb-8532-785cd571c235"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 33.769063180827885,
+            "y": 58.09775054116979,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">10</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "ceed0b3a-c2c7-4ffd-bdcb-bd8e708c6b5e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 65.359477124183,
+            "y": 15.062379769932909,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">11</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "8f099dd8-2e10-4a1f-8c21-3cf7a18e6062"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 65.359477124183,
+            "y": 58.09775054116979,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">12</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "226e139a-a96e-473a-b094-a07645a97435"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 4.303537077123688,
+            "width": 45.751633986928105,
+            "height": 8.607074154247377,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Wörter kennenlernen (Teil 2)</strong></span></p>\n"
+              },
+              "subContentId": "942cd0cc-786a-4f4e-ba67-1ac63aa14e99",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 10.893246187363834,
+            "y": 15.06237976993291,
+            "width": 20.697167755991288,
+            "height": 6.455305615685532,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:center;\"><strong><span style=\"font-size:1.25em;\">rosa</span></strong></p>\n"
+              },
+              "subContentId": "77532d06-f5ed-4534-8c5d-e77a44a138fe",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 42.48366013071895,
+            "y": 58.09775054116979,
+            "width": 19.607843137254903,
+            "height": 6.455305615685532,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:center;\"><strong><span style=\"font-size:1.25em;\">grau</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "efac81a2-3d3e-42ba-9f4d-99817b8aca09"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 10.893246187363834,
+            "y": 58.09775054116979,
+            "width": 20.697167755991288,
+            "height": 6.455305615685532,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:center;\"><strong><span style=\"font-size:1.25em;\">orange</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "6c1bfbbb-c0f2-4ccb-b12e-7bf0b8c6c4e7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 42.48366013071895,
+            "y": 15.062379769932909,
+            "width": 19.607843137254903,
+            "height": 6.455305615685532,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:center;\"><strong><span style=\"font-size:1.25em;\">weiß</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "3cbf4d14-81f6-4831-91a3-5f4c7f247b51"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 74.07407407407408,
+            "y": 15.062379769932909,
+            "width": 19.607843137254903,
+            "height": 6.455305615685532,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:center;\"><strong><span style=\"font-size:1.25em;\">lila</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "9c792fc5-1f82-44c4-a4da-a91ffe2437b3"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 74.07407407407408,
+            "y": 58.09775054116979,
+            "width": 19.607843137254903,
+            "height": 6.455305615685532,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:center;\"><strong><span style=\"font-size:1.25em;\">türkis</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "edcbe725-da51-41ea-a932-4b6d79787844"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 34.85838779956427,
+            "y": 23.669453924180285,
+            "width": 6.5359477124183005,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/rosa.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "U",
+                "title": "Unbenannt: Audio"
+              },
+              "subContentId": "36a3cae9-fbb4-4adc-b2cc-9ab1e793d375"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 34.85838779956427,
+            "y": 68.85659323397901,
+            "width": 6.5359477124183005,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/grau.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "U",
+                "title": "Unbenannt: Audio"
+              },
+              "subContentId": "2f9f0eb3-a12f-44b5-b41d-186eb5955858"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 66.44880174291939,
+            "y": 23.669453924180285,
+            "width": 6.5359477124183005,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/orange.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "U",
+                "title": "Unbenannt: Audio"
+              },
+              "subContentId": "72383122-8841-4407-96fc-179566aa7b44"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 66.44880174291939,
+            "y": 68.85659323397901,
+            "width": 6.5359477124183005,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/weiss.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "U",
+                "title": "Unbenannt: Audio"
+              },
+              "subContentId": "39717734-7775-44aa-9c73-b9d4960afbc5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 23.669453924180285,
+            "width": 6.5359477124183005,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/lila.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "U",
+                "title": "Unbenannt: Audio"
+              },
+              "subContentId": "4f333b4a-51af-4288-81a1-bd6602693751"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 68.85659323397901,
+            "width": 6.5359477124183005,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.Audio 1.5",
+              "params": {
+                "fitToWrapper": true,
+                "playerMode": "minimalistic",
+                "controls": true,
+                "autoplay": false,
+                "playAudio": "Audio abspielen",
+                "pauseAudio": "Audio pausieren",
+                "contentName": "Audio",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht.",
+                "files": [
+                  {
+                    "path": "audios/tuerkis.mp3",
+                    "mime": "audio/mpeg",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Audio",
+                "license": "U",
+                "title": "Unbenannt: Audio"
+              },
+              "subContentId": "5b93b2cc-9aea-47c8-8067-027524e11fc6"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "keywords": [
+          {
+            "main": "Kennenlernen 2"
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 8.714596949891067,
+            "y": 15.062379769932909,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/gruen.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "Farbfeld 1"
+              },
+              "subContentId": "5eb2a503-dd70-4de3-b720-6f172eeda9c3",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 8.714596949891067,
+            "y": 58.09775054116979,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/orange.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "Farbfeld 3"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "3533e3de-f11b-4d5b-bae0-c9c8546a9e88"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 39.21568627450981,
+            "y": 15.062379769932909,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/blau.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "Farbfeld 2"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "d2565db0-74c8-423a-90ae-d579c74c8adf"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 39.21568627450981,
+            "y": 58.09775054116979,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/gelb.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "Farbfeld 4"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "4ee59891-dcb0-4c22-ab5c-e5dea1f31566"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 15.062379769932909,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">1</span></strong></p>\n"
+              },
+              "subContentId": "bc860388-d1c8-4a71-9063-70de9caf2c38",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 58.09775054116979,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">3</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "01d371f4-2b89-4af2-a575-57e6bcfb99fe"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 30.501089324618736,
+            "y": 15.062379769932909,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">2</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "29f5f9ab-26bb-4b1d-a28c-3df8a5dbfbef"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 30.501089324618736,
+            "y": 58.09775054116979,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">4</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "de31340e-33b5-472d-80ad-c5e16f875ba7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 4.303537077123688,
+            "width": 45.751633986928105,
+            "height": 8.607074154247377,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Auswahlübung 1</strong></span></p>\n"
+              },
+              "subContentId": "855005e2-b7f8-4b0d-8c9c-fd37e831c395",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 63.18082788671025,
+            "y": 17.214148308494753,
+            "width": 33.769063180827885,
+            "height": 77.46366738822638,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Bild Nr. 1",
+                    "answers": [
+                      "grün",
+                      "blau",
+                      "orange",
+                      "gelb"
+                    ],
+                    "subContentId": "4dfab01d-159b-4438-b5ff-cba5a0fcf9c1"
+                  },
+                  {
+                    "question": "Bild Nr. 2",
+                    "answers": [
+                      "blau",
+                      "gelb",
+                      "orange",
+                      "grün"
+                    ],
+                    "subContentId": "bc024755-0f47-4237-a9c2-1a815095c82c"
+                  },
+                  {
+                    "question": "Bild Nr. 3",
+                    "answers": [
+                      "orange",
+                      "grün",
+                      "blau",
+                      "gelb"
+                    ],
+                    "subContentId": "5dd5173a-f4c6-44dc-9125-345672a71040"
+                  },
+                  {
+                    "question": "Bild Nr. 4",
+                    "answers": [
+                      "gelb",
+                      "orange",
+                      "grün",
+                      "blau"
+                    ],
+                    "subContentId": "5acedca8-27fd-45e8-99f8-1b700c63aba8"
+                  }
+                ]
+              },
+              "subContentId": "d11c2e0b-d67c-40e5-9427-1203d41bf182",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Auswahlübung 1"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "keywords": [
+          {
+            "main": "Auswahlübung 1"
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 8.714596949891067,
+            "y": 15.062379769932909,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/grau.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "Farbfeld 1"
+              },
+              "subContentId": "0249ac5c-c80f-4261-a032-40293aaa805e",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 8.714596949891067,
+            "y": 58.09775054116979,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/braun.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "Farbfeld 3"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "a7e9787c-6775-4ffd-a65b-a8ef63e89606"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 39.21568627450981,
+            "y": 15.062379769932909,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/weiss.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "Farbfeld 2"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "1aa27bc6-14c3-4fa0-a94c-333d2804a444"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 39.21568627450981,
+            "y": 58.09775054116979,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/rosa.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "Farbfeld 4"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "b582bff1-119e-4516-ac7f-c8e3014cca7b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 15.062379769932909,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">1</span></strong></p>\n"
+              },
+              "subContentId": "2c9540c6-27c5-4d95-a08c-df4a8981c4b8",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 58.09775054116979,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">3</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "9996dd63-562f-43a0-89a8-bf66e1c1ec68"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 30.501089324618736,
+            "y": 15.062379769932909,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">2</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "37648a66-1c91-4f02-b8a4-f1406213dc49"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 30.501089324618736,
+            "y": 58.09775054116979,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">4</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d3ddb69a-b581-4955-88ee-f30d1813a854"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 4.303537077123688,
+            "width": 45.751633986928105,
+            "height": 8.607074154247377,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Auswahlübung 2</strong></span></p>\n"
+              },
+              "subContentId": "f03f0f1f-a257-43d0-930a-23f78d9d486b",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 63.18082788671025,
+            "y": 17.214148308494753,
+            "width": 33.769063180827885,
+            "height": 77.46366738822638,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Bild Nr. 1",
+                    "answers": [
+                      "grau",
+                      "weiß",
+                      "braun",
+                      "rosa"
+                    ],
+                    "subContentId": "23318bbe-bef3-40b8-84f9-a90235dbdea2"
+                  },
+                  {
+                    "question": "Bild Nr. 2",
+                    "answers": [
+                      "weiß",
+                      "grau",
+                      "braun",
+                      "rosa"
+                    ],
+                    "subContentId": "959ae7a8-9f20-4216-8113-50756dddaf57"
+                  },
+                  {
+                    "question": "Bild Nr. 3",
+                    "answers": [
+                      "braun",
+                      "weiß",
+                      "rosa",
+                      "grau"
+                    ],
+                    "subContentId": "f6eb8a34-074f-450a-9d85-9719f2ec771d"
+                  },
+                  {
+                    "question": "Bild Nr. 4",
+                    "answers": [
+                      "rosa",
+                      "grau",
+                      "braun",
+                      "weiß"
+                    ],
+                    "subContentId": "315df098-9f32-45e3-a5b4-d67534b7e6ee"
+                  }
+                ]
+              },
+              "subContentId": "0d929dfa-ac92-43af-bea0-f0cf0b7cfa38",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Auswahlübung 2"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "keywords": [
+          {
+            "main": "Auswahlübung 2"
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 8.714596949891067,
+            "y": 15.062379769932909,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/lila.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "Farbfeld 1"
+              },
+              "subContentId": "2a17db68-e7e7-4b1f-850e-e0a62650dd79",
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 8.714596949891067,
+            "y": 58.09775054116979,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/rot.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "Farbfeld 3"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "90bfd75b-5360-4508-9179-b63d7779112f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 39.21568627450981,
+            "y": 15.062379769932909,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/schwarz.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "Farbfeld 2"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "44bed603-030c-4fe0-ad31-08b8021e64b3"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 39.21568627450981,
+            "y": 58.09775054116979,
+            "width": 20.250088594137598,
+            "height": 40,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/tuerkis.png",
+                  "mime": "image/png",
+                  "width": 320,
+                  "height": 320,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "decorative": false,
+                "alt": "Farbfeld 4"
+              },
+              "metadata": {
+                "contentType": "Image",
+                "license": "U",
+                "title": "Unbenannt: Bild"
+              },
+              "subContentId": "f9e4548d-7154-4190-b23b-9eadc704cd6c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 15.062379769932909,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">1</span></strong></p>\n"
+              },
+              "subContentId": "19c7e0c7-0234-4816-afdd-81d85c96cf44",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 0,
+            "y": 58.09775054116979,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">3</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "56554b37-6c0f-4ba2-8917-b7b2fe829832"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 30.501089324618736,
+            "y": 15.062379769932909,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">2</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "feb945ac-b0ec-4b41-9219-e583c3418729"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 30.501089324618736,
+            "y": 58.09775054116979,
+            "width": 7.625272331154684,
+            "height": 12.910611231371064,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align:right;\"><strong><span style=\"font-size:2.25em;\">4</span></strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "87b8796b-62f5-4e2f-bc3e-37f88d385d61"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 4.303537077123688,
+            "width": 45.751633986928105,
+            "height": 8.607074154247377,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Auswahlübung 3</strong></span></p>\n"
+              },
+              "subContentId": "c51efcc4-3174-4736-a497-5461e1eb0e96",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 63.18082788671024,
+            "y": 17.214148308494753,
+            "width": 33.769063180827885,
+            "height": 77.46366738822638,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet."
+                },
+                "choices": [
+                  {
+                    "question": "Bild Nr. 1",
+                    "answers": [
+                      "lila",
+                      "türkis",
+                      "rot",
+                      "schwarz"
+                    ],
+                    "subContentId": "c6304be3-1850-4598-81b9-240b3e37331d"
+                  },
+                  {
+                    "question": "Bild Nr. 2",
+                    "answers": [
+                      "schwarz",
+                      "lila",
+                      "rot",
+                      "türkis"
+                    ],
+                    "subContentId": "c7be3882-7025-49bd-9533-07523bee2808"
+                  },
+                  {
+                    "question": "Bild Nr. 3",
+                    "answers": [
+                      "rot",
+                      "türkis",
+                      "schwarz",
+                      "lila"
+                    ],
+                    "subContentId": "caed0983-293c-4cf9-a26d-cea4c654649e"
+                  },
+                  {
+                    "question": "Bild Nr. 4",
+                    "answers": [
+                      "türkis",
+                      "schwarz",
+                      "lila",
+                      "rot"
+                    ],
+                    "subContentId": "40a7d212-06f5-44dd-950e-1013c9c37fb0"
+                  }
+                ]
+              },
+              "subContentId": "ef660185-0915-466a-9c73-15c8a1ba322a",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Auswahlübung 3"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "keywords": [
+          {
+            "main": "Auswahlübung 3"
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "confirmDialogHeader": "Submit your answers",
+    "confirmDialogText": "This will submit your results, do you want to continue?",
+    "confirmDialogConfirmText": "Submit and see results",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

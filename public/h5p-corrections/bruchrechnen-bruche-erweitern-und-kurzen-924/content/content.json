@@ -1,0 +1,1397 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 4.761904761904762,
+            "y": 9.419105882352941,
+            "width": 71.42857142857143,
+            "height": 75.29411764705883,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:3em;\">Bruchrechnen</span></strong></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Erklärvideo und Übungen</span></strong></p>\n\n<p><span style=\"font-size:1.5em;\">Brüche erweitern und kürzen</span></p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "6ffa5587-a9df-4fb0-88df-2f01cb054e60"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/G5_b46Jj8U8",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "1871050e-31d9-4dfb-b74b-191ee32b4ba9",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 66.4488017429194,
+            "y": 32.22043010752688,
+            "width": 26.143790849673202,
+            "height": 64.94623655913978,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "\\(\\frac{1}{10}\\) = \\(\\frac{?}{40}\\)",
+                    "answers": [
+                      "4",
+                      "6",
+                      "1",
+                      "8"
+                    ],
+                    "subContentId": "9c2d115e-7943-46d4-8424-096f4d4f9a50"
+                  },
+                  {
+                    "question": "\\(\\frac{2}{8}\\) = \\(\\frac{?}{40}\\)",
+                    "answers": [
+                      "10",
+                      "12",
+                      "7",
+                      "14"
+                    ],
+                    "subContentId": "6731ab7c-9725-4ae9-9b19-bbba6e7d3aec"
+                  },
+                  {
+                    "question": "\\(\\frac{1}{10}\\) = \\(\\frac{?}{70}\\)",
+                    "answers": [
+                      "7",
+                      "9",
+                      "4",
+                      "11"
+                    ],
+                    "subContentId": "91fc1bdc-72a1-4ea4-81bd-7d14be20f8c6"
+                  },
+                  {
+                    "question": "\\(\\frac{4}{4}\\) = \\(\\frac{?}{40}\\)",
+                    "answers": [
+                      "40",
+                      "42",
+                      "37",
+                      "44"
+                    ],
+                    "subContentId": "1e6dd149-44e0-4afc-8835-9ec71546ace2"
+                  },
+                  {
+                    "question": "\\(\\frac{3}{4}\\) = \\(\\frac{?}{20}\\)",
+                    "answers": [
+                      "15",
+                      "17",
+                      "12",
+                      "19"
+                    ],
+                    "subContentId": "6e5123ae-706c-4afd-af63-434b7c382642"
+                  },
+                  {
+                    "question": "\\(\\frac{4}{8}\\) = \\(\\frac{?}{48}\\)",
+                    "answers": [
+                      "24",
+                      "26",
+                      "21",
+                      "28"
+                    ],
+                    "subContentId": "48581d7d-3437-4fea-9c9c-96fec9de8091"
+                  },
+                  {
+                    "question": "\\(\\frac{4}{8}\\) = \\(\\frac{?}{40}\\)",
+                    "answers": [
+                      "20",
+                      "22",
+                      "17",
+                      "24"
+                    ],
+                    "subContentId": "6d09f85d-0016-43c2-a449-30ff27cdf93a"
+                  },
+                  {
+                    "question": "\\(\\frac{3}{6}\\) = \\(\\frac{?}{42}\\)",
+                    "answers": [
+                      "21",
+                      "23",
+                      "18",
+                      "25"
+                    ],
+                    "subContentId": "358d6a33-968d-4168-ad67-ab7f3c99ac06"
+                  },
+                  {
+                    "question": "\\(\\frac{4}{10}\\) = \\(\\frac{?}{60}\\)",
+                    "answers": [
+                      "24",
+                      "26",
+                      "21",
+                      "28"
+                    ],
+                    "subContentId": "d881f207-7620-4ad4-b674-a021fef54638"
+                  },
+                  {
+                    "question": "\\(\\frac{4}{9}\\) = \\(\\frac{?}{90}\\)",
+                    "answers": [
+                      "40",
+                      "42",
+                      "37",
+                      "44"
+                    ],
+                    "subContentId": "fd59abbb-aeb4-45a6-90a7-049deba66845"
+                  },
+                  {
+                    "question": "\\(\\frac{1}{8}\\) = \\(\\frac{?}{56}\\)",
+                    "answers": [
+                      "7",
+                      "9",
+                      "4",
+                      "11"
+                    ],
+                    "subContentId": "94eb86c9-9391-417c-88cb-ba21711d4821"
+                  },
+                  {
+                    "question": "\\(\\frac{2}{9}\\) = \\(\\frac{?}{18}\\)",
+                    "answers": [
+                      "4",
+                      "6",
+                      "1",
+                      "8"
+                    ],
+                    "subContentId": "4f0e5f1c-a053-45e9-8445-eb4a4a6b6355"
+                  },
+                  {
+                    "question": "\\(\\frac{3}{8}\\) = \\(\\frac{?}{24}\\)",
+                    "answers": [
+                      "9",
+                      "11",
+                      "6",
+                      "13"
+                    ],
+                    "subContentId": "5993a85d-8bc6-47ad-9501-4e3ba24a7466"
+                  },
+                  {
+                    "question": "\\(\\frac{1}{4}\\) = \\(\\frac{?}{20}\\)",
+                    "answers": [
+                      "5",
+                      "7",
+                      "2",
+                      "9"
+                    ],
+                    "subContentId": "8d514c95-e9e8-42f8-a1a7-476b548cd0d4"
+                  },
+                  {
+                    "question": "\\(\\frac{3}{4}\\) = \\(\\frac{?}{12}\\)",
+                    "answers": [
+                      "9",
+                      "11",
+                      "6",
+                      "13"
+                    ],
+                    "subContentId": "961d4b75-347d-4fd1-b642-d846b2608661"
+                  }
+                ]
+              },
+              "subContentId": "73c09de5-68d9-4ff6-9735-2a446de15469",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 32.25806451612903,
+            "width": 24.752475247524753,
+            "height": 64.70588235294117,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Erweitere \\(\\frac{1}{2}\\) mit 10!",
+                    "answers": [
+                      "\\(\\frac{10}{20}\\)",
+                      "\\(\\frac{1}{20}\\)",
+                      "\\(\\frac{1}{2}\\)",
+                      "\\(\\frac{14}{18}\\)"
+                    ],
+                    "subContentId": "ebe4ef14-2d3d-40eb-b4f0-73acf53b3153"
+                  },
+                  {
+                    "question": "Erweitere \\(\\frac{3}{5}\\) mit 2!",
+                    "answers": [
+                      "\\(\\frac{6}{10}\\)",
+                      "\\(\\frac{3}{10}\\)",
+                      "\\(\\frac{3}{5}\\)",
+                      "\\(\\frac{10}{8}\\)"
+                    ],
+                    "subContentId": "d04dc466-3f7e-4aeb-a1db-69a2c1946d88"
+                  },
+                  {
+                    "question": "Erweitere \\(\\frac{9}{10}\\) mit 2!",
+                    "answers": [
+                      "\\(\\frac{18}{20}\\)",
+                      "\\(\\frac{9}{20}\\)",
+                      "\\(\\frac{9}{10}\\)",
+                      "\\(\\frac{22}{18}\\)"
+                    ],
+                    "subContentId": "60a894b6-6359-4c23-bc7f-dfa92921ad3d"
+                  },
+                  {
+                    "question": "Erweitere \\(\\frac{9}{12}\\) mit 6!",
+                    "answers": [
+                      "\\(\\frac{54}{72}\\)",
+                      "\\(\\frac{9}{72}\\)",
+                      "\\(\\frac{9}{12}\\)",
+                      "\\(\\frac{58}{70}\\)"
+                    ],
+                    "subContentId": "4cf4285f-88d2-4b43-bb2c-85651919c6ea"
+                  },
+                  {
+                    "question": "Erweitere \\(\\frac{8}{11}\\) mit 8!",
+                    "answers": [
+                      "\\(\\frac{64}{88}\\)",
+                      "\\(\\frac{8}{88}\\)",
+                      "\\(\\frac{8}{11}\\)",
+                      "\\(\\frac{68}{86}\\)"
+                    ],
+                    "subContentId": "35472f61-5fba-4f0d-800e-5d20d5936c34"
+                  },
+                  {
+                    "question": "Erweitere \\(\\frac{1}{4}\\) mit 8!",
+                    "answers": [
+                      "\\(\\frac{8}{32}\\)",
+                      "\\(\\frac{1}{32}\\)",
+                      "\\(\\frac{1}{4}\\)",
+                      "\\(\\frac{12}{30}\\)"
+                    ],
+                    "subContentId": "6b52681f-d1dd-436d-a0a7-9890eaeaef3c"
+                  },
+                  {
+                    "question": "Erweitere \\(\\frac{6}{9}\\) mit 10!",
+                    "answers": [
+                      "\\(\\frac{60}{90}\\)",
+                      "\\(\\frac{6}{90}\\)",
+                      "\\(\\frac{6}{9}\\)",
+                      "\\(\\frac{64}{88}\\)"
+                    ],
+                    "subContentId": "5bf9c1b7-dd9e-4d39-8484-9d45fdaf9ced"
+                  },
+                  {
+                    "question": "Erweitere \\(\\frac{3}{5}\\) mit 2!",
+                    "answers": [
+                      "\\(\\frac{6}{10}\\)",
+                      "\\(\\frac{3}{10}\\)",
+                      "\\(\\frac{3}{5}\\)",
+                      "\\(\\frac{10}{8}\\)"
+                    ],
+                    "subContentId": "afc8c91d-2b63-4d22-a3c5-bca5acf7fb08"
+                  },
+                  {
+                    "question": "Erweitere \\(\\frac{10}{13}\\) mit 5!",
+                    "answers": [
+                      "\\(\\frac{50}{65}\\)",
+                      "\\(\\frac{10}{65}\\)",
+                      "\\(\\frac{10}{13}\\)",
+                      "\\(\\frac{54}{63}\\)"
+                    ],
+                    "subContentId": "62b97ef0-cb0a-4a7f-ab5e-ca7c1a2de7a0"
+                  },
+                  {
+                    "question": "Erweitere \\(\\frac{6}{8}\\) mit 9!",
+                    "answers": [
+                      "\\(\\frac{54}{72}\\)",
+                      "\\(\\frac{6}{72}\\)",
+                      "\\(\\frac{6}{8}\\)",
+                      "\\(\\frac{58}{70}\\)"
+                    ],
+                    "subContentId": "2fb9f180-34c0-48cd-bc3a-39d791cd28ad"
+                  },
+                  {
+                    "question": "Erweitere \\(\\frac{3}{4}\\) mit 3!",
+                    "answers": [
+                      "\\(\\frac{9}{12}\\)",
+                      "\\(\\frac{3}{12}\\)",
+                      "\\(\\frac{3}{4}\\)",
+                      "\\(\\frac{13}{10}\\)"
+                    ],
+                    "subContentId": "287a1258-a810-4d53-b1af-ffe780ac2f87"
+                  },
+                  {
+                    "question": "Erweitere \\(\\frac{10}{12}\\) mit 10!",
+                    "answers": [
+                      "\\(\\frac{100}{120}\\)",
+                      "\\(\\frac{10}{120}\\)",
+                      "\\(\\frac{10}{12}\\)",
+                      "\\(\\frac{104}{118}\\)"
+                    ],
+                    "subContentId": "ac599cbd-aea6-4f26-a1ed-bff52c8cc0c7"
+                  },
+                  {
+                    "question": "Erweitere \\(\\frac{8}{9}\\) mit 2!",
+                    "answers": [
+                      "\\(\\frac{16}{18}\\)",
+                      "\\(\\frac{8}{18}\\)",
+                      "\\(\\frac{8}{9}\\)",
+                      "\\(\\frac{20}{16}\\)"
+                    ],
+                    "subContentId": "01896569-9912-4935-8626-aa5bd8fae4f0"
+                  },
+                  {
+                    "question": "Erweitere \\(\\frac{10}{12}\\) mit 3!",
+                    "answers": [
+                      "\\(\\frac{30}{36}\\)",
+                      "\\(\\frac{10}{36}\\)",
+                      "\\(\\frac{10}{12}\\)",
+                      "\\(\\frac{34}{34}\\)"
+                    ],
+                    "subContentId": "70eee223-2ac3-4889-b3b6-53f8e9fdeca8"
+                  },
+                  {
+                    "question": "Erweitere \\(\\frac{10}{13}\\) mit 8!",
+                    "answers": [
+                      "\\(\\frac{80}{104}\\)",
+                      "\\(\\frac{10}{104}\\)",
+                      "\\(\\frac{10}{13}\\)",
+                      "\\(\\frac{84}{102}\\)"
+                    ],
+                    "subContentId": "21e5c861-4613-491a-8317-0e0d57723f5d"
+                  }
+                ]
+              },
+              "subContentId": "c3ce0f6c-e529-4ef8-8525-04ab22278efe",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 34.85838779956427,
+            "y": 32.20172043010753,
+            "width": 26.143790849673202,
+            "height": 64.94623655913978,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "\\(\\frac{8}{12}\\) =",
+                    "answers": [
+                      "\\(\\frac{2}{3}\\)",
+                      "\\(\\frac{3}{3}\\)",
+                      "\\(\\frac{2}{5}\\)",
+                      "\\(\\frac{2}{12}\\)"
+                    ],
+                    "subContentId": "7ae9ef59-1a54-4904-b161-bf757efc8cf3"
+                  },
+                  {
+                    "question": "\\(\\frac{6}{8}\\) =",
+                    "answers": [
+                      "\\(\\frac{3}{4}\\)",
+                      "\\(\\frac{4}{4}\\)",
+                      "\\(\\frac{3}{6}\\)",
+                      "\\(\\frac{3}{8}\\)"
+                    ],
+                    "subContentId": "e6c08f12-9410-464c-b831-8151b1bfac61"
+                  },
+                  {
+                    "question": "\\(\\frac{14}{35}\\) =",
+                    "answers": [
+                      "\\(\\frac{2}{5}\\)",
+                      "\\(\\frac{3}{5}\\)",
+                      "\\(\\frac{2}{7}\\)",
+                      "\\(\\frac{2}{35}\\)"
+                    ],
+                    "subContentId": "9dcf3bfb-dc02-41cc-8c95-a3f84791efe0"
+                  },
+                  {
+                    "question": "\\(\\frac{12}{54}\\) =",
+                    "answers": [
+                      "\\(\\frac{2}{9}\\)",
+                      "\\(\\frac{3}{9}\\)",
+                      "\\(\\frac{2}{11}\\)",
+                      "\\(\\frac{2}{54}\\)"
+                    ],
+                    "subContentId": "59ff2b59-bb7a-4bd2-a2a2-d9bdab2f3bc6"
+                  },
+                  {
+                    "question": "\\(\\frac{2}{16}\\) =",
+                    "answers": [
+                      "\\(\\frac{1}{8}\\)",
+                      "\\(\\frac{2}{8}\\)",
+                      "\\(\\frac{1}{10}\\)",
+                      "\\(\\frac{1}{16}\\)"
+                    ],
+                    "subContentId": "eb3205ec-15d9-4e95-808c-e93b6e28e540"
+                  },
+                  {
+                    "question": "\\(\\frac{30}{36}\\) =",
+                    "answers": [
+                      "\\(\\frac{5}{6}\\)",
+                      "\\(\\frac{6}{6}\\)",
+                      "\\(\\frac{5}{8}\\)",
+                      "\\(\\frac{5}{36}\\)"
+                    ],
+                    "subContentId": "15a93629-3903-45d9-803a-4ec2b8814cad"
+                  },
+                  {
+                    "question": "\\(\\frac{30}{70}\\) =",
+                    "answers": [
+                      "\\(\\frac{3}{7}\\)",
+                      "\\(\\frac{4}{7}\\)",
+                      "\\(\\frac{3}{9}\\)",
+                      "\\(\\frac{3}{70}\\)"
+                    ],
+                    "subContentId": "f78756d0-9082-466c-b672-b54d677850cb"
+                  },
+                  {
+                    "question": "\\(\\frac{3}{21}\\) =",
+                    "answers": [
+                      "\\(\\frac{1}{7}\\)",
+                      "\\(\\frac{2}{7}\\)",
+                      "\\(\\frac{1}{9}\\)",
+                      "\\(\\frac{1}{21}\\)"
+                    ],
+                    "subContentId": "4af176c8-d33d-48c3-86c8-0ccd4f64a7db"
+                  },
+                  {
+                    "question": "\\(\\frac{15}{18}\\) =",
+                    "answers": [
+                      "\\(\\frac{5}{6}\\)",
+                      "\\(\\frac{6}{6}\\)",
+                      "\\(\\frac{5}{8}\\)",
+                      "\\(\\frac{5}{18}\\)"
+                    ],
+                    "subContentId": "ff9cc8d3-fe60-4d3c-9962-45d3f27dc3fe"
+                  },
+                  {
+                    "question": "\\(\\frac{18}{99}\\) =",
+                    "answers": [
+                      "\\(\\frac{2}{11}\\)",
+                      "\\(\\frac{3}{11}\\)",
+                      "\\(\\frac{2}{13}\\)",
+                      "\\(\\frac{2}{99}\\)"
+                    ],
+                    "subContentId": "77467386-95de-4283-b0cd-571a5712b6d2"
+                  },
+                  {
+                    "question": "\\(\\frac{28}{32}\\) =",
+                    "answers": [
+                      "\\(\\frac{7}{8}\\)",
+                      "\\(\\frac{8}{8}\\)",
+                      "\\(\\frac{7}{10}\\)",
+                      "\\(\\frac{7}{32}\\)"
+                    ],
+                    "subContentId": "af5f87c0-003c-4e50-a02a-72199aba0b7e"
+                  },
+                  {
+                    "question": "\\(\\frac{16}{20}\\) =",
+                    "answers": [
+                      "\\(\\frac{4}{5}\\)",
+                      "\\(\\frac{5}{5}\\)",
+                      "\\(\\frac{4}{7}\\)",
+                      "\\(\\frac{4}{20}\\)"
+                    ],
+                    "subContentId": "5ac073e3-75f2-4c46-a3c3-329e9fcbc2d0"
+                  },
+                  {
+                    "question": "\\(\\frac{48}{54}\\) =",
+                    "answers": [
+                      "\\(\\frac{8}{9}\\)",
+                      "\\(\\frac{9}{9}\\)",
+                      "\\(\\frac{8}{11}\\)",
+                      "\\(\\frac{8}{54}\\)"
+                    ],
+                    "subContentId": "b661b0dd-9f87-4770-a37e-7b60bd4d612f"
+                  },
+                  {
+                    "question": "\\(\\frac{18}{60}\\) =",
+                    "answers": [
+                      "\\(\\frac{3}{10}\\)",
+                      "\\(\\frac{4}{10}\\)",
+                      "\\(\\frac{3}{12}\\)",
+                      "\\(\\frac{3}{60}\\)"
+                    ],
+                    "subContentId": "10bfe541-591d-4b4b-af09-03bc5bb9bdf2"
+                  },
+                  {
+                    "question": "\\(\\frac{15}{36}\\) =",
+                    "answers": [
+                      "\\(\\frac{5}{12}\\)",
+                      "\\(\\frac{6}{12}\\)",
+                      "\\(\\frac{5}{14}\\)",
+                      "\\(\\frac{5}{36}\\)a"
+                    ],
+                    "subContentId": "49a63f83-cf26-4d4d-b74b-72a9649d3f74"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              },
+              "subContentId": "3223c12b-7237-4732-bcc7-bece97a9d966"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 6.440860215053763,
+            "width": 59.47712418300654,
+            "height": 12.903225806451612,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Kürzen und Erweitern von Brüchen</strong></span><br>\nam Zahlenstrahl</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "9e17fc91-78d6-4d83-b272-c4fb6774cc3c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 23.629032258064516,
+            "width": 16.33986928104575,
+            "height": 6.451612903225806,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Erweitere!</strong></p>\n"
+              },
+              "subContentId": "4c9e3af4-adfa-44d9-89fd-c581fd0f04ce",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 34.85838779956427,
+            "y": 23.629032258064516,
+            "width": 23.965141612200437,
+            "height": 6.451612903225806,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Kürze so weit wie möglich!</strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "8ed27a44-d141-436f-88cd-1e6278e1ced2"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 66.4488017429194,
+            "y": 23.629032258064516,
+            "width": 29.411764705882355,
+            "height": 6.451612903225806,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Finde den richtigen Zähler!</strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "ddc82e1a-b52a-4e15-b818-66200b935f15"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 30.10752688172043,
+            "width": 38.12636165577342,
+            "height": 60.21505376344086,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "\\(\\frac{1}{3}\\) und \\(\\frac{2}{5}\\)",
+                    "answers": [
+                      "15",
+                      "5",
+                      "9",
+                      "30"
+                    ],
+                    "subContentId": "836681e3-37fa-43d0-b011-b1ca29c69c90"
+                  },
+                  {
+                    "question": "\\(\\frac{2}{5}\\) und \\(\\frac{3}{4}\\)",
+                    "answers": [
+                      "20",
+                      "4",
+                      "15",
+                      "40"
+                    ],
+                    "subContentId": "1f177e34-38ad-4b4b-8a4b-232943425dcd"
+                  },
+                  {
+                    "question": "\\(\\frac{1}{4}\\) und \\(\\frac{2}{8}\\)",
+                    "answers": [
+                      "8",
+                      "2",
+                      "3",
+                      "16"
+                    ],
+                    "subContentId": "eca597e9-1391-4f9e-9f44-94f74b6473da"
+                  },
+                  {
+                    "question": "\\(\\frac{3}{10}\\) und \\(\\frac{2}{5}\\)",
+                    "answers": [
+                      "10",
+                      "1",
+                      "6",
+                      "20"
+                    ],
+                    "subContentId": "1de1fb75-1983-4370-9856-6af244ac35f2"
+                  },
+                  {
+                    "question": "\\(\\frac{1}{8}\\) und \\(\\frac{5}{12}\\)",
+                    "answers": [
+                      "24",
+                      "3",
+                      "6",
+                      "48"
+                    ],
+                    "subContentId": "7fac461f-cf6d-40ce-949e-051340c730b1"
+                  },
+                  {
+                    "question": "\\(\\frac{3}{5}\\) und \\(\\frac{2}{15}\\)",
+                    "answers": [
+                      "15",
+                      "3",
+                      "30"
+                    ],
+                    "subContentId": "fdbeccce-ccd0-440c-a222-f95b4a239387"
+                  },
+                  {
+                    "question": "\\(\\frac{1}{9}\\) und \\(\\frac{5}{6}\\)",
+                    "answers": [
+                      "18",
+                      "2",
+                      "9",
+                      "36"
+                    ],
+                    "subContentId": "b573874e-927b-4b93-ba80-00a3e3f993d6"
+                  },
+                  {
+                    "question": "\\(\\frac{3}{7}\\) und \\(\\frac{2}{5}\\)",
+                    "answers": [
+                      "35",
+                      "5",
+                      "21",
+                      "70"
+                    ],
+                    "subContentId": "37811371-06e4-47b9-af78-915e70a9b3ec"
+                  },
+                  {
+                    "question": "\\(\\frac{1}{8}\\) und \\(\\frac{5}{12}\\)",
+                    "answers": [
+                      "24",
+                      "3",
+                      "6",
+                      "48"
+                    ],
+                    "subContentId": "d9e8ff4a-dcec-441b-9224-88bf04479e0d"
+                  },
+                  {
+                    "question": "\\(\\frac{3}{10}\\) und \\(\\frac{2}{15}\\)",
+                    "answers": [
+                      "30",
+                      "3",
+                      "6",
+                      "60"
+                    ],
+                    "subContentId": "d4d6cd33-d644-475c-a8b9-13b503a1255c"
+                  },
+                  {
+                    "question": "\\(\\frac{1}{6}\\) und \\(\\frac{2}{9}\\)",
+                    "answers": [
+                      "18",
+                      "3",
+                      "6",
+                      "36"
+                    ],
+                    "subContentId": "cd3cd484-12db-4498-87ec-2557fe6e9cdc"
+                  },
+                  {
+                    "question": "\\(\\frac{5}{6}\\) und \\(\\frac{3}{4}\\)",
+                    "answers": [
+                      "12",
+                      "2",
+                      "9",
+                      "24"
+                    ],
+                    "subContentId": "fba92312-d2a3-4456-9d9f-02b4d368d809"
+                  },
+                  {
+                    "question": "\\(\\frac{1}{12}\\) und \\(\\frac{3}{8}\\)",
+                    "answers": [
+                      "24",
+                      "2",
+                      "9",
+                      "48"
+                    ],
+                    "subContentId": "fffe8a7e-7b30-4a07-9029-36e2351ead15"
+                  },
+                  {
+                    "question": "\\(\\frac{4}{5}\\) und \\(\\frac{3}{10}\\)",
+                    "answers": [
+                      "10",
+                      "2",
+                      "3",
+                      "20"
+                    ],
+                    "subContentId": "30a07b24-64bf-4de7-8801-ddae832d6af2"
+                  },
+                  {
+                    "question": "\\(\\frac{1}{7}\\) und \\(\\frac{3}{4}\\)",
+                    "answers": [
+                      "28",
+                      "4",
+                      "21",
+                      "56"
+                    ],
+                    "subContentId": "5af7ad9e-ae21-4962-9b93-fae88ab822d2"
+                  }
+                ]
+              },
+              "subContentId": "43326cf0-5eeb-4f20-bebd-d3cd88e1ff4c",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 54.46623093681917,
+            "y": 30.10752688172043,
+            "width": 39.21568627450981,
+            "height": 68.6021505376344,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "\\(\\frac{1}{3}\\) und \\(\\frac{2}{5}\\)",
+                    "answers": [
+                      "\\(\\frac{5}{15}\\) und \\(\\frac{6}{15}\\)",
+                      "\\(\\frac{6}{15}\\) und \\(\\frac{6}{15}\\)",
+                      "\\(\\frac{5}{15}\\) und \\(\\frac{7}{15}\\)",
+                      "\\(\\frac{10}{30}\\) und \\(\\frac{12}{30}\\)"
+                    ],
+                    "subContentId": "0b32576c-116c-4aee-a853-bf5a62736df6"
+                  },
+                  {
+                    "question": "\\(\\frac{2}{5}\\) und \\(\\frac{3}{4}\\)",
+                    "answers": [
+                      "\\(\\frac{8}{20}\\) und \\(\\frac{15}{20}\\)",
+                      "\\(\\frac{9}{20}\\) und \\(\\frac{15}{20}\\)",
+                      "\\(\\frac{8}{20}\\) und \\(\\frac{16}{20}\\)",
+                      "\\(\\frac{16}{40}\\) und \\(\\frac{30}{40}\\)"
+                    ],
+                    "subContentId": "2adc34ea-89f7-474a-8884-c8377b91081c"
+                  },
+                  {
+                    "question": "\\(\\frac{1}{4}\\) und \\(\\frac{2}{8}\\)",
+                    "answers": [
+                      "\\(\\frac{2}{8}\\) und \\(\\frac{2}{8}\\)",
+                      "\\(\\frac{3}{8}\\) und \\(\\frac{2}{8}\\)",
+                      "\\(\\frac{2}{8}\\) und \\(\\frac{3}{8}\\)",
+                      "\\(\\frac{4}{16}\\) und \\(\\frac{4}{16}\\)"
+                    ],
+                    "subContentId": "0578fa5b-4d76-4507-914b-e754c428d974"
+                  },
+                  {
+                    "question": "\\(\\frac{3}{10}\\) und \\(\\frac{2}{5}\\)",
+                    "answers": [
+                      "\\(\\frac{3}{10}\\) und \\(\\frac{4}{10}\\)",
+                      "\\(\\frac{4}{10}\\) und \\(\\frac{4}{10}\\)",
+                      "\\(\\frac{3}{10}\\) und \\(\\frac{5}{10}\\)",
+                      "\\(\\frac{6}{20}\\) und \\(\\frac{8}{20}\\)"
+                    ],
+                    "subContentId": "7bbf6452-80bb-44c7-b1af-9d9277d76f44"
+                  },
+                  {
+                    "question": "\\(\\frac{1}{8}\\) und \\(\\frac{5}{12}\\)",
+                    "answers": [
+                      "\\(\\frac{3}{24}\\) und \\(\\frac{10}{24}\\)",
+                      "\\(\\frac{4}{24}\\) und \\(\\frac{10}{24}\\)",
+                      "\\(\\frac{3}{24}\\) und \\(\\frac{11}{24}\\)",
+                      "\\(\\frac{6}{48}\\) und \\(\\frac{20}{48}\\)"
+                    ],
+                    "subContentId": "b05077f4-d1f3-4528-9e91-c54666b5c04d"
+                  },
+                  {
+                    "question": "\\(\\frac{3}{5}\\) und \\(\\frac{2}{15}\\)",
+                    "answers": [
+                      "\\(\\frac{9}{15}\\) und \\(\\frac{2}{15}\\)",
+                      "\\(\\frac{10}{15}\\) und \\(\\frac{2}{15}\\)",
+                      "\\(\\frac{9}{15}\\) und \\(\\frac{3}{15}\\)",
+                      "\\(\\frac{18}{30}\\) und \\(\\frac{4}{30}\\)"
+                    ],
+                    "subContentId": "e49d2221-c43a-4068-a507-0671e32d2d98"
+                  },
+                  {
+                    "question": "\\(\\frac{1}{9}\\) und \\(\\frac{5}{6}\\)",
+                    "answers": [
+                      "\\(\\frac{2}{18}\\) und \\(\\frac{15}{18}\\)",
+                      "\\(\\frac{3}{18}\\) und \\(\\frac{15}{18}\\)",
+                      "\\(\\frac{2}{18}\\) und \\(\\frac{16}{18}\\)",
+                      "\\(\\frac{4}{36}\\) und \\(\\frac{30}{36}\\)"
+                    ],
+                    "subContentId": "efda038a-15cc-4502-b839-7621fdcb7b3d"
+                  },
+                  {
+                    "question": "\\(\\frac{3}{7}\\) und \\(\\frac{2}{5}\\)",
+                    "answers": [
+                      "\\(\\frac{15}{35}\\) und \\(\\frac{14}{35}\\)",
+                      "\\(\\frac{16}{35}\\) und \\(\\frac{14}{35}\\)",
+                      "\\(\\frac{15}{35}\\) und \\(\\frac{15}{35}\\)",
+                      "\\(\\frac{30}{70}\\) und \\(\\frac{28}{70}\\)"
+                    ],
+                    "subContentId": "2babdc5c-f499-4a57-a613-cb281b7820b7"
+                  },
+                  {
+                    "question": "\\(\\frac{1}{8}\\) und \\(\\frac{5}{12}\\)",
+                    "answers": [
+                      "\\(\\frac{3}{24}\\) und \\(\\frac{10}{24}\\)",
+                      "\\(\\frac{4}{24}\\) und \\(\\frac{10}{24}\\)",
+                      "\\(\\frac{3}{24}\\) und \\(\\frac{11}{24}\\)",
+                      "\\(\\frac{6}{48}\\) und \\(\\frac{20}{48}\\)"
+                    ],
+                    "subContentId": "ff296943-542a-4409-9bc9-405718fe9108"
+                  },
+                  {
+                    "question": "\\(\\frac{3}{10}\\) und \\(\\frac{2}{15}\\)",
+                    "answers": [
+                      "\\(\\frac{9}{30}\\) und \\(\\frac{4}{30}\\)",
+                      "\\(\\frac{10}{30}\\) und \\(\\frac{4}{30}\\)",
+                      "\\(\\frac{9}{30}\\) und \\(\\frac{5}{30}\\)",
+                      "\\(\\frac{18}{60}\\) und \\(\\frac{8}{60}\\)"
+                    ],
+                    "subContentId": "569db873-27f2-4a3e-ada1-7202667bf466"
+                  },
+                  {
+                    "question": "\\(\\frac{1}{6}\\) und \\(\\frac{2}{9}\\)",
+                    "answers": [
+                      "\\(\\frac{3}{18}\\) und \\(\\frac{4}{18}\\)",
+                      "\\(\\frac{4}{18}\\) und \\(\\frac{4}{18}\\)",
+                      "\\(\\frac{3}{18}\\) und \\(\\frac{5}{18}\\)",
+                      "\\(\\frac{6}{36}\\) und \\(\\frac{8}{36}\\)"
+                    ],
+                    "subContentId": "c3259680-a9f4-461e-a476-30c3dfff930c"
+                  },
+                  {
+                    "question": "\\(\\frac{5}{6}\\) und \\(\\frac{3}{4}\\)",
+                    "answers": [
+                      "\\(\\frac{10}{12}\\) und \\(\\frac{9}{12}\\)",
+                      "\\(\\frac{11}{12}\\) und \\(\\frac{9}{12}\\)",
+                      "\\(\\frac{10}{12}\\) und \\(\\frac{10}{12}\\)",
+                      "\\(\\frac{20}{24}\\) und \\(\\frac{18}{24}\\)"
+                    ],
+                    "subContentId": "26dab950-f622-4721-8550-6c045ee0effe"
+                  },
+                  {
+                    "question": "\\(\\frac{1}{12}\\) und \\(\\frac{3}{8}\\)",
+                    "answers": [
+                      "\\(\\frac{2}{24}\\) und \\(\\frac{9}{24}\\)",
+                      "\\(\\frac{3}{24}\\) und \\(\\frac{9}{24}\\)",
+                      "\\(\\frac{2}{24}\\) und \\(\\frac{10}{24}\\)",
+                      "\\(\\frac{4}{48}\\) und \\(\\frac{18}{48}\\)"
+                    ],
+                    "subContentId": "49bc2644-f555-4565-8bab-d05fe45496fc"
+                  },
+                  {
+                    "question": "\\(\\frac{4}{5}\\) und \\(\\frac{3}{10}\\)",
+                    "answers": [
+                      "\\(\\frac{8}{10}\\) und \\(\\frac{3}{10}\\)",
+                      "\\(\\frac{9}{10}\\) und \\(\\frac{3}{10}\\)",
+                      "\\(\\frac{8}{10}\\) und \\(\\frac{4}{10}\\)",
+                      "\\(\\frac{16}{20}\\) und \\(\\frac{6}{20}\\)"
+                    ],
+                    "subContentId": "d6b4dcd3-d7b8-4c04-b62b-cd03a885dead"
+                  },
+                  {
+                    "question": "\\(\\frac{1}{7}\\) und \\(\\frac{3}{4}\\)",
+                    "answers": [
+                      "\\(\\frac{4}{28}\\) und \\(\\frac{21}{28}\\)",
+                      "\\(\\frac{5}{28}\\) und \\(\\frac{21}{28}\\)",
+                      "\\(\\frac{4}{28}\\) und \\(\\frac{22}{28}\\)",
+                      "\\(\\frac{8}{56}\\) und \\(\\frac{42}{56}\\)"
+                    ],
+                    "subContentId": "dce42f0b-11c7-40ec-81de-1cf7e02bf113"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              },
+              "subContentId": "9ea68826-6015-4067-89b3-6253732f8edb"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 4.301075268817204,
+            "width": 59.47712418300654,
+            "height": 12.903225806451612,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Der gemeinsame Nenner</strong></span><br>\nverschiedene Übungen</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "b4c36a05-ac45-4d3c-8477-c6c356c3fb1b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 23.602150537634408,
+            "width": 31.59041394335512,
+            "height": 6.451612903225806,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Finde den gemeinsamen Nenner!</strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "744d1330-c80b-4535-970e-0a76a2eb436e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 54.46623093681917,
+            "y": 23.602150537634408,
+            "width": 40.30501089324619,
+            "height": 6.451612903225806,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Erweitere auf den gemeinsamen Nenner!</strong></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "70ccfb43-edc6-4153-bffe-5f454869ae3f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl"
+      },
+      "showTwitterShare": true,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "confirmDialogHeader": "Submit your answers",
+    "confirmDialogText": "This will submit your results, do you want to continue?",
+    "confirmDialogConfirmText": "Submit and see results",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

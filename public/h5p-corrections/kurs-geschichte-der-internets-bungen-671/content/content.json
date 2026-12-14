@@ -1,0 +1,840 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 1.7535335689045937,
+            "y": 21.09702797202797,
+            "width": 95.40636042402826,
+            "height": 73.42657342657343,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "<p>Welche Einrichtungen wurden ab 1969 durch das ARPANET verbunden?</p>\n",
+                    "answers": [
+                      "<p>US-amerikanische Forschungs- und Hochschuleinrichtungen</p>\n",
+                      "<p>europäische Banken</p>\n",
+                      "<p>ausschließlich Privathaushalte</p>\n"
+                    ],
+                    "subContentId": "92d03099-a280-4f72-9b72-01358a2196fb"
+                  },
+                  {
+                    "question": "Warum wurde TCP/IP eingeführt?",
+                    "answers": [
+                      "gemeinsame Kommunikationsregeln",
+                      "schnellere Emails",
+                      "für Suchmaschinen"
+                    ],
+                    "subContentId": "ddcefd75-e328-480c-812e-b06a8e8db766"
+                  },
+                  {
+                    "question": "Was heißt www?",
+                    "answers": [
+                      "World Wide Web",
+                      "Wide World Web",
+                      "Web Wide World"
+                    ],
+                    "subContentId": "59eca842-7316-4d6f-a91c-f5e2b4a3cb2f"
+                  },
+                  {
+                    "question": "<p>An welchem Forschungszentrum entwickelte Tim Berners-Lee HTML für das frühe Web?</p>\n",
+                    "answers": [
+                      "<p>CERN</p>\n",
+                      "<p>MIT</p>\n",
+                      "<p>ESA</p>\n"
+                    ],
+                    "subContentId": "892427a8-bce1-4093-a532-5b207da432fd"
+                  },
+                  {
+                    "question": "<p>In welcher Region liegt das Forschungszentrum CERN?</p>\n",
+                    "answers": [
+                      "<p>Im Grenzgebiet zwischen der Schweiz und Frankreich bei Genf</p>\n",
+                      "<p>In der Nähe von Madrid</p>\n",
+                      "<p>Auf Island</p>\n"
+                    ],
+                    "subContentId": "33b03d85-d8a4-4a99-a0a6-44c39221a4fd"
+                  },
+                  {
+                    "question": "<p>Wie nennt man die Adresse einer Webseite?</p>\n",
+                    "answers": [
+                      "<p>URL</p>\n",
+                      "<p>HTML</p>\n",
+                      "<p>Browser</p>\n"
+                    ],
+                    "subContentId": "f564c522-2fb5-41e8-94ff-da860750b18c"
+                  },
+                  {
+                    "question": "Wofür wird ein Browser verwendet?",
+                    "answers": [
+                      "Darstellung von Webseiten",
+                      "Versendung von Emails",
+                      "herunterladen von Dateien"
+                    ],
+                    "subContentId": "8a2d6587-bb65-42a5-903f-48e5bc3a99da"
+                  },
+                  {
+                    "question": "Wie hieß der erste Browser von der Firma Microsoft?",
+                    "answers": [
+                      "Internet Explorer",
+                      "Netscape",
+                      "Mozilla Firefox"
+                    ],
+                    "subContentId": "df77f1b0-86c1-4582-ab8b-23b778e37149"
+                  },
+                  {
+                    "question": "Wie heißt ein bekannter Open-Source-Browser?",
+                    "answers": [
+                      "Mozilla Firefox",
+                      "Google Chrome",
+                      "Internet Explorer"
+                    ],
+                    "subContentId": "e6cf0670-4ae1-4f2d-a00f-ec96193b4e79"
+                  },
+                  {
+                    "question": "Wie heißt der Browser von Google?",
+                    "answers": [
+                      "Chrome",
+                      "Firefox",
+                      "Explorer"
+                    ],
+                    "subContentId": "43ef4650-2f81-4214-b60c-67da5b24e19a"
+                  },
+                  {
+                    "question": "<p>Was half in der Frühzeit des Webs bei der Suche nach Websites?</p>\n",
+                    "answers": [
+                      "<p>Thematisch geordnete Linkverzeichnisse</p>\n",
+                      "<p>Fernsehantennen</p>\n",
+                      "<p>Tabellenkalkulationen</p>\n"
+                    ],
+                    "subContentId": "504461c1-a4bb-45e3-8736-f54aa0f1bccb"
+                  },
+                  {
+                    "question": "<p>Welche der folgenden Bezeichnungen steht für eine Websuchmaschine?</p>\n",
+                    "answers": [
+                      "<p>Google</p>\n",
+                      "<p>Microsoft Word</p>\n",
+                      "<p>LibreOffice Writer</p>\n"
+                    ],
+                    "subContentId": "6f6b4727-e890-4c1f-8e76-77c7db6bf96f"
+                  },
+                  {
+                    "question": "Die ersten Internethandys waren ...",
+                    "answers": [
+                      "langsam und teuer",
+                      "groß und schwer",
+                      "billig und zerbrechlich"
+                    ],
+                    "subContentId": "0b837864-1254-43bf-89ef-6b79c25d5a1b"
+                  },
+                  {
+                    "question": "Seit wann kann man im Internet einkaufen?",
+                    "answers": [
+                      "ca. 1995",
+                      "ca. 1980",
+                      "ca. 2005"
+                    ],
+                    "subContentId": "5f68e528-7a75-45f6-82c2-21255fd3a349"
+                  }
+                ]
+              },
+              "subContentId": "4d571d62-1621-445e-9e02-4e65a8229ecc",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Fragen zur Geschichte des Internets"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 84.80565371024734,
+            "height": 8.391608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Beantworte die Fragen zur Geschichte des Internets!</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "4309ee0b-7955-4da9-ba8d-93bc0027ff7c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 1.7517973856209148,
+            "y": 12.89341935483871,
+            "width": 49.45533769063181,
+            "height": 87.09677419354838,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>1) Ziehe die Wörter in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "1969: Erste Rechner werden im *ARPANET* verbunden.\n1983: Das ARPANET stellt auf *TCP/IP* um.\n1989: Tim Berners-Lee schlägt das *World Wide Web* vor.\n1995: Microsoft veröffentlicht den *Internet Explorer*.\n2004: Als freier Browser erscheint *Mozilla Firefox* in Version 1.0.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "submitAnswer": "Submit",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "subContentId": "1b8f64a2-dd4d-4c6a-acae-602f8bd9f0d0",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Wann war was?"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 51.11753812636166,
+            "y": 12.882086021505376,
+            "width": 48.36601307189542,
+            "height": 87.09677419354838,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p>2) Ziehe die Wörter in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "textField": "1972: Im ARPANET wird die *E-Mail* als Anwendung eingeführt.\n1994: Der spätere Onlinehändler *Amazon* wird gegründet.\n1998: Die Firma hinter der Suchmaschine *Google* wird gegründet.\n2004: Das Netzwerk *Facebook* startet.\n2005: Die Videoplattform *YouTube* startet.\n2008: *Google Chrome* erscheint.\n2009: Der Nachrichtendienst *WhatsApp* entsteht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "submitAnswer": "Submit",
+                "media": {
+                  "disableImageZooming": false
+                }
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Wann war was?"
+              },
+              "subContentId": "c2ff7370-7ee6-4ad1-a5be-f943c968ccdc"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.7579505300353355,
+            "y": 3.5052447552447554,
+            "width": 84.80565371024734,
+            "height": 8.391608391608392,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Ordne die Begriffe den richtigen Jahreszahlen zu!</strong></span></p>\n"
+              },
+              "subContentId": "0dab7e92-1c0a-4883-a885-21151efdcaaa",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 1.7667844522968197,
+            "y": 3.4965034965034967,
+            "width": 97.17314487632508,
+            "height": 95.1048951048951,
+            "action": {
+              "library": "H5P.DragQuestion 1.14",
+              "params": {
+                "scoreShow": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "scoreExplanation": "Richtige Antworten geben +1 Punkte. Bei falschen Antworten gibt es -1 Punkt. Die kleinstmögliche Punktzahl ist 0.",
+                "question": {
+                  "settings": {
+                    "size": {
+                      "width": 750,
+                      "height": 250
+                    }
+                  },
+                  "task": {
+                    "elements": [
+                      {
+                        "x": 66.79329011782959,
+                        "y": 5.7435718855316935,
+                        "width": 6.370751673040153,
+                        "height": 1.3516312141491396,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong><span style=\"font-size:1em;\">Altavista</span></strong></p>\n"
+                          },
+                          "subContentId": "d7e2a740-b9eb-439d-9f28-af5a4aae214f",
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          }
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 87.78625954198473,
+                        "y": 22.988505747126435,
+                        "width": 4.578208652007648,
+                        "height": 1.3516312141491396,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong><span style=\"font-size:1em;\">Google</span></strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "21f86595-8393-4b2e-a000-3390db3f56f1"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 66.79329011782959,
+                        "y": 22.98150007170515,
+                        "width": 8.163294694072658,
+                        "height": 1.3516312141491396,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong><span style=\"font-size:1em;\">Google Chrome</span></strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "fe3ab211-7892-45ae-9e5f-fe0573953910"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 66.79329011782959,
+                        "y": 40.226570762897964,
+                        "width": 9.05956620458891,
+                        "height": 1.3516312141491396,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong><span style=\"font-size:1em;\">Internet Explorer</span></strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "526e5643-dd8d-43da-89fb-a8261598950b"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 66.79389312977099,
+                        "y": 57.47126436781609,
+                        "width": 8.163294694072658,
+                        "height": 1.3516312141491396,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong><span style=\"font-size:1em;\">Mozilla Firefox</span></strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "eaee80a3-cada-4cb5-b7d1-f4a5c65c35dc"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 83.83983063770725,
+                        "y": 5.750749402830561,
+                        "width": 6.370751673040153,
+                        "height": 1.3516312141491396,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong><span style=\"font-size:1em;\">Instagram</span></strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "5045198d-70a2-46e9-95bf-cd4c061e4868"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 89.83180428134557,
+                        "y": 40.29827591132762,
+                        "width": 3.5284511923562047,
+                        "height": 1.3516312141491396,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong><span style=\"font-size:1em;\">TikTok</span></strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "ad8bb796-a1f9-4b03-9b1e-36078502897d"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 87.78625954198473,
+                        "y": 57.47126436781609,
+                        "width": 4.578208652007648,
+                        "height": 1.3516312141491396,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong><span style=\"font-size:1em;\">Yahoo</span></strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "c6520e51-a2ca-416c-b3a3-3c50a3ec0768"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 66.79329011782959,
+                        "y": 74.70960465254375,
+                        "width": 6.370751673040153,
+                        "height": 1.3516312141491396,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong><span style=\"font-size:1em;\">Facebook</span></strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "04f4084a-8519-4dac-a1dd-f9eb96b47131"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      },
+                      {
+                        "x": 86.0091743119266,
+                        "y": 74.70960465254375,
+                        "width": 5.774731665587562,
+                        "height": 1.3516312141491396,
+                        "dropZones": [
+                          "0",
+                          "1",
+                          "2"
+                        ],
+                        "type": {
+                          "library": "H5P.AdvancedText 1.1",
+                          "params": {
+                            "text": "<p><strong><span style=\"font-size:1em;\">Safari</span></strong></p>\n"
+                          },
+                          "metadata": {
+                            "contentType": "Text",
+                            "license": "U",
+                            "title": "Unbenannt: Text"
+                          },
+                          "subContentId": "c857f338-3731-4377-9ed9-83130e87ae18"
+                        },
+                        "backgroundOpacity": 100,
+                        "multiple": false
+                      }
+                    ],
+                    "dropZones": [
+                      {
+                        "x": 1.9017585556076935,
+                        "y": 11.501498805661122,
+                        "width": 9.858986615678775,
+                        "height": 13.444072657743785,
+                        "correctElements": [
+                          "0",
+                          "1",
+                          "9",
+                          "7"
+                        ],
+                        "showLabel": true,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": false,
+                        "autoAlign": true,
+                        "label": "<div><strong>Suchmaschine</strong></div>\n"
+                      },
+                      {
+                        "x": 43.8909618132705,
+                        "y": 11.48716127720314,
+                        "width": 9.858986615678775,
+                        "height": 13.444072657743785,
+                        "correctElements": [
+                          "8",
+                          "6",
+                          "5"
+                        ],
+                        "showLabel": true,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": false,
+                        "autoAlign": true,
+                        "label": "<div><strong>Social Media</strong></div>\n"
+                      },
+                      {
+                        "x": 22.900763358778626,
+                        "y": 11.494252873563218,
+                        "width": 9.858986615678775,
+                        "height": 13.444072657743785,
+                        "correctElements": [
+                          "2",
+                          "3",
+                          "4"
+                        ],
+                        "showLabel": true,
+                        "backgroundOpacity": 100,
+                        "tipsAndFeedback": {
+                          "tip": ""
+                        },
+                        "single": false,
+                        "autoAlign": true,
+                        "label": "<div><strong>Browser</strong></div>\n"
+                      }
+                    ]
+                  }
+                },
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableCheckButton": true,
+                  "singlePoint": false,
+                  "applyPenalties": true,
+                  "enableScoreExplanation": true,
+                  "dropZoneHighlighting": "dragging",
+                  "autoAlignSpacing": 2,
+                  "enableFullScreen": false,
+                  "showScorePoints": true,
+                  "showTitle": true
+                },
+                "grabbablePrefix": "Ziehbares Element {num} von {total}.",
+                "grabbableSuffix": "Abgelegt in Ablagezone {num}.",
+                "dropzonePrefix": "Ablagezone {num} von {total}.",
+                "noDropzone": "Keine Ablagezone.",
+                "tipLabel": "Hinweis zeigen",
+                "tipAvailable": "Hinweis verfügbar",
+                "correctAnswer": "Richtige Antwort",
+                "wrongAnswer": "Falsche Antwort",
+                "feedbackHeader": "Rückmeldung",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "scoreExplanationButtonLabel": "Zeige Erklärung der Punktevergabe",
+                "localize": {
+                  "fullscreen": "Vollbild",
+                  "exitFullscreen": "Vollbild beenden"
+                },
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "submit": "Übermitteln"
+              },
+              "subContentId": "641291b6-2378-48e2-a554-527c8aa96f45",
+              "metadata": {
+                "contentType": "Drag and Drop",
+                "license": "U",
+                "title": "Ordne die Begriffe richtig zu! Ziehe sie zu Browser / Suchmaschine / Social Media (&quot;drag and drop&quot;)"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "confirmDialogHeader": "Submit your answers",
+    "confirmDialogText": "This will submit your results, do you want to continue?",
+    "confirmDialogConfirmText": "Submit and see results",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

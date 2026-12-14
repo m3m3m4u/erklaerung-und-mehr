@@ -1,0 +1,2712 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.2980875024270273,
+            "y": 9.798724214619593,
+            "width": 72.81082130606433,
+            "height": 68.62127285560187,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:2.25em;\"><strong>KlaPuStri mit Dezimalzahlen</strong></span></p>\n\n<p><span style=\"font-size:1.5em;\">Erklärvideo und Übungen</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "fc62088d-bb26-4404-9894-d151f44f7d8a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100.00000000000001,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/zmnjL3yHaaQ",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "1bb4e760-09cc-44b2-a36f-0def0b27554a",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100.00000000000001,
+            "height": 100,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/3fA3q-v7yM8",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "606e6009-c243-44a1-9716-d96b5a49bce1",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 17.214148308494753,
+            "width": 94.20289855072464,
+            "height": 52.484421669386315,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "0,55 ∙ 4 – 0,3 ∙ 2 =",
+                    "answers": [
+                      "1,6",
+                      "0,25",
+                      "1,7",
+                      "0,16"
+                    ],
+                    "subContentId": "39f5b0da-e50a-4fda-a90b-4e40ebe41fbd"
+                  },
+                  {
+                    "question": "0,5 ∙ (0,2 + 0,3) =",
+                    "answers": [
+                      "0,25",
+                      "1,7",
+                      "0,16",
+                      "0,35"
+                    ],
+                    "subContentId": "5f161046-f640-4f0e-982c-67dfa6e9704c"
+                  },
+                  {
+                    "question": "1,5 + 0,8 : 4  =",
+                    "answers": [
+                      "1,7",
+                      "0,16",
+                      "0,35",
+                      "0,5"
+                    ],
+                    "subContentId": "062e3683-e5e2-4f20-8960-394f3b2d39b1"
+                  },
+                  {
+                    "question": "0,8 : (1,5 + 3,5) =",
+                    "answers": [
+                      "0,16",
+                      "0,35",
+                      "0,5",
+                      "4,2"
+                    ],
+                    "subContentId": "e3c654a1-14ca-4736-83f3-0681b559e3b9"
+                  },
+                  {
+                    "question": "0,7 ∙ (1 – 0,5) =",
+                    "answers": [
+                      "0,35",
+                      "0,5",
+                      "4,2",
+                      "1,9"
+                    ],
+                    "subContentId": "5d6a2caf-b5c5-46da-8882-1207ff1cd172"
+                  },
+                  {
+                    "question": "1,5 : (3,7 – 0,7) =",
+                    "answers": [
+                      "0,5",
+                      "4,2",
+                      "1,9",
+                      "2,2"
+                    ],
+                    "subContentId": "a00744e7-8963-4404-acd7-cada46ec8f6f"
+                  },
+                  {
+                    "question": "1,5 + 0,9 ∙ 3  =",
+                    "answers": [
+                      "4,2",
+                      "1,9",
+                      "2,2",
+                      "0,3"
+                    ],
+                    "subContentId": "6a58c824-2381-4236-bd1b-739f5995cf9a"
+                  },
+                  {
+                    "question": "1,5 ∙ 3 – 1,3 ∙ 2 =",
+                    "answers": [
+                      "1,9",
+                      "2,2",
+                      "0,3",
+                      "3,6"
+                    ],
+                    "subContentId": "75b503cb-5685-4a61-bb7c-6db5c60156f3"
+                  },
+                  {
+                    "question": "0,7 + 0,3 ∙ 5  =",
+                    "answers": [
+                      "2,2",
+                      "0,3",
+                      "3,6",
+                      "1,5"
+                    ],
+                    "subContentId": "9e063de4-e9b5-4448-b6a2-f64c3dd9255d"
+                  },
+                  {
+                    "question": "0,5 ∙ (0,4 + 0,2) =",
+                    "answers": [
+                      "0,3",
+                      "3,6",
+                      "1,5",
+                      "0,9"
+                    ],
+                    "subContentId": "1f98d528-6aa8-4350-b79d-ac4ebef13a51"
+                  },
+                  {
+                    "question": "1,2 ∙ 2 + 3 ∙ 0,4 =",
+                    "answers": [
+                      "3,6",
+                      "1,5",
+                      "0,9",
+                      "3"
+                    ],
+                    "subContentId": "e6807b24-c839-4fab-977c-2eba4eceb5c3"
+                  },
+                  {
+                    "question": "1,3 + 0,8 : 4  =",
+                    "answers": [
+                      "1,5",
+                      "0,9",
+                      "3",
+                      "2,5"
+                    ],
+                    "subContentId": "3c4b3456-5d03-468a-b235-55745628044d"
+                  },
+                  {
+                    "question": "1,5 – (0,4 + 0,2) =",
+                    "answers": [
+                      "0,9",
+                      "3",
+                      "2,5",
+                      "1,8"
+                    ],
+                    "subContentId": "acf4924b-415d-4b53-b93e-126b9ad671c7"
+                  },
+                  {
+                    "question": "1,5 ∙ (0,2 + 1,8) =",
+                    "answers": [
+                      "3",
+                      "2,5",
+                      "1,8",
+                      "0,7"
+                    ],
+                    "subContentId": "2c1c083e-d7fe-4c73-8481-e4e634890cfc"
+                  },
+                  {
+                    "question": "0,5 + 5 ∙ (0,7 – 0,3) =",
+                    "answers": [
+                      "2,5",
+                      "1,8",
+                      "0,7",
+                      "2,4"
+                    ],
+                    "subContentId": "045b697a-0ed6-455b-b485-88b0387ef0ce"
+                  },
+                  {
+                    "question": "1,4 + 0,3 ∙ 4 – 0,8 =",
+                    "answers": [
+                      "1,8",
+                      "0,7",
+                      "2,4",
+                      "2"
+                    ],
+                    "subContentId": "aaa6ceca-3f22-4cd4-bdc9-0a0eabb088e8"
+                  },
+                  {
+                    "question": "0,5 + 0,8 : 4  =",
+                    "answers": [
+                      "0,7",
+                      "2,4",
+                      "2",
+                      "0,59"
+                    ],
+                    "subContentId": "27afb465-fb27-4b69-89d0-819e64fe2785"
+                  },
+                  {
+                    "question": "1,4 + 0,2 ∙ 5  =",
+                    "answers": [
+                      "2,4",
+                      "2",
+                      "0,59",
+                      "0,56"
+                    ],
+                    "subContentId": "4943ee65-d4de-4f7a-9321-207275ec2235"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Auswahlfragen"
+              },
+              "subContentId": "603071ef-05f4-48e4-a127-f18af467a33c"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.4154589371980677,
+            "y": 7.156966591279952,
+            "width": 90.57971014492755,
+            "height": 9.542622121706602,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Berechne und wähle die richtige Lösung!</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "8ece577c-1fc8-4063-a300-1ba37a274146"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 86.71023965141613,
+            "y": 2.151768538561844,
+            "width": 12.198067632850243,
+            "height": 9.538900499079137,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align: right;\"><span style=\"font-size:1.5em;\"><strong>LEVEL 1</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "c5c684c1-272c-4538-8d7a-a999b63709fd"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.4154589371980677,
+            "y": 4.771311060853301,
+            "width": 90.57971014492755,
+            "height": 9.542622121706602,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Berechne und ordne die Lösungen richtig zu!</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "2241f9d4-ee24-4eea-93d1-670ce239f795"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.4154589371980677,
+            "y": 16.699588712986554,
+            "width": 30.193236714975846,
+            "height": 80.91857280543547,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p><strong>Aufgaben A</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "0,55 ∙ 4 – 0,3 ∙ 2 = *1,6*\n0,5 ∙ (0,2 + 0,3) = *0,25*\n1,5 : (3,7 – 0,7) = *0,5*\n0,8 : (1,5 + 3,5) = *0,16*\n0,7 ∙ (1 – 0,5) = *0,35*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "a"
+              },
+              "subContentId": "30cc3a87-7900-4598-9d83-6ab77ab0b09f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 35.02415458937198,
+            "y": 16.699588712986554,
+            "width": 30.193236714975846,
+            "height": 80.91857280543547,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p><strong>Aufgaben B</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "1,5 + 0,9 ∙ 3  = *4,2*\n1,5 ∙ 3 – 1,3 ∙ 2 = *1,9*\n1,3 + 0,8 : 4  = *1,5*\n0,5 ∙ (0,4 + 0,2) = *0,3*\n1,2 ∙ 2 + 3 ∙ 0,4 = *3,6*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "a"
+              },
+              "subContentId": "ee885010-42aa-40d1-848b-3c687d71af12"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 67.6328502415459,
+            "y": 16.699588712986554,
+            "width": 30.193236714975846,
+            "height": 80.91857280543547,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p><strong>Aufgaben C</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "1,5 – (0,4 + 0,2) = *0,9*\n1,5 ∙ (0,2 + 1,8) = *3*\n1,4 + 0,2 ∙ 5  = *2,4*\n1,4 + 0,3 ∙ 4 – 0,8 = *1,8*\n0,5 + 0,8 : 4  = *0,7*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "a"
+              },
+              "subContentId": "8c23b7a3-426a-4366-b6d2-170791e2e2ac"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 86.71023965141613,
+            "y": 2.151768538561844,
+            "width": 12.198067632850243,
+            "height": 9.538900499079137,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align: right;\"><span style=\"font-size:1.5em;\"><strong>LEVEL 1</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d03b8fb6-bb28-4113-94bc-4626c968fe4f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1739130434782608,
+            "y": 4.525302262555705,
+            "width": 71.256038647343,
+            "height": 9.538900499079137,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Berechne und trage die richtigen Lösungen ein!</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "6e8f7a4a-f824-4934-bceb-49dfa759994f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.4154589371980677,
+            "y": 14.310211559932437,
+            "width": 32.608695652173914,
+            "height": 85.66364165545407,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Aufgaben A</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>1,5 + 0,8 : 4  = *1,7*</p>\n\n<p>0,55 ∙ 4 – 0,3 ∙ 2 = *1,6*</p>\n\n<p>0,5 ∙ (0,2 + 0,3) = *0,25*</p>\n\n<p>1,5 : (3,7 – 0,7) = *0,5*</p>\n\n<p>0,8 : (1,5 + 3,5) = *0,16*</p>\n\n<p>0,7 ∙ (1 – 0,5) = *0,35*</p>\n"
+                ],
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "a"
+              },
+              "subContentId": "13f82237-b33b-4d8e-b83f-19ff62cf9437"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 36.231884057971016,
+            "y": 14.306489937304972,
+            "width": 32.608695652173914,
+            "height": 85.68988386628877,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Aufgaben B</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>0,7 + 0,3 ∙ 5  = *2,2*</p>\n\n<p>1,5 + 0,9 ∙ 3  = *4,2*</p>\n\n<p>1,5 ∙ 3 – 1,3 ∙ 2 = *1,9*</p>\n\n<p>1,3 + 0,8 : 4  = *1,5*</p>\n\n<p>0,5 ∙ (0,4 + 0,2) = *0,3*</p>\n\n<p>1,2 ∙ 2 + 3 ∙ 0,4 = *3,6*</p>\n"
+                ],
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "a"
+              },
+              "subContentId": "45aab456-8635-4df1-be44-f18085b8fa48"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 67.3913043478261,
+            "y": 14.310211559932437,
+            "width": 32.608695652173914,
+            "height": 85.6860668174401,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Aufgaben C</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>0,5 + 5 ∙ (0,7 – 0,3) = *2,5*</p>\n\n<p>1,5 – (0,4 + 0,2) = *0,9*</p>\n\n<p>1,5 ∙ (0,2 + 1,8) = *3*</p>\n\n<p>1,4 + 0,2 ∙ 5  = *2,4*</p>\n\n<p>1,4 + 0,3 ∙ 4 – 0,8 = *1,8*</p>\n\n<p>0,5 + 0,8 : 4  = *0,7*</p>\n"
+                ],
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "a"
+              },
+              "subContentId": "9c0fa702-82c1-4533-82db-8a67f24e4270"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 86.71023965141613,
+            "y": 2.151768538561844,
+            "width": 12.198067632850243,
+            "height": 9.538900499079137,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align: right;\"><span style=\"font-size:1.5em;\"><strong>LEVEL 1</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "b1282b55-6a8e-4ff8-bfe5-2b7c591e2f73"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.4154589371980677,
+            "y": 7.156966591279952,
+            "width": 90.57971014492755,
+            "height": 9.542622121706602,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Berechne und wähle die richtige Lösung!</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "d07ca363-7811-45ed-ada0-4a69f0b9ab0e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.4154589371980677,
+            "y": 16.692145467731624,
+            "width": 94.20289855072464,
+            "height": 52.484421669386315,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "1,4 : (0,3 + 0,4) =",
+                    "answers": [
+                      "2",
+                      "0,59",
+                      "0,56",
+                      "0,38"
+                    ],
+                    "subContentId": "c06872bf-d459-447a-88aa-9d44d5b72df6"
+                  },
+                  {
+                    "question": "0,8 ∙ (0,3 + 0,5) – 0,05 =",
+                    "answers": [
+                      "0,59",
+                      "0,56",
+                      "0,38",
+                      "0,2"
+                    ],
+                    "subContentId": "b2b2d819-7dfb-417e-9526-da7e3987176c"
+                  },
+                  {
+                    "question": "(0,3 + 0,5) ∙ (1 – 0,3) =",
+                    "answers": [
+                      "0,56",
+                      "0,38",
+                      "0,2",
+                      "0,6"
+                    ],
+                    "subContentId": "b8f6c7a4-aad1-467a-bbda-77b70fe97dad"
+                  },
+                  {
+                    "question": "0,7 – (0,2 + 0,12) =",
+                    "answers": [
+                      "0,38",
+                      "0,2",
+                      "0,6",
+                      "0,17"
+                    ],
+                    "subContentId": "b00d40db-3e08-4cf2-ac2e-7576aacb146e"
+                  },
+                  {
+                    "question": "(0,15 + 0,35) : (3,1 – 0,6) =",
+                    "answers": [
+                      "0,2",
+                      "0,6",
+                      "0,17",
+                      "0,24"
+                    ],
+                    "subContentId": "2b81b830-80d8-462f-a62a-0c10e4ae62ca"
+                  },
+                  {
+                    "question": "(1,2 + 0,8) ∙ (1 – 0,7) =",
+                    "answers": [
+                      "0,6",
+                      "0,17",
+                      "0,24",
+                      "1,05"
+                    ],
+                    "subContentId": "346f3bc3-d19a-4e93-8e6a-db1dd2930d07"
+                  },
+                  {
+                    "question": "0,95 – (0,4 + 0,38) =",
+                    "answers": [
+                      "0,17",
+                      "0,24",
+                      "1,05",
+                      "9"
+                    ],
+                    "subContentId": "925777af-c3ed-41ba-ad71-9ff040c29701"
+                  },
+                  {
+                    "question": "1,2 ∙ (0,35 – 0,15) =",
+                    "answers": [
+                      "0,24",
+                      "1,05",
+                      "9",
+                      "0,91"
+                    ],
+                    "subContentId": "4b2b98da-50bd-45b9-9f0d-fd841640f31d"
+                  },
+                  {
+                    "question": "1,5 ∙ 0,3 + 1,2 ∙ 0,5 =",
+                    "answers": [
+                      "1,05",
+                      "9",
+                      "0,91",
+                      "0,65"
+                    ],
+                    "subContentId": "daa9263e-3231-40de-a88c-3091aa854046"
+                  },
+                  {
+                    "question": "(0,75 + 1,05) : (0,3 – 0,1) =",
+                    "answers": [
+                      "9",
+                      "0,91",
+                      "0,65",
+                      "1,62"
+                    ],
+                    "subContentId": "7aaa38e6-5b2b-44be-9e01-d66b95611f3b"
+                  },
+                  {
+                    "question": "0,5 + 0,11 ∙ 5 – 0,14 =",
+                    "answers": [
+                      "0,91",
+                      "0,65",
+                      "1,62",
+                      "0,8"
+                    ],
+                    "subContentId": "77c27701-9451-486d-b54e-31f6969f6dcc"
+                  },
+                  {
+                    "question": "1,3 ∙ (0,8 – 0,3) =",
+                    "answers": [
+                      "0,65",
+                      "1,62",
+                      "0,8",
+                      "1,38"
+                    ],
+                    "subContentId": "d95c96e1-98c4-40ff-922a-72cacd27330c"
+                  },
+                  {
+                    "question": "0,18 – 0,2 ∙ 0,3 + 1,5 =",
+                    "answers": [
+                      "1,62",
+                      "0,8",
+                      "1,38",
+                      "1,6"
+                    ],
+                    "subContentId": "4abba49b-dd04-4f8d-a767-5b2dc16176a7"
+                  },
+                  {
+                    "question": "0,72 : (0,3 + 0,6) =",
+                    "answers": [
+                      "0,8",
+                      "1,38",
+                      "1,6",
+                      "1,37"
+                    ],
+                    "subContentId": "47fae948-a8ae-4d18-b04f-f2f661043878"
+                  },
+                  {
+                    "question": "0,5 ∙ 3 – 0,02 ∙ 6 =",
+                    "answers": [
+                      "1,38",
+                      "1,6",
+                      "1,37",
+                      "0,32"
+                    ],
+                    "subContentId": "88b6b34d-67c3-4b21-ae2d-e77c21272de4"
+                  },
+                  {
+                    "question": "0,8 : (0,7 – 0,2) =",
+                    "answers": [
+                      "1,6",
+                      "1,37",
+                      "0,32",
+                      "1"
+                    ],
+                    "subContentId": "7966d255-057a-4537-93ac-9bdc99e63f05"
+                  },
+                  {
+                    "question": "1,3 – 0,2 ∙ 0,4 + 0,15 =",
+                    "answers": [
+                      "1,37",
+                      "0,32",
+                      "1",
+                      "0,06"
+                    ],
+                    "subContentId": "ec256b39-0289-4071-9ab3-b4008ab7fe7a"
+                  },
+                  {
+                    "question": "0,8 ∙ 0,9 – 20 ∙ 0,02 =",
+                    "answers": [
+                      "0,32",
+                      "1",
+                      "0,06",
+                      "7,8"
+                    ],
+                    "subContentId": "98035c31-780b-404e-bc8d-ab7c5612d1e6"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Auswahlfragen"
+              },
+              "subContentId": "9dcf4267-21f2-48af-9f92-ed91e5a7b234"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 86.71023965141613,
+            "y": 2.151768538561844,
+            "width": 12.198067632850243,
+            "height": 9.538900499079137,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align: right;\"><span style=\"font-size:1.5em;\"><strong>LEVEL 2</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "457e48c6-b605-4dc8-a2b6-b629c1fa5dc8"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.4154589371980677,
+            "y": 4.771311060853301,
+            "width": 90.57971014492755,
+            "height": 9.542622121706602,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Berechne und ordne die Lösungen richtig zu!</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "33f5d301-df17-4e19-b2be-a78e016f1eac"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.062379769932909,
+            "width": 31.59041394335512,
+            "height": 82.7826240386974,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p><strong>Aufgaben A</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "1,4 : (0,3 + 0,4) = *2*\n0,8 ∙ (0,3 + 0,5) – 0,05 = *0,59*\n(1,2 + 0,8) ∙ (1 – 0,7) = *0,6*\n0,7 – (0,2 + 0,12) = *0,38*\n(0,15 + 0,35) : (3,1 – 0,6) = *0,2*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "a"
+              },
+              "subContentId": "7ebc0bde-a48b-40b1-ae91-e437c4da78a8"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 34.85838779956427,
+            "y": 15.062379769932909,
+            "width": 31.59041394335512,
+            "height": 83.30033954907539,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p><strong>Aufgaben B</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "0,95 – (0,4 + 0,38) = *0,17*\n1,2 ∙ (0,35 – 0,15) = *0,24*\n1,3 ∙ (0,8 – 0,3) = *0,65*\n(0,75 + 1,05) : (0,3 – 0,1) = *9*\n0,5 + 0,11 ∙ 5 – 0,14 = *0,91*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "a"
+              },
+              "subContentId": "e95f5d57-34a4-41e2-844b-aa0b95dbe890"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 67.64705882352942,
+            "y": 15.062379769932909,
+            "width": 32.36830065359477,
+            "height": 83.30033954907539,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p><strong>Aufgaben C</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "0,18 – 0,2 ∙ 0,3 + 1,5 = *1,62*\n0,72 : (0,3 + 0,6) = *0,8*\n0,8 ∙ 0,9 – 20 ∙ 0,02 = *0,32*\n0,8 : (0,7 – 0,2) = *1,6*\n1,3 – 0,2 ∙ 0,4 + 0,15 = *1,37*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "a"
+              },
+              "subContentId": "d2b0d0a8-2f59-45f0-b681-c9f3cf28b5af"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 86.71023965141613,
+            "y": 2.151768538561844,
+            "width": 12.198067632850243,
+            "height": 9.538900499079137,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align: right;\"><span style=\"font-size:1.5em;\"><strong>LEVEL 2</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "cb409bfe-8394-4fb9-81aa-f4e83a1fa2e9"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1739130434782608,
+            "y": 4.525302262555705,
+            "width": 71.256038647343,
+            "height": 9.538900499079137,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Berechne und trage die richtigen Lösungen ein!</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "4b59d0c8-64a0-4e91-b26c-8f61fac319ff"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 14.339439335189589,
+            "width": 32.608695652173914,
+            "height": 85.66364165545407,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Aufgaben A</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>(0,3 + 0,5) ∙ (1 – 0,3) = *0,56*</p>\n\n<p>1,4 : (0,3 + 0,4) = *2*</p>\n\n<p>0,8 ∙ (0,3 + 0,5) – 0,05 = *0,59*</p>\n\n<p>(1,2 + 0,8) ∙ (1 – 0,7) = *0,6*</p>\n\n<p>0,7 – (0,2 + 0,12) = *0,38*</p>\n\n<p>(0,15 + 0,35) : (3,1 – 0,6) = *0,2*</p>\n"
+                ],
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "a"
+              },
+              "subContentId": "6d9d0735-e3bb-491d-829f-1935a27f8a02"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 34.85838779956427,
+            "y": 14.416849208364356,
+            "width": 32.608695652173914,
+            "height": 85.68988386628877,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Aufgaben B</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>1,5 ∙ 0,3 + 1,2 ∙ 0,5 = *1,05*</p>\n\n<p>0,95 – (0,4 + 0,38) = *0,17*</p>\n\n<p>1,2 ∙ (0,35 – 0,15) = *0,24*</p>\n\n<p>1,3 ∙ (0,8 – 0,3) = *0,65*</p>\n\n<p>(0,75 + 1,05) : (0,3 – 0,1) = *9*</p>\n\n<p>0,5 + 0,11 ∙ 5 – 0,14 = *0,91*</p>\n"
+                ],
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "a"
+              },
+              "subContentId": "9324323e-fe66-42ba-adb2-4a1a87e92759"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 67.39174836601308,
+            "y": 14.315904366799069,
+            "width": 32.608695652173914,
+            "height": 85.6860668174401,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Aufgaben C</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>0,5 ∙ 3 – 0,02 ∙ 6 = *1,38*</p>\n\n<p>0,18 – 0,2 ∙ 0,3 + 1,5 = *1,62*</p>\n\n<p>0,72 : (0,3 + 0,6) = *0,8*</p>\n\n<p>0,8 ∙ 0,9 – 20 ∙ 0,02 = *0,32*</p>\n\n<p>0,8 : (0,7 – 0,2) = *1,6*</p>\n\n<p>1,3 – 0,2 ∙ 0,4 + 0,15 = *1,37*</p>\n"
+                ],
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "a"
+              },
+              "subContentId": "4d5e7ac1-a424-49ba-b182-776c037e4ff2"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 86.71023965141613,
+            "y": 2.151768538561844,
+            "width": 12.198067632850243,
+            "height": 9.538900499079137,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align: right;\"><span style=\"font-size:1.5em;\"><strong>LEVEL 2</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "c8c1531c-e919-4c41-ab0a-56d413382680"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.4154589371980677,
+            "y": 7.156966591279952,
+            "width": 90.57971014492755,
+            "height": 9.542622121706602,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Berechne und wähle die richtige Lösung!</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "ba2e83c6-d6af-4bd3-b478-03ddf67d9ba3"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.4154589371980677,
+            "y": 16.692145467731624,
+            "width": 94.20289855072464,
+            "height": 52.484421669386315,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "40 ∙ 0,04 – 20 ∙ 0,03 =",
+                    "answers": [
+                      "1",
+                      "0,06",
+                      "7,8",
+                      "0,31"
+                    ],
+                    "subContentId": "8ba34756-fcfa-4c88-b5a9-6e7dc58191c0"
+                  },
+                  {
+                    "question": "2 ∙ (0,04 + 0,03) – 0,08 =",
+                    "answers": [
+                      "0,06",
+                      "7,8",
+                      "0,31",
+                      "0,44"
+                    ],
+                    "subContentId": "e6cbbc32-d08a-48e0-b7b7-bcb5ddd1d089"
+                  },
+                  {
+                    "question": "0,12 ∙ 50 + 0,03 ∙ 60 =",
+                    "answers": [
+                      "7,8",
+                      "0,31",
+                      "0,44",
+                      "2,36"
+                    ],
+                    "subContentId": "d772e670-893b-4b2b-9648-b6e787e972e7"
+                  },
+                  {
+                    "question": "0,05 ∙ (2 – 1,8) + 0,3 =",
+                    "answers": [
+                      "0,31",
+                      "0,44",
+                      "2,36",
+                      "1,2"
+                    ],
+                    "subContentId": "08d4fdd7-0b8b-4a75-9624-3eba672fbd08"
+                  },
+                  {
+                    "question": "1,2 ∙ (0,9 – 0,6) + 0,08 =",
+                    "answers": [
+                      "0,44",
+                      "2,36",
+                      "1,2",
+                      "1,68"
+                    ],
+                    "subContentId": "f6d6f73a-635c-4eee-8aae-986dcfc34ad3"
+                  },
+                  {
+                    "question": "0,15 + 300 ∙ 0,008 – 0,19 =",
+                    "answers": [
+                      "2,36",
+                      "1,2",
+                      "1,68",
+                      "1,07"
+                    ],
+                    "subContentId": "dd220756-04e5-4345-bdee-9809280bea9c"
+                  },
+                  {
+                    "question": "(1,3 + 0,2) ∙ (2 – 1,2) =",
+                    "answers": [
+                      "1,2",
+                      "1,68",
+                      "1,07",
+                      "267"
+                    ],
+                    "subContentId": "ad94fe91-0f24-4ca1-a9a2-15531a7930c7"
+                  },
+                  {
+                    "question": "0,18 + 500 ∙ (1,2 – 1,197) =",
+                    "answers": [
+                      "1,68",
+                      "1,07",
+                      "267",
+                      "10"
+                    ],
+                    "subContentId": "87ec9614-25db-4a87-b0c8-24fceff73da3"
+                  },
+                  {
+                    "question": "0,17 + 30 ∙ (0,2 – 0,17) =",
+                    "answers": [
+                      "1,07",
+                      "267",
+                      "10",
+                      "2,8"
+                    ],
+                    "subContentId": "c0aabb08-bb6e-45f8-9c6f-7517ca38abc1"
+                  },
+                  {
+                    "question": "12 ∙ (14 + 9) – 9 =",
+                    "answers": [
+                      "267",
+                      "10",
+                      "2,8",
+                      "1,82"
+                    ],
+                    "subContentId": "776ccd53-133b-46e6-8148-47d1da97f138"
+                  },
+                  {
+                    "question": "0,8 : (0,11 – 0,03) =",
+                    "answers": [
+                      "10",
+                      "2,8",
+                      "1,82",
+                      "0,85"
+                    ],
+                    "subContentId": "75362500-4cec-4529-a052-aa55538e3d1e"
+                  },
+                  {
+                    "question": "(1,26 + 0,14) : (0,7 – 0,2) =",
+                    "answers": [
+                      "2,8",
+                      "1,82",
+                      "0,85",
+                      "6,75"
+                    ],
+                    "subContentId": "45dafc6b-a346-4acf-8625-2de959636600"
+                  },
+                  {
+                    "question": "1,8 + 0,05 ∙ (2 – 1,6) =",
+                    "answers": [
+                      "1,82",
+                      "0,85",
+                      "6,75",
+                      "0,23"
+                    ],
+                    "subContentId": "909144d3-d509-4237-a2d9-890e0d227a68"
+                  },
+                  {
+                    "question": "1,9 – 40 ∙ 0,03 + 0,15 =",
+                    "answers": [
+                      "0,85",
+                      "6,75",
+                      "0,23",
+                      "0,02"
+                    ],
+                    "subContentId": "e37a6c7c-838c-4a6b-86d7-b39709487152"
+                  },
+                  {
+                    "question": "1,5 + 500 ∙ 0,012 – 0,75 =",
+                    "answers": [
+                      "6,75",
+                      "0,23",
+                      "0,02",
+                      "2,31"
+                    ],
+                    "subContentId": "d05a4b34-ef9f-4fe7-a5d4-5280286ff4c1"
+                  },
+                  {
+                    "question": "1,83 – 20 ∙ 0,09 + 0,2 =",
+                    "answers": [
+                      "0,23",
+                      "0,02",
+                      "2,31",
+                      "6,75"
+                    ],
+                    "subContentId": "07a9cb0f-2e71-4680-867a-6138252a2bca"
+                  },
+                  {
+                    "question": "0,2 ∙ (0,15 + 0,1) – 0,03 =",
+                    "answers": [
+                      "0,02",
+                      "2,31",
+                      "1,4",
+                      "0,23"
+                    ],
+                    "subContentId": "9118c84e-6076-43d2-b180-6116af0ae948"
+                  },
+                  {
+                    "question": "1,5 ∙ (0,8 – 0,3) + 1,56 =",
+                    "answers": [
+                      "2,31",
+                      "6,75",
+                      "0,23",
+                      "0,02"
+                    ],
+                    "subContentId": "fbf14dd5-80e4-4b5f-9643-ab95709f867d"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Auswahlfragen"
+              },
+              "subContentId": "e7a09a27-4a99-4d1c-8db6-1e25a525a412"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 86.71023965141613,
+            "y": 2.151768538561844,
+            "width": 12.198067632850243,
+            "height": 9.538900499079137,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align: right;\"><span style=\"font-size:1.5em;\"><strong>LEVEL 3</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "aaa89752-35ad-4b29-b341-51bc52df07aa"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.4154589371980677,
+            "y": 4.771311060853301,
+            "width": 90.57971014492755,
+            "height": 9.542622121706602,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Berechne und ordne die Lösungen richtig zu!</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "13138beb-62e0-4a26-80dc-de07b92d1fc5"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 1.0893246187363834,
+            "y": 15.062379769932909,
+            "width": 32.6797385620915,
+            "height": 80.91661036205659,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p><strong>Aufgaben A</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "40 ∙ 0,04 – 20 ∙ 0,03 = *1*\n2 ∙ (0,04 + 0,03) – 0,08 = *0,06*\n0,15 + 300 ∙ 0,008 – 0,19 = *2,36*\n0,05 ∙ (2 – 1,8) + 0,3 = *0,31*\n1,2 ∙ (0,9 – 0,6) + 0,08 = *0,44*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "a"
+              },
+              "subContentId": "537490c2-9cdf-4e4c-bc74-13f42d32923b"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 33.769063180827885,
+            "y": 15.062379769932909,
+            "width": 32.6797385620915,
+            "height": 80.91661036205659,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p><strong>Aufgaben B</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "(1,3 + 0,2) ∙ (2 – 1,2) = *1,2*\n0,18 + 500 ∙ (1,2 – 1,197) = *1,68*\n(1,26 + 0,14) : (0,7 – 0,2) = *2,8*\n12 ∙ (14 + 9) – 9 = *267*\n0,8 : (0,11 – 0,03) = *10*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "a"
+              },
+              "subContentId": "76e6c65e-3301-4143-b5aa-04a0487fdd91"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 68.62745098039215,
+            "y": 17.214148308494753,
+            "width": 31.282352941176473,
+            "height": 80.91661036205659,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "taskDescription": "<p><strong>Aufgaben C</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "1,8 + 0,05 ∙ (2 – 1,6) = *1,82*\n1,9 – 40 ∙ 0,03 + 0,15 = *0,85*\n1,5 ∙ (0,8 – 0,3) + 1,56 = *2,31*\n1,83 – 20 ∙ 0,09 + 0,2 = *0,23*\n0,2 ∙ (0,15 + 0,1) – 0,03 = *0,02*",
+                "media": {
+                  "disableImageZooming": false
+                },
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "a"
+              },
+              "subContentId": "1bf1c8b8-1f7a-4bdb-b798-f9f72bad2e6e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 86.71023965141613,
+            "y": 2.151768538561844,
+            "width": 12.198067632850243,
+            "height": 9.538900499079137,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align: right;\"><span style=\"font-size:1.5em;\"><strong>LEVEL 3</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "2b687057-028b-4637-908e-4bb48f10dd24"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.1739130434782608,
+            "y": 4.525302262555705,
+            "width": 71.256038647343,
+            "height": 9.538900499079137,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Berechne und trage die richtigen Lösungen ein!</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "13046754-9a57-456a-86fc-b86b6d435cbe"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.4154589371980677,
+            "y": 14.310211559932437,
+            "width": 32.608695652173914,
+            "height": 85.66364165545407,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Aufgaben A</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>0,12 ∙ 50 + 0,03 ∙ 60 = *7,8*</p>\n\n<p>40 ∙ 0,04 – 20 ∙ 0,03 = *1*</p>\n\n<p>2 ∙ (0,04 + 0,03) – 0,08 = *0,06*</p>\n\n<p>0,15 + 300 ∙ 0,008 – 0,19 = *2,36*</p>\n\n<p>0,05 ∙ (2 – 1,8) + 0,3 = *0,31*</p>\n\n<p>1,2 ∙ (0,9 – 0,6) + 0,08 = *0,44*</p>\n"
+                ],
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "a"
+              },
+              "subContentId": "8140ae1b-3177-40d4-b570-a6da62e342e7"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 34.85838779956427,
+            "y": 14.20167235450817,
+            "width": 32.608695652173914,
+            "height": 85.68988386628877,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Aufgaben B</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>0,17 + 30 ∙ (0,2 – 0,17) = *1,07*</p>\n\n<p>(1,3 + 0,2) ∙ (2 – 1,2) = *1,2*</p>\n\n<p>0,18 + 500 ∙ (1,2 – 1,197) = *1,68*</p>\n\n<p>(1,26 + 0,14) : (0,7 – 0,2) = *2,8*</p>\n\n<p>12 ∙ (14 + 9) – 9 = *267*</p>\n\n<p>0,8 : (0,11 – 0,03) = *10*</p>\n"
+                ],
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "a"
+              },
+              "subContentId": "9bb4a2eb-e5ea-434c-83ce-212962d1a25e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 67.42919389978213,
+            "y": 14.416849208364356,
+            "width": 32.608695652173914,
+            "height": 85.6860668174401,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Aufgaben C</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>1,5 + 500 ∙ 0,012 – 0,75 = *6,75*</p>\n\n<p>1,8 + 0,05 ∙ (2 – 1,6) = *1,82*</p>\n\n<p>1,9 – 40 ∙ 0,03 + 0,15 = *0,85*</p>\n\n<p>1,5 ∙ (0,8 – 0,3) + 1,56 = *2,31*</p>\n\n<p>1,83 – 20 ∙ 0,09 + 0,2 = *0,23*</p>\n\n<p>0,2 ∙ (0,15 + 0,1) – 0,03 = *0,02*</p>\n"
+                ],
+                "submitAnswer": "Absenden"
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "a"
+              },
+              "subContentId": "744a9a68-e63e-4357-86fe-42b3be0fa5fa"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 86.71023965141613,
+            "y": 2.151768538561844,
+            "width": 12.198067632850243,
+            "height": 9.538900499079137,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p style=\"text-align: right;\"><span style=\"font-size:1.5em;\"><strong>LEVEL 3</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "f5fa192f-2d7b-4432-a21f-b6c6665e2254"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}

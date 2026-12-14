@@ -1,0 +1,1725 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 4.761904761904762,
+            "y": 9.419105882352941,
+            "width": 71.42857142857143,
+            "height": 75.29411764705883,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:3em;\">Bruchrechnen</span></strong></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Erklärvideo und Übungen</span></strong></p>\n\n<p><span style=\"font-size:1.5em;\">Arten von Brüchen</span></p>\n\n<p><span style=\"font-size:1.5em;\">Brüche darstellen</span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "6ffa5587-a9df-4fb0-88df-2f01cb054e60"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99999999999999,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/GoLyfFys0UU",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "d15fd224-b64e-43f5-908c-4590d2002acd",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.571428571428571,
+            "y": 4.705882352941177,
+            "width": 59.52380952380952,
+            "height": 9.411764705882353,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Arten von Brüchen</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "c68b5b9a-fca3-4178-88d9-f68e4697a51e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.3519553072625703,
+            "y": 17.660044150110373,
+            "width": 40,
+            "height": 70.58823529411765,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Welcher dieser Brüche ist ein Stammbruch?",
+                    "answers": [
+                      "\\(\\frac{1}{6}\\)",
+                      "\\(\\frac{3}{5}\\)",
+                      "\\(\\frac{6}{3}\\)"
+                    ]
+                  },
+                  {
+                    "question": "Welcher dieser Brüche ist ein echter Bruch?",
+                    "answers": [
+                      "\\(\\frac{3}{4}\\)",
+                      "\\(\\frac{5}{2}\\)",
+                      "\\(\\frac{7}{5}\\)"
+                    ]
+                  },
+                  {
+                    "question": "Welcher dieser Brüche ist ein unechter Bruch?",
+                    "answers": [
+                      "\\(\\frac{3}{2}\\)",
+                      "\\(\\frac{2}{3}\\)",
+                      "\\(\\frac{3}{4}\\)"
+                    ]
+                  },
+                  {
+                    "question": "Welcher dieser Brüche ist ein Dezimalbruch?",
+                    "answers": [
+                      "\\(\\frac{3}{100}\\)",
+                      "\\(\\frac{3}{15}\\)",
+                      "\\(\\frac{10}{11}\\)"
+                    ]
+                  },
+                  {
+                    "question": "Welcher dieser Brüche ist ein Stammbruch?",
+                    "answers": [
+                      "\\(\\frac{1}{7}\\)",
+                      "\\(\\frac{3}{6}\\)",
+                      "\\(\\frac{6}{7}\\)"
+                    ]
+                  },
+                  {
+                    "question": "Welcher dieser Brüche ist ein echter Bruch?",
+                    "answers": [
+                      "\\(\\frac{2}{3}\\)",
+                      "\\(\\frac{7}{2}\\)",
+                      "\\(\\frac{11}{5}\\)"
+                    ]
+                  },
+                  {
+                    "question": "Welcher dieser Brüche ist ein unechter Bruch?",
+                    "answers": [
+                      "\\(\\frac{7}{2}\\)",
+                      "\\(\\frac{1}{3}\\)",
+                      "\\(\\frac{3}{4}\\)"
+                    ]
+                  },
+                  {
+                    "question": "Welcher dieser Brüche ist ein Dezimalbruch?",
+                    "answers": [
+                      "\\(\\frac{13}{1000}\\)",
+                      "\\(\\frac{5}{18}\\)",
+                      "\\(\\frac{9}{99}\\)"
+                    ]
+                  }
+                ]
+              },
+              "subContentId": "e6be1e8d-c6ee-4fae-ba24-0123eef8b389",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Arten von Brüchen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 50,
+            "y": 11.764705882352942,
+            "width": 42.857142857142854,
+            "height": 75.29411764705883,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Stammbruch</strong><br>\nZähler ist 1</span></p>\n\n<p><span style=\"font-size:1.5em;\"><strong>echter Bruch</strong><br>\nZähler ist kleiner als der Nenner</span></p>\n\n<p><span style=\"font-size:1.5em;\"><strong>unechter Bruch</strong><br>\nZähler ist größer als der Nenner</span></p>\n\n<p><span style=\"font-size:1.5em;\"><strong>Dezimalbruch</strong><br>\nNenner ist 10, 100, 1000, ....</span></p>\n"
+              },
+              "subContentId": "4e16d9b3-ff83-4c82-bbf7-accb47cc7185",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 49.36056105610561,
+            "y": 0,
+            "width": 50.4950495049505,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5ff4e348dd9b8.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "subContentId": "96029e27-0b44-40dc-a0e5-77fc797da55a",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Brüche",
+                "authors": [
+                  {
+                    "name": "http://erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 4.301075268817204,
+            "width": 37.95379537953796,
+            "height": 16.33986928104575,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Graphische Darstellung<br>\nvon Brüchen</strong></span></p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "987bb2d9-5a48-44ec-9c3e-2dfa80cb3f5f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.3519553072625703,
+            "y": 22.075055187637968,
+            "width": 36.7986798679868,
+            "height": 72.22222222222221,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Welcher Bruch wird mit Grafik 1 dargestellt?",
+                    "answers": [
+                      "\\(\\frac{3}{4}\\)",
+                      "\\(\\frac{4}{8}\\)",
+                      "\\(\\frac{1}{5}\\)",
+                      "\\(\\frac{2}{3}\\)"
+                    ]
+                  },
+                  {
+                    "question": "Welcher Bruch wird mit Grafik 2 dargestellt?",
+                    "answers": [
+                      "\\(\\frac{3}{7}\\)",
+                      "\\(\\frac{1}{2}\\)",
+                      "\\(\\frac{3}{9}\\)",
+                      "\\(\\frac{3}{4}\\)"
+                    ]
+                  },
+                  {
+                    "question": "Welcher Bruch wird mit Grafik 3 dargestellt?",
+                    "answers": [
+                      "\\(\\frac{2}{3}\\)",
+                      "\\(\\frac{3}{4}\\)",
+                      "\\(\\frac{4}{8}\\)",
+                      "\\(\\frac{1}{5}\\)"
+                    ]
+                  },
+                  {
+                    "question": "Welcher Bruch wird mit Grafik 4 dargestellt?",
+                    "answers": [
+                      "\\(\\frac{3}{7}\\)",
+                      "\\(\\frac{3}{8}\\)",
+                      "\\(\\frac{1}{2}\\)"
+                    ]
+                  },
+                  {
+                    "question": "Welcher Bruch wird mit Grafik 5 dargestellt?",
+                    "answers": [
+                      "\\(\\frac{1}{5}\\)",
+                      "\\(\\frac{2}{3}\\)",
+                      "\\(\\frac{3}{4}\\)",
+                      "\\(\\frac{4}{8}\\)"
+                    ]
+                  },
+                  {
+                    "question": "Welcher Bruch wird mit Grafik 6 dargestellt?",
+                    "answers": [
+                      "\\(\\frac{3}{8}\\)",
+                      "\\(\\frac{3}{7}\\)",
+                      "\\(\\frac{5}{8}\\)",
+                      "\\(\\frac{1}{2}\\)"
+                    ]
+                  },
+                  {
+                    "question": "Welcher Bruch wird mit Grafik 7 dargestellt?",
+                    "answers": [
+                      "\\(\\frac{4}{8}\\)",
+                      "\\(\\frac{1}{5}\\)",
+                      "\\(\\frac{2}{3}\\)",
+                      "\\(\\frac{3}{4}\\)"
+                    ]
+                  },
+                  {
+                    "question": "Welcher Bruch wird mit Grafik 8 dargestellt?",
+                    "answers": [
+                      "\\(\\frac{1}{2}\\)",
+                      "\\(\\frac{3}{8}\\)",
+                      "\\(\\frac{3}{7}\\)",
+                      "\\(\\frac{1}{8}\\)"
+                    ]
+                  }
+                ]
+              },
+              "subContentId": "fb93058d-6b13-4748-b0b7-ca3e77ce594f",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Grafische Darstellung"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 49.34640522875817,
+            "y": 0,
+            "width": 50.76252723311547,
+            "height": 99.99999999999999,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5ff4ed0a80ace.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "subContentId": "96029e27-0b44-40dc-a0e5-77fc797da55a",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Brüche",
+                "authors": [
+                  {
+                    "name": "http://erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 4.295698924731183,
+            "width": 35.947712418300654,
+            "height": 17.204301075268816,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Graphische Darstellung</strong></span><br>\nvon unechten Brüchen<br>\noder gemischten Zahlen</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "987bb2d9-5a48-44ec-9c3e-2dfa80cb3f5f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 25.806451612903224,
+            "width": 34.523809523809526,
+            "height": 63.529411764705884,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Wie heißt der Bruch mit der Nummer 1?",
+                    "answers": [
+                      "\\(\\frac{8}{4}\\)",
+                      "\\(\\frac{4}{8}\\)",
+                      "\\(\\frac{9}{4}\\)"
+                    ],
+                    "subContentId": "060a7a3e-452a-4b26-9660-930597616aad"
+                  },
+                  {
+                    "question": "Wie heißt der Bruch mit der Nummer 2?",
+                    "answers": [
+                      "\\(\\frac{7}{2}\\)",
+                      "\\(\\frac{2}{7}\\)",
+                      "\\(\\frac{8}{2}\\)"
+                    ],
+                    "subContentId": "b264bf6c-b710-4ee5-b0cb-74b3e4473786"
+                  },
+                  {
+                    "question": "Wie heißt der Bruch mit der Nummer 3?",
+                    "answers": [
+                      "\\(\\frac{9}{3}\\)",
+                      "\\(\\frac{3}{9}\\)",
+                      "\\(\\frac{10}{3}\\)"
+                    ],
+                    "subContentId": "7bca6d70-cce7-4746-93e2-41188cdd2d41"
+                  },
+                  {
+                    "question": "Wie heißt der Bruch mit der Nummer 4?",
+                    "answers": [
+                      "\\(\\frac{8}{5}\\)",
+                      "\\(\\frac{5}{8}\\)",
+                      "\\(\\frac{9}{5}\\)"
+                    ],
+                    "subContentId": "c3f50fe4-fd42-4dfe-ae01-c28d45042812"
+                  },
+                  {
+                    "question": "Wie heißt der Bruch mit der Nummer 1?",
+                    "answers": [
+                      "2 Ganze",
+                      "4 Ganze",
+                      "7 Ganze"
+                    ],
+                    "subContentId": "506d609e-fe9d-4249-85c9-38be5e3d972a"
+                  },
+                  {
+                    "question": "Wie heißt der Bruch mit der Nummer 2?",
+                    "answers": [
+                      "3 \\(\\frac{1}{2}\\)",
+                      "\\(\\frac{5}{8}\\)",
+                      "3 \\(\\frac{1}{4}\\)"
+                    ],
+                    "subContentId": "4a87ea5d-438f-417d-8b24-c7967f272531"
+                  },
+                  {
+                    "question": "Wie heißt der Bruch mit der Nummer 3?",
+                    "answers": [
+                      "3 Ganze",
+                      "\\(\\frac{4}{8}\\)",
+                      "4 Ganze"
+                    ],
+                    "subContentId": "5401f8a9-6225-4a85-a6e2-507d36595cda"
+                  },
+                  {
+                    "question": "Wie heißt der Bruch mit der Nummer 4?",
+                    "answers": [
+                      "1 \\(\\frac{3}{5}\\)",
+                      "\\(\\frac{4}{8}\\)",
+                      "1 \\(\\frac{2}{5}\\)"
+                    ],
+                    "subContentId": "4e5c3428-fae7-4897-adff-1ee90b3b5114"
+                  }
+                ]
+              },
+              "subContentId": "fb93058d-6b13-4748-b0b7-ca3e77ce594f",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "gemischte Zahlen - unechte Brüche"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "slideBackgroundSelector": {},
+        "elements": [
+          {
+            "x": 49.404761904761905,
+            "y": 0,
+            "width": 50.595238095238095,
+            "height": 100,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/file-5ff4b1da721c1.JPG",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 378,
+                  "height": 378
+                },
+                "decorative": false
+              },
+              "subContentId": "96029e27-0b44-40dc-a0e5-77fc797da55a",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY-SA",
+                "title": "Brüche",
+                "authors": [
+                  {
+                    "name": "http://erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2021,
+                "yearTo": 2021,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 4.301075268817204,
+            "width": 59.52380952380952,
+            "height": 25.88235294117647,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Graphische Darstellung</strong></span><br>\nam Zahlenstrahl</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "987bb2d9-5a48-44ec-9c3e-2dfa80cb3f5f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 21.478494623655912,
+            "width": 34.531590413943356,
+            "height": 73.11827956989247,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Welcher dieser Brüche liegt beim Buchstaben A?",
+                    "answers": [
+                      "\\(\\frac{1}{2}\\)",
+                      "\\(\\frac{2}{2}\\)",
+                      "\\(\\frac{2}{3}\\)",
+                      "\\(\\frac{2}{1}\\)"
+                    ],
+                    "subContentId": "43cef04f-1bdc-45ce-b61d-5cbc3e7ff068"
+                  },
+                  {
+                    "question": "Welcher dieser Brüche liegt beim Buchstaben A?",
+                    "answers": [
+                      "\\(\\frac{2}{4}\\)",
+                      "\\(\\frac{3}{4}\\)",
+                      "\\(\\frac{3}{5}\\)",
+                      "\\(\\frac{4}{2}\\)"
+                    ],
+                    "subContentId": "e8aea5ce-a185-466b-9c1c-3d2a277500c7"
+                  },
+                  {
+                    "question": "Welcher dieser Brüche liegt beim Buchstaben B?",
+                    "answers": [
+                      "\\(\\frac{5}{4}\\)",
+                      "\\(\\frac{6}{4}\\)",
+                      "\\(\\frac{6}{5}\\)",
+                      "\\(\\frac{4}{5}\\)"
+                    ],
+                    "subContentId": "d7dc2895-d0dc-4a4e-a7f8-c8bab3c5b17d"
+                  },
+                  {
+                    "question": "Welcher dieser Brüche liegt beim Buchstaben B?",
+                    "answers": [
+                      "1\\(\\frac{1}{4}\\)",
+                      "1\\(\\frac{2}{4}\\)",
+                      "1\\(\\frac{2}{5}\\)",
+                      "\\(\\frac{4}{1}\\)"
+                    ],
+                    "subContentId": "60002fa3-0f5d-49b8-8077-8d211e2493b8"
+                  },
+                  {
+                    "question": "Welcher dieser Brüche liegt beim Buchstaben C?",
+                    "answers": [
+                      "\\(\\frac{7}{4}\\)",
+                      "\\(\\frac{8}{4}\\)",
+                      "\\(\\frac{8}{5}\\)",
+                      "\\(\\frac{4}{7}\\)"
+                    ],
+                    "subContentId": "dd8cc617-ba70-4b2e-b580-49690097717f"
+                  },
+                  {
+                    "question": "Welcher dieser Brüche liegt beim Buchstaben C?",
+                    "answers": [
+                      "1\\(\\frac{3}{4}\\)",
+                      "1\\(\\frac{4}{4}\\)",
+                      "1\\(\\frac{4}{5}\\)",
+                      "\\(\\frac{4}{3}\\)"
+                    ],
+                    "subContentId": "c15e8fcb-e127-494d-b0d4-8f1d1b2227ef"
+                  },
+                  {
+                    "question": "Welcher dieser Brüche liegt beim Buchstaben D?",
+                    "answers": [
+                      "\\(\\frac{1}{5}\\)",
+                      "\\(\\frac{2}{5}\\)",
+                      "\\(\\frac{2}{6}\\)",
+                      "\\(\\frac{5}{1}\\)"
+                    ],
+                    "subContentId": "e1d710a3-79b9-41b6-8971-3a74a9b9084c"
+                  },
+                  {
+                    "question": "Welcher dieser Brüche liegt beim Buchstaben E?",
+                    "answers": [
+                      "\\(\\frac{4}{5}\\)",
+                      "\\(\\frac{5}{5}\\)",
+                      "\\(\\frac{5}{6}\\)",
+                      "\\(\\frac{5}{4}\\)"
+                    ],
+                    "subContentId": "d03f1e76-823b-440c-9659-3dca880dd8e4"
+                  },
+                  {
+                    "question": "Welcher dieser Brüche liegt beim Buchstaben F?",
+                    "answers": [
+                      "\\(\\frac{7}{5}\\)",
+                      "\\(\\frac{8}{5}\\)",
+                      "\\(\\frac{8}{6}\\)",
+                      "\\(\\frac{5}{7}\\)"
+                    ],
+                    "subContentId": "224ea0da-8bb4-44e9-8728-8799816540da"
+                  },
+                  {
+                    "question": "Welcher dieser Brüche liegt beim Buchstaben F?",
+                    "answers": [
+                      "1\\(\\frac{2}{5}\\)",
+                      "1\\(\\frac{3}{5}\\)",
+                      "1\\(\\frac{3}{6}\\)",
+                      "\\(\\frac{5}{2}\\)"
+                    ],
+                    "subContentId": "b051e4fb-09d6-462a-a0f4-7c4340e6ea78"
+                  },
+                  {
+                    "question": "Welcher dieser Brüche liegt beim Buchstaben G?",
+                    "answers": [
+                      "\\(\\frac{2}{8}\\)",
+                      "\\(\\frac{3}{8}\\)",
+                      "\\(\\frac{3}{9}\\)",
+                      "\\(\\frac{8}{2}\\)"
+                    ],
+                    "subContentId": "8c38431b-d8b7-4720-942d-f03fe405dc90"
+                  },
+                  {
+                    "question": "Welcher dieser Brüche liegt beim Buchstaben G?",
+                    "answers": [
+                      "\\(\\frac{1}{4}\\)",
+                      "\\(\\frac{2}{4}\\)",
+                      "\\(\\frac{2}{5}\\)",
+                      "\\(\\frac{4}{1}\\)"
+                    ],
+                    "subContentId": "dcb9bd0e-c2ea-49a3-9fcb-f89eada60b67"
+                  },
+                  {
+                    "question": "Welcher dieser Brüche liegt beim Buchstaben H?",
+                    "answers": [
+                      "\\(\\frac{5}{8}\\)",
+                      "\\(\\frac{6}{8}\\)",
+                      "\\(\\frac{6}{9}\\)",
+                      "\\(\\frac{8}{5}\\)"
+                    ],
+                    "subContentId": "299d3e79-1397-4797-bf0e-2106584feea1"
+                  },
+                  {
+                    "question": "Welcher dieser Brüche liegt beim Buchstaben I?",
+                    "answers": [
+                      "\\(\\frac{7}{8}\\)",
+                      "\\(\\frac{8}{8}\\)",
+                      "\\(\\frac{8}{9}\\)",
+                      "\\(\\frac{8}{7}\\)"
+                    ],
+                    "subContentId": "6da90fb4-8674-4406-8832-9c3ec6d92639"
+                  }
+                ]
+              },
+              "subContentId": "fb93058d-6b13-4748-b0b7-ca3e77ce594f",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Zahlenstrahl"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ]
+      },
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 19.354838709677416,
+            "width": 53.57142857142857,
+            "height": 70.58823529411765,
+            "action": {
+              "library": "H5P.Dialogcards 1.9",
+              "params": {
+                "mode": "repetition",
+                "description": "",
+                "behaviour": {
+                  "enableRetry": true,
+                  "disableBackwardsNavigation": false,
+                  "scaleTextNotCard": true,
+                  "randomCards": false,
+                  "maxProficiency": 5,
+                  "quickProgression": false
+                },
+                "answer": "Umdrehen",
+                "next": "Weiter",
+                "prev": "Zurück",
+                "retry": "Wiederholen",
+                "correctAnswer": "Ich hatte es richtig!",
+                "incorrectAnswer": "Ich hatte es falsch!",
+                "round": "Runde @round",
+                "cardsLeft": "Verbleibende Karten: @number",
+                "nextRound": "Weiter mit Runde @round",
+                "startOver": "Von vorne anfangen",
+                "showSummary": "Weiter",
+                "summary": "Zusammenfassung",
+                "summaryCardsRight": "Richtige Karten:",
+                "summaryCardsWrong": "Falsche Karten:",
+                "summaryCardsNotShown": "Nicht angezeigt Karten:",
+                "summaryOverallScore": "Gesamtpunkte",
+                "summaryCardsCompleted": "Karten, die du fertig gelernt hast:",
+                "summaryCompletedRounds": "Abgeschlossene Runden:",
+                "summaryAllDone": "Gut gemacht! Du hattest alle @cards Karten @max -mal hintereinander richtig!",
+                "progressText": "Karte @card von @total",
+                "cardFrontLabel": "Kartenvorderseite",
+                "cardBackLabel": "Kartenrückseite",
+                "tipButtonLabel": "Tipp anzeigen",
+                "audioNotSupported": "Dein Browser unterstützt diese Tondatei nicht",
+                "confirmStartingOver": {
+                  "header": "Von vorne anfangen?",
+                  "body": "Dein gesamter Fortschritt bisher wird gelöscht. Bist du sicher, dass du von vorne anfangen möchtest?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Ja, von vorne anfangen"
+                },
+                "title": "",
+                "dialogs": [
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">\\(\\frac{13}{5}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">2 \\(\\frac{3}{5}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">\\(\\frac{17}{5}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">3 \\(\\frac{2}{5}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">\\(\\frac{16}{5}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">3 \\(\\frac{1}{5}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">1 \\(\\frac{3}{10}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">\\(\\frac{13}{10}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">\\(\\frac{19}{5}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">3 \\(\\frac{4}{5}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">2 \\(\\frac{1}{10}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">\\(\\frac{21}{10}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">\\(\\frac{3}{2}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">1 \\(\\frac{1}{2}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">\\(\\frac{13}{5}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">2 \\(\\frac{3}{5}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">\\(\\frac{33}{10}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">3 \\(\\frac{3}{10}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">\\(\\frac{9}{7}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">1 \\(\\frac{2}{7}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">2 \\(\\frac{3}{5}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">\\(\\frac{13}{5}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">3 \\(\\frac{7}{9}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">\\(\\frac{34}{9}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">\\(\\frac{7}{4}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">1 \\(\\frac{3}{4}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">\\(\\frac{26}{7}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">3 \\(\\frac{5}{7}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">3 \\(\\frac{7}{12}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">\\(\\frac{43}{12}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">5 \\(\\frac{3}{10}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">\\(\\frac{53}{10}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">\\(\\frac{11}{3}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">3 \\(\\frac{2}{3}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">\\(\\frac{14}{9}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">1 \\(\\frac{5}{9}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">1 \\(\\frac{2}{3}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">\\(\\frac{5}{3}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">2 \\(\\frac{3}{5}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">\\(\\frac{13}{5}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">3 \\(\\frac{1}{5}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">\\(\\frac{16}{5}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">3 \\(\\frac{1}{8}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">\\(\\frac{25}{8}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">\\(\\frac{23}{4}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">5 \\(\\frac{3}{4}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">2 \\(\\frac{3}{5}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">\\(\\frac{13}{5}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">\\(\\frac{23}{8}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">2 \\(\\frac{7}{8}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">2 \\(\\frac{4}{7}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">\\(\\frac{18}{7}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">\\(\\frac{7}{4}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">1 \\(\\frac{3}{4}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">3 \\(\\frac{2}{7}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">\\(\\frac{23}{7}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">2 \\(\\frac{1}{5}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">\\(\\frac{11}{5}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">3 \\(\\frac{4}{7}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">\\(\\frac{25}{7}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">\\(\\frac{9}{4}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">2 \\(\\frac{1}{4}\\) =</p>\n"
+                  },
+                  {
+                    "tips": {},
+                    "answer": "<p style=\"text-align: center;\">1 \\(\\frac{3}{4}\\)</p>\n",
+                    "text": "<p style=\"text-align: center;\">\\(\\frac{7}{4}\\) =</p>\n"
+                  }
+                ]
+              },
+              "subContentId": "1b6b272f-22bc-4bd6-a08b-abb500fc4c96",
+              "metadata": {
+                "contentType": "Dialog Cards",
+                "license": "U",
+                "title": "unechter Bruch - gemischte Zahl - Karteikarten"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 59.912854030501094,
+            "y": 21.50537634408602,
+            "width": 16.33986928104575,
+            "height": 68.38709677419354,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "1 \\(\\frac{3}{4}\\) =",
+                    "answers": [
+                      "\\(\\frac{7}{4}\\)",
+                      "\\(\\frac{3}{5}\\)",
+                      "\\(\\frac{3}{8}\\)",
+                      "\\(\\frac{10}{4}\\)"
+                    ],
+                    "subContentId": "bf05c60f-82e7-4980-a494-5ba5fad98d4b"
+                  },
+                  {
+                    "question": "2 \\(\\frac{3}{5}\\) =",
+                    "answers": [
+                      "\\(\\frac{13}{5}\\)",
+                      "\\(\\frac{3}{7}\\)",
+                      "\\(\\frac{3}{10}\\)",
+                      "\\(\\frac{16}{5}\\)"
+                    ],
+                    "subContentId": "d245a4af-744e-4d0c-9187-79e6f28eb3da"
+                  },
+                  {
+                    "question": "1 \\(\\frac{1}{2}\\) =",
+                    "answers": [
+                      "\\(\\frac{3}{2}\\)",
+                      "\\(\\frac{1}{3}\\)",
+                      "\\(\\frac{1}{6}\\)",
+                      "\\(\\frac{6}{2}\\)"
+                    ],
+                    "subContentId": "60558220-e788-4d58-b96a-5f90f857428d"
+                  },
+                  {
+                    "question": "3 \\(\\frac{2}{5}\\) =",
+                    "answers": [
+                      "\\(\\frac{17}{5}\\)",
+                      "\\(\\frac{2}{8}\\)",
+                      "\\(\\frac{2}{11}\\)",
+                      "\\(\\frac{20}{5}\\)"
+                    ],
+                    "subContentId": "a8502de5-1b75-4ce5-9b32-4c68e9edf64b"
+                  },
+                  {
+                    "question": "3 \\(\\frac{2}{3}\\) =",
+                    "answers": [
+                      "\\(\\frac{11}{3}\\)",
+                      "\\(\\frac{2}{6}\\)",
+                      "\\(\\frac{2}{9}\\)",
+                      "\\(\\frac{14}{3}\\)"
+                    ],
+                    "subContentId": "73dba352-b1a3-4f3d-ae1a-cac8ac2c11f0"
+                  },
+                  {
+                    "question": "5 \\(\\frac{3}{4}\\) =",
+                    "answers": [
+                      "\\(\\frac{23}{4}\\)",
+                      "\\(\\frac{3}{9}\\)",
+                      "\\(\\frac{3}{12}\\)",
+                      "\\(\\frac{26}{4}\\)"
+                    ],
+                    "subContentId": "6e06951c-654b-4886-bcdc-188e93f64920"
+                  },
+                  {
+                    "question": "1 \\(\\frac{2}{7}\\) =",
+                    "answers": [
+                      "\\(\\frac{9}{7}\\)",
+                      "\\(\\frac{2}{8}\\)",
+                      "\\(\\frac{2}{11}\\)",
+                      "\\(\\frac{12}{7}\\)"
+                    ],
+                    "subContentId": "d2af35b3-92ef-45c8-a1d0-673dcab8bd34"
+                  },
+                  {
+                    "question": "3 \\(\\frac{1}{5}\\) =",
+                    "answers": [
+                      "\\(\\frac{16}{5}\\)",
+                      "\\(\\frac{1}{8}\\)",
+                      "\\(\\frac{1}{11}\\)",
+                      "\\(\\frac{19}{5}\\)"
+                    ],
+                    "subContentId": "88820b54-6cff-475e-9d57-33469ce0fc65"
+                  },
+                  {
+                    "question": "1 \\(\\frac{3}{4}\\) =",
+                    "answers": [
+                      "\\(\\frac{7}{4}\\)",
+                      "\\(\\frac{3}{5}\\)",
+                      "\\(\\frac{3}{8}\\)",
+                      "\\(\\frac{10}{4}\\)"
+                    ],
+                    "subContentId": "edb5aadb-3b7e-4c8e-a7fd-a30748ba833c"
+                  },
+                  {
+                    "question": "2 \\(\\frac{3}{5}\\) =",
+                    "answers": [
+                      "\\(\\frac{13}{5}\\)",
+                      "\\(\\frac{3}{7}\\)",
+                      "\\(\\frac{3}{10}\\)",
+                      "\\(\\frac{16}{5}\\)"
+                    ],
+                    "subContentId": "7c70502e-3f4c-42e2-8ace-58530bcbca05"
+                  },
+                  {
+                    "question": "3 \\(\\frac{3}{10}\\) =",
+                    "answers": [
+                      "\\(\\frac{33}{10}\\)",
+                      "\\(\\frac{3}{13}\\)",
+                      "\\(\\frac{3}{16}\\)",
+                      "\\(\\frac{36}{10}\\)"
+                    ],
+                    "subContentId": "91346120-0d22-46bc-bfca-b4511094dcf4"
+                  },
+                  {
+                    "question": "1 \\(\\frac{5}{9}\\) =",
+                    "answers": [
+                      "\\(\\frac{14}{9}\\)",
+                      "\\(\\frac{5}{10}\\)",
+                      "\\(\\frac{5}{13}\\)",
+                      "\\(\\frac{17}{9}\\)"
+                    ],
+                    "subContentId": "eaae761e-c352-45da-be9b-6243c0de2144"
+                  },
+                  {
+                    "question": "2 \\(\\frac{1}{4}\\) =",
+                    "answers": [
+                      "\\(\\frac{9}{4}\\)",
+                      "\\(\\frac{1}{6}\\)",
+                      "\\(\\frac{1}{9}\\)",
+                      "\\(\\frac{12}{4}\\)"
+                    ],
+                    "subContentId": "9aeb5977-ec74-4a6c-b1b6-49701029ff5e"
+                  },
+                  {
+                    "question": "2 \\(\\frac{7}{8}\\) =",
+                    "answers": [
+                      "\\(\\frac{23}{8}\\)",
+                      "\\(\\frac{7}{10}\\)",
+                      "\\(\\frac{7}{13}\\)",
+                      "\\(\\frac{26}{8}\\)"
+                    ],
+                    "subContentId": "b2eda8d1-6c6a-42f5-98b7-44dfb7202735"
+                  },
+                  {
+                    "question": "3 \\(\\frac{5}{7}\\) =",
+                    "answers": [
+                      "\\(\\frac{26}{7}\\)",
+                      "\\(\\frac{5}{10}\\)",
+                      "\\(\\frac{5}{13}\\)",
+                      "\\(\\frac{29}{7}\\)"
+                    ],
+                    "subContentId": "0b94dc45-08ae-49a4-b811-41e053d189f1"
+                  },
+                  {
+                    "question": "3 \\(\\frac{4}{5}\\) =",
+                    "answers": [
+                      "\\(\\frac{19}{5}\\)",
+                      "\\(\\frac{4}{8}\\)",
+                      "\\(\\frac{4}{11}\\)",
+                      "\\(\\frac{22}{5}\\)"
+                    ],
+                    "subContentId": "2f536314-eeab-4fe9-b4ab-9f554d3831fc"
+                  }
+                ]
+              },
+              "subContentId": "c61176a3-981c-4a64-a27e-dc46a4a70686",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 79.520697167756,
+            "y": 21.50537634408602,
+            "width": 16.33986928104575,
+            "height": 68.17204301075269,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "\\(\\frac{7}{4}\\) =",
+                    "answers": [
+                      "1 \\(\\frac{3}{4}\\)",
+                      "2 \\(\\frac{3}{4}\\)",
+                      "2 \\(\\frac{4}{4}\\)",
+                      "3 \\(\\frac{4}{4}\\)"
+                    ],
+                    "subContentId": "8218284e-7091-4245-ab29-d91e7d128cb6"
+                  },
+                  {
+                    "question": "\\(\\frac{25}{7}\\) =",
+                    "answers": [
+                      "3 \\(\\frac{4}{7}\\)",
+                      "4 \\(\\frac{4}{7}\\)",
+                      "4 \\(\\frac{5}{7}\\)",
+                      "5 \\(\\frac{5}{7}\\)"
+                    ],
+                    "subContentId": "04f2207a-46c0-4ae8-92aa-e61d012d756f"
+                  },
+                  {
+                    "question": "\\(\\frac{13}{5}\\) =",
+                    "answers": [
+                      "2 \\(\\frac{3}{5}\\)",
+                      "3 \\(\\frac{3}{5}\\)",
+                      "3 \\(\\frac{4}{5}\\)",
+                      "4 \\(\\frac{4}{5}\\)"
+                    ],
+                    "subContentId": "5e985672-0932-4ac0-9b1a-2546f7ac80ba"
+                  },
+                  {
+                    "question": "\\(\\frac{5}{3}\\) =",
+                    "answers": [
+                      "1 \\(\\frac{2}{3}\\)",
+                      "2 \\(\\frac{2}{3}\\)",
+                      "2 \\(\\frac{3}{3}\\)",
+                      "3 \\(\\frac{3}{3}\\)"
+                    ],
+                    "subContentId": "4c0c3c64-b68b-4f2d-ae37-1c0c9abbbf3f"
+                  },
+                  {
+                    "question": "\\(\\frac{13}{10}\\) =",
+                    "answers": [
+                      "1 \\(\\frac{3}{10}\\)",
+                      "2 \\(\\frac{3}{10}\\)",
+                      "2 \\(\\frac{4}{10}\\)",
+                      "3 \\(\\frac{4}{10}\\)"
+                    ],
+                    "subContentId": "c8039a58-fdf9-41c6-9263-393c629f3442"
+                  },
+                  {
+                    "question": "\\(\\frac{43}{12}\\) =",
+                    "answers": [
+                      "3 \\(\\frac{7}{12}\\)",
+                      "4 \\(\\frac{7}{12}\\)",
+                      "4 \\(\\frac{8}{12}\\)",
+                      "5 \\(\\frac{8}{12}\\)"
+                    ],
+                    "subContentId": "f3bbd0a9-167f-40a8-b8af-6e4b5ea06327"
+                  },
+                  {
+                    "question": "\\(\\frac{13}{5}\\) =",
+                    "answers": [
+                      "2 \\(\\frac{3}{5}\\)",
+                      "3 \\(\\frac{3}{5}\\)",
+                      "3 \\(\\frac{4}{5}\\)",
+                      "4 \\(\\frac{4}{5}\\)"
+                    ],
+                    "subContentId": "eebbb265-3b55-48fd-81b1-8c1605e24659"
+                  },
+                  {
+                    "question": "\\(\\frac{16}{5}\\) =",
+                    "answers": [
+                      "3 \\(\\frac{1}{5}\\)",
+                      "4 \\(\\frac{1}{5}\\)",
+                      "4 \\(\\frac{2}{5}\\)",
+                      "5 \\(\\frac{2}{5}\\)"
+                    ],
+                    "subContentId": "d5584db8-dae7-4723-90bb-bd9fa333d386"
+                  },
+                  {
+                    "question": "\\(\\frac{13}{5}\\) =",
+                    "answers": [
+                      "2 \\(\\frac{3}{5}\\)",
+                      "3 \\(\\frac{3}{5}\\)",
+                      "3 \\(\\frac{4}{5}\\)",
+                      "4 \\(\\frac{4}{5}\\)"
+                    ],
+                    "subContentId": "1cf39ca6-034a-4a52-8ca9-11b51ae0ff5b"
+                  },
+                  {
+                    "question": "\\(\\frac{18}{7}\\) =",
+                    "answers": [
+                      "2 \\(\\frac{4}{7}\\)",
+                      "3 \\(\\frac{4}{7}\\)",
+                      "3 \\(\\frac{5}{7}\\)",
+                      "4 \\(\\frac{5}{7}\\)"
+                    ],
+                    "subContentId": "751ad171-293c-4ec5-982c-cc79c15f38e6"
+                  },
+                  {
+                    "question": "\\(\\frac{34}{9}\\) =",
+                    "answers": [
+                      "3 \\(\\frac{7}{9}\\)",
+                      "4 \\(\\frac{7}{9}\\)",
+                      "4 \\(\\frac{8}{9}\\)",
+                      "5 \\(\\frac{8}{9}\\)"
+                    ],
+                    "subContentId": "5d3f2580-3341-4e30-9671-1465e48ce51e"
+                  },
+                  {
+                    "question": "\\(\\frac{11}{5}\\) =",
+                    "answers": [
+                      "2 \\(\\frac{1}{5}\\)",
+                      "3 \\(\\frac{1}{5}\\)",
+                      "3 \\(\\frac{2}{5}\\)",
+                      "4 \\(\\frac{2}{5}\\)"
+                    ],
+                    "subContentId": "7e8c3c48-c284-4ccb-9411-8e6e40d5cff7"
+                  },
+                  {
+                    "question": "\\(\\frac{23}{7}\\) =",
+                    "answers": [
+                      "3 \\(\\frac{2}{7}\\)",
+                      "4 \\(\\frac{2}{7}\\)",
+                      "4 \\(\\frac{3}{7}\\)",
+                      "5 \\(\\frac{3}{7}\\)"
+                    ],
+                    "subContentId": "61092040-f5bb-4423-91c1-674e5199c7b0"
+                  },
+                  {
+                    "question": "\\(\\frac{21}{10}\\) =",
+                    "answers": [
+                      "2 \\(\\frac{1}{10}\\)",
+                      "3 \\(\\frac{1}{10}\\)",
+                      "3 \\(\\frac{2}{10}\\)",
+                      "4 \\(\\frac{2}{10}\\)"
+                    ],
+                    "subContentId": "1950487e-f106-42fa-8f97-32d6829cdc14"
+                  },
+                  {
+                    "question": "\\(\\frac{53}{10}\\) =",
+                    "answers": [
+                      "5 \\(\\frac{3}{10}\\)",
+                      "6 \\(\\frac{3}{10}\\)",
+                      "6 \\(\\frac{4}{10}\\)",
+                      "7 \\(\\frac{4}{10}\\)"
+                    ],
+                    "subContentId": "b68a8aff-19ec-43c7-99c6-7a224cdcc357"
+                  },
+                  {
+                    "question": "\\(\\frac{25}{8}\\) =",
+                    "answers": [
+                      "3 \\(\\frac{1}{8}\\)",
+                      "4 \\(\\frac{1}{8}\\)",
+                      "4 \\(\\frac{2}{8}\\)",
+                      "5 \\(\\frac{2}{8}\\)"
+                    ],
+                    "subContentId": "3f49ae87-612b-4533-bd80-fa0a8066e4da"
+                  }
+                ]
+              },
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Unbenannt: Single Choice Set"
+              },
+              "subContentId": "9b222c00-5d35-48a0-9989-b2bb68ecc22f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 4.301075268817204,
+            "width": 59.52380952380952,
+            "height": 25.88235294117647,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Unechte Brüche - gemischte Zahlen</strong></span><br>\nverschiedene Übungen</p>\n"
+              },
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              },
+              "subContentId": "02278c60-903e-417f-bca5-743d26c59d92"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl"
+      },
+      "showTwitterShare": true,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "confirmDialogHeader": "Submit your answers",
+    "confirmDialogText": "This will submit your results, do you want to continue?",
+    "confirmDialogConfirmText": "Submit and see results",
+    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
+    "slideshowNavigationLabel": "Schaubild-Navigation"
+  }
+}
