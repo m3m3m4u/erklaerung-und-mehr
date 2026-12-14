@@ -1,0 +1,660 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091507,
+            "y": 6.472715347239603,
+            "width": 92.5925925925926,
+            "height": 45.30900743067722,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:3em;\"><strong>Ukraine</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Städte, Gewässer, Nachbarn,</span></strong></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Übungen mit der Landkarte</span></strong></p>\n"
+              },
+              "subContentId": "b5a11362-c04a-45da-ba0c-fd653bcd790c",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 6.472715347239603,
+            "width": 45.751633986928105,
+            "height": 8.630287129652805,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Städte</strong></span></p>\n"
+              },
+              "subContentId": "404def29-a98e-439e-a9c2-6ee223d8e096",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.103002476892408,
+            "width": 56.88088682493172,
+            "height": 83.0563730355309,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "decorative": false,
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/image-WanpbjfB.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 974,
+                  "height": 720
+                }
+              },
+              "subContentId": "980ab869-ff70-4efe-9023-9fae3bb2bd07",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Städte der Ukraine",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2023,
+                "yearTo": 2023,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 61.00217864923747,
+            "y": 17.26057425930561,
+            "width": 34.85838779956427,
+            "height": 79.83015594928844,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "taskDescription": "<p>Ziehe die Wörter in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "1 - *Kiew*\n2 - *Charkow*\n3 - *Odessa*\n4 - *Dniporpetrowsk*\n5 - *Donezk*"
+              },
+              "subContentId": "f9cec980-c1ac-4eb6-9c20-eaa19abd9219",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Übung"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 6.472715347239603,
+            "width": 45.751633986928105,
+            "height": 8.630287129652805,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Städte</strong></span></p>\n"
+              },
+              "subContentId": "60e57334-d963-48e4-bd87-e3a1c60e2020",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.103002476892408,
+            "width": 56.88088682493172,
+            "height": 83.0563730355309,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "decorative": false,
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/image-WanpbjfB.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 974,
+                  "height": 720
+                }
+              },
+              "subContentId": "e5cdf5fd-a6d1-4df8-b332-0dc968b879e6",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Städte der Ukraine",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2023,
+                "yearTo": 2023,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 61.00217864923747,
+            "y": 17.26057425930561,
+            "width": 34.85838779956427,
+            "height": 79.83015594928844,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "taskDescription": "<p>Ziehe die Wörter in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "6 - *Saporischschja*\n7 - *Lemberg*\n8 - *Sewastopol*\n9 - *Luhansk*"
+              },
+              "subContentId": "879cc212-69f9-46dd-9a78-09bf89a0cb46",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Übung"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 6.472715347239603,
+            "width": 45.751633986928105,
+            "height": 8.630287129652805,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Gewässer</strong></span></p>\n"
+              },
+              "subContentId": "d21c0179-d36b-43e4-b3e2-38c491554c6b",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.103002476892408,
+            "width": 56.88088682493172,
+            "height": 83.0563730355309,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "decorative": false,
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/image-nChc6Juv.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 974,
+                  "height": 720
+                }
+              },
+              "subContentId": "ccce376d-aace-415c-9542-4fc1efb9a57f",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Städte der Ukraine",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2023,
+                "yearTo": 2023,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 61.00217864923747,
+            "y": 17.26057425930561,
+            "width": 38.12636165577342,
+            "height": 79.83015594928844,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "taskDescription": "<p>Ziehe die Wörter in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "A - *Schwarzes Meer*\nB - *Asowsches Meer*\nC - *Dnjepr*\nD - *Dnjestr*"
+              },
+              "subContentId": "f2fa3603-592f-4176-bb5f-fc3dc65f7248",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Übung"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 2.178649237472767,
+            "y": 6.472715347239603,
+            "width": 45.751633986928105,
+            "height": 8.630287129652805,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Nachbarländer</strong></span></p>\n"
+              },
+              "subContentId": "cff3b398-bfcd-4f3c-8a5f-97a7674c3f97",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 2.178649237472767,
+            "y": 15.103002476892408,
+            "width": 54.668736383442265,
+            "height": 79.83015594928844,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "decorative": false,
+                "contentName": "Bild",
+                "file": {
+                  "path": "images/image-rHKpgB6b.jpg",
+                  "mime": "image/jpeg",
+                  "copyright": {
+                    "license": "U"
+                  },
+                  "width": 974,
+                  "height": 720
+                }
+              },
+              "subContentId": "6f0a7765-b282-43b4-8913-81ca231565f0",
+              "metadata": {
+                "contentType": "Image",
+                "license": "CC BY",
+                "title": "Städte der Ukraine",
+                "authors": [
+                  {
+                    "name": "erklaerung-und-mehr.org",
+                    "role": "Author"
+                  }
+                ],
+                "licenseVersion": "4.0",
+                "yearFrom": 2023,
+                "yearTo": 2023,
+                "source": "http://erklaerung-und-mehr.org"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 57.73420479302832,
+            "y": 17.26057425930561,
+            "width": 42.26579520697168,
+            "height": 79.83015594928844,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "taskDescription": "<p>Ziehe die Wörter in die richtigen Felder!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "a - *Rumänien* b - *Moldawien*\nc - *Russland* d - *Weißrussland*\ne - *Polen* f - *Slowakei*\ng - *Ungarn*"
+              },
+              "subContentId": "604a855b-c30c-4c4a-b1f6-0a21cb9e62a9",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Übung"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "accessibilityProgressBarLabel": "Choose slide to display",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Slideshow navigation"
+  }
+}

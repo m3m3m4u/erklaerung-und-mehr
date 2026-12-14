@@ -1,0 +1,1615 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 4.357298474945534,
+            "y": 10.787858912066005,
+            "width": 40,
+            "height": 40,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:3em;\"><strong>Zeitformen</strong></span></p>\n\n<p><span style=\"font-size:1.5em;\"><strong>Futur 1 (Zukunft)<br>\nFutur 2 (Vorzukunft)</strong></span></p>\n"
+              },
+              "subContentId": "bd43dbca-bc36-4cf5-9933-cb1ea33ab10c",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99676364232639,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/PHzgEHGEcFo",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "1bce94b9-c856-4b92-b470-161ae4e0f263",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091507,
+            "y": 6.472715347239603,
+            "width": 78.64923747276688,
+            "height": 8.630287129652805,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Sätze im Futur 1 (Zukunft)</strong></span></p>\n"
+              },
+              "subContentId": "1d49315a-9616-4bcf-aa48-ab06f27037a6",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 12.945430694479207,
+            "width": 93.68191721132898,
+            "height": 87.05133294784719,
+            "action": {
+              "library": "H5P.Summary 1.10",
+              "params": {
+                "intro": "<p>Gib an, in welcher Satz im Futur 1 (Zukunft) geschrieben ist!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "solvedLabel": "Fortschritt:",
+                "scoreLabel": "Falsche Antworten:",
+                "resultLabel": "Dein Ergebnis",
+                "labelCorrect": "Richtig.",
+                "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+                "alternativeIncorrectLabel": "Falsch",
+                "labelCorrectAnswers": "Richtige Antwort(en).",
+                "tipButtonLabel": "Tipp anzeigen",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "progressText": "Fortschritt :num von :total",
+                "summaries": [
+                  {
+                    "summary": [
+                      "Er wird Medizin studieren.",
+                      "Er studiert Medizin.",
+                      "Er wird Medizin studiert haben.",
+                      "Er hatte Medizin studiert."
+                    ],
+                    "subContentId": "67278e1d-b5a1-48fb-87d9-fb89d7225132",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Ich werde heute Abend eine Party machen.",
+                      "Ich mache heute Abend eine Party.",
+                      "Ich werde heute Abend eine Party gemacht haben.",
+                      "Ich hatte vor zwei Wochen eine Party gemacht."
+                    ],
+                    "subContentId": "cdc7a8e5-1b0e-453a-a567-c961208e0368",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Sie wird gern tanzen.",
+                      "Sie tanzt gern.",
+                      "Sie wird gern getanzt haben.",
+                      "Sie hatte gern getanzt."
+                    ],
+                    "subContentId": "8b6e6645-55b7-42f3-831b-7445e403e2c8",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Er wird jeden Morgen schwimmen.",
+                      "Er schwimmt jeden Morgen.",
+                      "Er wird jeden Morgen geschwommen haben."
+                    ],
+                    "subContentId": "78d14b3a-63ff-4329-bca0-ef25ef803112",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Wir werden oft ins Kino gehen.",
+                      "Wir gehen oft ins Kino."
+                    ],
+                    "subContentId": "ff446870-c58d-4067-ae2b-efb6cbcfac22",
+                    "tip": ""
+                  }
+                ]
+              },
+              "subContentId": "2c901071-d669-4acc-8c20-a3790f645fb3",
+              "metadata": {
+                "contentType": "Summary",
+                "license": "U",
+                "title": "Sätze im Futur 1"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091507,
+            "y": 6.472715347239603,
+            "width": 78.64923747276688,
+            "height": 8.630287129652805,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Sätze im Futur 1 (Zukunft)</strong></span></p>\n"
+              },
+              "subContentId": "5c7e9bc3-5965-464e-84a2-c42144712880",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 12.945430694479207,
+            "width": 93.68191721132898,
+            "height": 87.05133294784719,
+            "action": {
+              "library": "H5P.Summary 1.10",
+              "params": {
+                "intro": "<p>Gib an, in welcher Satz im Futur 1 (Zukunft) geschrieben ist!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "solvedLabel": "Fortschritt:",
+                "scoreLabel": "Falsche Antworten:",
+                "resultLabel": "Dein Ergebnis",
+                "labelCorrect": "Richtig.",
+                "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+                "alternativeIncorrectLabel": "Falsch",
+                "labelCorrectAnswers": "Richtige Antwort(en).",
+                "tipButtonLabel": "Tipp anzeigen",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "progressText": "Fortschritt :num von :total",
+                "summaries": [
+                  {
+                    "summary": [
+                      "Er wird ein Buch lesen.",
+                      "Er liest ein Buch.",
+                      "Er wird ein Buch gelesen haben.",
+                      "Er hatte ein Buch gelesen."
+                    ],
+                    "subContentId": "a699aba6-98c6-4c09-adef-fe52c5f75d3a",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Ich werde Deutsch lernen.",
+                      "Ich lerne Deutsch.",
+                      "Ich werde Deutsch gelernt haben.",
+                      "Ich hatte Deutsch gelernt."
+                    ],
+                    "subContentId": "f22aa3ab-9de1-4636-859f-e3a8ce8f971f",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Er wird gerne Pizza essen.",
+                      "Er isst gerne Pizza.",
+                      "Er wird gerne Pizza gegessen haben.",
+                      "Er hatte gerne Pizza gegessen."
+                    ],
+                    "subContentId": "a79e47c7-4210-4fca-97f2-c39cff8399c3",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Er wird jeden Tag joggen gehen.",
+                      "Er geht jeden Tag joggen.",
+                      "Er wird jeden Tag joggen gegangen sein."
+                    ],
+                    "subContentId": "90130af8-8863-4ace-a595-0412ce244812",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Ich werde gerne bunte Kleidung tragen.",
+                      "Ich trage gerne bunte Kleidung."
+                    ],
+                    "subContentId": "4b0ebced-945a-42e6-a146-6355d7d52378",
+                    "tip": ""
+                  }
+                ]
+              },
+              "subContentId": "877f4b00-a080-4130-a39a-a6983a11ffdd",
+              "metadata": {
+                "contentType": "Summary",
+                "license": "U",
+                "title": "Sätze im Futur 1"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091507,
+            "y": 6.472715347239603,
+            "width": 78.64923747276688,
+            "height": 8.630287129652805,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Sätze im Futur 2 (Vorzukunft)</strong></span></p>\n"
+              },
+              "subContentId": "de238f1e-74fc-45f5-9731-a578b2091dea",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 12.945430694479207,
+            "width": 93.68191721132898,
+            "height": 87.05133294784719,
+            "action": {
+              "library": "H5P.Summary 1.10",
+              "params": {
+                "intro": "<p>Gib an, in welcher Satz im Futur 2 (Vorzukunft) geschrieben ist!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "solvedLabel": "Fortschritt:",
+                "scoreLabel": "Falsche Antworten:",
+                "resultLabel": "Dein Ergebnis",
+                "labelCorrect": "Richtig.",
+                "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+                "alternativeIncorrectLabel": "Falsch",
+                "labelCorrectAnswers": "Richtige Antwort(en).",
+                "tipButtonLabel": "Tipp anzeigen",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "progressText": "Fortschritt :num von :total",
+                "summaries": [
+                  {
+                    "summary": [
+                      "Er wird ein Buch gelesen haben.",
+                      "Er liest ein Buch.",
+                      "Er wird ein Buch lesen.",
+                      "Er hatte ein Buch gelesen."
+                    ],
+                    "subContentId": "3c00c816-c11f-44dc-8c47-0102f1d9270d",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Ich werde Deutsch gelernt haben.",
+                      "Ich lerne Deutsch.",
+                      "Ich werde Deutsch lernen.",
+                      "Ich hatte Deutsch gelernt."
+                    ],
+                    "subContentId": "1906d37f-7173-48a8-8947-3fcd84efa382",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Er wird gerne Pizza gegessen haben.",
+                      "Er isst gerne Pizza.",
+                      "Er wird gerne Pizza essen.",
+                      "Er hatte gerne Pizza gegessen."
+                    ],
+                    "subContentId": "10461ec1-5fdd-4d3a-855b-e511318fa93c",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Er wird jeden Tag joggen gegangen sein.",
+                      "Er geht jeden Tag joggen.",
+                      "Er wird jeden Tag joggen gehen."
+                    ],
+                    "subContentId": "b8a81f5b-52b7-401d-9ddd-e2e92bbe1e39",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Sie wird in einem Chor gesungen haben.",
+                      "Sie singt in einem Chor."
+                    ],
+                    "subContentId": "b688b586-2688-4ce2-a141-ea2f9fcef5c4",
+                    "tip": ""
+                  }
+                ]
+              },
+              "subContentId": "008b0bf4-bcad-4453-86b8-388346b35053",
+              "metadata": {
+                "contentType": "Summary",
+                "license": "U",
+                "title": "Sätze im Futur 2"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091507,
+            "y": 6.472715347239603,
+            "width": 78.64923747276688,
+            "height": 8.630287129652805,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Sätze im Futur 2 (Vorzukunft)</strong></span></p>\n"
+              },
+              "subContentId": "c2bb0d37-5bdb-4c26-9b56-df0327d69250",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 12.945430694479207,
+            "width": 93.68191721132898,
+            "height": 87.05133294784719,
+            "action": {
+              "library": "H5P.Summary 1.10",
+              "params": {
+                "intro": "<p>Gib an, in welcher Satz im Futur 2 (Vorzukunft) geschrieben ist!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "solvedLabel": "Fortschritt:",
+                "scoreLabel": "Falsche Antworten:",
+                "resultLabel": "Dein Ergebnis",
+                "labelCorrect": "Richtig.",
+                "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+                "alternativeIncorrectLabel": "Falsch",
+                "labelCorrectAnswers": "Richtige Antwort(en).",
+                "tipButtonLabel": "Tipp anzeigen",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "progressText": "Fortschritt :num von :total",
+                "summaries": [
+                  {
+                    "summary": [
+                      "Sie wird gern getanzt haben.",
+                      "Sie tanzt gern.",
+                      "Sie wird gern tanzen.",
+                      "Sie hatte gern getanzt."
+                    ],
+                    "subContentId": "0c4b08d4-ff5a-42e6-a403-f8927e44f36c",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Er wird jeden Morgen geschwommen haben.",
+                      "Er schwimmt jeden Morgen.",
+                      "Er wird jeden Morgen schwimmen.",
+                      "Er hatte jeden Morgen geschwommen."
+                    ],
+                    "subContentId": "a33c9acf-1f4a-4e94-8da2-753b4dc51661",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Wir werden oft ins Kino gegangen sein.",
+                      "Wir gehen oft ins Kino.",
+                      "Wir werden oft ins Kino gehen.",
+                      "Wir waren oft ins Kino gegangen."
+                    ],
+                    "subContentId": "6d128da8-d100-419e-9ac1-ddf16cf9dab1",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Sie wird gerne in ferne Länder gereist sein.",
+                      "Sie reist gerne in ferne Länder.",
+                      "Sie wird gerne in ferne Länder reisen."
+                    ],
+                    "subContentId": "fbcc11d5-f53a-44e8-ae80-462c6cdf636b",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "Ich werde gerne bunte Kleidung getragen haben.",
+                      "Ich trage gerne bunte Kleidung."
+                    ],
+                    "subContentId": "4c3b7f0f-5f12-473f-8ad2-93918fa9b1cc",
+                    "tip": ""
+                  }
+                ]
+              },
+              "subContentId": "e0b6fb5e-6400-4b63-925b-83ac681fe6fd",
+              "metadata": {
+                "contentType": "Summary",
+                "license": "U",
+                "title": "Sätze im Futur 2"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 4.3151435648264025,
+            "width": 61.00217864923747,
+            "height": 21.57571782413201,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Text im Futur 1</strong></span></p>\n"
+              },
+              "subContentId": "dc479b12-ac73-4891-b12d-0adb89f22462",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 15.103002476892408,
+            "width": 95.53376906318083,
+            "height": 84.89376116543399,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p>Trage die fehlenden Verbformen im Futur I ein!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>Im Jahr 2050 *werde* ich wahrscheinlich noch immer *arbeiten* (arbeiten), aber ich *werde* meinen Job wahrscheinlich von zu Hause aus *erledigen* *können* (erledigen können). Die Technologie *wird* so fortschrittlich *sein* (sein), dass ich meine Arbeit bequem von meinem Wohnzimmer aus erledigen kann, ohne das Haus verlassen zu müssen.</p>\n\n<p>Ich *werde* auch ein selbstfahrendes Auto *besitzen* (besitzen), das mich überall hinbringen kann, wo ich hinmöchte, ohne dass ich selbst fahren muss. Die Umwelt wird ein wichtigeres Thema denn je sein, und ich *werde* *versuchen* (versuchen), meinen Teil dazu beizutragen.</p>\n"
+                ]
+              },
+              "subContentId": "081bf07d-4a3d-424b-9a54-198ce3a571f7",
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Text im Futur 1"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 4.3151435648264025,
+            "width": 61.00217864923747,
+            "height": 21.57571782413201,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Text im Futur 2</strong></span></p>\n"
+              },
+              "subContentId": "d0ab6cbd-74d6-4ad8-821d-b3187e2bbcc2",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 15.103002476892408,
+            "width": 95.53376906318083,
+            "height": 84.89376116543399,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p>Trage die fehlenden Verbformen im Futur II ein!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>Im Jahr 2050 *werde* ich bereits in Rente *gegangen* *sein* (gehen). Ich *werde* viele Jahre meines Lebens damit *verbracht* *haben* (verbringen), die Welt zu bereisen und neue Abenteuer zu erleben.</p>\n\n<p>In dieser Zeit *werden* viele neue Technologien und Entdeckungen gemacht worden sein &nbsp;(machen), die das Leben der Menschen grundlegend *verändert* *haben* *werden* (verändern).</p>\n\n<p>Die Umwelt wird auch einen großen Wandel durchgemacht haben (durchmachen), und wir *werden* hoffentlich den Klimawandel in den Griff *bekommen* *haben* (bekommen).&nbsp;</p>\n"
+                ]
+              },
+              "subContentId": "37f5bd82-b837-4a9b-90c2-a85b584b8bec",
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Text im Futur 2"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091507,
+            "y": 15.103002476892408,
+            "width": 66.44880174291939,
+            "height": 84.89376116543399,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "taskDescription": "<p><strong>Zukunft (Futur 1)</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "ich *werde gehen*\ndu *wirst gehen*\ner/sie/es *wird gehen*\nwir *werden gehen*\nihr *werdet gehen*\nsie *werden gehen*"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Verben konjugieren"
+              },
+              "subContentId": "c9c8ee77-0abc-44a2-8564-09526658459f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 4.3151435648264025,
+            "width": 78.64923747276688,
+            "height": 8.630287129652805,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Das Verb \"gehen\" im Futur 1</strong></span></p>\n"
+              },
+              "subContentId": "1b32c5be-d20c-4a1a-a045-dab924b24cf7",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091507,
+            "y": 15.103002476892408,
+            "width": 70.80610021786492,
+            "height": 84.89376116543399,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "taskDescription": "<p><strong>Vorzukunft (Futur 2)</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "ich *werde gegangen sein*\ndu *wirst gegangen sein*\ner/sie/es *wird gegangen sein*\nwir *werden gegangen sein*\nihr *werdet gegangen sein*\nsie *werden gegangen sein*"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Verben konjugieren"
+              },
+              "subContentId": "51d899b6-4bdf-43d9-b91b-e14ec314155a"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 4.3151435648264025,
+            "width": 78.64923747276688,
+            "height": 8.630287129652805,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Das Verb \"gehen\" im Futur 2</strong></span></p>\n"
+              },
+              "subContentId": "642dea81-e04a-447e-ad9b-bdac0ca5fcf9",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091507,
+            "y": 15.103002476892408,
+            "width": 66.44880174291939,
+            "height": 84.89376116543399,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "taskDescription": "<p><strong>Zukunft (Futur 1)</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "ich *werde haben*\ndu *wirst haben*\ner/sie/es *wird haben*\nwir *werden haben*\nihr *werdet haben*\nsie *werden haben*"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Verben konjugieren"
+              },
+              "subContentId": "6bc0e285-d2d5-4082-89df-6af2e9b60601"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 4.3151435648264025,
+            "width": 78.64923747276688,
+            "height": 8.630287129652805,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Das Verb \"haben\" im Futur 1</strong></span></p>\n"
+              },
+              "subContentId": "d43e8aa7-4c2e-4f95-8f2b-e1334c229008",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091507,
+            "y": 15.103002476892408,
+            "width": 70.80610021786492,
+            "height": 84.89376116543399,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "taskDescription": "<p><strong>Vorzukunft (Futur 2)</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "ich *werde gehabt haben*\ndu *wirst gehabt haben*\ner/sie/es *wird gehabt haben*\nwir *werden gehabt haben*\nihr *werdet gehabt haben*\nsie *werden gehabt haben*"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Verben konjugieren"
+              },
+              "subContentId": "f860990f-5ebc-4597-9375-d2a0c6c97ca4"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 4.3151435648264025,
+            "width": 78.64923747276688,
+            "height": 8.630287129652805,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Das Verb \"haben\" im Futur 2</strong></span></p>\n"
+              },
+              "subContentId": "af644659-9c4b-4c54-bf72-189531c140a5",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 4.3151435648264025,
+            "width": 78.64923747276688,
+            "height": 8.630287129652805,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Das Verb \"hoffen\" im Futur 1 und Futur 2</strong></span></p>\n"
+              },
+              "subContentId": "22d87dcd-8c46-4745-933d-85041024f21c",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 17.26057425930561,
+            "width": 41.74161220043573,
+            "height": 82.6349992664256,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Futur 1 (Zukunft)</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>ich *werde hoffen*<br>\ndu *wirst hoffen*<br>\ner/sie/es *wird hoffen*<br>\nwir *werden hoffen*<br>\nihr *werdet hoffen*<br>\nsie *werden hoffen*<br>\n&nbsp;</p>\n"
+                ]
+              },
+              "subContentId": "4645e436-cdf9-4b88-981f-8e725fd1a688",
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Unbenannt: Lückentext (Fill in the Blanks)"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 47.930283224400874,
+            "y": 17.26057425930561,
+            "width": 41.85054466230937,
+            "height": 81.556213375219,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Futur 2 (Vorzukunft)</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>ich *werde gehofft haben*<br>\ndu *wirst gehofft haben*<br>\ner/sie/es *wird gehofft haben*<br>\nwir *werden gehofft haben*<br>\nihr *werdet gehofft haben*<br>\nsie *werden gehofft haben*<br>\n&nbsp;</p>\n"
+                ]
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Unbenannt: Lückentext (Fill in the Blanks)"
+              },
+              "subContentId": "06fb3667-1c59-4041-a3a3-f6cd941c5828"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 4.3151435648264025,
+            "width": 78.64923747276688,
+            "height": 8.630287129652805,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Das Verb \"fragen\" im Futur 1 und Futur 2</strong></span></p>\n"
+              },
+              "subContentId": "78d31527-1ce7-4216-a292-a785ae4d49dd",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 17.26057425930561,
+            "width": 41.74161220043573,
+            "height": 82.6349992664256,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Futur 1 (Zukunft)</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>ich *werde fragen*<br>\ndu *wirst fragen*<br>\ner/sie/es *wird fragen*<br>\nwir *werden fragen*<br>\nihr *werdet fragen*<br>\nsie *werden fragen*<br>\n&nbsp;</p>\n"
+                ]
+              },
+              "subContentId": "7382c4d7-3e49-4c12-ac29-1fdb00b84f9f",
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Unbenannt: Lückentext (Fill in the Blanks)"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 47.930283224400874,
+            "y": 17.26057425930561,
+            "width": 41.85054466230937,
+            "height": 81.556213375219,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Futur 2 (Vorzukunft)</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>ich *werde gefragt haben*<br>\ndu *wirst gefragt haben*<br>\ner/sie/es *wird gefragt haben*<br>\nwir *werden gefragt haben*<br>\nihr *werdet gefragt haben*<br>\nsie *werden gefragt haben*<br>\n&nbsp;</p>\n"
+                ]
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Unbenannt: Lückentext (Fill in the Blanks)"
+              },
+              "subContentId": "28e7699f-fbd3-421e-b967-f4094905c141"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "accessibilityProgressBarLabel": "Choose slide to display",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Slideshow navigation"
+  }
+}

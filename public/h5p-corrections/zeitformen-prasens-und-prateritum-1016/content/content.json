@@ -1,0 +1,1870 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 4.357298474945534,
+            "y": 10.787858912066005,
+            "width": 40,
+            "height": 40,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:3em;\"><strong>Zeitformen</strong></span></p>\n\n<p><span style=\"font-size:1.5em;\"><strong>Präsens und Präteritum</strong></span></p>\n"
+              },
+              "subContentId": "bd43dbca-bc36-4cf5-9933-cb1ea33ab10c",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 99.99676364232639,
+            "action": {
+              "library": "H5P.Video 1.6",
+              "params": {
+                "visuals": {
+                  "fit": true,
+                  "controls": true
+                },
+                "playback": {
+                  "autoplay": false,
+                  "loop": false
+                },
+                "l10n": {
+                  "name": "Video",
+                  "loading": "Videoplayer lädt...",
+                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
+                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
+                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
+                  "networkFailure": "Netzwerkfehler.",
+                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
+                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
+                  "mediaEncrypted": "Medium verschlüsselt.",
+                  "unknownError": "Unbekannter Fehler.",
+                  "invalidYtId": "Ungültige YouTube-ID.",
+                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
+                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
+                },
+                "sources": [
+                  {
+                    "path": "https://youtu.be/yGJ-IqmnW6A",
+                    "mime": "video/YouTube",
+                    "copyright": {
+                      "license": "U"
+                    }
+                  }
+                ]
+              },
+              "subContentId": "79f0b397-ce48-4995-925d-888fbfaeb6b1",
+              "metadata": {
+                "contentType": "Video",
+                "license": "U",
+                "title": "Unbenannt: Video"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 4.3151435648264025,
+            "width": 61.00217864923747,
+            "height": 21.57571782413201,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Präsens oder Präteritum?</strong></span></p>\n\n<p>Ordne jedem Satz die passende Beschreibung zu!</p>\n"
+              },
+              "subContentId": "52efee38-78c6-40c7-abb9-546f4e58ca0b",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 28.048433171371613,
+            "width": 89.32461873638344,
+            "height": 58.254438125156426,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Vormittags esse ich immer einen Apfel.",
+                    "answers": [
+                      "wiederholt sich regelmäßig (Präsens)",
+                      "passiert gerade jetzt (Präsens)",
+                      "ist allgemein gültig (Präsens)",
+                      "ist vor einiger Zeit passiert (Präteritum)"
+                    ],
+                    "subContentId": "9abe2375-39ab-44fe-864e-23fad5eb10d8"
+                  },
+                  {
+                    "question": "Freitags spiele ich immer Handball.",
+                    "answers": [
+                      "wiederholt sich regelmäßig (Präsens)",
+                      "passiert gerade jetzt (Präsens)",
+                      "ist allgemein gültig (Präsens)",
+                      "ist vor einiger Zeit passiert (Präteritum)"
+                    ],
+                    "subContentId": "ace25833-68d3-405e-b44d-4a48c903e8b0"
+                  },
+                  {
+                    "question": "Die Hauptstadt Italiens ist Rom.",
+                    "answers": [
+                      "ist allgemein gültig (Präsens)",
+                      "passiert gerade jetzt (Präsens)",
+                      "wiederholt sich regelmäßig (Präsens)",
+                      "ist vor einiger Zeit passiert (Präteritum)"
+                    ],
+                    "subContentId": "b5ba1232-7a32-4152-843d-46446269672c"
+                  },
+                  {
+                    "question": "Gestern las ich ein spannendes Buch.",
+                    "answers": [
+                      "ist vor einiger Zeit passiert (Präteritum)",
+                      "ist allgemein gültig (Präsens)",
+                      "passiert gerade jetzt (Präsens)",
+                      "wiederholt sich regelmäßig (Präsens)"
+                    ],
+                    "subContentId": "74ca2cbe-40ac-4283-a6f1-80e88961a04e"
+                  },
+                  {
+                    "question": "Ich esse ein Stück Kuchen.",
+                    "answers": [
+                      "passiert gerade jetzt (Präsens)",
+                      "wiederholt sich regelmäßig (Präsens)",
+                      "ist allgemein gültig (Präsens)",
+                      "ist vor einiger Zeit passiert (Präteritum)"
+                    ],
+                    "subContentId": "68f33808-6abe-4def-b920-39e3aed8e851"
+                  },
+                  {
+                    "question": "Die Erde dreht sich um die Sonne.",
+                    "answers": [
+                      "ist allgemein gültig (Präsens)",
+                      "passiert gerade jetzt (Präsens)",
+                      "wiederholt sich regelmäßig (Präsens)",
+                      "ist vor einiger Zeit passiert (Präteritum)"
+                    ],
+                    "subContentId": "7107e98c-dd57-41bb-8dbe-49b9b9252bd7"
+                  },
+                  {
+                    "question": "Ich mache einen Ausflug.",
+                    "answers": [
+                      "passiert gerade jetzt (Präsens)",
+                      "wiederholt sich regelmäßig (Präsens)",
+                      "ist allgemein gültig (Präsens)",
+                      "ist vor einiger Zeit passiert (Präteritum)"
+                    ],
+                    "subContentId": "0ed2868e-fd48-4a37-afbc-8eeb19acf397"
+                  },
+                  {
+                    "question": "Jeden Montag habe ich in der dritten Stunde Musik.",
+                    "answers": [
+                      "wiederholt sich regelmäßig (Präsens)",
+                      "passiert gerade jetzt (Präsens)",
+                      "ist allgemein gültig (Präsens)",
+                      "ist vor einiger Zeit passiert (Präteritum)"
+                    ],
+                    "subContentId": "8e743287-ceb2-433e-b119-57fc51cc90ab"
+                  },
+                  {
+                    "question": "Am Wochenende schauten wir einen Film.",
+                    "answers": [
+                      "ist vor einiger Zeit passiert (Präteritum)",
+                      "ist allgemein gültig (Präsens)",
+                      "passiert gerade jetzt (Präsens)",
+                      "wiederholt sich regelmäßig (Präsens)"
+                    ],
+                    "subContentId": "a1ea9fac-3a04-4465-8f40-dd094b7b66ad"
+                  },
+                  {
+                    "question": "Eine Hand hat 5 Finger.",
+                    "answers": [
+                      "ist allgemein gültig (Präsens)",
+                      "passiert gerade jetzt (Präsens)",
+                      "wiederholt sich regelmäßig (Präsens)",
+                      "ist vor einiger Zeit passiert (Präteritum)"
+                    ],
+                    "subContentId": "c63f6015-e986-4c80-aea5-b2d69a0e6aea"
+                  },
+                  {
+                    "question": "Vorgestern hatte ich einen Unfall.",
+                    "answers": [
+                      "ist vor einiger Zeit passiert (Präteritum)",
+                      "ist allgemein gültig (Präsens)",
+                      "passiert gerade jetzt (Präsens)",
+                      "wiederholt sich regelmäßig (Präsens)"
+                    ],
+                    "subContentId": "352f5b86-7a97-4a7a-ab64-a6c750e6de67"
+                  },
+                  {
+                    "question": "Ich mähe den Rasen.",
+                    "answers": [
+                      "passiert gerade jetzt (Präsens)",
+                      "wiederholt sich regelmäßig (Präsens)",
+                      "ist allgemein gültig (Präsens)",
+                      "ist vor einiger Zeit passiert (Präteritum)"
+                    ],
+                    "subContentId": "2239b4ca-6cac-4668-a25d-228fcb209468"
+                  }
+                ]
+              },
+              "subContentId": "79c96fa2-fed0-4f0f-b2f2-e2dcd8503824",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Präsens oder Präteritum?"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 4.3151435648264025,
+            "width": 61.00217864923747,
+            "height": 21.57571782413201,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Präsens oder Präteritum?</strong></span></p>\n"
+              },
+              "subContentId": "68b708e6-db6f-40e2-9002-67addf7f2557",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 15.103002476892408,
+            "width": 92.5925925925926,
+            "height": 77.67258416687524,
+            "action": {
+              "library": "H5P.Summary 1.10",
+              "params": {
+                "intro": "<p>Wähle aus, was eher zur Zeitform \"Präsens\" passt!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "solvedLabel": "Fortschritt:",
+                "scoreLabel": "Falsche Antworten:",
+                "resultLabel": "Dein Ergebnis",
+                "labelCorrect": "Richtig.",
+                "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+                "alternativeIncorrectLabel": "Falsch",
+                "labelCorrectAnswers": "Richtige Antwort(en).",
+                "tipButtonLabel": "Tipp anzeigen",
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "progressText": "Fortschritt :num von :total",
+                "summaries": [
+                  {
+                    "summary": [
+                      "heute",
+                      "gestern"
+                    ],
+                    "subContentId": "cd7b19a5-e6d7-4247-9569-d8a8ea6c78a2",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "manchmal",
+                      "vorgestern"
+                    ],
+                    "subContentId": "d78304dd-1b03-4ab4-ab12-715b65c049cc",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "immer",
+                      "letzten Montag"
+                    ],
+                    "subContentId": "efa0708c-5887-4023-91b1-082d7e2f8fc6",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "in diesem Moment",
+                      "letztes Jahr"
+                    ],
+                    "subContentId": "7cbaaf68-a314-49d5-b7f4-78f4b083dcc8",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "meistens",
+                      "vor 3 Monaten"
+                    ],
+                    "subContentId": "7320fe6e-1081-4ea0-81c3-1f32e33bf29d",
+                    "tip": ""
+                  },
+                  {
+                    "summary": [
+                      "jeden Tag",
+                      "vor einer halben Stunde"
+                    ],
+                    "subContentId": "80261144-e962-4357-8607-f6e07508b181",
+                    "tip": ""
+                  }
+                ]
+              },
+              "subContentId": "21826c9d-882f-4491-b416-5037b99513f6",
+              "metadata": {
+                "contentType": "Summary",
+                "license": "U",
+                "title": "Hinweise"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091507,
+            "y": 6.472715347239603,
+            "width": 78.64923747276688,
+            "height": 25.890861388958413,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Präsens oder Präteritum?</strong></span></p>\n\n<p><span style=\"font-size:1.25em;\">Gib an, in welcher Zeitform dieser Satz geschrieben ist!</span></p>\n"
+              },
+              "subContentId": "1d49315a-9616-4bcf-aa48-ab06f27037a6",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 30.206004953784817,
+            "width": 91.50326797385621,
+            "height": 36.67872030102442,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": true,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Weiter",
+                  "showSolutionButtonLabel": "Lösung anzeigen",
+                  "retryButtonLabel": "Wiederholen",
+                  "solutionViewTitle": "Lösung",
+                  "correctText": "Richtig!",
+                  "incorrectText": "Falsch!",
+                  "muteButtonLabel": "Stumm schalten",
+                  "closeButtonLabel": "Schließen",
+                  "slideOfTotal": "Seite :num von :total",
+                  "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                  "solutionListQuestionNumber": "Frage :num",
+                  "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                  "a11yRetry": "Die Aufgabe wiederholen. Alle Versuche werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Sie kochte ein leckeres Abendessen.",
+                    "answers": [
+                      "Präteritum (Mitvergangenheit)",
+                      "Präsens (Gegenwart)"
+                    ],
+                    "subContentId": "61b87e74-58b7-47d7-93f0-d48897178716"
+                  },
+                  {
+                    "question": "Er las ein Buch.",
+                    "answers": [
+                      "Präteritum (Mitvergangenheit)",
+                      "Präsens (Gegenwart)"
+                    ],
+                    "subContentId": "035ec2b1-703d-47f3-b550-bf77b6df1b64"
+                  },
+                  {
+                    "question": "Ich machte gestern Abend eine Party.",
+                    "answers": [
+                      "Präteritum (Mitvergangenheit)",
+                      "Präsens (Gegenwart)"
+                    ],
+                    "subContentId": "d0c771bd-0ac9-4469-981c-84129c68ce16"
+                  },
+                  {
+                    "question": "Er liest ein Buch.",
+                    "answers": [
+                      "Präsens (Gegenwart)",
+                      "Präteritum (Mitvergangenheit)"
+                    ],
+                    "subContentId": "b7c38d46-06b7-4a45-865f-93a476ec760b"
+                  },
+                  {
+                    "question": "Er studierte Medizin.",
+                    "answers": [
+                      "Präteritum (Mitvergangenheit)",
+                      "Präsens (Gegenwart)"
+                    ],
+                    "subContentId": "9bca8c3f-4678-46c5-9f07-4ab0f12c4a94"
+                  },
+                  {
+                    "question": "Wir gehen heute Abend ins Kino.",
+                    "answers": [
+                      "Präsens (Gegenwart)",
+                      "Präteritum (Mitvergangenheit)"
+                    ],
+                    "subContentId": "96720343-a33a-4bda-a051-02d5b6745696"
+                  },
+                  {
+                    "question": "Er spricht fließend Deutsch.",
+                    "answers": [
+                      "Präsens (Gegenwart)",
+                      "Präteritum (Mitvergangenheit)"
+                    ],
+                    "subContentId": "b3d03063-d6fa-4ef2-a53b-b5cdffc0cb5d"
+                  },
+                  {
+                    "question": "Sie machte immer ihre Hausaufgaben.",
+                    "answers": [
+                      "Präteritum (Mitvergangenheit)",
+                      "Präsens (Gegenwart)"
+                    ],
+                    "subContentId": "79cd7a46-ee37-41a4-a01f-6cb96682dfa1"
+                  },
+                  {
+                    "question": "Er sprach fließend Deutsch.",
+                    "answers": [
+                      "Präteritum (Mitvergangenheit)",
+                      "Präsens (Gegenwart)"
+                    ],
+                    "subContentId": "55fe1c2c-5033-47be-94cc-c61ec964493a"
+                  },
+                  {
+                    "question": "Sie kocht ein leckeres Abendessen.",
+                    "answers": [
+                      "Präsens (Gegenwart)",
+                      "Präteritum (Mitvergangenheit)"
+                    ],
+                    "subContentId": "67ab7e61-3b59-4c7b-b229-89f5d6e1b295"
+                  },
+                  {
+                    "question": "Wir sehen uns morgen Abend im Theater.",
+                    "answers": [
+                      "Präsens (Gegenwart)",
+                      "Präteritum (Mitvergangenheit)"
+                    ],
+                    "subContentId": "0eb55103-aae3-4474-b7c3-cd4578ee9a6b"
+                  },
+                  {
+                    "question": "Sie schrieb einen Brief an ihre Freundin.",
+                    "answers": [
+                      "Präteritum (Mitvergangenheit)",
+                      "Präsens (Gegenwart)"
+                    ],
+                    "subContentId": "fe599274-97f6-4110-99f3-5706761cd201"
+                  },
+                  {
+                    "question": "Du besuchst deine Großeltern am Wochenende.",
+                    "answers": [
+                      "Präsens (Gegenwart)",
+                      "Präteritum (Mitvergangenheit)"
+                    ],
+                    "subContentId": "64c2f596-d603-49a8-9161-67954a99fcb3"
+                  },
+                  {
+                    "question": "Du besuchtest deine Großeltern am letzten Wochenende.",
+                    "answers": [
+                      "Präteritum (Mitvergangenheit)",
+                      "Präsens (Gegenwart)"
+                    ],
+                    "subContentId": "45c7a1ee-ed01-4e4b-9b53-15d5f3973755"
+                  },
+                  {
+                    "question": "Wir sahen uns gestern Abend im Theater.",
+                    "answers": [
+                      "Präteritum (Mitvergangenheit)",
+                      "Präsens (Gegenwart)"
+                    ],
+                    "subContentId": "cc1a1fd0-2c16-4b03-870c-df29cacb0640"
+                  },
+                  {
+                    "question": "Wir gingen gestern Abend ins Kino.",
+                    "answers": [
+                      "Präteritum (Mitvergangenheit)",
+                      "Präsens (Gegenwart)"
+                    ],
+                    "subContentId": "e9d1e563-9089-4d40-8e98-3e3ed076bebc"
+                  },
+                  {
+                    "question": "Sie macht immer ihre Hausaufgaben.",
+                    "answers": [
+                      "Präsens (Gegenwart)",
+                      "Präteritum (Mitvergangenheit)"
+                    ],
+                    "subContentId": "918378af-a470-4a4a-b193-f203046715ee"
+                  },
+                  {
+                    "question": "Ich mache heute Abend eine Party.",
+                    "answers": [
+                      "Präsens (Gegenwart)",
+                      "Präteritum (Mitvergangenheit)"
+                    ],
+                    "subContentId": "c18ec499-06f0-4ad9-999b-bc5c202c9d43"
+                  },
+                  {
+                    "question": "Sie schreibt einen Brief an ihre Freundin.",
+                    "answers": [
+                      "Präsens (Gegenwart)",
+                      "Präteritum (Mitvergangenheit)"
+                    ],
+                    "subContentId": "f6f578f4-ae18-4e81-8a91-c83d05bd8ac8"
+                  },
+                  {
+                    "question": "Er studiert Medizin.",
+                    "answers": [
+                      "Präsens (Gegenwart)",
+                      "Präteritum (Mitvergangenheit)"
+                    ],
+                    "subContentId": "7aed0be9-b535-4a59-a625-cd1a9686cb8f"
+                  }
+                ]
+              },
+              "subContentId": "00b88cb7-e386-4bba-8ba8-50104ba07ad0",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Zeitformen bestimmen"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 4.3151435648264025,
+            "width": 61.00217864923747,
+            "height": 21.57571782413201,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Text im Präsens</strong></span></p>\n"
+              },
+              "subContentId": "dc479b12-ac73-4891-b12d-0adb89f22462",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 15.103002476892408,
+            "width": 91.50326797385621,
+            "height": 75.51501238446204,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p>Trage die fehlenden Wörter im Präsens ein!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>Anna *hat* (haben) ein paar Hobbys, die sie gerne in ihrer Freizeit *ausübt* (ausüben). Sie ist eine begeisterte Leserin und *verbringt* (verbringen) oft Zeit damit, in Büchern zu schmökern. </p>\n\n<p>Am liebsten *liest* (lesen) sie Krimis und Thriller, aber sie *ist* (sein) auch offen für andere Genres. Meistens *liest* (lesen) sie am Abend, bevor sie *schlafen geht* (schlafen gehen).</p>\n"
+                ]
+              },
+              "subContentId": "081bf07d-4a3d-424b-9a54-198ce3a571f7",
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Text im Präsens"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 4.3151435648264025,
+            "width": 61.00217864923747,
+            "height": 21.57571782413201,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Text im Präsens</strong></span></p>\n"
+              },
+              "subContentId": "2573d8da-04e6-4319-b7c0-bfa2604e1b32",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 15.103002476892408,
+            "width": 92.26579520697167,
+            "height": 82.73618938302077,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p>Trage die fehlenden Wörter im Präsens ein!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>Neben dem Lesen *hat* (haben) Anna auch eine Leidenschaft für Yoga. Sie *praktiziert* (praktizieren) regelmäßig und *hat* (haben) bereits an einigen Kursen teilgenommen. Yoga *hilft* (helfen) ihr, sich zu entspannen und den Stress des Alltags abzubauen.</p>\n\n<p>Wenn das Wetter schön ist, *verbringt* (verbringen) Anna viel Zeit draußen. Sie *liebt* (lieben) es, spazieren zu gehen und die Natur zu genießen. Manchmal *geht* (gehen) sie auch joggen oder *macht* (machen) eine Fahrradtour. In ihrer Freizeit *trifft* (treffen) sie sich auch gerne mit Freunden, um gemeinsam zu kochen oder ins Kino zu gehen.</p>\n"
+                ]
+              },
+              "subContentId": "8dfd6ee1-24c8-4be0-b70b-afb33331fd9b",
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Text im Präsens"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 15.103002476892408,
+            "width": 92.26579520697167,
+            "height": 82.73618938302077,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p>Trage die fehlenden Wörter im Präteritum ein!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>Ein kleines Mädchen *ging* (gehen) durch den Wald, um Beeren zu sammeln. Sie *genoss* (genießen) den Duft der Bäume und das Zwitschern der Vögel um sich herum. </p>\n\n<p>Plötzlich *hörte* (hören) sie ein Rascheln und *blieb* (bleibt) stehen. Sie *sah* (sehen)einen kleinen Hasen, der vor ihr *weglief* (weglaufen). Das Mädchen *lächelte* (lachen) und *ging* (gehen) weiter. Sie *sammelte* (sammeln) Beeren in ihrem Korb und *hörte* (hören) das Rauschen eines nahen Baches. </p>\n"
+                ]
+              },
+              "subContentId": "5a82259c-916b-41ee-a2b6-58d575997cbe",
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Text im Präteritum"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 4.3151435648264025,
+            "width": 52.94117647058824,
+            "height": 7.983015594928844,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Text im Präteritum</strong></span></p>\n"
+              },
+              "subContentId": "4d436582-31c7-4bea-8598-646a5bb9987b",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 4.3151435648264025,
+            "width": 61.00217864923747,
+            "height": 21.57571782413201,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Text im Präteritum</strong></span></p>\n"
+              },
+              "subContentId": "83004072-e096-47e7-8d71-a8dacf666a22",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 15.103002476892408,
+            "width": 92.26579520697167,
+            "height": 82.73618938302077,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p>Trage die fehlenden Wörter im Präteritum ein!</p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "Sie *folgte* (folgt) dem Geräusch und *entdeckte* (entdecken) einen kleinen Wasserfall. Das Mädchen *setzte* (setzen) sich auf einen Felsen und *genoss* (genießen) das kühle Spritzwasser auf ihrem Gesicht.<br>\n&nbsp;\n\n<br>\nSie *aß* (essen) einige Beeren und *fühlte* (fühlen) sich glücklich und zufrieden. Schließlich *beschloss* (beschließen) sie, nach Hause zurückzukehren und *brachte* (bringen) ihre Beeren mit, um daraus einen leckeren Kuchen zu backen.\n\n&nbsp;\n"
+                ]
+              },
+              "subContentId": "7df579c4-24b2-411f-9cd5-a0f2008db01a",
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Text im Präteritum"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091507,
+            "y": 15.103002476892408,
+            "width": 38.12636165577342,
+            "height": 84.89376116543399,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "taskDescription": "<p><strong>Präsens</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "Ich *gehe*\nDu *gehst*\nEr/Sie/Es *geht*\nWir *gehen*\nIhr *geht*\nSie *gehen*"
+              },
+              "subContentId": "d5076f3f-9578-4092-8c7b-744ad6e7c340",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Wörter einordnen (Drag the Words)"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 47.930283224400874,
+            "y": 15.103002476892408,
+            "width": 38.12636165577342,
+            "height": 84.89376116543399,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "taskDescription": "<p><strong>Präteritum</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "Ich *ging*\nDu *gingst*\nEr/Sie/Es *ging*\nWir *gingen*\nIhr *gingt*\nSie *gingen*"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Wörter einordnen (Drag the Words)"
+              },
+              "subContentId": "c9c8ee77-0abc-44a2-8564-09526658459f"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 4.3151435648264025,
+            "width": 78.64923747276688,
+            "height": 8.630287129652805,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Das Verb \"gehen\" im Präsens und im Präteritum</strong></span></p>\n"
+              },
+              "subContentId": "1b32c5be-d20c-4a1a-a045-dab924b24cf7",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091507,
+            "y": 15.103002476892408,
+            "width": 38.12636165577342,
+            "height": 84.89376116543399,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "taskDescription": "<p><strong>Präsens</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "Ich *fahre*\nDu *fährst*\nEr/Sie/Es *fährt*\nWir *fahren*\nIhr *fahrt*\nSie *fahren*"
+              },
+              "subContentId": "f8ee1b5e-28ce-442a-aaab-0a97fe70ecba",
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Wörter einordnen (Drag the Words)"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 47.930283224400874,
+            "y": 15.103002476892408,
+            "width": 38.12636165577342,
+            "height": 84.89376116543399,
+            "action": {
+              "library": "H5P.DragText 1.10",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "taskDescription": "<p><strong>Präteritum</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "tryAgain": "Wiederholen",
+                "showSolution": "Lösung anzeigen",
+                "dropZoneIndex": "Ablagefeld @index.",
+                "empty": "Ablagefeld @index ist leer.",
+                "contains": "Ablagefeld @index enthält ziehbaren Text @draggable.",
+                "ariaDraggableIndex": "@index von @count ziehbaren Texten.",
+                "tipLabel": "Tipp anzeigen",
+                "correctText": "Richtig!",
+                "incorrectText": "Falsch!",
+                "resetDropTitle": "Ablagefelder zurücksetzen",
+                "resetDropDescription": "Bist du sicher, dass du dieses Ablagefeld zurücksetzen möchtest?",
+                "grabbed": "Ziehbarer Text wurde aufgenommen.",
+                "cancelledDragging": "Ziehen abgebrochen.",
+                "correctAnswer": "Korrekte Antwort:",
+                "feedbackHeader": "Rückmeldung",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "instantFeedback": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "textField": "Ich *fuhr*\nDu *fuhrst*\nEr/Sie/Es *fuhr*\nWir *fuhren*\nIhr *fuhrt*\nSie *fuhren*"
+              },
+              "metadata": {
+                "contentType": "Drag the Words",
+                "license": "U",
+                "title": "Unbenannt: Wörter einordnen (Drag the Words)"
+              },
+              "subContentId": "c81b3e1d-7ebf-4d3f-8a19-e5c2940fb27e"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 4.3151435648264025,
+            "width": 78.64923747276688,
+            "height": 8.630287129652805,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Das Verb \"fahren\" im Präsens und im Präteritum</strong></span></p>\n"
+              },
+              "subContentId": "2dcbfb5d-e49b-400c-a2ec-55b5c9899bba",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 4.3151435648264025,
+            "width": 78.64923747276688,
+            "height": 8.630287129652805,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Das Verb \"hoffen\" im Präsens und im Präteritum</strong></span></p>\n"
+              },
+              "subContentId": "22d87dcd-8c46-4745-933d-85041024f21c",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091507,
+            "y": 17.26057425930561,
+            "width": 41.74161220043573,
+            "height": 82.6349992664256,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Präsens</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>Ich *hoffe*<br>\nDu *hoffst*<br>\nEr/Sie/Es *hofft*<br>\nWir *hoffen*<br>\nIhr *hofft*<br>\nSie *hoffen*<br>\n&nbsp;</p>\n"
+                ]
+              },
+              "subContentId": "4645e436-cdf9-4b88-981f-8e725fd1a688",
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Unbenannt: Lückentext (Fill in the Blanks)"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 47.930283224400874,
+            "y": 17.26057425930561,
+            "width": 41.85054466230937,
+            "height": 81.556213375219,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Präteritum</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>Ich *hoffte*<br>\nDu *hofftest*<br>\nEr/Sie/Es *hoffte*<br>\nWir *hofften*<br>\nIhr *hofftet*<br>\nSie *hofften*<br>\n&nbsp;</p>\n"
+                ]
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Unbenannt: Lückentext (Fill in the Blanks)"
+              },
+              "subContentId": "06fb3667-1c59-4041-a3a3-f6cd941c5828"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 3.2679738562091503,
+            "y": 4.3151435648264025,
+            "width": 78.64923747276688,
+            "height": 8.630287129652805,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Das Verb \"hören\" im Präsens und im Präteritum</strong></span></p>\n"
+              },
+              "subContentId": "9386c627-e9e6-41b3-b9a8-ac39f986a14f",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Unbenannt: Text"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 3.2679738562091503,
+            "y": 17.26057425930561,
+            "width": 39.99869281045751,
+            "height": 75.51501238446204,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Präsens</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>Ich *höre*<br>\nDu *hörst*<br>\nEr/Sie/Es *hört*<br>\nWir *hören*<br>\nIhr *hört*<br>\nSie *hören*<br>\n&nbsp;</p>\n"
+                ]
+              },
+              "subContentId": "f921bda6-e7c2-4dea-83a3-3e867c39f09f",
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Unbenannt: Lückentext (Fill in the Blanks)"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 47.930283224400874,
+            "y": 17.26057425930561,
+            "width": 39.99869281045751,
+            "height": 75.51501238446204,
+            "action": {
+              "library": "H5P.Blanks 1.14",
+              "params": {
+                "media": {
+                  "disableImageZooming": false
+                },
+                "text": "<p><strong>Präteritum</strong></p>\n",
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "showSolutions": "Lösung anzeigen",
+                "tryAgain": "Wiederholen",
+                "checkAnswer": "Überprüfen",
+                "submitAnswer": "Submit",
+                "notFilledOut": "Bitte fülle alle Lücken aus, um die Lösung ansehen zu können",
+                "answerIsCorrect": "&#039;:ans&#039; ist korrekt",
+                "answerIsWrong": "&#039;:ans&#039; ist falsch",
+                "answeredCorrectly": "Korrekt beantwortet",
+                "answeredIncorrectly": "Falsch beantwortet",
+                "solutionLabel": "Korrekte Antwort:",
+                "inputLabel": "Lücke @num von @total",
+                "inputHasTipLabel": "Tipp verfügbar",
+                "tipLabel": "Tipp",
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "autoCheck": false,
+                  "caseSensitive": true,
+                  "showSolutionsRequiresInput": true,
+                  "separateLines": false,
+                  "confirmCheckDialog": false,
+                  "confirmRetryDialog": false,
+                  "acceptSpellingErrors": false
+                },
+                "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+                "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
+                "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
+                "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
+                "a11yCheckingModeHeader": "Überprüfen-Modus aktiv",
+                "confirmCheck": {
+                  "header": "Beenden?",
+                  "body": "Ganz sicher beenden?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Beenden"
+                },
+                "confirmRetry": {
+                  "header": "Wiederholen?",
+                  "body": "Ganz sicher wiederholen?",
+                  "cancelLabel": "Abbrechen",
+                  "confirmLabel": "Bestätigen"
+                },
+                "questions": [
+                  "<p>Ich *hörte*<br>\nDu *hörtest*<br>\nEr/Sie/Es *hörte*<br>\nWir *hörten*<br>\nIhr *hörtet*<br>\nSie *hörten*<br>\n&nbsp;</p>\n"
+                ]
+              },
+              "metadata": {
+                "contentType": "Fill in the Blanks",
+                "license": "U",
+                "title": "Unbenannt: Lückentext (Fill in the Blanks)"
+              },
+              "subContentId": "f2ee27b6-54d6-48d5-9a6b-4b58e3350bbc"
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": true,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Folie",
+    "score": "Punktzahl",
+    "yourScore": "Deine Punktzahl",
+    "maxScore": "Maximale Punktzahl",
+    "total": "Summe",
+    "totalScore": "Gesamtpunktzahl",
+    "showSolutions": "Lösungen anzeigen",
+    "retry": "Wiederholen",
+    "exportAnswers": "Text exportieren",
+    "hideKeywords": "Stichwortliste verbergen",
+    "showKeywords": "Stichwortliste anzeigen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "prevSlide": "Vorherige Folie",
+    "nextSlide": "Nächste Folie",
+    "currentSlide": "Aktuelle Folie",
+    "lastSlide": "Letzte Folie",
+    "solutionModeTitle": "Lösungsmodus beenden",
+    "solutionModeText": "Lösungsmodus",
+    "summaryMultipleTaskText": "Mehrere Aufgaben",
+    "scoreMessage": "Du hast erreicht:",
+    "shareFacebook": "Auf Facebook teilen",
+    "shareTwitter": "Auf Twitter teilen",
+    "shareGoogle": "Auf Google+ teilen",
+    "summary": "Zusammenfassung",
+    "solutionsButtonTitle": "Kommentare anzeigen",
+    "printTitle": "Drucken",
+    "printIngress": "Wie möchtest du diese Präsentation drucken?",
+    "printAllSlides": "Alle Folien drucken",
+    "printCurrentSlide": "Aktuelle Folie drucken",
+    "noTitle": "Kein Titel",
+    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
+    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
+    "accessibilityProgressBarLabel": "Choose slide to display",
+    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
+    "containsCompleted": "@slideName wurde abgeschlossen",
+    "slideCount": "Folie @index von @total",
+    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
+    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
+    "shareResult": "Ergebnis teilen",
+    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
+    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
+    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
+    "confirmDialogHeader": "Antworten übermitteln",
+    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
+    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
+    "slideshowNavigationLabel": "Slideshow navigation"
+  }
+}
