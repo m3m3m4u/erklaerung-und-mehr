@@ -3,6 +3,7 @@ import path from 'path';
 import fs from 'fs/promises';
 import fsSync from 'fs';
 import { applyH5PCompatibilityPatches, extractLibrariesFromZip } from './h5p';
+import h5pCorrectionFiles from './h5p-correction-files.json';
 import h5pMappingsData from './h5p-mappings.json';
 import { getReviewedH5P } from './reviewed-h5p';
 
@@ -177,6 +178,7 @@ export async function resolveH5P(rawQuery: string): Promise<ResolvedH5P> {
   // 6. Resolve mapping target
   const filename = path.basename(relPath);
   const baseSlug = slugify(filename.replace(/\.h5p$/i, ''));
+  const contentPath = `/h5p-content/${baseSlug}`;
   let title = formatTitle(filename);
 
   // For exports (hosted on Hetzner Storage Box):
@@ -208,7 +210,6 @@ export async function resolveH5P(rawQuery: string): Promise<ResolvedH5P> {
       }
     }
 
-    const contentPath = `/h5p-content/${baseSlug}`;
     return {
       found: true,
       id: resolvedId,
@@ -221,6 +222,22 @@ export async function resolveH5P(rawQuery: string): Promise<ResolvedH5P> {
 
   // For html paths (e.g. html/sport/... or html/musik/...)
   if (relPath.startsWith('html/')) {
+    const reviewedExercise = getReviewedH5P(contentPath);
+    if (
+      reviewedExercise &&
+      h5pCorrectionFiles.includes(`${contentPath}/h5p.json`) &&
+      h5pCorrectionFiles.includes(`${contentPath}/content/content.json`)
+    ) {
+      return {
+        found: true,
+        id: resolvedId,
+        title: reviewedExercise.title,
+        slug: baseSlug,
+        contentPath,
+        sourceFile: relPath,
+      };
+    }
+
     const dir = path.dirname(relPath);
     const baseName = path.basename(relPath).replace(/\.h5p$/i, '').replace(/\.html$/i, '').trim();
 
