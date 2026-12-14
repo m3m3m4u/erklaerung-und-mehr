@@ -1,0 +1,138 @@
+{
+  "interactiveVideo": {
+    "video": {
+      "startScreenOptions": {
+        "title": "Interaktives Video",
+        "hideStartTitle": false
+      },
+      "textTracks": {
+        "videoTrack": [
+          {
+            "label": "Untertitel",
+            "kind": "subtitles",
+            "srcLang": "en"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "videos/files-675179d74e50f.mp4",
+          "mime": "video/mp4",
+          "copyright": {
+            "license": "U"
+          },
+          "metadata": {
+            "qualityName": "HD"
+          }
+        }
+      ]
+    },
+    "assets": {},
+    "summary": {
+      "task": {
+        "library": "H5P.Summary 1.10",
+        "params": {
+          "intro": "Wähle die korrekte Aussage.",
+          "summaries": [
+            {
+              "summary": [
+                "Im Hauptteil entwickelt und begründet man die Argumente.",
+                "Im Hauptteil werden die Argumente nur als Stichwörter aufgezählt."
+              ],
+              "subContentId": "1578eeb3-455b-40ed-87a2-d45377a2c54d",
+              "tip": ""
+            },
+            {
+              "summary": [
+                "Der Schluss fasst die zentrale Einschätzung zusammen.",
+                "Der Schluss braucht keine Verbindung zur Fragestellung."
+              ],
+              "subContentId": "c6a3461c-f418-45e9-a7bd-497f14f17b11",
+              "tip": ""
+            }
+          ],
+          "overallFeedback": [
+            {
+              "from": 0,
+              "to": 100
+            }
+          ],
+          "solvedLabel": "Fortschritt:",
+          "scoreLabel": "Falsche Antworten:",
+          "resultLabel": "Dein Ergebnis",
+          "labelCorrect": "Richtig.",
+          "labelIncorrect": "Falsch! Bitte versuche es noch einmal.",
+          "alternativeIncorrectLabel": "Falsch",
+          "labelCorrectAnswers": "Richtige Antwort(en).",
+          "tipButtonLabel": "Tipp anzeigen",
+          "scoreBarLabel": "Du hast :num von :total Punkten erreicht.",
+          "progressText": "Fortschritt :num von :total"
+        },
+        "subContentId": "608cb7e5-2041-4de5-8ad8-2b847c97f419",
+        "metadata": {
+          "contentType": "Summary",
+          "license": "U",
+          "title": "Unbenannt: Summary"
+        }
+      },
+      "displayAt": 3
+    }
+  },
+  "override": {
+    "autoplay": false,
+    "loop": false,
+    "showBookmarksmenuOnLoad": false,
+    "showRewind10": false,
+    "preventSkippingMode": "none",
+    "deactivateSound": false
+  },
+  "l10n": {
+    "interaction": "Interaktion",
+    "play": "Abspielen",
+    "pause": "Pause",
+    "mute": "Stummschalten, derzeit nicht laut geschaltet",
+    "unmute": "Laut schalten, derzeit stumm geschaltet",
+    "quality": "Videoqualität",
+    "captions": "Untertitel",
+    "close": "Schließen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "summary": "Zusammenfassung öffnen",
+    "bookmarks": "Lesezeichen",
+    "endscreen": "Einsendebildschirm",
+    "defaultAdaptivitySeekLabel": "Fortfahren",
+    "continueWithVideo": "Video fortsetzen",
+    "more": "Mehr Abspieloptionen",
+    "playbackRate": "Abspielgeschwindigkeit",
+    "rewind10": "10 Sekunden zurückspulen",
+    "navDisabled": "Vor- und Zurückspulen ist deaktiviert",
+    "navForwardDisabled": "Navigation vorwärts ist deaktiviert",
+    "sndDisabled": "Ton ist deaktiviert",
+    "requiresCompletionWarning": "Es müssen alle Fragen richtig beantwortet werden, um weitermachen zu können.",
+    "back": "Zurück",
+    "hours": "Stunden",
+    "minutes": "Minuten",
+    "seconds": "Sekunden",
+    "currentTime": "Aktuelle Zeit:",
+    "totalTime": "Gesamtzeit:",
+    "singleInteractionAnnouncement": "Interaktion ist erschienen:",
+    "multipleInteractionsAnnouncement": "Mehrere Interaktionen sind erschienen.",
+    "videoPausedAnnouncement": "Video ist angehalten",
+    "content": "Inhalt",
+    "answered": "@answered beantwortet",
+    "endcardTitle": "@answered Frage(n) beantwortet",
+    "endcardInformation": "Du hast @answered Fragen beantwortet.",
+    "endcardInformationOnSubmitButtonDisabled": "Du hast @answered Fragen beantwortet. Klicke unten, um deine Ergebnisse abzusenden.",
+    "endcardInformationNoAnswers": "Du hast noch keine Fragen beantwortet.",
+    "endcardInformationMustHaveAnswer": "Du musst mindestens eine Frage beantworten, um deine Antworten absenden zu können.",
+    "endcardSubmitButton": "Antworten absenden",
+    "endcardSubmitMessage": "Deine Antworten wurden abgeschickt!",
+    "endcardTableRowAnswered": "Beantwortete Fragen",
+    "endcardTableRowScore": "Punkte",
+    "endcardAnsweredScore": "beantwortet",
+    "endCardTableRowSummaryWithScore": "Du hast @score von @total Punkten für die @question erhalten, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+    "endCardTableRowSummaryWithoutScore": "Du hast die @question beantwortet, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+    "videoProgressBar": "Video-Fortschritt",
+    "howToCreateInteractions": "Spiele das Video ab, um mit dem Erstellen von Interaktionen zu beginnen"
+  }
+}

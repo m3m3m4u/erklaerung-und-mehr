@@ -50,9 +50,12 @@ export function proxy(request: NextRequest) {
     if (file) url.pathname = '/html/bucharena/' + file;
   }
 
-  // Use checked-in corrections at the original asset URLs; other files stay on the Storage Box.
+  // Serve corrected H5P packages and Escape Room slides at their original URLs.
   if (correctedH5PPaths.has(url.pathname)) {
-    url.pathname = '/h5p-corrections' + url.pathname.slice('/h5p-content'.length);
+    const correctionPath = url.pathname.startsWith('/h5p-content/')
+      ? url.pathname.slice('/h5p-content'.length)
+      : url.pathname;
+    url.pathname = '/h5p-corrections' + correctionPath;
     return NextResponse.rewrite(url);
   }
 

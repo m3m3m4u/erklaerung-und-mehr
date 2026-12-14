@@ -1,0 +1,887 @@
+{
+  "interactiveVideo": {
+    "video": {
+      "startScreenOptions": {
+        "title": "Literarischer Adventskalender",
+        "hideStartTitle": false
+      },
+      "textTracks": {
+        "videoTrack": [
+          {
+            "label": "Untertitel",
+            "kind": "subtitles",
+            "srcLang": "en"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "videos/files-67434599ed1e1.mp4",
+          "mime": "video/mp4",
+          "copyright": {
+            "license": "U"
+          },
+          "metadata": {
+            "qualityName": "HD"
+          }
+        }
+      ]
+    },
+    "assets": {
+      "interactions": [
+        {
+          "x": 5.458515283842795,
+          "y": 17.467248908296945,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/bpQVO0hu4Xk?feature=shared"
+              },
+              "title": "1"
+            },
+            "subContentId": "076bd298-4062-431c-a0fa-fe481d279082",
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            }
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 49.12663755458515,
+          "y": 17.467248908296945,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/fHMyGd3nc8g?feature=shared"
+              },
+              "title": "5"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "6a3d2d74-0bf7-42b8-9ae3-f8b1ddb4d1d5"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 38.209606986899566,
+          "y": 17.467248908296945,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/Reg63a7sEh8?feature=shared"
+              },
+              "title": "4"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "07acb873-3a3e-48b2-be9e-2799e2afc55b"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 16.375545851528383,
+          "y": 17.467248908296945,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/Sf9HG16xPrQ?feature=shared"
+              },
+              "title": "2"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "ee3fa8e0-61d4-4182-98ff-d367edd35e58"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 49.12663755458515,
+          "y": 36.8753032508491,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/BGQvO-wLv9s?feature=shared"
+              },
+              "title": "13"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "d85aa52b-d8b4-41ed-982f-9df246a42ad1"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 70.96069868995633,
+          "y": 17.467248908296945,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/ULkvil-GxBk?feature=shared"
+              },
+              "title": "7"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "ae6dcc80-b839-45c8-aa71-42665dcf4f70"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 60.043668122270745,
+          "y": 17.467248908296945,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/ys4IjPtkfqw?feature=shared"
+              },
+              "title": "6"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "96db8f64-20bd-4463-b908-2f249f8cd89d"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 27.292576419213972,
+          "y": 17.467248908296945,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/SZOWdtXim2w?feature=shared"
+              },
+              "title": "3"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "d4e73151-be98-434c-a8b7-979335c50852"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 27.292576419213972,
+          "y": 36.8753032508491,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/zl190hECjak?feature=shared"
+              },
+              "title": "11"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "548d1889-16b8-4ba3-9610-c92e46a20a3d"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 38.209606986899566,
+          "y": 36.8753032508491,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/HwqBlRAawqA?feature=shared"
+              },
+              "title": "12"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "9beea1b6-4a86-42f8-902b-d83cb3a8a366"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 81.87772925764192,
+          "y": 17.467248908296945,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/txyZyAysmtQ?feature=shared"
+              },
+              "title": "8"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "fe6da047-fe30-4a33-ad90-bb6a936e79e2"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 5.458515283842795,
+          "y": 36.8753032508491,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/CxzS69AcyxQ?feature=shared"
+              },
+              "title": "9"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "a62eb2b5-bfd9-40ba-be5a-b47b9e1ca0dd"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 16.375545851528383,
+          "y": 36.8753032508491,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/tuIex8fsPZM?feature=shared"
+              },
+              "title": "10"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "58e76135-7667-486e-a1bf-041448fc5978"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 60.043668122270745,
+          "y": 36.8753032508491,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/MiHpz3AJtQM?feature=shared"
+              },
+              "title": "14"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "151c19ac-72ed-4181-8d02-9c38f7e52c30"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 70.96069868995633,
+          "y": 36.8753032508491,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/0VcrBnhbYos?feature=shared"
+              },
+              "title": "15"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "c5549c4e-a565-4720-b1c5-d2150ee29067"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 81.87772925764192,
+          "y": 36.8753032508491,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/zczVSOx3v0k?feature=shared"
+              },
+              "title": "16"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "cf2b037f-a84d-4d0a-86aa-317cbdc5deac"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 5.458515283842795,
+          "y": 56.28335759340126,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/l4YdlFkvBpc?feature=shared"
+              },
+              "title": "17"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "192186d3-7bb3-4dbd-baf4-203353a97941"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 16.375545851528383,
+          "y": 56.28335759340126,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/9Q7qtRwE6uo?feature=shared"
+              },
+              "title": "18"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "c2988479-3c53-4a9b-9c1f-b3a71b92c790"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 27.292576419213972,
+          "y": 56.28335759340126,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/B-DPESiWnKI?feature=shared"
+              },
+              "title": "19"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "b523aed1-09ae-4a1a-8c7e-e93406ee53c8"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 38.209606986899566,
+          "y": 56.28335759340126,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/AYBFTLxWz7A?feature=shared"
+              },
+              "title": "20"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "5f3fff55-a1f9-4bdd-8ccb-63c676d13bd1"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 49.12663755458515,
+          "y": 56.28335759340126,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/LvnKRDNQRFA?feature=shared"
+              },
+              "title": "21"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "02756ead-56a3-4d84-90c8-e8c60c9dc0c9"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 60.043668122270745,
+          "y": 56.28335759340126,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/TwuSRig4pzQ?feature=shared"
+              },
+              "title": "22"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "798b17a3-aca9-4201-914e-d81e3d236021"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 70.96069868995633,
+          "y": 56.28335759340126,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/iJ41U2ozrmw?feature=shared"
+              },
+              "title": "23"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "4c9305a4-fb1b-4ff9-b81d-1f784ac85fd7"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        },
+        {
+          "x": 81.87772925764192,
+          "y": 56.28335759340126,
+          "width": 10,
+          "height": 10,
+          "duration": {
+            "from": 0,
+            "to": 61
+          },
+          "libraryTitle": "Link",
+          "action": {
+            "library": "H5P.Link 1.3",
+            "params": {
+              "linkWidget": {
+                "protocol": "https://",
+                "url": "youtu.be/XhZFlvxvmOw?feature=shared"
+              },
+              "title": "24"
+            },
+            "metadata": {
+              "contentType": "Link",
+              "license": "U"
+            },
+            "subContentId": "5fafe442-6a97-4218-82f1-2bd7234d43f2"
+          },
+          "displayType": "poster",
+          "visuals": {
+            "backgroundColor": "rgb(152, 0, 0)",
+            "boxShadow": true
+          },
+          "pause": false,
+          "buttonOnMobile": false
+        }
+      ]
+    },
+    "summary": {
+      "displayAt": 3
+    }
+  },
+  "override": {
+    "autoplay": true,
+    "loop": true,
+    "showBookmarksmenuOnLoad": false,
+    "showRewind10": false,
+    "preventSkippingMode": "none",
+    "deactivateSound": false
+  },
+  "l10n": {
+    "interaction": "Interaktion",
+    "play": "Abspielen",
+    "pause": "Pause",
+    "mute": "Stummschalten, derzeit nicht laut geschaltet",
+    "unmute": "Laut schalten, derzeit stumm geschaltet",
+    "quality": "Videoqualität",
+    "captions": "Untertitel",
+    "close": "Schließen",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "summary": "Zusammenfassung öffnen",
+    "bookmarks": "Lesezeichen",
+    "endscreen": "Einsendebildschirm",
+    "defaultAdaptivitySeekLabel": "Fortfahren",
+    "continueWithVideo": "Video fortsetzen",
+    "more": "Mehr Abspieloptionen",
+    "playbackRate": "Abspielgeschwindigkeit",
+    "rewind10": "10 Sekunden zurückspulen",
+    "navDisabled": "Vor- und Zurückspulen ist deaktiviert",
+    "navForwardDisabled": "Navigation vorwärts ist deaktiviert",
+    "sndDisabled": "Ton ist deaktiviert",
+    "requiresCompletionWarning": "Es müssen alle Fragen richtig beantwortet werden, um weitermachen zu können.",
+    "back": "Zurück",
+    "hours": "Stunden",
+    "minutes": "Minuten",
+    "seconds": "Sekunden",
+    "currentTime": "Aktuelle Zeit:",
+    "totalTime": "Gesamtzeit:",
+    "singleInteractionAnnouncement": "Interaktion ist erschienen:",
+    "multipleInteractionsAnnouncement": "Mehrere Interaktionen sind erscheinen.",
+    "videoPausedAnnouncement": "Video ist angehalten",
+    "content": "Inhalt",
+    "answered": "@answered beantwortet",
+    "endcardTitle": "@answered Frage(n) beantwortet",
+    "endcardInformation": "Du hast @answered Fragen beantwortet.",
+    "endcardInformationOnSubmitButtonDisabled": "Du hast @answered Fragen beantwortet. Klicke unten, um deine Ergebnisse abzusenden.",
+    "endcardInformationNoAnswers": "Du hast noch keine Fragen beantwortet.",
+    "endcardInformationMustHaveAnswer": "Du musst mindestens eine Frage beantworten, um deine Antworten absenden zu können.",
+    "endcardSubmitButton": "Antworten absenden",
+    "endcardSubmitMessage": "Deine Antworten wurden abgeschickt!",
+    "endcardTableRowAnswered": "Beantwortete Fragen",
+    "endcardTableRowScore": "Punkte",
+    "endcardAnsweredScore": "beantwortet",
+    "endCardTableRowSummaryWithScore": "Du hast @score von @total Punkten für die @question erhalten, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+    "endCardTableRowSummaryWithoutScore": "Du hast die @question beantwortet, die bei @minutes Minuten und @seconds Sekunden erschienen ist.",
+    "videoProgressBar": "Video-Fortschritt",
+    "howToCreateInteractions": "Play the video to start creating interactions"
+  }
+}

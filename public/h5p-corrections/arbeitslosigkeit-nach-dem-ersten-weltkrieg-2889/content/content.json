@@ -70,7 +70,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p style=\"text-align:center;\"><strong>ZUM VIDEO</strong></p>\n"
+                "text": "<p style=\"text-align:center;\"><strong>ZUM LESEN</strong></p>\n"
               },
               "subContentId": "db29d076-e7ea-4a69-94fc-94248fa1395f",
               "metadata": {
@@ -98,68 +98,7 @@
             "buttonSize": "big",
             "goToSlideType": "next",
             "invisible": false,
-            "title": "ZUM VIDEO"
-          }
-        ],
-        "slideBackgroundSelector": {}
-      },
-      {
-        "elements": [
-          {
-            "x": 0,
-            "y": 0,
-            "width": 100,
-            "height": 100,
-            "action": {
-              "library": "H5P.Video 1.6",
-              "params": {
-                "visuals": {
-                  "fit": true,
-                  "controls": true
-                },
-                "playback": {
-                  "autoplay": false,
-                  "loop": false
-                },
-                "l10n": {
-                  "name": "Video",
-                  "loading": "Videoplayer lädt...",
-                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
-                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
-                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
-                  "networkFailure": "Netzwerkfehler.",
-                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
-                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
-                  "mediaEncrypted": "Medium verschlüsselt.",
-                  "unknownError": "Unbekannter Fehler.",
-                  "invalidYtId": "Ungültige YouTube-ID.",
-                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
-                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
-                },
-                "sources": [
-                  {
-                    "path": "https://youtu.be/5kcJXmmJxs8",
-                    "mime": "video/YouTube",
-                    "copyright": {
-                      "license": "U"
-                    }
-                  }
-                ]
-              },
-              "subContentId": "7578032f-80c7-44d1-b633-38578171e43c",
-              "metadata": {
-                "contentType": "Video",
-                "license": "U",
-                "title": "Unbenannt: Video"
-              }
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
+            "title": "ZUM LESEN"
           }
         ],
         "slideBackgroundSelector": {}
@@ -174,7 +113,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><strong>Hyperinflation und Arbeitslosigkeit</strong><br>Die Hyperinflation von 1923 hatte mehrere Ursachen, darunter hohe Staatsschulden und die Finanzierung des Ruhrkampfs. Die Massenarbeitslosigkeit, die ab 1929 stark zunahm, hing mit der späteren Weltwirtschaftskrise zusammen.</p>\n<p><strong>Zum Nachlesen</strong><br><a href=\"https://ausstellungen.deutsche-digitale-bibliothek.de/krisenjahr-1923\" target=\"_blank\" rel=\"noopener noreferrer\">Deutsche Digitale Bibliothek: Das Krisenjahr 1923</a></p>"
+                "text": "<p><strong>Hyperinflation und Arbeitslosigkeit</strong><br>Die Hyperinflation von 1923 hatte mehrere Ursachen, darunter hohe Staatsschulden und die Finanzierung des Ruhrkampfs. Die Massenarbeitslosigkeit, die ab 1929 stark zunahm, hing mit der späteren Weltwirtschaftskrise zusammen.</p>\n<p><strong>Zum Nachlesen</strong><br><a href=\"https://ausstellungen.deutsche-digitale-bibliothek.de/krisenjahr-1923\" target=\"_blank\" rel=\"noopener noreferrer\">Deutsche Digitale Bibliothek: Das Krisenjahr 1923</a></p><p>Ab 1929/30 wurden ausländische Kredite abgezogen. Außenhandel und Produktion gingen zurück, viele Unternehmen bauten Stellen ab. <a href=\"https://www.dhm.de/lemo/kapitel/weimarer-republik/industrie-und-wirtschaft/weltwirtschaftskrise\">Deutsches Historisches Museum: Weltwirtschaftskrise</a></p>"
               },
               "metadata": {
                 "contentType": "Text",
